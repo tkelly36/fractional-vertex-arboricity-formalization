@@ -28,7 +28,7 @@
 | PathCoverage | proof | - | open |
 | PathDemand | definition | - | closed |
 | PathGluing | proof | - | closed |
-| PathJointLists | proof | - | open |
+| PathJointLists | proof | - | closed |
 | PathReduction | proof | - | open |
 | PathUnitAllocation | proof | - | open |
 | PlanarFaceBound | proof | - | open |
@@ -42,4 +42,4 @@
 | StarReduction | proof | - | closed |
 | StarUnitAllocation | proof | - | closed |
 
-**Summary:** 31/37 closed
+**Summary:** 32/37 closed

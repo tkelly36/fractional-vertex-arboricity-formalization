@@ -1,12 +1,12 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "PathGluing closed directly with no new obligations. PathJointLists now has no open proof prerequisites and supplies the jointly compatible lists and mass bounds for PathReduction.",
-    "comments": "Close PathJointLists locally. For each exterior mask W_i choose an inclusion-maximal R_i among subsets of the two ends containing the old active ends and keeping W_i union R_i acyclic (a nonempty finite family, with the old ends as a witness). Mark as in the TeX and apply PathGluing. The old unit of an end is disjoint from its rejection set B. For a rejected end, maximality gives a cycle through it; use the cycle-subgraph neighbor count as in PathGluing. If a cycle neighbor is an arm, its far neighbor is forced, giving the arm-overlap event T. Otherwise both ordinary neighbors are active (events P and Q). For the marked-mass bound, use the pointwise indicator inequality 2*1_B + 1_marked <= 1_P + 1_Q + 3*1_T: off T, rejection requires both ordinary neighbors and marking requires at least one, while rejection and marking are disjoint. Sum against nonnegative weights, use the two unit marginals and bound the mass of T by 2*epsilon using a finite sum over the at most two normalized arms. Keep the same weights and joint R throughout; no independent endpoint tests. Preserve the statement, TeX, and imports.",
+    "reason": "PathJointLists closed directly with no new obligations, using the same jointly permitted sets for gluing and mass bounds. ArmNormalization has no open prerequisites and supplies the exact overlaps needed when PathReduction applies PathJointLists.",
+    "comments": "Close ArmNormalization locally. Use induction over the finite arm set with an existential current ForestPackets witness and exact overlap invariants for the processed arms. In the single-arm step let m be the old joint mass of u and far u; the two unit marginals and total mass give m >= epsilon by an indicator sum. Instead of formalizing the greedy quota loop, split every old packet into two children with selected weight s_i equal to (epsilon/m)*w_i on the old joint event and zero elsewhere. Take s_i = 0 throughout if m = 0 (then epsilon = 0). The other child has weight w_i-s_i; both weights are nonnegative and the selected weights sum to epsilon. Use Fin p.n plus Fin p.n and finSumFinEquiv, or the index grouping pattern in OffshootAllocate without importing it. When the far neighbor is active, leave the selected child's mask unchanged and delete u from the other child. When the far neighbor is absent, insert u on both children. Where u is newly added, it has at most one active neighbor; apply the cycle-neighbor argument used in PacketMinDegree, without a new import. Every other membership is copied, so the far-inactive mass is 1-epsilon, the marginal of u is one, and earlier overlaps are preserved since far neighbors are outside U. Preserve the statement, TeX, and imports.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "next_active": "PathJointLists",
-    "next_active_coarse": "PathJointLists",
+    "next_active": "ArmNormalization",
+    "next_active_coarse": "ArmNormalization",
     "next_mode": "local",
     "reset": "none",
     "reset_node": "",
@@ -17,14 +17,14 @@
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "start_line": 398,
-        "end_line": 420,
-        "reason": "The list and marking rules and the two endpoint mass estimates, with joint availability replacing the separate blocking tests."
+        "start_line": 397,
+        "end_line": 397,
+        "reason": "The exact arm/far overlap normalization before the old palette is restricted to the exterior."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The paper removes the arm-overlap packets from the blocked class so rejection forces both ordinary neighbors, giving the coefficient six in the marked-mass bound. The authorized joint availability correction changes how a rejection cycle is obtained, not this cycle analysis or the mass estimates."
+      "basis_summary": "The manuscript keeps exactly epsilon mass from the overlap and fills the rest of the arm's unit from colors absent at the far neighbor. Proportional rational splitting is a finite construction of that same quota and preserves all other palette events."
     }
   },
   "response": {
@@ -36,10 +36,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Close PathJointLists locally. For each exterior mask W_i choose an inclusion-maximal R_i among subsets of the two ends containing the old active ends and keeping W_i union R_i acyclic (a nonempty finite family, with the old ends as a witness). Mark as in the TeX and apply PathGluing. The old unit of an end is disjoint from its rejection set B. For a rejected end, maximality gives a cycle through it; use the cycle-subgraph neighbor count as in PathGluing. If a cycle neighbor is an arm, its far neighbor is forced, giving the arm-overlap event T. Otherwise both ordinary neighbors are active (events P and Q). For the marked-mass bound, use the pointwise indicator inequality 2*1_B + 1_marked <= 1_P + 1_Q + 3*1_T: off T, rejection requires both ordinary neighbors and marking requires at least one, while rejection and marking are disjoint. Sum against nonnegative weights, use the two unit marginals and bound the mass of T by 2*epsilon using a finite sum over the at most two normalized arms. Keep the same weights and joint R throughout; no independent endpoint tests. Preserve the statement, TeX, and imports.",
+    "comments": "Close ArmNormalization locally. Use induction over the finite arm set with an existential current ForestPackets witness and exact overlap invariants for the processed arms. In the single-arm step let m be the old joint mass of u and far u; the two unit marginals and total mass give m >= epsilon by an indicator sum. Instead of formalizing the greedy quota loop, split every old packet into two children with selected weight s_i equal to (epsilon/m)*w_i on the old joint event and zero elsewhere. Take s_i = 0 throughout if m = 0 (then epsilon = 0). The other child has weight w_i-s_i; both weights are nonnegative and the selected weights sum to epsilon. Use Fin p.n plus Fin p.n and finSumFinEquiv, or the index grouping pattern in OffshootAllocate without importing it. When the far neighbor is active, leave the selected child's mask unchanged and delete u from the other child. When the far neighbor is absent, insert u on both children. Where u is newly added, it has at most one active neighbor; apply the cycle-neighbor argument used in PacketMinDegree, without a new import. Every other membership is copied, so the far-inactive mass is 1-epsilon, the marginal of u is one, and earlier overlaps are preserved since far neighbors are outside U. Preserve the statement, TeX, and imports.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 30,
+    "cycle": 31,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -47,24 +47,24 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": true,
-    "next_active": "PathJointLists",
-    "next_active_coarse": "PathJointLists",
+    "next_active": "ArmNormalization",
+    "next_active_coarse": "ArmNormalization",
     "next_mode": "Local",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 420,
-        "reason": "The list and marking rules and the two endpoint mass estimates, with joint availability replacing the separate blocking tests.",
-        "start_line": 398
+        "end_line": 397,
+        "reason": "The exact arm/far overlap normalization before the old palette is restricted to the exterior.",
+        "start_line": 397
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The paper removes the arm-overlap packets from the blocked class so rejection forces both ordinary neighbors, giving the coefficient six in the marked-mass bound. The authorized joint availability correction changes how a rejection cycle is obtained, not this cycle analysis or the mass estimates.",
+      "basis_summary": "The manuscript keeps exactly epsilon mass from the overlap and fills the rest of the arm's unit from colors absent at the far neighbor. Proportional rational splitting is a finite construction of that same quota and preserves all other palette events.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "PathGluing closed directly with no new obligations. PathJointLists now has no open proof prerequisites and supplies the jointly compatible lists and mass bounds for PathReduction.",
-    "request_id": 78,
+    "reason": "PathJointLists closed directly with no new obligations, using the same jointly permitted sets for gluing and mass bounds. ArmNormalization has no open prerequisites and supplies the exact overlaps needed when PathReduction applies PathJointLists.",
+    "request_id": 80,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
@@ -74,5 +74,5 @@
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_78_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_80_decision.context.json"
 }

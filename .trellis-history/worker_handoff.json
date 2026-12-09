@@ -1,11 +1,11 @@
 {
   "raw": {
     "outcome": "valid",
-    "summary": "Closed PathGluing in Lean. A cycle avoiding the center contradicts joint acyclicity on W union R. A cycle through the center forces two distinct marked vertices to be connected inside A.",
-    "comments": "Only the proof body changed. The endpoint marking argument uses the two neighbors of each cycle vertex to force traversal from an arm to its far neighbor, as required by the authorized joint-endpoint correction.",
+    "summary": "Closed PathJointLists using one maximal jointly permitted endpoint set on each packet. The same sets give forest gluing, disjointness of rejection from the old unit, and the marked-mass estimate by weighted cycle-neighbor counting.",
+    "comments": "Only the Lean proof body changed. The statement, imports, TeX, and packet weights are unchanged; no helper nodes or obligations were added. The incremental check and managed build of Tablet.PathJointLists both passed.",
+    "deleted_nodes": [],
     "target_claim_updates": {},
-    "difficulty_updates": {},
-    "deleted_nodes": []
+    "difficulty_updates": {}
   },
   "response": {
     "acceptance_check_passed": true,
@@ -15,8 +15,8 @@
     "authored_citation_locator": "",
     "authored_claim_class": "",
     "authored_rust_justification": "",
-    "comments": "Only the proof body changed. The endpoint marking argument uses the two neighbors of each cycle vertex to force traversal from an arm to its far neighbor, as required by the authorized joint-endpoint correction.",
-    "cycle": 30,
+    "comments": "Only the Lean proof body changed. The statement, imports, TeX, and packet weights are unchanged; no helper nodes or obligations were added. The incremental check and managed build of Tablet.PathJointLists both passed.",
+    "cycle": 31,
     "deleted_nodes": [],
     "dep_updates": {},
     "deterministic_rejection_reasons": [],
@@ -30,7 +30,7 @@
         [
           "MainTheorem",
           {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-30",
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-31",
             "active_decl_hash": "5ecd043242dfeeaad47af7c49e58dd086cdd8cdb7d81ac8e0f7c7764f7faf180",
             "active_statement_hash": "39945b35c6e2cffd614c13453c42841dfd27169bf699cd9c9c95c1b202b42524",
             "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
@@ -74,8 +74,8 @@
               ],
               "artifact_bundle_root": "93f80dc13bc79df4ecd631f20f824b8ab709351962842ca0bff658bf00a91cb7",
               "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "091a05189a22f842968e2ef859bd6d316316f5830b4bb2a6279624d29c7cd7d7",
-              "certified_node_root": "8be5a91301730d5150ec8cd1b522182fbecd8779f6e57146a7b9a6fe966f0fa3",
+              "build_root": "f6b41adfe5af77e3925db8ae2062cd5a94bd224330c421e95a09bdab5c11031b",
+              "certified_node_root": "97e857143efa078e773c2933c584620a1f613ec8ab2950b176407d785d7c5d46",
               "declaration_manifest": [
                 {
                   "kind": "theorem",
@@ -103,7 +103,7 @@
                 "PacketCritical": "f4f3d073d9c657f951f2c77552abb9258c91e8f8fc0b3b824cb841b8200349b1",
                 "PacketMinDegree": "36393a58d6d8ed3fb5032bfdbe8dbb61f1906f19d0bdc58136137a46c2f860d2",
                 "PacketRealization": "d6f68506f3e46c6a3cf07c425af15fc7c7759660e018bc7a2e9721e3d4ab0a48",
-                "PathReduction": "1212db2f936e5bec5c508b0982ec94231f603570185d0f2441acc46fb0504486",
+                "PathReduction": "dfe7cbfef8f76e7dbf08ccc21dc4b3eca43d83f3e999ffd4d054d671454bf20f",
                 "PlanarSparse": "d72b4002be2d1f90c301b969cbda00708b059b9ed8fe7cd1ee3f5f71d2138713",
                 "PlaneDrawable": "cd662c33a4e7c50a3cff1c8c35e119daec733e858a08decd303e904cb29bf132",
                 "StarReduction": "ad9ee983235f37484100b4dde30274fd7c1f0342ab0440f2bd346751d05424dd"
@@ -224,7 +224,7 @@
                   "declaration_kind": "theorem",
                   "membership_witness": "b09759e22d45a6aae3c65f3be43b8036c74c887dc1716f9835706086ca56bca8",
                   "owner": "PathReduction",
-                  "owner_root": "1212db2f936e5bec5c508b0982ec94231f603570185d0f2441acc46fb0504486",
+                  "owner_root": "dfe7cbfef8f76e7dbf08ccc21dc4b3eca43d83f3e999ffd4d054d671454bf20f",
                   "reached_declaration": "PathReduction",
                   "semantics": "principal_assumption",
                   "visibility": "exported"
@@ -261,7 +261,7 @@
                 }
               ],
               "local_module_root": "8ca160e5b4c3a734890f6acc27ed0428d5fd5fb5d6cf785a9e5c93577730c7ae",
-              "logic_root": "f9e46d8761e8089ab814975ef65ac74d996c228547fcf8d21e8300d5de6869cb",
+              "logic_root": "9852be6749b8dbf8d69f49e1f3ec83d539ff6a2be0f27a49c366909f2753edc9",
               "module_name": "Tablet.MainTheorem",
               "module_owner": false,
               "node": "MainTheorem",
@@ -578,11 +578,11 @@
           }
         ],
         [
-          "PathGluing",
+          "PathJointLists",
           {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-30",
-            "active_decl_hash": "c6cb1bcb02f24601f61ac84cf2c2e1e543851242de0cdc40fe74d3986006070c",
-            "active_statement_hash": "65ef8926dfd1af947fea11e847d1871c5b5f2822f56667b01cad68cd1b28f789",
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-31",
+            "active_decl_hash": "d356462650e2f16c81a05f1b38e7c292ad7453a76608cc66e953999530535041",
+            "active_statement_hash": "017e11580a5f73bfa457b3456dfe6b837109fdde69be7338d10cea496cc907b9",
             "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
             "axcheck_status": "Agreed",
             "boundary_theorems": {},
@@ -594,225 +594,11 @@
               "propext"
             ],
             "kernel_semantic_hashes": {
-              "LightPathConfiguration": "{\"own_tex\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"lean_semantic_closure\":\"440e85361ed9337fece8d4dabce7420c187a2499f5a96067c346c226318028ea\",\"preamble_tex\":\"\"}",
-              "OffshootMask": "{\"own_tex\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"lean_semantic_closure\":\"a146dfa618de2816b7805fb33a0ecd9c397557407308f7e0a23a1a90f0f07c62\",\"preamble_tex\":\"\"}"
-            },
-            "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
-            "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
-            "lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
-            "node": "PathGluing",
-            "node_certificate": {
-              "artifact_bundle": [
-                {
-                  "level": "exported",
-                  "sha256": "ef96c6e868e7e2279f69021029d595220ae262f1c3823560236447abcb4860d8",
-                  "size_bytes": 253576
-                }
-              ],
-              "artifact_bundle_root": "b65484832605ca6b469831012e65f3cf19149edc4604020355d17b4755868d11",
-              "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "2b1e10cfac08b8c7801cfac8d561a3236ea3b81e8128ac706b7b5c9a90434633",
-              "certified_node_root": "37231c1df436ff1460be85694fd0c44c3dc7bc72eaef9f3671ec3d64c560c851",
-              "declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "PathGluing"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "PathGluing._simp_1_1"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "PathGluing._simp_1_2"
-                }
-              ],
-              "declaration_manifest_root": "0ce7722f6fd11a6be37c922f6564c9deb5c7dd673f10c50f7edaa7abf103dd00",
-              "dependency_certificate_roots": {
-                "LightPathConfiguration": "9dd7c0bd3c0f90c019d23962aaa097bc521fd43c7d76af5290db7b5d90dd5f68",
-                "OffshootMask": "8f9edded271a875ee496da89801d8063eb6860dd52c16506549fda61c90a8c95"
-              },
-              "exact_use_witnesses": [
-                {
-                  "consumer": "PathGluing",
-                  "declaration_kind": "definition",
-                  "membership_witness": "694519c445ff41d77cb43e9742b852d7c656d412f30633ac886ec2670c34d25a",
-                  "owner": "LightPathConfiguration",
-                  "owner_root": "9dd7c0bd3c0f90c019d23962aaa097bc521fd43c7d76af5290db7b5d90dd5f68",
-                  "reached_declaration": "LightPathConfiguration",
-                  "semantics": "principal_assumption",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PathGluing",
-                  "declaration_kind": "definition",
-                  "membership_witness": "d552de3d32870c4ee1560f25f10863e1365683e5ed045357c15393f374f20ee1",
-                  "owner": "OffshootMask",
-                  "owner_root": "8f9edded271a875ee496da89801d8063eb6860dd52c16506549fda61c90a8c95",
-                  "reached_declaration": "OffshootMask",
-                  "semantics": "principal_assumption",
-                  "visibility": "exported"
-                }
-              ],
-              "local_module_root": "1a42f2a5df12ced35a1111d7e5ec902d4aa573cfa6369cce1917854bac6f84ac",
-              "logic_root": "0d4e1d7d14eecbde5b5e9f7d6431782e4e85d9bf49c14acbb2599d92d96f67cb",
-              "module_name": "Tablet.PathGluing",
-              "module_owner": false,
-              "node": "PathGluing",
-              "observed_declaration_uses": [
-                {
-                  "declaration_kind": "definition",
-                  "owner": "LightPathConfiguration",
-                  "reached_declaration": "LightPathConfiguration",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "OffshootMask",
-                  "reached_declaration": "OffshootMask",
-                  "visibility": "exported"
-                }
-              ],
-              "principal_declaration": "PathGluing",
-              "semantic_root": "2dfa598304286e291a8383e3d653a08d301b86713ca123069d636670b312225f",
-              "source_sha256": "c6cb1bcb02f24601f61ac84cf2c2e1e543851242de0cdc40fe74d3986006070c",
-              "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
-              "version": "node-certificate-v2",
-              "visibility_manifest_roots": {
-                "exported": "507086174e2449df2c7e3cd48d18985c579b0886be0bddb26341be154b0f1ae9"
-              },
-              "visibility_manifests": [
-                {
-                  "declarations": [
-                    {
-                      "kind": "theorem",
-                      "name": "PathGluing"
-                    },
-                    {
-                      "kind": "theorem",
-                      "name": "PathGluing._simp_1_1"
-                    },
-                    {
-                      "kind": "theorem",
-                      "name": "PathGluing._simp_1_2"
-                    }
-                  ],
-                  "level": "exported"
-                }
-              ]
-            },
-            "node_certificate_evidence": {
-              "artifact_bundle": [
-                {
-                  "level": "exported",
-                  "sha256": "ef96c6e868e7e2279f69021029d595220ae262f1c3823560236447abcb4860d8",
-                  "size_bytes": 253576
-                }
-              ],
-              "declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "PathGluing"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "PathGluing._simp_1_1"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "PathGluing._simp_1_2"
-                }
-              ],
-              "direct_imports": [
-                "Init",
-                "Tablet.LightPathConfiguration",
-                "Tablet.OffshootMask"
-              ],
-              "exact_declaration_uses": [
-                {
-                  "declaration_kind": "definition",
-                  "owner": "LightPathConfiguration",
-                  "reached_declaration": "LightPathConfiguration",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "OffshootMask",
-                  "reached_declaration": "OffshootMask",
-                  "visibility": "exported"
-                }
-              ],
-              "premise_owners": [],
-              "principal_declaration": "PathGluing",
-              "replay_declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "PathGluing"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "PathGluing._simp_1_1"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "PathGluing._simp_1_2"
-                }
-              ],
-              "source_sha256": "c6cb1bcb02f24601f61ac84cf2c2e1e543851242de0cdc40fe74d3986006070c",
-              "visibility_manifests": [
-                {
-                  "declarations": [
-                    {
-                      "kind": "theorem",
-                      "name": "PathGluing"
-                    },
-                    {
-                      "kind": "theorem",
-                      "name": "PathGluing._simp_1_1"
-                    },
-                    {
-                      "kind": "theorem",
-                      "name": "PathGluing._simp_1_2"
-                    }
-                  ],
-                  "level": "exported"
-                }
-              ]
-            },
-            "preamble_hash": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
-            "seed_support_definition_deps": {},
-            "seed_support_evidence_root": null,
-            "seed_support_file_hashes": {},
-            "strict_definition_deps": {
-              "LightPathConfiguration": "b75d97d5bc09e257",
-              "OffshootMask": "77eeb78bc5341bcb"
-            },
-            "strict_theorem_deps": {},
-            "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
-          }
-        ],
-        [
-          "PathJointLists",
-          {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-30",
-            "active_decl_hash": "abb44593653e2812931b0ed89cdbe832b64bf81c3a615b26ac89f7c0e9fa82a1",
-            "active_statement_hash": "017e11580a5f73bfa457b3456dfe6b837109fdde69be7338d10cea496cc907b9",
-            "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
-            "axcheck_status": "Agreed",
-            "boundary_theorems": {},
-            "checker_script_hash": "c8e4a03273e23b9a8f2e141020652a4e0b7b0a8ab0883366ea9d031ca3f37aa1",
-            "closure_version": "patch_c_v1",
-            "kernel_axioms": [
-              "Classical.choice",
-              "Quot.sound",
-              "propext",
-              "sorryAx"
-            ],
-            "kernel_semantic_hashes": {
               "ForestPackets": "{\"own_tex\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"lean_semantic_closure\":\"0c23a4658114b793ad790d469c8f433e23979f82a38b52fbeaaeaf195c360258\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"PacketMass\"],\"preamble_tex\":\"\"}",
               "LightPathConfiguration": "{\"own_tex\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"lean_semantic_closure\":\"440e85361ed9337fece8d4dabce7420c187a2499f5a96067c346c226318028ea\",\"preamble_tex\":\"\"}",
               "OffshootMask": "{\"own_tex\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"lean_semantic_closure\":\"a146dfa618de2816b7805fb33a0ecd9c397557407308f7e0a23a1a90f0f07c62\",\"preamble_tex\":\"\"}",
-              "PacketMass": "{\"own_tex\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"lean_semantic_closure\":\"dd98ef9903d7f01cf44c75322c19ddcebb27734f7bb01bdd38269779d69e94ab\",\"preamble_tex\":\"\"}"
+              "PacketMass": "{\"own_tex\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"lean_semantic_closure\":\"dd98ef9903d7f01cf44c75322c19ddcebb27734f7bb01bdd38269779d69e94ab\",\"preamble_tex\":\"\"}",
+              "PathGluing": "{\"own_tex\":\"17e9401f5ab262dcc3c51374b51f6c97ac55f12d4234612f567163a49a4ab83b\",\"lean_semantic_closure\":\"5c6730beba039c0162fe0d610a9d5218558dcc910bb0f9392b8e550f75f56fcc\",\"lean_relevant_definition_descendants\":{\"LightPathConfiguration\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\"},\"lean_relevant_dependencies\":[\"LightPathConfiguration\",\"OffshootMask\"],\"preamble_tex\":\"\"}"
             },
             "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
             "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
@@ -822,21 +608,29 @@
               "artifact_bundle": [
                 {
                   "level": "exported",
-                  "sha256": "ff0c5e21aacdcbe0e5fb445735d87de299a87323ea3468d74546c75bb0e21d78",
-                  "size_bytes": 38256
+                  "sha256": "a7e81e0e1f08fc9dcc9dcefa88061390fc13cb354749c1eed899bfd4dfec12f4",
+                  "size_bytes": 616864
                 }
               ],
-              "artifact_bundle_root": "2ea8cb272e29ba3455d4e5fc9910ee0f493bd0e9694fa889989b472eec9c4ad1",
+              "artifact_bundle_root": "36919e1d0ad13eb91f0c1d48e7ec33bd6e86f53064034912a03bfe498a2bbbab",
               "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "cc43a50c64be0b3464bf1892ce681a8cd49425b6884321169ba8f0891c3282b2",
-              "certified_node_root": "ef1a6b0ce575e2ed54310ae82d67b9cbc09f528f7f72de75f3e990a30e30f6ff",
+              "build_root": "65f26e901bebd16b4cc6e8f6dfdb00a5c6913c680e38288ffa71ae0d1a79fcc7",
+              "certified_node_root": "c6da10e641a011986796a5fe4804dbd3e5d7adfe6c809395ea6454c15d039cbd",
               "declaration_manifest": [
                 {
                   "kind": "theorem",
                   "name": "PathJointLists"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathJointLists._simp_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathJointLists._simp_1_2"
                 }
               ],
-              "declaration_manifest_root": "6d46abc7b292752bda434fd7a4e3bd38ca56233cfe30c34d8b4211080b11b5df",
+              "declaration_manifest_root": "d74abe3f62684aee953350a68534e285535e5858791f19c6441f420523259e8b",
               "dependency_certificate_roots": {
                 "ForestPackets": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
                 "LightPathConfiguration": "9dd7c0bd3c0f90c019d23962aaa097bc521fd43c7d76af5290db7b5d90dd5f68",
@@ -867,12 +661,62 @@
                 },
                 {
                   "consumer": "PathJointLists",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "6cbc4547a737fac5a85a7f40ce9e734b302de5f09ac1efb010cbe04577cfaaae",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.forest",
+                  "semantics": "certified_module_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathJointLists",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "0a17c81022a869c879dfeb8e1de91af05ab20d9d9b6986e286ec4a9e784b5bcd",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.inside",
+                  "semantics": "certified_module_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathJointLists",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "aba0f6aabe6a38966f74169d3ccfd14728d02a53206f237baeee7813dc737b96",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.marginal",
+                  "semantics": "certified_module_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathJointLists",
                   "declaration_kind": "definition",
                   "membership_witness": "35a7a0eb13c1266fec7db6c6c1f5804790bdf959fa228482b86eae70a95777a9",
                   "owner": "ForestPackets",
                   "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
                   "reached_declaration": "ForestPackets.n",
                   "semantics": "semantic_definition_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathJointLists",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "983ea1dbdbfe931acf54010c8311e5b8fd1e43c65d8fdac325bfd2fba9a238b5",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.nonneg",
+                  "semantics": "certified_module_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathJointLists",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "7fa13a2508379f883810368955cde36323466b81c480aca7839f34b2780ac79a",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.total",
+                  "semantics": "certified_module_use",
                   "visibility": "exported"
                 },
                 {
@@ -914,10 +758,20 @@
                   "reached_declaration": "PacketMass",
                   "semantics": "principal_assumption",
                   "visibility": "exported"
+                },
+                {
+                  "consumer": "PathJointLists",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "f83dab33aeecc412b39e369941cc2098e2cb67bf0631001762c6e0cb3a7dd4ab",
+                  "owner": "PathGluing",
+                  "owner_root": "37231c1df436ff1460be85694fd0c44c3dc7bc72eaef9f3671ec3d64c560c851",
+                  "reached_declaration": "PathGluing",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
                 }
               ],
-              "local_module_root": "ee54fc95744a77adb3bdf9ec8a584b8fd0c10d44ca2b1a311ad6702b51adb76c",
-              "logic_root": "274d053379ab6730ec5a0a95e353e71ecba55cfb697b1507912ef2d4965185bd",
+              "local_module_root": "53cc227d37bf714dd0a27098a40a020a488c4009c700a237b8cd74ac415d8b24",
+              "logic_root": "3d88a225fce0bee0f12af3d401ec39660fa75879d8994e2fd505606930f21190",
               "module_name": "Tablet.PathJointLists",
               "module_owner": false,
               "node": "PathJointLists",
@@ -929,9 +783,39 @@
                   "visibility": "exported"
                 },
                 {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.forest",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.inside",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.marginal",
+                  "visibility": "exported"
+                },
+                {
                   "declaration_kind": "definition",
                   "owner": "ForestPackets",
                   "reached_declaration": "ForestPackets.n",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.nonneg",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.total",
                   "visibility": "exported"
                 },
                 {
@@ -963,15 +847,21 @@
                   "owner": "PacketMass",
                   "reached_declaration": "PacketMass",
                   "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PathGluing",
+                  "reached_declaration": "PathGluing",
+                  "visibility": "exported"
                 }
               ],
               "principal_declaration": "PathJointLists",
               "semantic_root": "3ef264bc7fe3fef2570a58ba9603543523d5f7c3da16cf36c87c511357af7948",
-              "source_sha256": "abb44593653e2812931b0ed89cdbe832b64bf81c3a615b26ac89f7c0e9fa82a1",
+              "source_sha256": "d356462650e2f16c81a05f1b38e7c292ad7453a76608cc66e953999530535041",
               "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
               "version": "node-certificate-v2",
               "visibility_manifest_roots": {
-                "exported": "d7df7a9710827cd307bcf61f04c1c5cb07139704dfbbfe1352ead03809db7a0e"
+                "exported": "dfd0a82086bb441643281dfa2318db81fc38e51b2337c1fcbdc184e21618755b"
               },
               "visibility_manifests": [
                 {
@@ -979,6 +869,14 @@
                     {
                       "kind": "theorem",
                       "name": "PathJointLists"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathJointLists._simp_1_1"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathJointLists._simp_1_2"
                     }
                   ],
                   "level": "exported"
@@ -989,14 +887,22 @@
               "artifact_bundle": [
                 {
                   "level": "exported",
-                  "sha256": "ff0c5e21aacdcbe0e5fb445735d87de299a87323ea3468d74546c75bb0e21d78",
-                  "size_bytes": 38256
+                  "sha256": "a7e81e0e1f08fc9dcc9dcefa88061390fc13cb354749c1eed899bfd4dfec12f4",
+                  "size_bytes": 616864
                 }
               ],
               "declaration_manifest": [
                 {
                   "kind": "theorem",
                   "name": "PathJointLists"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathJointLists._simp_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathJointLists._simp_1_2"
                 }
               ],
               "direct_imports": [
@@ -1012,9 +918,39 @@
                   "visibility": "exported"
                 },
                 {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.forest",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.inside",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.marginal",
+                  "visibility": "exported"
+                },
+                {
                   "declaration_kind": "definition",
                   "owner": "ForestPackets",
                   "reached_declaration": "ForestPackets.n",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.nonneg",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.total",
                   "visibility": "exported"
                 },
                 {
@@ -1046,6 +982,12 @@
                   "owner": "PacketMass",
                   "reached_declaration": "PacketMass",
                   "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PathGluing",
+                  "reached_declaration": "PathGluing",
+                  "visibility": "exported"
                 }
               ],
               "premise_owners": [],
@@ -1054,15 +996,31 @@
                 {
                   "kind": "theorem",
                   "name": "PathJointLists"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathJointLists._simp_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathJointLists._simp_1_2"
                 }
               ],
-              "source_sha256": "abb44593653e2812931b0ed89cdbe832b64bf81c3a615b26ac89f7c0e9fa82a1",
+              "source_sha256": "d356462650e2f16c81a05f1b38e7c292ad7453a76608cc66e953999530535041",
               "visibility_manifests": [
                 {
                   "declarations": [
                     {
                       "kind": "theorem",
                       "name": "PathJointLists"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathJointLists._simp_1_1"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathJointLists._simp_1_2"
                     }
                   ],
                   "level": "exported"
@@ -1079,14 +1037,17 @@
               "OffshootMask": "77eeb78bc5341bcb",
               "PacketMass": "54ce609366e91214"
             },
-            "strict_theorem_deps": {},
+            "strict_theorem_deps": {
+              "ForestPackets": "39b6ba69fbaab6ca",
+              "PathGluing": "416137541f7e3314"
+            },
             "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
           }
         ],
         [
           "PathReduction",
           {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-30",
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-31",
             "active_decl_hash": "4cf6194587be915ba561fae9d382e57aaeb8cccd05964f8d057c55d328a59c00",
             "active_statement_hash": "a45eff6b110ff5bffe1518eaacc653185628747be491c65dbdf95e9e342091ea",
             "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
@@ -1118,8 +1079,8 @@
               ],
               "artifact_bundle_root": "5b8b195395c1578d5977bad148a57e8bdadda087dc55d72e3205b33109ecc8c9",
               "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "6400a3a1d3298fdd4f0da3bd0a71e1f2d25abec1d81250b62860f822a66b9eb4",
-              "certified_node_root": "1212db2f936e5bec5c508b0982ec94231f603570185d0f2441acc46fb0504486",
+              "build_root": "b1d521ec7537ffa0234c585966904905f930c2dff7b3cc951979af4fbdf7547d",
+              "certified_node_root": "dfe7cbfef8f76e7dbf08ccc21dc4b3eca43d83f3e999ffd4d054d671454bf20f",
               "declaration_manifest": [
                 {
                   "kind": "theorem",
@@ -1133,7 +1094,7 @@
                 "PacketCritical": "f4f3d073d9c657f951f2c77552abb9258c91e8f8fc0b3b824cb841b8200349b1",
                 "PacketRestriction": "2e208572237a21e28e7150444bf0428ac4e4529c23e6db94c1d2513b2e4885d7",
                 "PathCoverage": "d1f6b5658539c55f45e55e411e162cdf809365cbbc80657f2eb9e7a5d3595cfa",
-                "PathJointLists": "ef1a6b0ce575e2ed54310ae82d67b9cbc09f528f7f72de75f3e990a30e30f6ff",
+                "PathJointLists": "c6da10e641a011986796a5fe4804dbd3e5d7adfe6c809395ea6454c15d039cbd",
                 "PathUnitAllocation": "fbff91cd74b37c4ecfbdc77b2a59c55de9d2a4eae53af113a9f358f2aef02dea",
                 "StarReduction": "ad9ee983235f37484100b4dde30274fd7c1f0342ab0440f2bd346751d05424dd"
               },
@@ -1160,7 +1121,7 @@
                 }
               ],
               "local_module_root": "39e7f2891c2c4f61fba6247b705198958add04d06107211195e8773d70730de0",
-              "logic_root": "35dd348d8bd13e96a3d0f247d75b515c106b030c4b6507c56e4d604a5e54e016",
+              "logic_root": "ed8933a3add5b6b004e089f6d27dc4a4c8ec525182b59dc90c24fc275c52cab9",
               "module_name": "Tablet.PathReduction",
               "module_owner": false,
               "node": "PathReduction",
@@ -1278,7 +1239,7 @@
     "outcome": "Valid",
     "proof_node_updates": {},
     "protected_semantic_change_nodes": [],
-    "request_id": 77,
+    "request_id": 79,
     "snapshot": {
       "corr_current_fingerprints": {
         "ArmNormalization": "{\"own_tex\":\"afc3b1882110be6fc63e3f17ab26251a97aa43b161a2246be46d56e79d096cce\",\"lean_semantic_closure\":\"af238f201bc74413979e7071a715f8ac0f959dd34e70be7f25d9366003d3ad41\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
@@ -1333,7 +1294,6 @@
       "open_nodes": [
         "ArmNormalization",
         "PathCoverage",
-        "PathJointLists",
         "PathReduction",
         "PathUnitAllocation",
         "PlanarFaceBound"
@@ -1805,7 +1765,7 @@
     "staged_assumption_lean_statement": "",
     "staged_assumption_nl_statement": "",
     "status": "Ok",
-    "summary": "Closed PathGluing in Lean. A cycle avoiding the center contradicts joint acyclicity on W union R. A cycle through the center forces two distinct marked vertices to be connected inside A.",
+    "summary": "Closed PathJointLists using one maximal jointly permitted endpoint set on each packet. The same sets give forest gluing, disjointness of rejection from the old unit, and the marked-mass estimate by weighted cycle-neighbor counting.",
     "target_claim_updates": {},
     "transport_failure": false,
     "under_model_disproof": "",
@@ -1829,7 +1789,7 @@
     "FractionalArborization.tex": "63b95b9d87bd07b5d06c0f532ed2174281eefc0c834ef86f3317f53986427ac9",
     "FractionalVertexArboricity.lean": "5d492ad331fdde0ffb75a6ae41d80a2b4c4ca9f31a24223242dd8d623d90f115",
     "FractionalVertexArboricity.tex": "98f5a554fc84b91a6dde4bba9fa2c8d3648a4ef7c89e7bb8004669d1ebd37c6a",
-    "INDEX.md": "9e7679c813ac226787b5e37b7387c9ce1124d4af870cb2f1264584ff1266c9e4",
+    "INDEX.md": "1ad96904f47cbf03c88b426023946b8a9e666068c2f9aaee1e99b29e23774409",
     "InducedPlanarGirth.lean": "1c2fdf1271119bc76dc8857cdf7214fadec44f67c5fc00fcd92995343a93d9b4",
     "InducedPlanarGirth.tex": "519671f355fd75e9c5a6bba7240025a8923e79ad8c0613b48e4b5c6d211bb435",
     "LightPathConfiguration.lean": "2266f997a717be7bccf04e74b3a162d566328b9d5703e2c03b355ce55a6d91c1",
@@ -1862,7 +1822,7 @@
     "PathDemand.tex": "6f72a396627e11da8c6b53054124f7ab73842f75b2b23f61e57f88597495d55b",
     "PathGluing.lean": "c6cb1bcb02f24601f61ac84cf2c2e1e543851242de0cdc40fe74d3986006070c",
     "PathGluing.tex": "682bdcabafe385fbde6aa2171207371edc85d19863879b3e026fceccc165ccb0",
-    "PathJointLists.lean": "abb44593653e2812931b0ed89cdbe832b64bf81c3a615b26ac89f7c0e9fa82a1",
+    "PathJointLists.lean": "d356462650e2f16c81a05f1b38e7c292ad7453a76608cc66e953999530535041",
     "PathJointLists.tex": "daf3b97cc95c5f3a208bb52af6db3ea70a2141837ff6d0f675bdd21324a68a36",
     "PathReduction.lean": "4cf6194587be915ba561fae9d382e57aaeb8cccd05964f8d057c55d328a59c00",
     "PathReduction.tex": "4f5195fb6211083cd96b1a1fc379ddbf764f528cd5536eac97ccdccab4465772",
@@ -1876,7 +1836,7 @@
     "PlaneDrawable.tex": "477464db89cc5ff437bbc74826a710d7800b13b066cc8368d178f9024c34b4a6",
     "Preamble.lean": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
     "Preamble.tex": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "README.md": "273af316cb1e801251494f5d3ad55ef8da61b8d014f2f4ca2413238e8989d873",
+    "README.md": "fab0dc3f57f2d0dbbc7405e76eba504174aa5e858939930b8b3129756b7eb913",
     "StarConfiguration.lean": "3448ced841f099e65144469762be91bea93d6e1e1c06537dd4ffb0633aef15c9",
     "StarConfiguration.tex": "d070fa50cda8ce4b80ab8034a84c7c83924f3a3bf7fc202d16de9b2abfa8bbeb",
     "StarCoverage.lean": "9d9332118c0a8d405cf09d76a2121663a63cac3bcd5bbea11afa55ed06c042af",
@@ -1962,7 +1922,7 @@
       },
       "INDEX.md": {
         "kind": "file",
-        "sha256": "9e7679c813ac226787b5e37b7387c9ce1124d4af870cb2f1264584ff1266c9e4"
+        "sha256": "1ad96904f47cbf03c88b426023946b8a9e666068c2f9aaee1e99b29e23774409"
       },
       "InducedPlanarGirth.lean": {
         "kind": "file",
@@ -2094,7 +2054,7 @@
       },
       "PathJointLists.lean": {
         "kind": "file",
-        "sha256": "abb44593653e2812931b0ed89cdbe832b64bf81c3a615b26ac89f7c0e9fa82a1"
+        "sha256": "d356462650e2f16c81a05f1b38e7c292ad7453a76608cc66e953999530535041"
       },
       "PathJointLists.tex": {
         "kind": "file",
@@ -2150,7 +2110,7 @@
       },
       "README.md": {
         "kind": "file",
-        "sha256": "273af316cb1e801251494f5d3ad55ef8da61b8d014f2f4ca2413238e8989d873"
+        "sha256": "fab0dc3f57f2d0dbbc7405e76eba504174aa5e858939930b8b3129756b7eb913"
       },
       "StarConfiguration.lean": {
         "kind": "file",
@@ -2228,7 +2188,7 @@
       }
     }
   },
-  "acceptance_context_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/private/trellis_worker_77_result.acceptance.json",
+  "acceptance_context_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/private/trellis_worker_79_result.acceptance.json",
   "authoritative_repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/supervisor/repo",
   "errors": [],
   "validation_errors": [],

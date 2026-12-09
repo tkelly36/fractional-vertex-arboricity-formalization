@@ -1,0 +1,610 @@
+{
+"$format": "trellis-shared-state/1",
+"event_count": 2,
+"metadata": {
+"repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity",
+"config_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/trellis.config.json",
+"native_history_kinds": [
+"review:theorem_stating",
+"stuck_math_audit"
+],
+"initial_planning_seeded": true,
+"trust_journal_path": null,
+"trust_actor_key_manifest_path": null,
+"trust_gate_presentation_path": null,
+"trust_seed_manifest_path": null,
+"trust_seed_definition_bundle_path": null,
+"trust_evidence_tool_manifest_path": null,
+"trust_evidence_tool_root_path": null,
+"trust_seed_transaction_id": null,
+"trust_advance_gate_episode_id": null,
+"trust_manifest_authority_roots": {},
+"coverage_replanning_seeded": true,
+"plan_review_cadence_seeded": true,
+"theorem_verifier_only_continuation_seeded": true,
+"verifier_only_admission_seeded": true,
+"coarse_task_retention_seeded": true,
+"conditional_binding_syntax_seeded": true,
+"audit_routing_consistency_seeded": true,
+"audit_lifecycle_retention_seeded": true,
+"conditional_coexistence_seeded": true,
+"modeling_approval_protection_seeded": true,
+"audited_polarity_binding_seeded": true,
+"lean_statement_transforms_seeded": true
+},
+"commands": [
+{
+"command": "commit_checkpoint"
+}
+],
+"$strings": {
+"35b5052f9b678fd9": "b46d99ee7274900a0edf2c6a385a21593a343d41ba9220f213659dec1a089ee9",
+"77b873e7477d9e09": "237288819cefc0e2f9683c0517f7b3a7e1de3abf716fbdf4c1c57417ad139bd0",
+"bb7063a8f077eaf7": "initial planning: fresh run \u2014 plan the DAG before the first worker burst"
+},
+"$pool": {
+"10efc552f833acec": {
+"corr_current_fingerprints": {
+"Preamble": ""
+},
+"coverage": {
+"main-thm": []
+},
+"deviation_current_fingerprints": {},
+"open_nodes": [],
+"paper_current_fingerprints": {
+"main-thm": ""
+},
+"placeholder_definition_nodes": [],
+"present_nodes": [
+"Preamble"
+],
+"protected_closure_nodes_per_target": {},
+"sketch_proof_nodes": [],
+"sound_current_fingerprint_parts": {},
+"sound_current_fingerprints": {},
+"substantiveness_current_fingerprints": {},
+"target_fingerprints": {
+"Preamble": ""
+}
+},
+"1b4c6da5d238bf22": {
+"artifact_bundle": {
+"$r": "635f736939bd09b4"
+},
+"declaration_manifest": [],
+"direct_imports": [
+"Init"
+],
+"exact_declaration_uses": [],
+"premise_owners": [],
+"principal_declaration": "",
+"replay_declaration_manifest": [],
+"source_sha256": {
+"$s": "35b5052f9b678fd9"
+},
+"visibility_manifests": [
+{
+"declarations": [],
+"level": "exported"
+}
+]
+},
+"482f6a260af97011": {
+"exported": "64b899a7a654128a476691c08a6e77f8f745ddb0a2a72ce520096948463a99c0"
+},
+"635f736939bd09b4": [
+{
+"$r": "bd306774fb25cb05"
+}
+],
+"749390a515eb19b9": {
+"accepted_at_snapshot_id": "revalidate-cycle-0",
+"active_decl_hash": {
+"$s": "35b5052f9b678fd9"
+},
+"active_statement_hash": "",
+"approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
+"axcheck_status": "Agreed",
+"boundary_theorems": {},
+"checker_script_hash": "c8e4a03273e23b9a8f2e141020652a4e0b7b0a8ab0883366ea9d031ca3f37aa1",
+"closure_version": "patch_c_v1",
+"kernel_axioms": [],
+"kernel_semantic_hashes": {},
+"lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
+"lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
+"lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+"node": "Preamble",
+"node_certificate": {
+"$r": "985a530f6d99081b"
+},
+"node_certificate_evidence": {
+"$r": "1b4c6da5d238bf22"
+},
+"preamble_hash": {
+"$s": "35b5052f9b678fd9"
+},
+"seed_support_definition_deps": {},
+"seed_support_evidence_root": null,
+"seed_support_file_hashes": {},
+"strict_definition_deps": {},
+"strict_theorem_deps": {},
+"toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+},
+"985a530f6d99081b": {
+"artifact_bundle": {
+"$r": "635f736939bd09b4"
+},
+"artifact_bundle_root": "fc2b3c79068d037906b1451e31730924df21ed7ba0cc6668a2606ac984b733f3",
+"axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
+"build_root": "0f429c021246ab2567c0ab9c5f6cf171994dba896aa1a2f91f96b7c333fa2402",
+"certified_node_root": "9190d7fd6870d05be690ec11f2ca599de4eb5f584e10aebcf4269561bea6ff97",
+"declaration_manifest": [],
+"declaration_manifest_root": "81596d1f72a14c66b4b91b50639537666c2a802154533f8ed57dc59565475830",
+"dependency_certificate_roots": {},
+"exact_use_witnesses": [],
+"local_module_root": "3d9dc40970547f799d503eb8059224c0e69f8288745542fd088e07be6f47361c",
+"logic_root": "1057b46df448b81d68f6e66e66440a71c0815c2f7671dcd038e890f7f15e4320",
+"module_name": "Tablet.Preamble",
+"module_owner": false,
+"node": "Preamble",
+"observed_declaration_uses": [],
+"principal_declaration": "",
+"semantic_root": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+"source_sha256": {
+"$s": "35b5052f9b678fd9"
+},
+"toolchain_root": "e9b77cbd26f25cab7b8481bf4d9997ed6b16e0ed0708d5c5fca7b87fd5ea6847",
+"version": "node-certificate-v2",
+"visibility_manifest_roots": {
+"$r": "482f6a260af97011"
+},
+"visibility_manifests": [
+{
+"declarations": [],
+"level": "exported"
+}
+]
+},
+"bd306774fb25cb05": {
+"level": "exported",
+"sha256": {
+"$s": "77b873e7477d9e09"
+},
+"size_bytes": 1376
+},
+"c95105b09a50416d": {
+"Preamble": {
+"$r": "749390a515eb19b9"
+}
+}
+},
+"checkpoint": {
+"active_node": null,
+"committed": {
+"$r": "10efc552f833acec"
+},
+"cycle": 1,
+"gate_kind": "None",
+"phase": "TheoremStating"
+},
+"state": {
+"active_coarse_node": null,
+"active_node": null,
+"approved_targets": {
+"configured_targets": [],
+"coverage": {},
+"protected_closure_nodes": []
+},
+"assumption_authoring": null,
+"attempt": 0,
+"audit_burst_retry_count": 0,
+"audit_lifecycle_retention_enabled": true,
+"audit_plan": {
+"cone_clean_node": null,
+"initial_plan": true,
+"need_input_audit": false,
+"probe_paths": [
+".trellis/stuck-math-audit/cycle-1-request-1/gluing_example.py"
+],
+"report": "## Claim being audited\nThe only target is Theorem 1.4, `main-thm` (paper/paper.tex:144\u2013146). State it first and close it last: every finite simple planar graph with `5 \u2264 G.egirth` has fractional vertex-arboricity at most the real number `2 - 1/324`. Only Preamble is present; there is no failed worker proof. The conjectures and induced-forest bounds in the introduction need no nodes.\n\nThe public definitions should be actual planarity, pointwise induced forest, fractional k-arborization, and its infimum over admissible positive reals. In particular, forests have infinite extended girth; Mathlib's natural-valued `girth` returns zero on forests. Inside the proof I recommend finite rational packets of total mass k, each carrying an induced forest. Exact vertex marginal one gives the paper's witness by assigning consecutive disjoint open intervals of the packet lengths. This direction is sufficient: prove existence at the fixed k = 647/324 by minimal nonexistence of the packet witness, then use the infimum inequality. Do not infer existence at an infimum from its definition.\n\nThere are two branches. In the structural branch, actual planarity and girth give strict sparsity by Euler and face counting; independently, discharging turns strict sparsity into four alternatives. In the extension branch, fixed-k minimality rules out leaves, and the offshoot allocation lemma feeds first the small effective-degree star, then the three-vertex path with two light ends. The branches meet only in the contradiction on a nonempty minimal bad induced subgraph. Keep the Euler bridge, allocation tables, cycle arguments and numerical inequalities as separate obligations. Neither a density assumption at the root nor a local demand table alone proves the target.\n\n**Gluing needs a correction.** At paper/paper.tex:396\u2013405, forbidding each endpoint's cycles with the *other endpoint deleted* is insufficient. On a hexagon with opposite vertices a,b, add the path a\u2013v\u2013b and a third neighbor z of v. At one color the exterior of the hexagon can be active, a,b both active, and v absent. Each endpoint separately is safe, and there is no active a\u2013b path inside the recolored triple, but the hexagon is a cycle. The scratch example realizes this at k = 647/324 with unit marginals, a valid old coloring of G\u2212v, and local offshoot conditions at every color. This refutes the local gluing inference, not Theorem 1.4.\n\nThere is a constructive repair at the same constants. In each old packet let W be the active exterior. Extend its old active endpoints to an inclusion-maximal R \u2286 {a,b} for which W \u222a R induces a forest in G\u2212v. This is possible because the old packet is a forest. Make e unavailable precisely on packets where e \u2209 R. No old active e was rejected, and every rejected e creates a cycle when added to W \u222a R. This recovers both numerical properties used for the old blocked sets; the tasks give the bounds. Now any choice of permitted endpoints is safe without v. A remaining cycle must go through v, and its two incident branches give a marked pair on a positive-length active path in the triple. This is the offshoot obstruction that the local tables actually exclude. Prove the repaired interface explicitly and flag the change to the reviewer for the normal deviation/input process if required; do not assume the printed gluing assertion. No change to the target or to 1/324 is proposed.",
+"revision_audit": false,
+"route_tex": "",
+"tasks": [
+{
+"body": "Use finite SimpleGraph, SimpleGraph.IsAcyclic on the induced color fiber, and 5 \u2264 G.egirth (SimpleGraph.le_egirth). Define HasFracArb G k with actual subsets of Set.Ioo 0 k, Lebesgue measurable (e.g. NullMeasurableSet for real volume), volume exactly 1, and a forest for EVERY real color. Define fractional vertex-arboricity by real sInf of {k | 0 < k \u2227 HasFracArb G k}; prove a positive admissible value bounds it using 0 as lower bound. Use an actual crossing-free plane embedding/drawing predicate (distinct vertices, simple edge arcs, interiors disjoint from vertices and other edges), not Euler data or hereditary sparsity in disguise. The pinned SimpleGraph sources have Girth/Acyclic/Dart but no ready-made planar graph theorem was found. Pair the inlined main theorem statement with the paper claim as soon as its vocabulary exists; do not make connectedness, minimum degree, or a supplied counting lemma hypotheses.",
+"dismissed": false,
+"dismissed_at_cycle": null,
+"dismissed_reason": "",
+"id": "state-target",
+"title": "State the measurable planar theorem"
+},
+{
+"body": "For \u03b5=1/324 and k=2\u2212\u03b5, use a finite family of nonnegative rational masses summing to k with active vertex sets inducing forests. Prove restriction to induced subgraphs, splitting a packet without changing masses at vertices, trimming a marginal \u22651 to exactly 1 by splitting and removing that vertex, and the open-interval realization (unused endpoints have empty fiber). Work by vertex-minimal failure of this exact-witness property among induced subgraphs of a given graph. Every proper induced deletion then supplies an actual old assignment. The empty graph is feasible; an isolated or degree-one vertex can be added on packets of total mass 1 without creating a cycle, so the obstruction has minimum degree \u22652. This is the operational critical-subgraph reduction, not a claim that the paper's infimum is attained.",
+"dismissed": false,
+"dismissed_at_cycle": null,
+"dismissed_reason": "",
+"id": "fixed-palette",
+"title": "Build exact witnesses and minimality"
+},
+{
+"body": "Restrict a drawing to an induced subgraph and transport the girth bound by cycle containment. For a nonempty planar graph of girth \u22655 and minimum degree \u22652 prove 3\u2211d < 10|V|. It suffices componentwise: establish Euler n\u2212m+f=2 and that the facial walks count 2m darts. At degree \u22652 the facial successor never immediately reverses; a closed nonbacktracking boundary walk contains a simple cycle, hence has length \u22655 even if it repeats bridge edges. Therefore 5f\u22642m and 3m\u22645(n\u22122)<5n. Use handshaking and sum over components. If employing rotations, construct their face/Euler data from bona fide planarity or prove the necessary equivalence; do not include the desired Euler/density fact as an unproved certificate in the target. Do not apply the 5f bound to arbitrary tiny trees.",
+"dismissed": false,
+"dismissed_at_cycle": null,
+"dismissed_reason": "",
+"id": "planar-sparsity",
+"title": "Prove the planar density bridge"
+},
+{
+"body": "Define effective degree as the number of neighbors of degree \u22653; light means effective degree \u22643 AND degree \u22645, heavy its complement. Prove discharging-lemma for 3\u2211d < 10|V|. Scale charges by six: start with signed 6d\u221220, transfer 4 to each degree-two neighbor and 1 from each heavy vertex to each degree-three neighbor. Prove conservation by reversing ordered incidences. At a negative final vertex split d\u22641, 2, 3, 4, 5, 6\u20139, \u226510 to obtain exactly: degree \u22641; adjacent degree-twos; degree 3\u20139 with effective degree \u22642; or degree three with two distinct light neighbors. This branch uses no coloring machinery.",
+"dismissed": false,
+"dismissed_at_cycle": null,
+"dismissed_reason": "",
+"id": "discharge",
+"title": "Derive the four configurations"
+},
+{
+"body": "Keep local demand (a lower bound, possibly zero) separate from unit global marginals. A locally allowed active set induces a forest and each of its components contains at most one marked vertex: equivalently no active path with DISTINCT marked ends. For each exterior packet classify every new vertex as unavailable X, marked O, or free. With o(u) \u2286 L(u), the corresponding color cell uses outside L on X, inside o on O, and inside L minus o only on V minus (X \u222a O); the covering-equation at lines 230\u2013240 incorrectly intersects L minus o over V minus X, making nonempty O cells empty. Give unavailable vertices demand zero. Split each old packet of mass w according to a local unit distribution of admissible masks with weights p; the new masses wp preserve the exterior and give the weighted covering sum at each vertex. Trim excess. This proves the needed bounded finite-palette form of offshoot-coloring-proposition. It does not assert arbitrary exterior compatibility; prove that implication for each configuration.",
+"dismissed": false,
+"dismissed_at_cycle": null,
+"dismissed_reason": "",
+"id": "offshoot-allocation",
+"title": "Prove the offshoot allocation lemma"
+},
+{
+"body": "In the minimal graph with minimum degree \u22652, suppose d\u22649, effective degree \u22642 and there is a degree-two neighbor. Choose r=max(1,d\u22122) degree-two leaves, 1\u2264r\u22647; there are at most two residual neighbors. Girth makes this an induced star. Delete the leaves FIRST, retaining the old center coloring, then restrict to the exterior. Block B where adding the center alone creates a cycle; its old unit avoids B, and both residual neighbors must be active on B (B empty if fewer than two). With o the available colors meeting a residual neighbor, |B|\u22641\u2212\u03b5 and |o|\u22642\u22122|B|, where bars denote mass. Mark a leaf when its far neighbor is active. A cycle using a leaf also uses the center and must give a marked pair along the star; a cycle using just the center is blocked. Prove local and coverage lemmas: free leaves always get 1. For an ordinary marked center use 6/7 there and complementary 1/7 on marked leaves; at a free center use full mass there and distinct 1/7 slices only for marked leaves; at an unavailable center all leaves may be full. For marked center with |B|>1\u22127\u03b5/5 take center and free leaves full, marked leaves zero. This fixes the printed exceptional assignment of zero to every leaf. Center coverage is \u22651 by the threshold and leaf coverage \u22651\u2212\u03b5+(1\u221214\u03b5/5)/7 \u22651 since \u03b5\u22645/49. Conclude both no adjacent degree-twos and exclusion of discharging outcome (iii), whose hypotheses force a degree-two neighbor at minimum degree two.",
+"dismissed": false,
+"dismissed_at_cycle": null,
+"dismissed_reason": "",
+"id": "star-reduction",
+"title": "Exclude the small star"
+},
+{
+"body": "For a degree-three center v with two light neighbors a,b, the star exclusion forces v to have no degree-two neighbor. Each e=a,b has exactly three neighbors of degree \u22653 (including v) and t=0,1,2 degree-two arms. Indeed light gives the upper bound and effective degree <3 would force a degree-two neighbor and invoke the star exclusion. Extract the two ordinary exterior neighbors x_e,y_e for every degree case. Girth rules out adjacent endpoints, shared arms and an arm returning to the triple; no adjacent degree-twos ensures the far ends are not arms. Do not assume all exterior labels are distinct. Start from G\u2212v. Normalize each arm to take the whole complement of its far neighbor's colors plus exactly \u03b5 from their old overlap (old overlap \u2265\u03b5). New colors have the far neighbor absent and cannot create a cycle; the far vertices do not change. On the resulting packets implement the maximal R construction in the report. Writing B_e for rejection, \u03b2_e=mass(B_e), and T_e for the union of its arm/far overlaps, obtain \u03b2_e\u22641\u2212\u03b5 and mass(T_e)\u22642\u03b5. A rejection cycle must use both x_e,y_e unless it uses an arm and its active far neighbor, so B_e minus T_e lies in the intersection of the two ordinary neighbor colors. Define o_e from the available colors in their union or T_e. Subtract B_e minus T_e from their union and use inclusion-exclusion to get mass(o_e)\u22642+6\u03b5\u22122\u03b2_e. Prove gluing: W plus any allowed endpoints is a forest; a cycle through v either uses both endpoints (both marked on exiting to W) or z and one endpoint (v and that endpoint marked). Both violate respect. This is where the strengthened availability must be used.",
+"dismissed": false,
+"dismissed_at_cycle": null,
+"dismissed_reason": "",
+"id": "joint-endpoints",
+"title": "Certify joint endpoint availability"
+},
+{
+"body": "Apply the packet lemma to a\u2013v\u2013b with L(v) the whole palette and o(v) the third neighbor z's colors of mass one. In the ordinary case give free endpoints 1, marked endpoints 3/5. For a marked center give it 2/5 disjoint from the marked ends. For a free center put marked ends in the first and last 3/5, give the CENTER the outer two fifths at each side (the complement of the middle fifth); free endpoints still get 1. This corrects the repeated endpoint label in the manuscript. If the center is unavailable the endpoints are independent; with no marked endpoints all available vertices can be full. If a marked endpoint has \u03b2_e>1\u221217\u03b5, take all available endpoints full and omit the center. Prove the endpoint lower bound k\u2212\u03b2_e\u2212(2/5)mass(o_e)\u22651 in the low-\u03b2 case and k\u2212\u03b2_e\u22651 in the high-\u03b2 case. Each exceptional endpoint costs the center a set of mass \u226440\u03b5; the union costs \u226480\u03b5. Thus center coverage \u22652/5+(4/5)(1\u221281\u03b5)=1 at \u03b5=1/324. With joint-endpoint gluing, conclude every degree-three vertex of the obstruction has at least two heavy neighbors.",
+"dismissed": false,
+"dismissed_at_cycle": null,
+"dismissed_reason": "",
+"id": "path-reduction",
+"title": "Allocate on the three-vertex path"
+},
+{
+"body": "Apply the planar density bridge and four-outcome discharging lemma to the same nonempty minimal obstruction. The degree-\u22641 extension, star reduction (twice), and path reduction exclude the respective outcomes. Hence all the original graphs have exact fixed-k witnesses. Realize them by measurable color sets and conclude the sInf bound at the positive k=647/324. Register only main-thm as a target. Attach later helpers to this dependency cone; preserve FILESPEC's paired nodes, single BODY marker, and one mathematical statement per file.",
+"dismissed": false,
+"dismissed_at_cycle": null,
+"dismissed_reason": "",
+"id": "assemble-target",
+"title": "Close the sole target"
+}
+],
+"trigger_at_write": {
+"$s": "bb7063a8f077eaf7"
+},
+"written_at_cycle": 1,
+"written_by_request": 1
+},
+"audit_routing_consistency_enabled": true,
+"audited_polarity_binding_enabled": true,
+"cleanup_active_task": null,
+"cleanup_audit_burst_count": 0,
+"cleanup_audit_round": 1,
+"cleanup_audit_scratchpad": "",
+"cleanup_audit_tasks": [],
+"cleanup_consecutive_invalid_workers": 0,
+"cleanup_force_done": false,
+"coarse_dag_nodes": [],
+"coarse_task_retention_enabled": true,
+"committed": {
+"$r": "10efc552f833acec"
+},
+"committed_deps": {
+"Preamble": []
+},
+"committed_deviation_files": {},
+"committed_local_closure_failures": {},
+"committed_local_closure_records": {
+"$r": "c95105b09a50416d"
+},
+"committed_local_closure_unverified_nodes": [],
+"committed_node_deviation_claims": {},
+"committed_node_kinds": {
+"Preamble": "Preamble"
+},
+"committed_proof_nodes": [],
+"committed_target_claims": {
+"Preamble": []
+},
+"conditional_binding_syntax_enabled": true,
+"conditional_coexistence_enabled": true,
+"configured_targets": [
+"main-thm"
+],
+"consecutive_transport_failure_count": 0,
+"consecutive_transport_failure_halt_threshold": 5,
+"consecutive_transport_failure_node": null,
+"corr_approved_fingerprints": {
+"Preamble": ""
+},
+"corr_fingerprint_schema_version": 5,
+"corr_status": {
+"Preamble": "Pass"
+},
+"coverage_replanning_source": {
+"kind": "paper_manuscript",
+"paper_tex_path": "paper/paper.tex"
+},
+"cycle": 1,
+"cycles_in_coarse_repair_mode": 0,
+"cycles_since_clean": 1,
+"cycles_since_shallow_coarse_closed_count_increase": 0,
+"deps": {
+"Preamble": []
+},
+"deterministic_worker_rejection_reasons": [],
+"deviation_approved_fingerprints": {},
+"deviation_files": {},
+"deviation_status": {},
+"easy_attempts": {
+"Preamble": 0
+},
+"easy_max_retries": 2,
+"ever_shallow_coarse_closed": [],
+"force_review_after_cone_clean": false,
+"force_stuck_math_audit_after_rewind": false,
+"gap_human_escalation": null,
+"gap_plan_budget_gap_key": null,
+"gap_plan_reject_count": 0,
+"gate_from_invalid_attempt": false,
+"gate_kind": "None",
+"global_repair_mode_enabled": true,
+"has_ever_been_clean": false,
+"held_target": null,
+"human_input_outstanding": false,
+"in_flight_request": null,
+"invalid_attempt": false,
+"last_audit_request_cycle": null,
+"last_clean_commit": null,
+"last_clean_corr_approved_fingerprints": {},
+"last_clean_corr_status": {},
+"last_clean_deps": {},
+"last_clean_deviation_approved_fingerprints": {},
+"last_clean_deviation_files": {},
+"last_clean_deviation_status": {},
+"last_clean_live": {
+"corr_current_fingerprints": {},
+"coverage": {},
+"deviation_current_fingerprints": {},
+"open_nodes": [],
+"paper_current_fingerprints": {},
+"placeholder_definition_nodes": [],
+"present_nodes": [],
+"protected_closure_nodes_per_target": {},
+"sketch_proof_nodes": [],
+"sound_current_fingerprint_parts": {},
+"sound_current_fingerprints": {},
+"substantiveness_current_fingerprints": {},
+"target_fingerprints": {}
+},
+"last_clean_local_closure_failures": {},
+"last_clean_local_closure_mirror_ready": false,
+"last_clean_local_closure_records": {},
+"last_clean_local_closure_unverified_nodes": [],
+"last_clean_node_deviation_claims": {},
+"last_clean_node_kinds": {},
+"last_clean_paper_approved_fingerprints": {},
+"last_clean_paper_status": {},
+"last_clean_proof_nodes": [],
+"last_clean_rewind_count": 0,
+"last_clean_sound_approved_fingerprints": {},
+"last_clean_sound_status": {},
+"last_clean_substantiveness_approved_fingerprints": {},
+"last_clean_substantiveness_status": {},
+"last_clean_target_claims": {},
+"last_clean_verifier_mirror_ready": false,
+"last_reviewer_global_repair_request_cycle": null,
+"last_stuck_math_audit_dispatched_cycle": 1,
+"latest_assumptions_lane_evidence": [],
+"latest_audit_rejection_reason": "",
+"latest_corr_review_nodes": [],
+"latest_corr_reviewer_evidence": {},
+"latest_deviation_review_ids": [],
+"latest_deviation_reviewer_evidence": {},
+"latest_global_repair_audit_decline_cycle": null,
+"latest_global_repair_audit_decline_reason": "",
+"latest_paper_review_targets": [],
+"latest_paper_reviewer_evidence": {},
+"latest_review_rejection_reasons": [],
+"latest_sound_review_nodes": [],
+"latest_sound_reviewer_evidence": {},
+"latest_stuck_math_audit_rejection_reason": "",
+"latest_substantiveness_review_nodes": [],
+"latest_substantiveness_reviewer_evidence": {},
+"latest_worker_comments": "",
+"latest_worker_needs_restructure_suggested_nodes": [],
+"latest_worker_summary": "",
+"latest_worker_under_model_disproof": "",
+"latest_worker_under_model_reasoning": "",
+"latest_worker_under_model_route_opinion": "",
+"lean_statement_transforms_enabled": true,
+"live": {
+"$r": "10efc552f833acec"
+},
+"local_closure_failures": {},
+"local_closure_records": {
+"$r": "c95105b09a50416d"
+},
+"local_closure_unverified_nodes": [],
+"max_theorem_invalid_attempt": 2,
+"modeling_approval_protection_enabled": true,
+"modeling_human_approved": false,
+"node_deviation_claims": {},
+"node_difficulty": {
+"Preamble": "Hard"
+},
+"node_kinds": {
+"Preamble": "Preamble"
+},
+"node_rank": {},
+"paper_approved_fingerprints": {
+"main-thm": ""
+},
+"paper_status": {
+"main-thm": "Fail"
+},
+"pending_assumption_draft": null,
+"pending_audit_request": null,
+"pending_authoring_candidate": "",
+"pending_global_repair_grant": null,
+"pending_global_repair_request": null,
+"pending_protected_reapproval_nodes": [],
+"pending_protected_semantic_scope_confirmation": null,
+"pending_task": {
+"allow_new_obligations": true,
+"authorized_nodes": [],
+"consumed_global_repair_grant": false,
+"mode": "Global",
+"must_close_active": false,
+"next_worker_context_mode": "resume",
+"node": null,
+"orphan_cleanup_nodes": [],
+"paper_focus_ranges": [
+{
+"end_line": 96,
+"reason": "Measurable pointwise arborization and positive-palette infimum definitions.",
+"start_line": 96
+},
+{
+"end_line": 146,
+"reason": "Exact statement and label of the only configured target.",
+"start_line": 144
+},
+{
+"end_line": 264,
+"reason": "Critical-subgraph reduction, effective degree, and hypothesis of the star exclusion.",
+"start_line": 254
+},
+{
+"end_line": 404,
+"reason": "The separate endpoint lists and gluing assertion that must not be reused uncorrected.",
+"start_line": 397
+},
+{
+"end_line": 493,
+"reason": "Four structural alternatives and the two charge transfers.",
+"start_line": 476
+},
+{
+"end_line": 512,
+"reason": "Where Euler sparsity and the reducibility results meet on the same obstruction.",
+"start_line": 508
+}
+],
+"protected_semantic_change_nodes": [],
+"task_blockers": [
+{
+"deferred": false,
+"fingerprint": "",
+"kind": "PaperFaithfulness",
+"object": {
+"otype": "target",
+"target": "main-thm"
+}
+}
+],
+"work_style_hint": "none"
+},
+"pending_worker_audit_request": null,
+"phase": "TheoremStating",
+"plan_review_cadence_enabled": true,
+"post_advance_routing_pending": false,
+"previous_corr_lane_findings": {},
+"previous_paper_lane_findings": {},
+"previous_sound_lane_findings": {},
+"previous_substantiveness_lane_findings": {},
+"process_memory_seq": 4,
+"progress_history": {
+"last_dispatched_index": null,
+"next_index": 1,
+"snapshots": [
+{
+"present": [
+"Preamble"
+],
+"progressed": [
+"Preamble"
+],
+"snapshot_index": 0
+}
+]
+},
+"proof_edit_mode": "Local",
+"proof_invalid_review_threshold": 2,
+"proof_nodes": [],
+"request_seq": 2,
+"retry_outcome_kind": "None",
+"reviewer_comments": "Create a paired main theorem node and register it as the covering node for main-thm. State exactly the real infimum bound 2 - 1/324 for every finite simple planar graph of girth at least five, with no connectedness, nonemptiness, minimum-degree, density, or Euler-certificate hypothesis. Cite and import the paired definitions it actually uses: bona fide crossing-free planarity, measurable unit vertex color sets contained in (0,k) with an induced forest at every real color, and the infimum over positive admissible k. Use extended girth (or the equivalent condition on all simple cycles), which includes forests. Do not use finite packets as the public definition or a stronger exact-witness theorem as a second covering claim.\n\nStart bottom-up with the actual definitions and manageable support nodes. Internally use finite rational packet weights of total k=647/324 with forest masks and exact unit marginals, realize them by disjoint open intervals, and use a vertex-minimal bad induced subgraph, not attainment of the infimum, to get witnesses on proper deletions. Develop the planar Euler/sparsity and four-case discharging branch independently of the packet restriction/extension branch. Within reducibility, separate the offshoot allocation, the local star and path allocations, their mass estimates, and the gluing interfaces. Aim for the requested initial scaffold scale of 15-50 meaningful proof-bearing nodes as feasible; it is fine to leave part of the support DAG for later rather than invent contracts or duplicate the target. Use initial scaffold placeholders only as permitted by the worker contract.\n\nKeep the live audit plan and process memory in view. In particular, do not use individual endpoint blocking as a joint forest guarantee: the documented hexagon refutes it. When developing that branch, use the maximal jointly compatible endpoint set containing the old active endpoints on each packet and show the rejection-cycle dichotomy recovers the original mass bounds before applying the unchanged path allocation. Flag the local departures from the printed argument for the deviation process; do not treat this routing decision as deviation approval. Retain the corrected three-state offshoot partition and full allocations to free leaves. Prioritize the target statement package and its vocabulary over NL proof polishing.",
+"reviewer_requested_sound_verifier_nodes": [],
+"revision_context": null,
+"shallow_coarse_closed_count": 0,
+"sound_approved_fingerprints": {},
+"sound_assessment_schema_version": 1,
+"sound_assessments": {},
+"sound_status": {},
+"stage": "Start",
+"stuck_math_audit": {
+"active": true,
+"active_since_cycle": 0,
+"assumptions_lane": null,
+"gap_plan_critique": null,
+"gap_research": null,
+"initial_planning": null,
+"last_reviewer_lean_product": null,
+"need_input_audit": null,
+"revision_planning": null,
+"trigger": {
+"$s": "bb7063a8f077eaf7"
+},
+"trigger_blockers": []
+},
+"stuck_math_audit_burst_retry_count": 0,
+"substantiveness_approved_fingerprints": {},
+"substantiveness_consecutive_no_progress_requests": 0,
+"substantiveness_status": {},
+"superseded_audit_plan": null,
+"tablet_target": "lean",
+"target_claims": {
+"Preamble": []
+},
+"target_edit_mode": "Global",
+"theorem_verifier_only_continuation_enabled": true,
+"transport_attempt": 0,
+"transport_invalid_review_threshold": 5,
+"trust_base": {
+"active_revision_lane_id": null,
+"advance_gate_episode_id": null,
+"approved_evidence_tool_input_root": null,
+"authored_semantic_root": null,
+"current_human_approval_event_hash": null,
+"evidence_tool_manifest_sha256": null,
+"format_version": 0,
+"gate_commit_pending": false,
+"last_fail_closed_reason": null,
+"mode": "disabled",
+"routine_gate_state": "not_presented",
+"seed_definition_bundle_sha256": null,
+"seed_manifest_sha256": null
+},
+"undermodel_deferral_count": 0,
+"verifier_lanes": [
+"v1"
+],
+"verifier_only_admission_enabled": true
+}
+}

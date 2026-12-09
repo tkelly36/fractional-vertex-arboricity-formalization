@@ -1,6 +1,6 @@
 {
 "$format": "trellis-shared-state/1",
-"event_count": 81,
+"event_count": 83,
 "metadata": {
 "repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity",
 "config_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/trellis.config.json",
@@ -8,6 +8,7 @@
 "corr",
 "human_gate",
 "paper",
+"review:proof_formalization",
 "review:theorem_stating",
 "sound",
 "stuck_math_audit",
@@ -13025,17 +13026,17 @@
 }
 },
 "checkpoint": {
-"active_node": null,
+"active_node": "PacketRealization",
 "committed": {
 "$r": "0afdb3ee21be9199"
 },
-"cycle": 21,
+"cycle": 22,
 "gate_kind": "None",
 "phase": "ProofFormalization"
 },
 "state": {
-"active_coarse_node": null,
-"active_node": null,
+"active_coarse_node": "PacketRealization",
+"active_node": "PacketRealization",
 "approved_targets": {
 "configured_targets": [
 "main-thm"
@@ -13050,7 +13051,7 @@
 }
 },
 "assumption_authoring": null,
-"attempt": 1,
+"attempt": 0,
 "audit_burst_retry_count": 0,
 "audit_lifecycle_retention_enabled": true,
 "audit_plan": null,
@@ -13126,7 +13127,7 @@
 "kind": "paper_manuscript",
 "paper_tex_path": "paper/paper.tex"
 },
-"cycle": 21,
+"cycle": 22,
 "cycles_in_coarse_repair_mode": 0,
 "cycles_since_clean": 0,
 "cycles_since_shallow_coarse_closed_count_increase": 0,
@@ -13184,7 +13185,36 @@
 "StarUnitAllocation": 0
 },
 "easy_max_retries": 2,
-"ever_shallow_coarse_closed": [],
+"ever_shallow_coarse_closed": [
+"ChargeConservation",
+"EffectiveDegree",
+"FinalCharge",
+"ForestPackets",
+"FractionalArborization",
+{
+"$s": "7739c0bbc1984de2"
+},
+"InducedPlanarGirth",
+"LightPathConfiguration",
+"LightVertex",
+"MainTheorem",
+{
+"$s": "65938e2f6fdc3fd7"
+},
+"OffshootAllocate",
+"OffshootMask",
+"PacketCritical",
+"PacketMass",
+"PacketMinDegree",
+"PacketRestriction",
+"PacketTrim",
+"PathDemand",
+"PlanarSparse",
+"PlaneDrawable",
+"Preamble",
+"StarConfiguration",
+"StarDemand"
+],
 "force_review_after_cone_clean": false,
 "force_stuck_math_audit_after_rewind": false,
 "gap_human_escalation": null,
@@ -13199,7 +13229,7 @@
 "in_flight_request": null,
 "invalid_attempt": false,
 "last_audit_request_cycle": null,
-"last_clean_commit": "8443a710a377ed1b2b217aa4c52ff2e9f634afd6",
+"last_clean_commit": "c74a2be80593e55e12321ce20c3e73db0629d575",
 "last_clean_corr_approved_fingerprints": {
 "$r": "2cc1a11d367317ba"
 },
@@ -13356,11 +13386,30 @@
 "pending_global_repair_request": null,
 "pending_protected_reapproval_nodes": [],
 "pending_protected_semantic_scope_confirmation": null,
-"pending_task": null,
+"pending_task": {
+"allow_new_obligations": false,
+"authorized_nodes": [],
+"consumed_global_repair_grant": false,
+"mode": "Local",
+"must_close_active": true,
+"next_worker_context_mode": "resume",
+"node": "PacketRealization",
+"orphan_cleanup_nodes": [],
+"paper_focus_ranges": [
+{
+"end_line": 96,
+"reason": "The measurable fractional k-arborization that the packet witness must realize.",
+"start_line": 96
+}
+],
+"protected_semantic_change_nodes": [],
+"task_blockers": [],
+"work_style_hint": "none"
+},
 "pending_worker_audit_request": null,
 "phase": "ProofFormalization",
 "plan_review_cadence_enabled": true,
-"post_advance_routing_pending": true,
+"post_advance_routing_pending": false,
 "previous_corr_lane_findings": {
 "MinimalPacketObstruction": {
 "v1": {
@@ -13572,7 +13621,7 @@
 "process_memory_seq": 4,
 "progress_history": {
 "last_dispatched_index": 11,
-"next_index": 21,
+"next_index": 22,
 "snapshots": [
 {
 "present": [
@@ -14097,6 +14146,15 @@
 "$r": "da4a90ff10d13b65"
 },
 "snapshot_index": 20
+},
+{
+"present": {
+"$r": "da4a90ff10d13b65"
+},
+"progressed": {
+"$r": "da4a90ff10d13b65"
+},
+"snapshot_index": 21
 }
 ]
 },
@@ -14105,12 +14163,12 @@
 "proof_nodes": {
 "$r": "52696bbea36ee3a9"
 },
-"request_seq": 61,
+"request_seq": 62,
 "retry_outcome_kind": "None",
-"reviewer_comments": "",
+"reviewer_comments": "Close the Lean proof body of PacketRealization using the verified TeX proof. Define each left endpoint as the sum over strictly earlier Fin indices and the right endpoint by adding that packet's weight. Nonnegativity and prefix inclusion give containment in (0,k) and pairwise disjointness. For each vertex use the finite union over its active indices; Real.volume_Ioo, MeasureTheory.measure_biUnion_finset, Rat.cast_sum, and ENNReal.ofReal_sum_of_nonneg are available from the existing imports. Unfold PacketMass to get the unit marginal. For each real color show that its fiber is the active set of its unique interval, or is empty (including at all endpoints). Preserve the statement, TeX, and existing imports; no other node needs editing.",
 "reviewer_requested_sound_verifier_nodes": [],
 "revision_context": null,
-"shallow_coarse_closed_count": 0,
+"shallow_coarse_closed_count": 24,
 "sound_approved_fingerprints": {
 "$r": "01d6468931c3f3a3"
 },

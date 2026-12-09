@@ -17,14 +17,14 @@
 | LightVertex | definition | - | closed |
 | MainTheorem | proof | - | closed |
 | MinimalPacketObstruction | proof | - | closed |
-| OffshootAllocate | proof | - | open |
+| OffshootAllocate | proof | - | closed |
 | OffshootMask | definition | - | closed |
 | PacketCritical | definition | - | closed |
 | PacketMass | definition | - | closed |
-| PacketMinDegree | proof | - | open |
+| PacketMinDegree | proof | - | closed |
 | PacketRealization | proof | - | open |
 | PacketRestriction | proof | - | closed |
-| PacketTrim | proof | - | open |
+| PacketTrim | proof | - | closed |
 | PathCoverage | proof | - | open |
 | PathDemand | definition | - | closed |
 | PathGluing | proof | - | open |
@@ -42,4 +42,4 @@
 | StarReduction | proof | - | open |
 | StarUnitAllocation | proof | - | open |
 
-**Summary:** 20/37 closed
+**Summary:** 23/37 closed

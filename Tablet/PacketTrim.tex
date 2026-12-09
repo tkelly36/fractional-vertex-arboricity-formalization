@@ -1,6 +1,21 @@
 \begin{lemma}
-Let $S$ be a vertex set in a finite simple graph. Suppose a finite palette of nonnegative rational weights sums to $k$, every active set lies in $S$ and induces a forest, and the marginal of every vertex of $S$ is at least one. Then there is a rational forest-packet assignment of total mass $k$ on $S$.
+Let $S$ be a vertex subset of a finite simple graph $G$. Suppose a finite palette indexed by $I$ has nonnegative rational weights $w_i$ of total $k$ and masks $A_i\subseteq S$ inducing forests in $G$, with $\sum_{i:v\in A_i}w_i\ge 1$ for every $v\in S$. Then there is a rational forest-packet assignment of total mass $k$ on $S$, with weights $w'_j$ and masks $A'_j$ indexed by a finite set $J$, and a parent map $\pi:J\to I$ such that
+\[
+\sum_{j:\pi(j)=i} w'_j=w_i\quad (i\in I),
+\qquad A'_j\subseteq A_{\pi(j)}\quad (j\in J).
+\]
+Moreover, for each $v\in S$ whose original marginal is exactly one, $v\in A'_j$ if and only if $v\in A_{\pi(j)}$ for every $j\in J$.
 \end{lemma}
 \begin{proof}
-Process the vertices of $S$ in any order. For the current vertex $v$, go through the packets containing it in order, retaining it on as much of each packet as needed, up to a cumulative mass of one. More precisely, with remaining quota $q$ and packet weight $w$, split the packet into weights $\min(q,w)$ and $w-\min(q,w)$; put $v$ only on the first part and subtract $\min(q,w)$ from $q$. Both parts initially copy the old mask, so removing $v$ from the second preserves the forest condition. The initial quota is one, and the available mass is at least one, so the quota finishes at zero. Splitting and this erasure preserve every other vertex's marginal and the total mass. All new weights are nonnegative rationals. After all vertices have been processed, the resulting family satisfies \noderef{ForestPackets}.
+Initially give each packet its own index as its parent. Process the vertices of $S$ once each, in any order. When processing $v$, leave the palette unchanged if the current marginal of $v$ is one. Otherwise list the current packets containing $v$ in any order, with weights $a_1,\ldots,a_m$. Start with remaining quota $q_0=1$. For the $r$th packet, whose current mask is $B$, set
+\[
+b_r=\min(q_{r-1},a_r),\qquad q_r=q_{r-1}-b_r.
+\]
+Replace it by a packet of weight $b_r$ with mask $B$ and a packet of weight $a_r-b_r$ with mask $B\setminus\{v\}$, both with the replaced packet's parent index. Keep both packets even if one weight is zero. Packets not containing $v$ remain unchanged.
+
+Both new weights are nonnegative rationals and sum to $a_r$. Thus the total weight and the weight of each parent fiber are unchanged. Both masks are subsets of $B$, which lies in the original parent mask and in $S$. A cycle in either new induced graph would be a cycle in $G[B]$, so both masks still induce forests. For every $u\ne v$, either both masks contain $u$ or neither does, exactly according to whether $B$ contains $u$. Thus the two children together contribute the same weight to the marginal of $u$ as the replaced packet.
+
+Since earlier operations preserve the marginals of unprocessed vertices, $\sum_{r=1}^m a_r$ is the original marginal of $v$ and is at least one. The quota recurrence gives $q_r=\max(0,1-\sum_{s=1}^r a_s)$ by induction, so $q_m=0$. By telescoping, the new marginal of $v$ is $\sum_{r=1}^m b_r=1-q_m=1$. Later operations preserve it. In particular an initially exact vertex never undergoes erasure: its own step is skipped and at every other step its membership in a child mask equals its membership in the replaced mask, hence in the original parent mask.
+
+Every step produces finitely many packets, and $S$ is finite. The resulting family satisfies \noderef{ForestPackets}: its weights remain nonnegative with total $k$, its masks are forests inside $S$, and all marginals on $S$ are exactly one. The parent map has the stated fiber weights and mask properties.
 \end{proof}

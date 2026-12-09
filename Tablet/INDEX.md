@@ -15,14 +15,14 @@
 | LightVertex | definition | definition | closed | - | - | EffectiveDegree |
 | MainTheorem | theorem | proof | closed | - | - | Discharging, FractionalArborization, FractionalVertexArboricity, InducedPlanarGirth, MinimalPacketObstruction, PacketMinDegree, PacketRealization, PathReduction, PlanarSparse, PlaneDrawable, StarReduction |
 | MinimalPacketObstruction | lemma | proof | closed | - | - | PacketCritical |
-| OffshootAllocate | lemma | proof | open | - | - | OffshootMask, PacketTrim |
+| OffshootAllocate | lemma | proof | closed | - | - | OffshootMask, PacketTrim |
 | OffshootMask | definition | definition | closed | - | - | Preamble |
 | PacketCritical | definition | definition | closed | - | - | ForestPackets |
 | PacketMass | definition | definition | closed | - | - | Preamble |
-| PacketMinDegree | lemma | proof | open | - | - | PacketCritical, PacketTrim |
+| PacketMinDegree | lemma | proof | closed | - | - | PacketCritical, PacketTrim |
 | PacketRealization | lemma | proof | open | - | - | ForestPackets, FractionalArborization |
 | PacketRestriction | lemma | proof | closed | - | - | ForestPackets |
-| PacketTrim | lemma | proof | open | - | - | ForestPackets |
+| PacketTrim | lemma | proof | closed | - | - | ForestPackets |
 | PathCoverage | lemma | proof | open | - | - | PacketMass, PathDemand |
 | PathDemand | definition | definition | closed | - | - | Preamble |
 | PathGluing | lemma | proof | open | - | - | LightPathConfiguration, OffshootMask |
@@ -41,4 +41,4 @@
 | StarReduction | lemma | proof | open | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
 | StarUnitAllocation | lemma | proof | open | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
 
-**Total:** 37 nodes | **Closed:** 20 | **Open:** 17
+**Total:** 37 nodes | **Closed:** 23 | **Open:** 14

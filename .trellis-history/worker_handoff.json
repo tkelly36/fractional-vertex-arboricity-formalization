@@ -1,14 +1,14 @@
 {
   "raw": {
     "outcome": "valid",
-    "summary": "Revised only the four requested path proof blocks: explicit rational quota refinement, joint-list mass bounds, weighted path coverage, and the normalized-palette extension.",
-    "comments": "Statements, Lean files and imports, deviations, PathGluing, MainTheorem, Discharging, and PacketRealization are unchanged. The statement-clause soundness self-audit is in .trellis/scratch/worker-45-path-soundness-audit.md. The edited supports ArmNormalization, PathJointLists, and PathCoverage are ready for Sound before PathReduction; this is a worker assessment, not a verifier verdict.",
+    "summary": "Repaired only the PacketRealization TeX proof: finite additivity identifies each vertex's measure with its real-cast packet mass, which is one by the unit marginal.",
+    "comments": "Statements, Lean imports, and deviation claims are unchanged. Soundness support audit:\n\n| Proof step | Cited statement clause |\n| --- | --- |\n| Ordered intervals and their bounds | ForestPackets: \u201ca finite indexed family of nonnegative rational weights\u201d and \u201cThe weights sum to $k$\u201d. |\n| Identify the sum of interval lengths | PacketMass: \u201cthe mass of a set of packets $S\\subseteq I$ is $\\mu_w(S)=\\sum_{i\\in S}w_i$\u201d. |\n| Get unit measure for each vertex | ForestPackets: \u201cfor every $v\\in S$ the mass (\\noderef{PacketMass}) of the packets with $v\\in A_i$ is exactly one\u201d. Here $S$ is all vertices. |\n| Check the nonempty-interval fibers | ForestPackets: \u201ceach $A_i$ induces a forest in $G$\u201d. Other fibers, including every unused endpoint, are empty. |\n| Conclude the measurable witness | FractionalArborization: \u201cLebesgue-measurable subsets of $(0,k)$, each of Lebesgue measure exactly one, such that for every real color $a$ the set $\\{v : a\\in\\phi(v)\\}$ induces a forest in $G$\u201d. |\n\nOpen-interval measurability and length, finite additivity, preservation of finite sums under the rational-to-real cast, and acyclicity of the empty graph are elementary background facts. Please rerun Sound on PacketRealization and leave the fixed-palette audit task open until that verdict.",
     "target_claim_updates": {},
     "difficulty_updates": {},
+    "deleted_nodes": [],
     "deviation_requests": {},
     "node_deviation_claims": {},
-    "deviation_deletions": [],
-    "deleted_nodes": []
+    "deviation_deletions": []
   },
   "response": {
     "acceptance_check_passed": true,
@@ -18,8 +18,8 @@
     "authored_citation_locator": "",
     "authored_claim_class": "",
     "authored_rust_justification": "",
-    "comments": "Statements, Lean files and imports, deviations, PathGluing, MainTheorem, Discharging, and PacketRealization are unchanged. The statement-clause soundness self-audit is in .trellis/scratch/worker-45-path-soundness-audit.md. The edited supports ArmNormalization, PathJointLists, and PathCoverage are ready for Sound before PathReduction; this is a worker assessment, not a verifier verdict.",
-    "cycle": 15,
+    "comments": "Statements, Lean imports, and deviation claims are unchanged. Soundness support audit:\n\n| Proof step | Cited statement clause |\n| --- | --- |\n| Ordered intervals and their bounds | ForestPackets: \u201ca finite indexed family of nonnegative rational weights\u201d and \u201cThe weights sum to $k$\u201d. |\n| Identify the sum of interval lengths | PacketMass: \u201cthe mass of a set of packets $S\\subseteq I$ is $\\mu_w(S)=\\sum_{i\\in S}w_i$\u201d. |\n| Get unit measure for each vertex | ForestPackets: \u201cfor every $v\\in S$ the mass (\\noderef{PacketMass}) of the packets with $v\\in A_i$ is exactly one\u201d. Here $S$ is all vertices. |\n| Check the nonempty-interval fibers | ForestPackets: \u201ceach $A_i$ induces a forest in $G$\u201d. Other fibers, including every unused endpoint, are empty. |\n| Conclude the measurable witness | FractionalArborization: \u201cLebesgue-measurable subsets of $(0,k)$, each of Lebesgue measure exactly one, such that for every real color $a$ the set $\\{v : a\\in\\phi(v)\\}$ induces a forest in $G$\u201d. |\n\nOpen-interval measurability and length, finite additivity, preservation of finite sums under the rational-to-real cast, and acyclicity of the empty graph are elementary background facts. Please rerun Sound on PacketRealization and leave the fixed-palette audit task open until that verdict.",
+    "cycle": 18,
     "deleted_nodes": [],
     "dep_updates": {},
     "deterministic_rejection_reasons": [],
@@ -31,249 +31,9 @@
     "local_closure_revalidation": {
       "refreshed": [
         [
-          "ArmNormalization",
-          {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-15",
-            "active_decl_hash": "d4b8ff6978c497cf11009d1a881e066a2219046f5d6a70f845c028ecc8fd4fad",
-            "active_statement_hash": "3a1fd149a10717fefd4f2555612f525eaf8110aa1ee25473f4153cec37a59496",
-            "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
-            "axcheck_status": "Agreed",
-            "boundary_theorems": {},
-            "checker_script_hash": "c8e4a03273e23b9a8f2e141020652a4e0b7b0a8ab0883366ea9d031ca3f37aa1",
-            "closure_version": "patch_c_v1",
-            "kernel_axioms": [
-              "Classical.choice",
-              "Quot.sound",
-              "propext",
-              "sorryAx"
-            ],
-            "kernel_semantic_hashes": {
-              "ForestPackets": "{\"own_tex\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"lean_semantic_closure\":\"0c23a4658114b793ad790d469c8f433e23979f82a38b52fbeaaeaf195c360258\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"PacketMass\"],\"preamble_tex\":\"\"}",
-              "PacketMass": "{\"own_tex\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"lean_semantic_closure\":\"dd98ef9903d7f01cf44c75322c19ddcebb27734f7bb01bdd38269779d69e94ab\",\"preamble_tex\":\"\"}"
-            },
-            "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
-            "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
-            "lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
-            "node": "ArmNormalization",
-            "node_certificate": {
-              "artifact_bundle": [
-                {
-                  "level": "exported",
-                  "sha256": "c82b76b98eedf358012c183e6e30a59e34dcdb5f483f5715399b81c346d0cf55",
-                  "size_bytes": 23624
-                }
-              ],
-              "artifact_bundle_root": "edded0ed5cfa49a5cb898995f91d93bbc622a3cf0cdf578081581d09afb7e96c",
-              "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "0fe16e52fac624d83f286789b62682b919052f5c86089ff8cdf3ce40b1510873",
-              "certified_node_root": "01eb36b08227db37bf0243df346b292eae03e44697563725f4836dc53e67cab0",
-              "declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "ArmNormalization"
-                }
-              ],
-              "declaration_manifest_root": "ab707137dae23a5f55c955c94171ea32c4ef34ae0ab2a006edeb7db723e44c9a",
-              "dependency_certificate_roots": {
-                "ForestPackets": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                "PacketMass": "c6cf9bdadb6c66f3a44f989478a3de1a4fbb1e3978d32f7ba90a6a3c0daeeb59"
-              },
-              "exact_use_witnesses": [
-                {
-                  "consumer": "ArmNormalization",
-                  "declaration_kind": "inductive",
-                  "membership_witness": "c72a8c69f9d4c99cd7fff7ec7f588a9bc3a27c45e14043dcf0d3c7b036ba2a24",
-                  "owner": "ForestPackets",
-                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                  "reached_declaration": "ForestPackets",
-                  "semantics": "principal_assumption",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "ArmNormalization",
-                  "declaration_kind": "definition",
-                  "membership_witness": "93fae932fb6d8a0542321025c4f16e593ad4644d83b4c1d7a74e184d16df1cdf",
-                  "owner": "ForestPackets",
-                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                  "reached_declaration": "ForestPackets.active",
-                  "semantics": "semantic_definition_use",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "ArmNormalization",
-                  "declaration_kind": "definition",
-                  "membership_witness": "35a7a0eb13c1266fec7db6c6c1f5804790bdf959fa228482b86eae70a95777a9",
-                  "owner": "ForestPackets",
-                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                  "reached_declaration": "ForestPackets.n",
-                  "semantics": "semantic_definition_use",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "ArmNormalization",
-                  "declaration_kind": "definition",
-                  "membership_witness": "0866230028aa7b6d5f740555dc6a46f66929faa1ad97c0bdfdbf3b7cb4a27a6b",
-                  "owner": "ForestPackets",
-                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                  "reached_declaration": "ForestPackets.weight",
-                  "semantics": "semantic_definition_use",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "ArmNormalization",
-                  "declaration_kind": "definition",
-                  "membership_witness": "5472ff2364aa7e42f53313b8d97d0e331658ab4746424dee2c66fa219d840456",
-                  "owner": "PacketMass",
-                  "owner_root": "c6cf9bdadb6c66f3a44f989478a3de1a4fbb1e3978d32f7ba90a6a3c0daeeb59",
-                  "reached_declaration": "PacketMass",
-                  "semantics": "principal_assumption",
-                  "visibility": "exported"
-                }
-              ],
-              "local_module_root": "1626e643ea1ce8c4f4a93b1e8ea67ea2c4f63d12a37a9369fafa131bbe75f0ce",
-              "logic_root": "716c5d36712ab431c9bcf347d9040631c709fc40b87c18f9f3fef45dce2e9a39",
-              "module_name": "Tablet.ArmNormalization",
-              "module_owner": false,
-              "node": "ArmNormalization",
-              "observed_declaration_uses": [
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.active",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.n",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.weight",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "inductive",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PacketMass",
-                  "reached_declaration": "PacketMass",
-                  "visibility": "exported"
-                }
-              ],
-              "principal_declaration": "ArmNormalization",
-              "semantic_root": "9b4f68d2f9ed5d670fe1f7159ed870b987b6b6612584cfcc866c6b8e0377f7d2",
-              "source_sha256": "d4b8ff6978c497cf11009d1a881e066a2219046f5d6a70f845c028ecc8fd4fad",
-              "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
-              "version": "node-certificate-v2",
-              "visibility_manifest_roots": {
-                "exported": "3d2ee4ea50fe3b9434d8b37ca72fbd995fe4a9b798a5fb8abb82cdd11e3c88a1"
-              },
-              "visibility_manifests": [
-                {
-                  "declarations": [
-                    {
-                      "kind": "theorem",
-                      "name": "ArmNormalization"
-                    }
-                  ],
-                  "level": "exported"
-                }
-              ]
-            },
-            "node_certificate_evidence": {
-              "artifact_bundle": [
-                {
-                  "level": "exported",
-                  "sha256": "c82b76b98eedf358012c183e6e30a59e34dcdb5f483f5715399b81c346d0cf55",
-                  "size_bytes": 23624
-                }
-              ],
-              "declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "ArmNormalization"
-                }
-              ],
-              "direct_imports": [
-                "Init",
-                "Tablet.ForestPackets"
-              ],
-              "exact_declaration_uses": [
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.active",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.n",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.weight",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "inductive",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PacketMass",
-                  "reached_declaration": "PacketMass",
-                  "visibility": "exported"
-                }
-              ],
-              "premise_owners": [],
-              "principal_declaration": "ArmNormalization",
-              "replay_declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "ArmNormalization"
-                }
-              ],
-              "source_sha256": "d4b8ff6978c497cf11009d1a881e066a2219046f5d6a70f845c028ecc8fd4fad",
-              "visibility_manifests": [
-                {
-                  "declarations": [
-                    {
-                      "kind": "theorem",
-                      "name": "ArmNormalization"
-                    }
-                  ],
-                  "level": "exported"
-                }
-              ]
-            },
-            "preamble_hash": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
-            "seed_support_definition_deps": {},
-            "seed_support_evidence_root": null,
-            "seed_support_file_hashes": {},
-            "strict_definition_deps": {
-              "ForestPackets": "62daf633ef511df5",
-              "PacketMass": "54ce609366e91214"
-            },
-            "strict_theorem_deps": {},
-            "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
-          }
-        ],
-        [
           "MainTheorem",
           {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-15",
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-18",
             "active_decl_hash": "5ecd043242dfeeaad47af7c49e58dd086cdd8cdb7d81ac8e0f7c7764f7faf180",
             "active_statement_hash": "39945b35c6e2cffd614c13453c42841dfd27169bf699cd9c9c95c1b202b42524",
             "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
@@ -821,186 +581,11 @@
           }
         ],
         [
-          "PathCoverage",
+          "PacketRealization",
           {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-15",
-            "active_decl_hash": "f85a184ae9ab1d98975b56e1761dcfa1280f7962372b723a6f4d2b1c31bc5e54",
-            "active_statement_hash": "c71ff247d5c5d2bc5016df6637582022756aeaeaca14638b962c1fa44dcb567e",
-            "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
-            "axcheck_status": "Agreed",
-            "boundary_theorems": {},
-            "checker_script_hash": "c8e4a03273e23b9a8f2e141020652a4e0b7b0a8ab0883366ea9d031ca3f37aa1",
-            "closure_version": "patch_c_v1",
-            "kernel_axioms": [
-              "Classical.choice",
-              "Quot.sound",
-              "propext",
-              "sorryAx"
-            ],
-            "kernel_semantic_hashes": {
-              "PacketMass": "{\"own_tex\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"lean_semantic_closure\":\"dd98ef9903d7f01cf44c75322c19ddcebb27734f7bb01bdd38269779d69e94ab\",\"preamble_tex\":\"\"}",
-              "PathDemand": "{\"own_tex\":\"37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926\",\"lean_semantic_closure\":\"80773c5665dbb11e0578a131ff8f9c425a5872a7249f16cf5ab70db029bcdc0c\",\"preamble_tex\":\"\"}"
-            },
-            "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
-            "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
-            "lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
-            "node": "PathCoverage",
-            "node_certificate": {
-              "artifact_bundle": [
-                {
-                  "level": "exported",
-                  "sha256": "8f7e50f892b81f2485ad9f2a2c7d00c82db4af48eaf56055ebd37cb4fd855d62",
-                  "size_bytes": 32040
-                }
-              ],
-              "artifact_bundle_root": "45baef4a7a4b2480391852403e484405296b24df02d555894ee5fbdbb65868c5",
-              "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "6298daf6d62105cae291029bdbebbe4344838fe525cad638e8a52e881e547d5f",
-              "certified_node_root": "d1f6b5658539c55f45e55e411e162cdf809365cbbc80657f2eb9e7a5d3595cfa",
-              "declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "PathCoverage"
-                }
-              ],
-              "declaration_manifest_root": "e5562f21b12297548745473a7b4159d20267945520ecfde47a79c5a6305c3aac",
-              "dependency_certificate_roots": {
-                "PacketMass": "c6cf9bdadb6c66f3a44f989478a3de1a4fbb1e3978d32f7ba90a6a3c0daeeb59",
-                "PathDemand": "6427fccacdc489a586b8f04907bc7b89851017c4100f359101668e36e5a5c56d"
-              },
-              "exact_use_witnesses": [
-                {
-                  "consumer": "PathCoverage",
-                  "declaration_kind": "definition",
-                  "membership_witness": "5472ff2364aa7e42f53313b8d97d0e331658ab4746424dee2c66fa219d840456",
-                  "owner": "PacketMass",
-                  "owner_root": "c6cf9bdadb6c66f3a44f989478a3de1a4fbb1e3978d32f7ba90a6a3c0daeeb59",
-                  "reached_declaration": "PacketMass",
-                  "semantics": "principal_assumption",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PathCoverage",
-                  "declaration_kind": "definition",
-                  "membership_witness": "cff6b1715a3bcdb09c06fdcbbf041fb12d7ce684e575ee5a00231df5f179cd89",
-                  "owner": "PathDemand",
-                  "owner_root": "6427fccacdc489a586b8f04907bc7b89851017c4100f359101668e36e5a5c56d",
-                  "reached_declaration": "PathDemand",
-                  "semantics": "principal_assumption",
-                  "visibility": "exported"
-                }
-              ],
-              "local_module_root": "e95239bf97fcc3faa1e8dcbe369a85fc2b06cc22b68edbc8b56d98676a065b12",
-              "logic_root": "dbf04ce062171ad1db4578bf063aad535e627a9269dab1e1e8057f12a8625719",
-              "module_name": "Tablet.PathCoverage",
-              "module_owner": false,
-              "node": "PathCoverage",
-              "observed_declaration_uses": [
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PacketMass",
-                  "reached_declaration": "PacketMass",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PathDemand",
-                  "reached_declaration": "PathDemand",
-                  "visibility": "exported"
-                }
-              ],
-              "principal_declaration": "PathCoverage",
-              "semantic_root": "2a28c37a5b4c396d02cb08d507d53c9dbf17bb963803055712e5c22644fa4e69",
-              "source_sha256": "f85a184ae9ab1d98975b56e1761dcfa1280f7962372b723a6f4d2b1c31bc5e54",
-              "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
-              "version": "node-certificate-v2",
-              "visibility_manifest_roots": {
-                "exported": "636b1f1b27cdaed858ff706fbf15011ad1094e34bcbf63fc9902090fd4dd7a33"
-              },
-              "visibility_manifests": [
-                {
-                  "declarations": [
-                    {
-                      "kind": "theorem",
-                      "name": "PathCoverage"
-                    }
-                  ],
-                  "level": "exported"
-                }
-              ]
-            },
-            "node_certificate_evidence": {
-              "artifact_bundle": [
-                {
-                  "level": "exported",
-                  "sha256": "8f7e50f892b81f2485ad9f2a2c7d00c82db4af48eaf56055ebd37cb4fd855d62",
-                  "size_bytes": 32040
-                }
-              ],
-              "declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "PathCoverage"
-                }
-              ],
-              "direct_imports": [
-                "Init",
-                "Tablet.PacketMass",
-                "Tablet.PathDemand"
-              ],
-              "exact_declaration_uses": [
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PacketMass",
-                  "reached_declaration": "PacketMass",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PathDemand",
-                  "reached_declaration": "PathDemand",
-                  "visibility": "exported"
-                }
-              ],
-              "premise_owners": [],
-              "principal_declaration": "PathCoverage",
-              "replay_declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "PathCoverage"
-                }
-              ],
-              "source_sha256": "f85a184ae9ab1d98975b56e1761dcfa1280f7962372b723a6f4d2b1c31bc5e54",
-              "visibility_manifests": [
-                {
-                  "declarations": [
-                    {
-                      "kind": "theorem",
-                      "name": "PathCoverage"
-                    }
-                  ],
-                  "level": "exported"
-                }
-              ]
-            },
-            "preamble_hash": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
-            "seed_support_definition_deps": {},
-            "seed_support_evidence_root": null,
-            "seed_support_file_hashes": {},
-            "strict_definition_deps": {
-              "PacketMass": "54ce609366e91214",
-              "PathDemand": "ad7775376252b35f"
-            },
-            "strict_theorem_deps": {},
-            "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
-          }
-        ],
-        [
-          "PathJointLists",
-          {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-15",
-            "active_decl_hash": "abb44593653e2812931b0ed89cdbe832b64bf81c3a615b26ac89f7c0e9fa82a1",
-            "active_statement_hash": "017e11580a5f73bfa457b3456dfe6b837109fdde69be7338d10cea496cc907b9",
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-18",
+            "active_decl_hash": "ac52dcc7e0b87b191c454ee87c31972bf42100bb3258036397cc922cac3e2f1b",
+            "active_statement_hash": "512a3a05192dacc6ea059eb2c439684b72eeb5d5b34cde7e5611e9cadc0c70df",
             "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
             "axcheck_status": "Agreed",
             "boundary_theorems": {},
@@ -1014,43 +599,38 @@
             ],
             "kernel_semantic_hashes": {
               "ForestPackets": "{\"own_tex\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"lean_semantic_closure\":\"0c23a4658114b793ad790d469c8f433e23979f82a38b52fbeaaeaf195c360258\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"PacketMass\"],\"preamble_tex\":\"\"}",
-              "LightPathConfiguration": "{\"own_tex\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"lean_semantic_closure\":\"440e85361ed9337fece8d4dabce7420c187a2499f5a96067c346c226318028ea\",\"preamble_tex\":\"\"}",
-              "OffshootMask": "{\"own_tex\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"lean_semantic_closure\":\"a146dfa618de2816b7805fb33a0ecd9c397557407308f7e0a23a1a90f0f07c62\",\"preamble_tex\":\"\"}",
-              "PacketMass": "{\"own_tex\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"lean_semantic_closure\":\"dd98ef9903d7f01cf44c75322c19ddcebb27734f7bb01bdd38269779d69e94ab\",\"preamble_tex\":\"\"}"
+              "FractionalArborization": "{\"own_tex\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\",\"lean_semantic_closure\":\"9c4efcb167fb84e1f71545ea5f45ec729a6c6ea52936058bbf7415e46f6a986e\",\"preamble_tex\":\"\"}"
             },
             "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
             "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
             "lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
-            "node": "PathJointLists",
+            "node": "PacketRealization",
             "node_certificate": {
               "artifact_bundle": [
                 {
                   "level": "exported",
-                  "sha256": "ff0c5e21aacdcbe0e5fb445735d87de299a87323ea3468d74546c75bb0e21d78",
-                  "size_bytes": 38256
+                  "sha256": "8617ba3fffef8dac8e892b412f837b2c0a5e2482decfb7b82c22f29352c15a99",
+                  "size_bytes": 10720
                 }
               ],
-              "artifact_bundle_root": "2ea8cb272e29ba3455d4e5fc9910ee0f493bd0e9694fa889989b472eec9c4ad1",
+              "artifact_bundle_root": "b53a6d43643a91e94ba56ad1e20e8897281e6dee936e99b34e53ee766cb759c2",
               "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "0658b1a44b3384f63294c526d0abc35e58520a4dc296960b917d88862b7f51a1",
-              "certified_node_root": "516d4193371f5eb95e13c03267557ec3c86bedf0783dc7ec8d909c0b8ae10db5",
+              "build_root": "833eb8bb75f7413905a495a573600d3419a291b78b93a173627f33039bf641e1",
+              "certified_node_root": "69fd6409d5a4686fa15ec28c2f0ef52c91d5ffa3cf09c8c58ab39df744acc19b",
               "declaration_manifest": [
                 {
                   "kind": "theorem",
-                  "name": "PathJointLists"
+                  "name": "PacketRealization"
                 }
               ],
-              "declaration_manifest_root": "6d46abc7b292752bda434fd7a4e3bd38ca56233cfe30c34d8b4211080b11b5df",
+              "declaration_manifest_root": "c4e5f22668c084e3b19fc5ad2962182a5f1fcc92a12d73ad0ca21ee8063e40f0",
               "dependency_certificate_roots": {
                 "ForestPackets": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                "LightPathConfiguration": "9dd7c0bd3c0f90c019d23962aaa097bc521fd43c7d76af5290db7b5d90dd5f68",
-                "OffshootMask": "8f9edded271a875ee496da89801d8063eb6860dd52c16506549fda61c90a8c95",
-                "PacketMass": "c6cf9bdadb6c66f3a44f989478a3de1a4fbb1e3978d32f7ba90a6a3c0daeeb59",
-                "PathGluing": "c6764536a7231e45dff9b81f12965c0fb9e6e65cfbff666cdbecdf851ae7fe36"
+                "FractionalArborization": "6667bcabf53e94c11bdd4dedfd3de1764d7137a06c116852854d0aa932e7cf00"
               },
               "exact_use_witnesses": [
                 {
-                  "consumer": "PathJointLists",
+                  "consumer": "PacketRealization",
                   "declaration_kind": "inductive",
                   "membership_witness": "c72a8c69f9d4c99cd7fff7ec7f588a9bc3a27c45e14043dcf0d3c7b036ba2a24",
                   "owner": "ForestPackets",
@@ -1060,90 +640,22 @@
                   "visibility": "exported"
                 },
                 {
-                  "consumer": "PathJointLists",
+                  "consumer": "PacketRealization",
                   "declaration_kind": "definition",
-                  "membership_witness": "93fae932fb6d8a0542321025c4f16e593ad4644d83b4c1d7a74e184d16df1cdf",
-                  "owner": "ForestPackets",
-                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                  "reached_declaration": "ForestPackets.active",
-                  "semantics": "semantic_definition_use",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PathJointLists",
-                  "declaration_kind": "definition",
-                  "membership_witness": "35a7a0eb13c1266fec7db6c6c1f5804790bdf959fa228482b86eae70a95777a9",
-                  "owner": "ForestPackets",
-                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                  "reached_declaration": "ForestPackets.n",
-                  "semantics": "semantic_definition_use",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PathJointLists",
-                  "declaration_kind": "definition",
-                  "membership_witness": "0866230028aa7b6d5f740555dc6a46f66929faa1ad97c0bdfdbf3b7cb4a27a6b",
-                  "owner": "ForestPackets",
-                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                  "reached_declaration": "ForestPackets.weight",
-                  "semantics": "semantic_definition_use",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PathJointLists",
-                  "declaration_kind": "definition",
-                  "membership_witness": "694519c445ff41d77cb43e9742b852d7c656d412f30633ac886ec2670c34d25a",
-                  "owner": "LightPathConfiguration",
-                  "owner_root": "9dd7c0bd3c0f90c019d23962aaa097bc521fd43c7d76af5290db7b5d90dd5f68",
-                  "reached_declaration": "LightPathConfiguration",
-                  "semantics": "principal_assumption",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PathJointLists",
-                  "declaration_kind": "definition",
-                  "membership_witness": "d552de3d32870c4ee1560f25f10863e1365683e5ed045357c15393f374f20ee1",
-                  "owner": "OffshootMask",
-                  "owner_root": "8f9edded271a875ee496da89801d8063eb6860dd52c16506549fda61c90a8c95",
-                  "reached_declaration": "OffshootMask",
-                  "semantics": "principal_assumption",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PathJointLists",
-                  "declaration_kind": "definition",
-                  "membership_witness": "5472ff2364aa7e42f53313b8d97d0e331658ab4746424dee2c66fa219d840456",
-                  "owner": "PacketMass",
-                  "owner_root": "c6cf9bdadb6c66f3a44f989478a3de1a4fbb1e3978d32f7ba90a6a3c0daeeb59",
-                  "reached_declaration": "PacketMass",
+                  "membership_witness": "5f1c73ea24ede16a4df0e87af0aa2faae31ee82f168fc14dd4090de3e86652c0",
+                  "owner": "FractionalArborization",
+                  "owner_root": "6667bcabf53e94c11bdd4dedfd3de1764d7137a06c116852854d0aa932e7cf00",
+                  "reached_declaration": "FractionalArborization",
                   "semantics": "principal_assumption",
                   "visibility": "exported"
                 }
               ],
-              "local_module_root": "ee54fc95744a77adb3bdf9ec8a584b8fd0c10d44ca2b1a311ad6702b51adb76c",
-              "logic_root": "b271e2f26baff4fc6be098ea8e0c730ec5afc424270356dd8af5e5dc7f1d9437",
-              "module_name": "Tablet.PathJointLists",
+              "local_module_root": "f8a8fb8b25b630a0fd1e69c48eccbaa272b0fc9489c3a20f868ae09de2a624ae",
+              "logic_root": "925744d012ee7370e1c7569b152c803ffe7523517a0b6898c12f273c2c7400ba",
+              "module_name": "Tablet.PacketRealization",
               "module_owner": false,
-              "node": "PathJointLists",
+              "node": "PacketRealization",
               "observed_declaration_uses": [
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.active",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.n",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.weight",
-                  "visibility": "exported"
-                },
                 {
                   "declaration_kind": "inductive",
                   "owner": "ForestPackets",
@@ -1152,37 +664,25 @@
                 },
                 {
                   "declaration_kind": "definition",
-                  "owner": "LightPathConfiguration",
-                  "reached_declaration": "LightPathConfiguration",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "OffshootMask",
-                  "reached_declaration": "OffshootMask",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PacketMass",
-                  "reached_declaration": "PacketMass",
+                  "owner": "FractionalArborization",
+                  "reached_declaration": "FractionalArborization",
                   "visibility": "exported"
                 }
               ],
-              "principal_declaration": "PathJointLists",
-              "semantic_root": "3ef264bc7fe3fef2570a58ba9603543523d5f7c3da16cf36c87c511357af7948",
-              "source_sha256": "abb44593653e2812931b0ed89cdbe832b64bf81c3a615b26ac89f7c0e9fa82a1",
+              "principal_declaration": "PacketRealization",
+              "semantic_root": "7b1f8f91dc058870a7eeb8818a1f780186439fc243e69686df6fc4bab65b2643",
+              "source_sha256": "ac52dcc7e0b87b191c454ee87c31972bf42100bb3258036397cc922cac3e2f1b",
               "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
               "version": "node-certificate-v2",
               "visibility_manifest_roots": {
-                "exported": "d7df7a9710827cd307bcf61f04c1c5cb07139704dfbbfe1352ead03809db7a0e"
+                "exported": "13b62ae543e1d2f7b7e6e87ce05e6469f85e60bc8b8d03c792a6ad4ea0552fd7"
               },
               "visibility_manifests": [
                 {
                   "declarations": [
                     {
                       "kind": "theorem",
-                      "name": "PathJointLists"
+                      "name": "PacketRealization"
                     }
                   ],
                   "level": "exported"
@@ -1193,40 +693,22 @@
               "artifact_bundle": [
                 {
                   "level": "exported",
-                  "sha256": "ff0c5e21aacdcbe0e5fb445735d87de299a87323ea3468d74546c75bb0e21d78",
-                  "size_bytes": 38256
+                  "sha256": "8617ba3fffef8dac8e892b412f837b2c0a5e2482decfb7b82c22f29352c15a99",
+                  "size_bytes": 10720
                 }
               ],
               "declaration_manifest": [
                 {
                   "kind": "theorem",
-                  "name": "PathJointLists"
+                  "name": "PacketRealization"
                 }
               ],
               "direct_imports": [
                 "Init",
                 "Tablet.ForestPackets",
-                "Tablet.PathGluing"
+                "Tablet.FractionalArborization"
               ],
               "exact_declaration_uses": [
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.active",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.n",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.weight",
-                  "visibility": "exported"
-                },
                 {
                   "declaration_kind": "inductive",
                   "owner": "ForestPackets",
@@ -1235,38 +717,26 @@
                 },
                 {
                   "declaration_kind": "definition",
-                  "owner": "LightPathConfiguration",
-                  "reached_declaration": "LightPathConfiguration",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "OffshootMask",
-                  "reached_declaration": "OffshootMask",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PacketMass",
-                  "reached_declaration": "PacketMass",
+                  "owner": "FractionalArborization",
+                  "reached_declaration": "FractionalArborization",
                   "visibility": "exported"
                 }
               ],
               "premise_owners": [],
-              "principal_declaration": "PathJointLists",
+              "principal_declaration": "PacketRealization",
               "replay_declaration_manifest": [
                 {
                   "kind": "theorem",
-                  "name": "PathJointLists"
+                  "name": "PacketRealization"
                 }
               ],
-              "source_sha256": "abb44593653e2812931b0ed89cdbe832b64bf81c3a615b26ac89f7c0e9fa82a1",
+              "source_sha256": "ac52dcc7e0b87b191c454ee87c31972bf42100bb3258036397cc922cac3e2f1b",
               "visibility_manifests": [
                 {
                   "declarations": [
                     {
                       "kind": "theorem",
-                      "name": "PathJointLists"
+                      "name": "PacketRealization"
                     }
                   ],
                   "level": "exported"
@@ -1278,196 +748,8 @@
             "seed_support_evidence_root": null,
             "seed_support_file_hashes": {},
             "strict_definition_deps": {
-              "ForestPackets": "7a0c996031b9db70",
-              "LightPathConfiguration": "b75d97d5bc09e257",
-              "OffshootMask": "77eeb78bc5341bcb",
-              "PacketMass": "54ce609366e91214"
-            },
-            "strict_theorem_deps": {},
-            "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
-          }
-        ],
-        [
-          "PathReduction",
-          {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-15",
-            "active_decl_hash": "4cf6194587be915ba561fae9d382e57aaeb8cccd05964f8d057c55d328a59c00",
-            "active_statement_hash": "a45eff6b110ff5bffe1518eaacc653185628747be491c65dbdf95e9e342091ea",
-            "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
-            "axcheck_status": "Agreed",
-            "boundary_theorems": {},
-            "checker_script_hash": "c8e4a03273e23b9a8f2e141020652a4e0b7b0a8ab0883366ea9d031ca3f37aa1",
-            "closure_version": "patch_c_v1",
-            "kernel_axioms": [
-              "Classical.choice",
-              "Quot.sound",
-              "propext",
-              "sorryAx"
-            ],
-            "kernel_semantic_hashes": {
-              "LightVertex": "{\"own_tex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\",\"lean_semantic_closure\":\"b23a6cdb978ef8b6cc47cbf58e26bdff64bbff3442839a00e1dbce7dd2ea8a19\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\"],\"preamble_tex\":\"\"}",
-              "PacketCritical": "{\"own_tex\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"lean_semantic_closure\":\"12d26510e9f4041436b2c54c2afbcfcf155051290d9864ef3b5aeac2f796338d\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}"
-            },
-            "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
-            "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
-            "lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
-            "node": "PathReduction",
-            "node_certificate": {
-              "artifact_bundle": [
-                {
-                  "level": "exported",
-                  "sha256": "87fa6571b6e9fd5ad2ae550c732cff0bb9506cfb77f5afc9fa5a2f0f5ce9aeee",
-                  "size_bytes": 22888
-                }
-              ],
-              "artifact_bundle_root": "5b8b195395c1578d5977bad148a57e8bdadda087dc55d72e3205b33109ecc8c9",
-              "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "3c4be960aa856198fc98978f3ef26ecd1afb1095118f04d212d012df4332e364",
-              "certified_node_root": "489ffdbf82967b173ce940eaa96172bc9a4a20b6e59ed5331c1584db92dcc1f5",
-              "declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "PathReduction"
-                }
-              ],
-              "declaration_manifest_root": "5b81fa19b579695f18ba12e91489b2182969a7d9ac27f0cd82735ef6c26b65da",
-              "dependency_certificate_roots": {
-                "ArmNormalization": "01eb36b08227db37bf0243df346b292eae03e44697563725f4836dc53e67cab0",
-                "LightVertex": "28d3b1f3b0fc7fd023932369a1f4df70de7a44bd927415eb0543a6dcee823491",
-                "PacketCritical": "f4f3d073d9c657f951f2c77552abb9258c91e8f8fc0b3b824cb841b8200349b1",
-                "PacketRestriction": "2e208572237a21e28e7150444bf0428ac4e4529c23e6db94c1d2513b2e4885d7",
-                "PathCoverage": "d1f6b5658539c55f45e55e411e162cdf809365cbbc80657f2eb9e7a5d3595cfa",
-                "PathJointLists": "516d4193371f5eb95e13c03267557ec3c86bedf0783dc7ec8d909c0b8ae10db5",
-                "PathUnitAllocation": "fbff91cd74b37c4ecfbdc77b2a59c55de9d2a4eae53af113a9f358f2aef02dea",
-                "StarReduction": "2f77165c7a7b18b067826e2d396d3ccbf71717e50405145f32a1d84d6d93dd65"
-              },
-              "exact_use_witnesses": [
-                {
-                  "consumer": "PathReduction",
-                  "declaration_kind": "definition",
-                  "membership_witness": "0d9251298e1682226622086454fc00249c6022ac8b452588a40bd630d1e4f8d0",
-                  "owner": "LightVertex",
-                  "owner_root": "28d3b1f3b0fc7fd023932369a1f4df70de7a44bd927415eb0543a6dcee823491",
-                  "reached_declaration": "LightVertex",
-                  "semantics": "principal_assumption",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PathReduction",
-                  "declaration_kind": "definition",
-                  "membership_witness": "c37d29871bf8a7cb608e395220dd466671efde7686f2adcc77a9df2b3df09273",
-                  "owner": "PacketCritical",
-                  "owner_root": "f4f3d073d9c657f951f2c77552abb9258c91e8f8fc0b3b824cb841b8200349b1",
-                  "reached_declaration": "PacketCritical",
-                  "semantics": "principal_assumption",
-                  "visibility": "exported"
-                }
-              ],
-              "local_module_root": "39e7f2891c2c4f61fba6247b705198958add04d06107211195e8773d70730de0",
-              "logic_root": "e79b1c49e06d63fd711c9e182666665528af7fbea08381d9671686d234857507",
-              "module_name": "Tablet.PathReduction",
-              "module_owner": false,
-              "node": "PathReduction",
-              "observed_declaration_uses": [
-                {
-                  "declaration_kind": "definition",
-                  "owner": "LightVertex",
-                  "reached_declaration": "LightVertex",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PacketCritical",
-                  "reached_declaration": "PacketCritical",
-                  "visibility": "exported"
-                }
-              ],
-              "principal_declaration": "PathReduction",
-              "semantic_root": "c8c8aba75664c48301dabf867532daf18141d06cf09b0dd43a0017fcfa8f44d9",
-              "source_sha256": "4cf6194587be915ba561fae9d382e57aaeb8cccd05964f8d057c55d328a59c00",
-              "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
-              "version": "node-certificate-v2",
-              "visibility_manifest_roots": {
-                "exported": "550a66e260a18ae510c1defb4a6ee2c9d18ba2e68932084cd885f739399d9210"
-              },
-              "visibility_manifests": [
-                {
-                  "declarations": [
-                    {
-                      "kind": "theorem",
-                      "name": "PathReduction"
-                    }
-                  ],
-                  "level": "exported"
-                }
-              ]
-            },
-            "node_certificate_evidence": {
-              "artifact_bundle": [
-                {
-                  "level": "exported",
-                  "sha256": "87fa6571b6e9fd5ad2ae550c732cff0bb9506cfb77f5afc9fa5a2f0f5ce9aeee",
-                  "size_bytes": 22888
-                }
-              ],
-              "declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "PathReduction"
-                }
-              ],
-              "direct_imports": [
-                "Init",
-                "Tablet.ArmNormalization",
-                "Tablet.LightVertex",
-                "Tablet.PacketRestriction",
-                "Tablet.PathCoverage",
-                "Tablet.PathJointLists",
-                "Tablet.PathUnitAllocation",
-                "Tablet.StarReduction"
-              ],
-              "exact_declaration_uses": [
-                {
-                  "declaration_kind": "definition",
-                  "owner": "LightVertex",
-                  "reached_declaration": "LightVertex",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PacketCritical",
-                  "reached_declaration": "PacketCritical",
-                  "visibility": "exported"
-                }
-              ],
-              "premise_owners": [],
-              "principal_declaration": "PathReduction",
-              "replay_declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "PathReduction"
-                }
-              ],
-              "source_sha256": "4cf6194587be915ba561fae9d382e57aaeb8cccd05964f8d057c55d328a59c00",
-              "visibility_manifests": [
-                {
-                  "declarations": [
-                    {
-                      "kind": "theorem",
-                      "name": "PathReduction"
-                    }
-                  ],
-                  "level": "exported"
-                }
-              ]
-            },
-            "preamble_hash": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
-            "seed_support_definition_deps": {},
-            "seed_support_evidence_root": null,
-            "seed_support_file_hashes": {},
-            "strict_definition_deps": {
-              "LightVertex": "5f6699df65b4fbe2",
-              "PacketCritical": "9213e739d219275e"
+              "ForestPackets": "b5dc2683ed08e99e",
+              "FractionalArborization": "12037ddc2347b1b4"
             },
             "strict_theorem_deps": {},
             "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
@@ -1482,7 +764,7 @@
     "outcome": "Valid",
     "proof_node_updates": {},
     "protected_semantic_change_nodes": [],
-    "request_id": 45,
+    "request_id": 52,
     "snapshot": {
       "corr_current_fingerprints": {
         "ArmNormalization": "{\"own_tex\":\"afc3b1882110be6fc63e3f17ab26251a97aa43b161a2246be46d56e79d096cce\",\"lean_semantic_closure\":\"af238f201bc74413979e7071a715f8ac0f959dd34e70be7f25d9366003d3ad41\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
@@ -1728,12 +1010,13 @@
           "own_tex_hash": "0b1dbf0c8ed78e0465f2bab0d88f9f8efd7fc33b54b0f8a06c2c1663477f1288"
         },
         "PacketRealization": {
-          "combined_sound_fp": "sound-v2:c99de7398e03eebde82ee82950d17657aea2cff7d98aa27ce12beee6c3e4af53",
+          "combined_sound_fp": "sound-v2:3118eafdc2dc0b2e60ea96d91df8f115c40fb359b0bc40dc0c1c54526bc7de6f",
           "dep_statement_hashes": {
             "ForestPackets": "e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013",
-            "FractionalArborization": "fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf"
+            "FractionalArborization": "fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf",
+            "PacketMass": "a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6"
           },
-          "own_tex_hash": "b52d2db883b52f17b63045bc24fb75e7605f1682cc8bd6f345d3f7d7d076547b"
+          "own_tex_hash": "dcde7be4c7ee7993b6a4d576215a8dc26b5bd6a13e3d6cf25ac075914b7fae65"
         },
         "PacketRestriction": {
           "combined_sound_fp": "sound-v2:2eb41fe5ecf0b7e781cd7d0b2c39c41219f13b90d6f28c9b635be705bd46d796",
@@ -1912,7 +1195,7 @@
         "PacketCritical": "sound-v2:4cc2b5ef74a6072c7d0edfe942e8e2788483d9ebcd471eed64fa1c1012662fc8",
         "PacketMass": "sound-v2:5934a0bd48e3abfa434fee4377d38123185416625405b23ec2521a313db254ca",
         "PacketMinDegree": "sound-v2:a780ec55105d6a92380dca349fda4f286e589a271c1e4cfb38ff4eb3fb1a5d49",
-        "PacketRealization": "sound-v2:c99de7398e03eebde82ee82950d17657aea2cff7d98aa27ce12beee6c3e4af53",
+        "PacketRealization": "sound-v2:3118eafdc2dc0b2e60ea96d91df8f115c40fb359b0bc40dc0c1c54526bc7de6f",
         "PacketRestriction": "sound-v2:2eb41fe5ecf0b7e781cd7d0b2c39c41219f13b90d6f28c9b635be705bd46d796",
         "PacketTrim": "sound-v2:f5533b85087d43c22b976d63f9341face2fb4589eae48b0940d1f602a7238f0b",
         "PathCoverage": "sound-v2:9ee49c0761414b8ca9995c1a85f4199ba19058b90a4150f8cdae7ead8f987117",
@@ -2016,7 +1299,7 @@
     "staged_assumption_lean_statement": "",
     "staged_assumption_nl_statement": "",
     "status": "Ok",
-    "summary": "Revised only the four requested path proof blocks: explicit rational quota refinement, joint-list mass bounds, weighted path coverage, and the normalized-palette extension.",
+    "summary": "Repaired only the PacketRealization TeX proof: finite additivity identifies each vertex's measure with its real-cast packet mass, which is one by the unit marginal.",
     "target_claim_updates": {},
     "transport_failure": false,
     "under_model_disproof": "",
@@ -2062,7 +1345,7 @@
     "PacketMinDegree.lean": "b60274ee2dd9932620ab8f5fea55584bc1c23a306014ecca9a9734097d496c4a",
     "PacketMinDegree.tex": "0b1dbf0c8ed78e0465f2bab0d88f9f8efd7fc33b54b0f8a06c2c1663477f1288",
     "PacketRealization.lean": "ac52dcc7e0b87b191c454ee87c31972bf42100bb3258036397cc922cac3e2f1b",
-    "PacketRealization.tex": "b52d2db883b52f17b63045bc24fb75e7605f1682cc8bd6f345d3f7d7d076547b",
+    "PacketRealization.tex": "dcde7be4c7ee7993b6a4d576215a8dc26b5bd6a13e3d6cf25ac075914b7fae65",
     "PacketRestriction.lean": "8948fec973439681cc256a26a3e4d68676bd41e6feaf8869d39b2f3855a9430f",
     "PacketRestriction.tex": "74de129a1a414b56933da9ffdab54afb11a38c6520a2038fdca422f8b3d13b7e",
     "PacketTrim.lean": "95df316b55cada18e2a44bc46fa1e208602eecd0d589e860d6567a3b447a93b9",
@@ -2261,7 +1544,7 @@
       },
       "PacketRealization.tex": {
         "kind": "file",
-        "sha256": "b52d2db883b52f17b63045bc24fb75e7605f1682cc8bd6f345d3f7d7d076547b"
+        "sha256": "dcde7be4c7ee7993b6a4d576215a8dc26b5bd6a13e3d6cf25ac075914b7fae65"
       },
       "PacketRestriction.lean": {
         "kind": "file",
@@ -2439,7 +1722,7 @@
       }
     }
   },
-  "acceptance_context_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/private/trellis_worker_45_result.acceptance.json",
+  "acceptance_context_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/private/trellis_worker_52_result.acceptance.json",
   "authoritative_repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/supervisor/repo",
   "errors": [],
   "validation_errors": [],

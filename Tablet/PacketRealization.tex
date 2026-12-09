@@ -2,5 +2,13 @@
 A rational forest-packet assignment of total mass $k$ on all vertices of $G$ gives a fractional $k$-arborization in the measurable sense.
 \end{lemma}
 \begin{proof}
-In the order of the packet indices of \noderef{ForestPackets}, put $s_0=0$ and $s_{i+1}=s_i+w_i$, with the rational weights viewed as reals. The intervals $J_i=(s_i,s_{i+1})$ are disjoint, lie in $(0,k)$, and have length $w_i$, including when $w_i=0$. Assign $v$ the union of $J_i$ over packets with $v\in A_i$. This finite union is measurable and its measure is the marginal one. A real color either belongs to exactly one $J_i$, in which case its fiber is $A_i$, or to none, in which case its fiber is empty. Both fibers induce forests. This gives all clauses of \noderef{FractionalArborization}, including the pointwise clause at the unused endpoints.
+Index the given assignment's packets by $0,\ldots,n-1$. By \noderef{ForestPackets}, their weights $w_i$ are nonnegative and sum to $k$. Put $s_0=0$ and $s_{i+1}=s_i+w_i$, viewing the rational weights as reals. Then $0=s_0\leq\cdots\leq s_n=k$. Thus the open intervals $J_i=(s_i,s_{i+1})$ lie in $(0,k)$ and are pairwise disjoint: for $i<j$ we have $s_{i+1}\leq s_j$. Each $J_i$ has Lebesgue measure $s_{i+1}-s_i=w_i$; when $w_i=0$ it is empty.
+
+For each vertex $v$, let $I_v=\{i:v\in A_i\}$ and set $\phi(v)=\bigcup_{i\in I_v}J_i$. This is a measurable subset of $(0,k)$, since it is a finite union of open intervals. Writing $\lambda$ for Lebesgue measure, finite additivity on the disjoint measurable intervals gives
+\[
+  \lambda(\phi(v))=\sum_{i\in I_v}\lambda(J_i)=\sum_{i\in I_v}w_i.
+\]
+By \noderef{PacketMass}, the last sum is the packet mass $\mu_w(I_v)$ viewed in the reals, since casting rational weights to reals preserves finite sums. The unit marginal in \noderef{ForestPackets} gives $\mu_w(I_v)=1$ for every vertex, because the assignment is on all vertices of $G$.
+
+If a real color belongs to $J_i$, disjointness and the definition of $\phi$ give its fiber exactly $A_i$, which induces a forest by \noderef{ForestPackets}. If a color belongs to no interval, its fiber is empty and also induces a forest. In particular no endpoint $s_j$ belongs to an interval: for each $i$, either $j\leq i$ and $s_j\leq s_i$, or $j\geq i+1$ and $s_j\geq s_{i+1}$. This verifies all clauses of \noderef{FractionalArborization}.
 \end{proof}

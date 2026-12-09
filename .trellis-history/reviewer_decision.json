@@ -1,12 +1,12 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "StarCoverage closed directly by the weighted demand identities, without new dependencies or obligations. All prerequisites of StarReduction are now closed; completing it discharges the star cases of MainTheorem and supplies the star lemma needed by PathReduction.",
-    "comments": "Close StarReduction locally in two steps. First assume d(c) <= 9 and partition the neighbor finset into degree-two and effective neighbors using minimum degree. Choose exactly max 1 (d(c)-2) degree-two neighbors with Finset.exists_subset_card_eq; use card_sdiff_of_subset for the at-most-two exterior neighbors. For each selected leaf, Finset.card_eq_two gives its other neighbor. If that neighbor is another selected leaf, the three edges give an explicit length-three Walk.IsCycle, contradicting the girth hypothesis via egirth_le_length. This constructs StarConfiguration. Then take the critical witness p on the complement of the nonempty leaf set. Put S = insert c D and W_i = p.active i minus {c}; identify W_i with p.active i intersect S^c to use PacketRestriction for the exterior unit marginals. Use StarLists on p and one shared exceptional predicate for StarUnitAllocation and StarCoverage. Pass the seven local slices and all these facts to OffshootAllocate using p.weight throughout, then contradict the first field of PacketCritical. Nonnegativity of the local demands follows directly from StarDemand. Preserve the statement, TeX, and imports.",
+    "reason": "StarReduction closed directly with unchanged statements and imports and no new obligations. PathGluing has no open prerequisites and establishes the joint compatibility used by PathJointLists and then PathReduction.",
+    "comments": "Close PathGluing locally. Reuse the proof pattern from StarGluing, not a new import: map a hypothetical cycle to G, track its support in W union A, and use the two-neighbor count in its cycle subgraph. If the cycle avoids c, re-induce on W union R and contradict hf. At an end e on a cycle edge from c, select its other cycle neighbor. The configuration makes that other neighbor exterior. If it is an ordinary neighbor, hme marks e. If it is an arm u, its two cycle neighbors must be e and far u, by containment in that pair and cardinality two; hence both u and far u are in W and hme again marks e. The two cycle neighbors at c are either both ends, giving two marks linked inside A through c, or z and an end, giving the marked center and a marked end adjacent inside A. Both contradict OffshootMask. Preserve the joint W union R forest hypothesis and do not replace it with independent endpoint tests (pm-0001). Preserve the statement, TeX, and imports.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "next_active": "StarReduction",
-    "next_active_coarse": "StarReduction",
+    "next_active": "PathGluing",
+    "next_active_coarse": "PathGluing",
     "next_mode": "local",
     "reset": "none",
     "reset_node": "",
@@ -17,19 +17,14 @@
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "start_line": 260,
-        "end_line": 264,
-        "reason": "The small-star configuration chosen under the contrary degree bound."
-      },
-      {
-        "start_line": 304,
-        "end_line": 311,
-        "reason": "The critical witness on the leaf-deleted graph, its exterior restriction, and compatibility with local masks."
+        "start_line": 398,
+        "end_line": 404,
+        "reason": "The path marking rules and the compatibility claim; use the approved joint-endpoint correction to the availability rule."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The manuscript presents the degree-nine case with seven selected leaves and two other neighbors. Choosing max(1,d-2) leaves handles all smaller degrees with the same interfaces. The critical witness starts on the complement of the leaves; restricting it further to the exterior keeps the palette weights fixed for the extension."
+      "basis_summary": "The manuscript marks each end via an ordinary active neighbor or a simultaneous arm/far-neighbor pair, and marks the center via z. The approved joint-endpoint availability correction supplies acyclicity when c is not used; the same marks rule out every cycle through c."
     }
   },
   "response": {
@@ -41,10 +36,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Close StarReduction locally in two steps. First assume d(c) <= 9 and partition the neighbor finset into degree-two and effective neighbors using minimum degree. Choose exactly max 1 (d(c)-2) degree-two neighbors with Finset.exists_subset_card_eq; use card_sdiff_of_subset for the at-most-two exterior neighbors. For each selected leaf, Finset.card_eq_two gives its other neighbor. If that neighbor is another selected leaf, the three edges give an explicit length-three Walk.IsCycle, contradicting the girth hypothesis via egirth_le_length. This constructs StarConfiguration. Then take the critical witness p on the complement of the nonempty leaf set. Put S = insert c D and W_i = p.active i minus {c}; identify W_i with p.active i intersect S^c to use PacketRestriction for the exterior unit marginals. Use StarLists on p and one shared exceptional predicate for StarUnitAllocation and StarCoverage. Pass the seven local slices and all these facts to OffshootAllocate using p.weight throughout, then contradict the first field of PacketCritical. Nonnegativity of the local demands follows directly from StarDemand. Preserve the statement, TeX, and imports.",
+    "comments": "Close PathGluing locally. Reuse the proof pattern from StarGluing, not a new import: map a hypothetical cycle to G, track its support in W union A, and use the two-neighbor count in its cycle subgraph. If the cycle avoids c, re-induce on W union R and contradict hf. At an end e on a cycle edge from c, select its other cycle neighbor. The configuration makes that other neighbor exterior. If it is an ordinary neighbor, hme marks e. If it is an arm u, its two cycle neighbors must be e and far u, by containment in that pair and cardinality two; hence both u and far u are in W and hme again marks e. The two cycle neighbors at c are either both ends, giving two marks linked inside A through c, or z and an end, giving the marked center and a marked end adjacent inside A. Both contradict OffshootMask. Preserve the joint W union R forest hypothesis and do not replace it with independent endpoint tests (pm-0001). Preserve the statement, TeX, and imports.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 28,
+    "cycle": 29,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -52,29 +47,24 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": true,
-    "next_active": "StarReduction",
-    "next_active_coarse": "StarReduction",
+    "next_active": "PathGluing",
+    "next_active_coarse": "PathGluing",
     "next_mode": "Local",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 264,
-        "reason": "The small-star configuration chosen under the contrary degree bound.",
-        "start_line": 260
-      },
-      {
-        "end_line": 311,
-        "reason": "The critical witness on the leaf-deleted graph, its exterior restriction, and compatibility with local masks.",
-        "start_line": 304
+        "end_line": 404,
+        "reason": "The path marking rules and the compatibility claim; use the approved joint-endpoint correction to the availability rule.",
+        "start_line": 398
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The manuscript presents the degree-nine case with seven selected leaves and two other neighbors. Choosing max(1,d-2) leaves handles all smaller degrees with the same interfaces. The critical witness starts on the complement of the leaves; restricting it further to the exterior keeps the palette weights fixed for the extension.",
+      "basis_summary": "The manuscript marks each end via an ordinary active neighbor or a simultaneous arm/far-neighbor pair, and marks the center via z. The approved joint-endpoint availability correction supplies acyclicity when c is not used; the same marks rule out every cycle through c.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "StarCoverage closed directly by the weighted demand identities, without new dependencies or obligations. All prerequisites of StarReduction are now closed; completing it discharges the star cases of MainTheorem and supplies the star lemma needed by PathReduction.",
-    "request_id": 74,
+    "reason": "StarReduction closed directly with unchanged statements and imports and no new obligations. PathGluing has no open prerequisites and establishes the joint compatibility used by PathJointLists and then PathReduction.",
+    "request_id": 76,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
@@ -84,5 +74,5 @@
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_74_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_76_decision.context.json"
 }

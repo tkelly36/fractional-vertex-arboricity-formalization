@@ -38,7 +38,7 @@
 | StarDemand | definition | definition | closed | - | - | Preamble |
 | StarGluing | lemma | proof | closed | - | - | OffshootMask, StarConfiguration |
 | StarLists | lemma | proof | closed | - | - | ForestPackets, StarGluing |
-| StarReduction | lemma | proof | open | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
+| StarReduction | lemma | proof | closed | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
 | StarUnitAllocation | lemma | proof | closed | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
 
-**Total:** 37 nodes | **Closed:** 29 | **Open:** 8
+**Total:** 37 nodes | **Closed:** 30 | **Open:** 7

@@ -39,7 +39,7 @@
 | StarDemand | definition | - | closed |
 | StarGluing | proof | - | closed |
 | StarLists | proof | - | closed |
-| StarReduction | proof | - | open |
+| StarReduction | proof | - | closed |
 | StarUnitAllocation | proof | - | closed |
 
-**Summary:** 29/37 closed
+**Summary:** 30/37 closed

@@ -1,14 +1,15 @@
 {
   "raw": {
     "outcome": "valid",
-    "summary": "Closed StarCoverage by summing the packetwise demand losses for the center and each leaf in both regimes.",
-    "comments": "Nonnegative packet weights bound the doubly marked leaf mass by the center-marked mass. The proof preserves the existing statement, imports, and TeX and adds no nodes.",
+    "summary": "Closed StarReduction by constructing the degree-two star under the contrary degree bound, excluding triangles by girth, and extending the leaf-deleted packet witness to contradict packet-criticality.",
+    "comments": "The proof restricts the original masks for exterior marginals and uses one exceptional predicate and the original packet weights for both local allocation and coverage. The signature, imports, and TeX are unchanged; no helpers or obligations were added.",
     "target_claim_updates": {},
     "difficulty_updates": {},
+    "deleted_nodes": [],
     "deviation_requests": {},
     "node_deviation_claims": {},
     "deviation_deletions": [],
-    "deleted_nodes": []
+    "memory_challenges": []
   },
   "response": {
     "acceptance_check_passed": true,
@@ -18,8 +19,8 @@
     "authored_citation_locator": "",
     "authored_claim_class": "",
     "authored_rust_justification": "",
-    "comments": "Nonnegative packet weights bound the doubly marked leaf mass by the center-marked mass. The proof preserves the existing statement, imports, and TeX and adds no nodes.",
-    "cycle": 28,
+    "comments": "The proof restricts the original masks for exterior marginals and uses one exceptional predicate and the original packet weights for both local allocation and coverage. The signature, imports, and TeX are unchanged; no helpers or obligations were added.",
+    "cycle": 29,
     "deleted_nodes": [],
     "dep_updates": {},
     "deterministic_rejection_reasons": [],
@@ -33,7 +34,7 @@
         [
           "MainTheorem",
           {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-28",
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-29",
             "active_decl_hash": "5ecd043242dfeeaad47af7c49e58dd086cdd8cdb7d81ac8e0f7c7764f7faf180",
             "active_statement_hash": "39945b35c6e2cffd614c13453c42841dfd27169bf699cd9c9c95c1b202b42524",
             "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
@@ -77,8 +78,8 @@
               ],
               "artifact_bundle_root": "93f80dc13bc79df4ecd631f20f824b8ab709351962842ca0bff658bf00a91cb7",
               "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "c9316dbcd691f559afca21e7b193a69950b40d979fd8ba1e191cd5d6dfce2bb7",
-              "certified_node_root": "df49e388cde9efd7b8a6ed9cbf44a21352e0598818eefc56c4b92e98d13f70c1",
+              "build_root": "fbe9920da957e1c5ca4d5d6e138118919b92557e475563ca89959bc332e69e35",
+              "certified_node_root": "aaf465923d051a5e471f56ee4b349db0acf859b0d5d8374d212dc54eea9f7205",
               "declaration_manifest": [
                 {
                   "kind": "theorem",
@@ -106,10 +107,10 @@
                 "PacketCritical": "f4f3d073d9c657f951f2c77552abb9258c91e8f8fc0b3b824cb841b8200349b1",
                 "PacketMinDegree": "36393a58d6d8ed3fb5032bfdbe8dbb61f1906f19d0bdc58136137a46c2f860d2",
                 "PacketRealization": "d6f68506f3e46c6a3cf07c425af15fc7c7759660e018bc7a2e9721e3d4ab0a48",
-                "PathReduction": "281d0a24db779abf114214228410bf2bee810c8af2441ec3ced92bfaaed3d1b8",
+                "PathReduction": "cff65f60d955457ec45026ce257acf8417d7a9ea9094993e26e46669754f6998",
                 "PlanarSparse": "d72b4002be2d1f90c301b969cbda00708b059b9ed8fe7cd1ee3f5f71d2138713",
                 "PlaneDrawable": "cd662c33a4e7c50a3cff1c8c35e119daec733e858a08decd303e904cb29bf132",
-                "StarReduction": "8c3d295704734e79875b2b8357fca1e45de84031c8484438ff994440774f8942"
+                "StarReduction": "ad9ee983235f37484100b4dde30274fd7c1f0342ab0440f2bd346751d05424dd"
               },
               "exact_use_witnesses": [
                 {
@@ -227,7 +228,7 @@
                   "declaration_kind": "theorem",
                   "membership_witness": "b09759e22d45a6aae3c65f3be43b8036c74c887dc1716f9835706086ca56bca8",
                   "owner": "PathReduction",
-                  "owner_root": "281d0a24db779abf114214228410bf2bee810c8af2441ec3ced92bfaaed3d1b8",
+                  "owner_root": "cff65f60d955457ec45026ce257acf8417d7a9ea9094993e26e46669754f6998",
                   "reached_declaration": "PathReduction",
                   "semantics": "principal_assumption",
                   "visibility": "exported"
@@ -255,16 +256,16 @@
                 {
                   "consumer": "MainTheorem",
                   "declaration_kind": "theorem",
-                  "membership_witness": "bc10a89c90129401412c06108be7d314e6af96aa956ff0a5006d990a6ba50477",
+                  "membership_witness": "f88306b3bc63896fc296b7d6ee91853cea35ac307928ee806f86424bf0ff645f",
                   "owner": "StarReduction",
-                  "owner_root": "8c3d295704734e79875b2b8357fca1e45de84031c8484438ff994440774f8942",
+                  "owner_root": "ad9ee983235f37484100b4dde30274fd7c1f0342ab0440f2bd346751d05424dd",
                   "reached_declaration": "StarReduction",
                   "semantics": "principal_assumption",
                   "visibility": "exported"
                 }
               ],
               "local_module_root": "8ca160e5b4c3a734890f6acc27ed0428d5fd5fb5d6cf785a9e5c93577730c7ae",
-              "logic_root": "bf2a6f2fa95e927a06ec03a64a1adb02ee92ad14c20c968bfdaad4e4df997c75",
+              "logic_root": "6a2bade40c34d40935eff8ee9d63a4a97f7f93456149baec1856dde5ec50e73a",
               "module_name": "Tablet.MainTheorem",
               "module_owner": false,
               "node": "MainTheorem",
@@ -583,7 +584,7 @@
         [
           "PathReduction",
           {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-28",
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-29",
             "active_decl_hash": "4cf6194587be915ba561fae9d382e57aaeb8cccd05964f8d057c55d328a59c00",
             "active_statement_hash": "a45eff6b110ff5bffe1518eaacc653185628747be491c65dbdf95e9e342091ea",
             "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
@@ -615,8 +616,8 @@
               ],
               "artifact_bundle_root": "5b8b195395c1578d5977bad148a57e8bdadda087dc55d72e3205b33109ecc8c9",
               "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "1ff9380ff10eea0adbc0e7a86ce9a4f362c6048245272f462999b9454e067c02",
-              "certified_node_root": "281d0a24db779abf114214228410bf2bee810c8af2441ec3ced92bfaaed3d1b8",
+              "build_root": "2610e41ed4f0ca8fc341b584a6a7d475ba3e4f6fa31d87a08c1e099fdaf3050c",
+              "certified_node_root": "cff65f60d955457ec45026ce257acf8417d7a9ea9094993e26e46669754f6998",
               "declaration_manifest": [
                 {
                   "kind": "theorem",
@@ -632,7 +633,7 @@
                 "PathCoverage": "d1f6b5658539c55f45e55e411e162cdf809365cbbc80657f2eb9e7a5d3595cfa",
                 "PathJointLists": "516d4193371f5eb95e13c03267557ec3c86bedf0783dc7ec8d909c0b8ae10db5",
                 "PathUnitAllocation": "fbff91cd74b37c4ecfbdc77b2a59c55de9d2a4eae53af113a9f358f2aef02dea",
-                "StarReduction": "8c3d295704734e79875b2b8357fca1e45de84031c8484438ff994440774f8942"
+                "StarReduction": "ad9ee983235f37484100b4dde30274fd7c1f0342ab0440f2bd346751d05424dd"
               },
               "exact_use_witnesses": [
                 {
@@ -657,7 +658,7 @@
                 }
               ],
               "local_module_root": "39e7f2891c2c4f61fba6247b705198958add04d06107211195e8773d70730de0",
-              "logic_root": "d1246a3ac92299aa5401b83bfdfff4193d740765f86098c65722ad63c9f777f3",
+              "logic_root": "06cd5042e64bb26655c5b9210a5a2b7de7b1770792cd71c35ff6d1050ebc684b",
               "module_name": "Tablet.PathReduction",
               "module_owner": false,
               "node": "PathReduction",
@@ -767,11 +768,11 @@
           }
         ],
         [
-          "StarCoverage",
+          "StarReduction",
           {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-28",
-            "active_decl_hash": "9d9332118c0a8d405cf09d76a2121663a63cac3bcd5bbea11afa55ed06c042af",
-            "active_statement_hash": "b8329fbe0d50811d8c4f6059858adbcf658a4c487a2b46cf190fb8a895d03183",
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-29",
+            "active_decl_hash": "d23502140536788d2f8939ee5b32fa0296c1b1dba8d3eeff9fada7658eca8dce",
+            "active_statement_hash": "e14c35fd69b89844108dee4d37cd5a9bf7bba791b733a461a993878c8f3acc22",
             "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
             "axcheck_status": "Agreed",
             "boundary_theorems": {},
@@ -783,203 +784,18 @@
               "propext"
             ],
             "kernel_semantic_hashes": {
-              "PacketMass": "{\"own_tex\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"lean_semantic_closure\":\"dd98ef9903d7f01cf44c75322c19ddcebb27734f7bb01bdd38269779d69e94ab\",\"preamble_tex\":\"\"}",
-              "StarDemand": "{\"own_tex\":\"fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93\",\"lean_semantic_closure\":\"077f099b971a1d3d20df962d9befa815d1e6074507a9b9b468d295d042cf0684\",\"preamble_tex\":\"\"}"
-            },
-            "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
-            "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
-            "lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
-            "node": "StarCoverage",
-            "node_certificate": {
-              "artifact_bundle": [
-                {
-                  "level": "exported",
-                  "sha256": "ea3bd18b5deeb0e60b5e922e44d7d756394f8aab1b313502a33b88c719d50640",
-                  "size_bytes": 352600
-                }
-              ],
-              "artifact_bundle_root": "5ab5f2cdea96b077df6d013a999ed90b7972ec957bf9b6f80589888e87a6f6b7",
-              "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "8fa6018c073bad850571e481361e78832de9c4a66a7d165bc0b1647689027b62",
-              "certified_node_root": "e16f5c48d8e8edd65b7b779b0afa6b62e0b4141227ab163b998f54515d664312",
-              "declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "StarCoverage"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "StarDemand.eq_1"
-                }
-              ],
-              "declaration_manifest_root": "5c03aa73ff46b38695f6972e20b7162f7981241906d2e32ccd76910fbbf846af",
-              "dependency_certificate_roots": {
-                "PacketMass": "c6cf9bdadb6c66f3a44f989478a3de1a4fbb1e3978d32f7ba90a6a3c0daeeb59",
-                "StarDemand": "4df77d8cc52dca8d2b1d00881be490472307b4adcf1d550c6df7db9bcd689d93"
-              },
-              "exact_use_witnesses": [
-                {
-                  "consumer": "StarCoverage",
-                  "declaration_kind": "definition",
-                  "membership_witness": "5472ff2364aa7e42f53313b8d97d0e331658ab4746424dee2c66fa219d840456",
-                  "owner": "PacketMass",
-                  "owner_root": "c6cf9bdadb6c66f3a44f989478a3de1a4fbb1e3978d32f7ba90a6a3c0daeeb59",
-                  "reached_declaration": "PacketMass",
-                  "semantics": "principal_assumption",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "StarCoverage",
-                  "declaration_kind": "definition",
-                  "membership_witness": "cdc89b7529469134fbb16ebd83cb7534f4bd400da89f9fb71c2a84d18cdc930b",
-                  "owner": "StarDemand",
-                  "owner_root": "4df77d8cc52dca8d2b1d00881be490472307b4adcf1d550c6df7db9bcd689d93",
-                  "reached_declaration": "StarDemand",
-                  "semantics": "principal_assumption",
-                  "visibility": "exported"
-                }
-              ],
-              "local_module_root": "5d6f29f2bdfad8d3a25153b7e9f4067fbf0156d7ecc00efc6b2f6ea72615fdf4",
-              "logic_root": "5233251aee3b3436cc5334b9a680e1575df46b5d7cd2536edde066cbeef6d2ad",
-              "module_name": "Tablet.StarCoverage",
-              "module_owner": false,
-              "node": "StarCoverage",
-              "observed_declaration_uses": [
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PacketMass",
-                  "reached_declaration": "PacketMass",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "StarDemand",
-                  "reached_declaration": "StarDemand",
-                  "visibility": "exported"
-                }
-              ],
-              "principal_declaration": "StarCoverage",
-              "semantic_root": "4c55d1af13dc8949de4cfc421dd7df65b6ae223b52fe4975db64b3c2a01ed562",
-              "source_sha256": "9d9332118c0a8d405cf09d76a2121663a63cac3bcd5bbea11afa55ed06c042af",
-              "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
-              "version": "node-certificate-v2",
-              "visibility_manifest_roots": {
-                "exported": "e06bdaf4becd2f24a271e1a44dea740c39cebb7c84d363781f78c4aaf710c4dc"
-              },
-              "visibility_manifests": [
-                {
-                  "declarations": [
-                    {
-                      "kind": "theorem",
-                      "name": "StarCoverage"
-                    },
-                    {
-                      "kind": "theorem",
-                      "name": "StarDemand.eq_1"
-                    }
-                  ],
-                  "level": "exported"
-                }
-              ]
-            },
-            "node_certificate_evidence": {
-              "artifact_bundle": [
-                {
-                  "level": "exported",
-                  "sha256": "ea3bd18b5deeb0e60b5e922e44d7d756394f8aab1b313502a33b88c719d50640",
-                  "size_bytes": 352600
-                }
-              ],
-              "declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "StarCoverage"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "StarDemand.eq_1"
-                }
-              ],
-              "direct_imports": [
-                "Init",
-                "Tablet.PacketMass",
-                "Tablet.StarDemand"
-              ],
-              "exact_declaration_uses": [
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PacketMass",
-                  "reached_declaration": "PacketMass",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "StarDemand",
-                  "reached_declaration": "StarDemand",
-                  "visibility": "exported"
-                }
-              ],
-              "premise_owners": [],
-              "principal_declaration": "StarCoverage",
-              "replay_declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "StarCoverage"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "StarDemand.eq_1"
-                }
-              ],
-              "source_sha256": "9d9332118c0a8d405cf09d76a2121663a63cac3bcd5bbea11afa55ed06c042af",
-              "visibility_manifests": [
-                {
-                  "declarations": [
-                    {
-                      "kind": "theorem",
-                      "name": "StarCoverage"
-                    },
-                    {
-                      "kind": "theorem",
-                      "name": "StarDemand.eq_1"
-                    }
-                  ],
-                  "level": "exported"
-                }
-              ]
-            },
-            "preamble_hash": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
-            "seed_support_definition_deps": {},
-            "seed_support_evidence_root": null,
-            "seed_support_file_hashes": {},
-            "strict_definition_deps": {
-              "PacketMass": "54ce609366e91214",
-              "StarDemand": "4b44918b05916938"
-            },
-            "strict_theorem_deps": {},
-            "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
-          }
-        ],
-        [
-          "StarReduction",
-          {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-28",
-            "active_decl_hash": "7a0e5370c44763a954cd72f955fd82e338418c7b0725b29b9a997dd3bf9594c2",
-            "active_statement_hash": "e14c35fd69b89844108dee4d37cd5a9bf7bba791b733a461a993878c8f3acc22",
-            "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
-            "axcheck_status": "Agreed",
-            "boundary_theorems": {},
-            "checker_script_hash": "c8e4a03273e23b9a8f2e141020652a4e0b7b0a8ab0883366ea9d031ca3f37aa1",
-            "closure_version": "patch_c_v1",
-            "kernel_axioms": [
-              "Classical.choice",
-              "Quot.sound",
-              "propext",
-              "sorryAx"
-            ],
-            "kernel_semantic_hashes": {
               "EffectiveDegree": "{\"own_tex\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"lean_semantic_closure\":\"34652e68431077f1e725e4c04510718a48b9dfaed7ead0b0f9127fcdd19fae3e\",\"preamble_tex\":\"\"}",
-              "PacketCritical": "{\"own_tex\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"lean_semantic_closure\":\"12d26510e9f4041436b2c54c2afbcfcf155051290d9864ef3b5aeac2f796338d\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}"
+              "ForestPackets": "{\"own_tex\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"lean_semantic_closure\":\"0c23a4658114b793ad790d469c8f433e23979f82a38b52fbeaaeaf195c360258\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"PacketMass\"],\"preamble_tex\":\"\"}",
+              "OffshootAllocate": "{\"own_tex\":\"2b9b1fd231e8bae10396a98f03aadb27dc05dbf08d597f73161a1b1edbbbfa61\",\"lean_semantic_closure\":\"ab2eeef6a568eeb56fa3fc9d6f35e976bdcb814c0b4613afc331830f080cd45d\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"OffshootMask\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+              "OffshootMask": "{\"own_tex\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"lean_semantic_closure\":\"a146dfa618de2816b7805fb33a0ecd9c397557407308f7e0a23a1a90f0f07c62\",\"preamble_tex\":\"\"}",
+              "PacketCritical": "{\"own_tex\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"lean_semantic_closure\":\"12d26510e9f4041436b2c54c2afbcfcf155051290d9864ef3b5aeac2f796338d\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+              "PacketMass": "{\"own_tex\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"lean_semantic_closure\":\"dd98ef9903d7f01cf44c75322c19ddcebb27734f7bb01bdd38269779d69e94ab\",\"preamble_tex\":\"\"}",
+              "PacketRestriction": "{\"own_tex\":\"07b6c94c440775c81cfe52f4b5489e269df8725ed1a91a98de78e76ee4743524\",\"lean_semantic_closure\":\"4adab5ab343290729e1a9449dab67037c80690eb935bf8eb8a34e055f057efd4\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+              "StarConfiguration": "{\"own_tex\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\",\"lean_semantic_closure\":\"49ddbc7a005cd998397a518da33a281f36a849cae445c488148a516da96b8995\",\"preamble_tex\":\"\"}",
+              "StarCoverage": "{\"own_tex\":\"aef2032b739a0ef3fb88fe4535889f022238671ff4b6ee6b0742db745659176c\",\"lean_semantic_closure\":\"debb0e468f934e1ea824f40e02504895e41025a459314e6c8edf679605f82755\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"StarDemand\":\"fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93\"},\"lean_relevant_dependencies\":[\"PacketMass\",\"StarDemand\"],\"preamble_tex\":\"\"}",
+              "StarDemand": "{\"own_tex\":\"fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93\",\"lean_semantic_closure\":\"077f099b971a1d3d20df962d9befa815d1e6074507a9b9b468d295d042cf0684\",\"preamble_tex\":\"\"}",
+              "StarLists": "{\"own_tex\":\"937dc2700384b61d3eb954e78b8274d70b2b28a7dca5fc42c22bc8a58c93d74e\",\"lean_semantic_closure\":\"e7438efba101eb77caa19a9b38d6c659caadf806292ec6d2103c0d7998e94685\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"StarConfiguration\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"OffshootMask\",\"PacketMass\",\"StarConfiguration\"],\"preamble_tex\":\"\"}",
+              "StarUnitAllocation": "{\"own_tex\":\"55a0605ec8553b71869312dc9ef0e5f2650fdca94443669f67301a0becc6b87e\",\"lean_semantic_closure\":\"41aac6f46e08a49c0ba82d40504820e9c446871bc031515952bf3aa6b30c8151\",\"lean_relevant_definition_descendants\":{\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"StarConfiguration\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\",\"StarDemand\":\"fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93\"},\"lean_relevant_dependencies\":[\"OffshootMask\",\"PacketMass\",\"StarConfiguration\",\"StarDemand\"],\"preamble_tex\":\"\"}"
             },
             "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
             "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
@@ -989,27 +805,68 @@
               "artifact_bundle": [
                 {
                   "level": "exported",
-                  "sha256": "530101780664164c2125fa5a8b0da313557bdf6d7284e9290dd5652399b7b2a2",
-                  "size_bytes": 22120
+                  "sha256": "7e59e59582aaa3c37f3cbd15c6d24dcb513791b655f319a4703a1de27547baa7",
+                  "size_bytes": 419496
                 }
               ],
-              "artifact_bundle_root": "47b5485826e8fedfc4f4351f6ebb41882ca4f618a23dca320d185429a1650fd6",
+              "artifact_bundle_root": "a229dc570b502a177fda862683c570372c4f12b7bfdf91e6b8febd696e342456",
               "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "b1bb388d764277d163772cae1c4f1959246f7d7140e066598262fdc328ead38a",
-              "certified_node_root": "8c3d295704734e79875b2b8357fca1e45de84031c8484438ff994440774f8942",
+              "build_root": "2425ef13e7bbf7787e039a449a6de8d76f22cff03b0265ffba1b90e0dd6637c6",
+              "certified_node_root": "ad9ee983235f37484100b4dde30274fd7c1f0342ab0440f2bd346751d05424dd",
               "declaration_manifest": [
                 {
                   "kind": "theorem",
                   "name": "StarReduction"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._proof_1_2"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._proof_1_4"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._proof_1_5"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._proof_1_6"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._simp_1_3"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._simp_1_7"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._simp_1_8"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._simp_1_9"
                 }
               ],
-              "declaration_manifest_root": "a475d9d9496b5f766344254af838d7ad8e5e3de76c89315fee0081a65de413e7",
+              "declaration_manifest_root": "881231d163c46de98c9aece4b2940a010ffaf3b0e3be0a16c3c80c63aa1cf00c",
               "dependency_certificate_roots": {
                 "EffectiveDegree": "8bf9a8e629b235cdea33ece89f556afad1befc1c49947784b409b831765fc1dc",
+                "ForestPackets": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
                 "OffshootAllocate": "1902afaf0c6023dcdfd9e12e3f60c55bf39a3b5c8c693755bfc4a1453f5b3965",
+                "OffshootMask": "8f9edded271a875ee496da89801d8063eb6860dd52c16506549fda61c90a8c95",
                 "PacketCritical": "f4f3d073d9c657f951f2c77552abb9258c91e8f8fc0b3b824cb841b8200349b1",
+                "PacketMass": "c6cf9bdadb6c66f3a44f989478a3de1a4fbb1e3978d32f7ba90a6a3c0daeeb59",
                 "PacketRestriction": "2e208572237a21e28e7150444bf0428ac4e4529c23e6db94c1d2513b2e4885d7",
+                "StarConfiguration": "b9318ab19d0e8f2dbf034dea00b4257f5f005837ac8e54801275f86d06060952",
                 "StarCoverage": "e16f5c48d8e8edd65b7b779b0afa6b62e0b4141227ab163b998f54515d664312",
+                "StarDemand": "4df77d8cc52dca8d2b1d00881be490472307b4adcf1d550c6df7db9bcd689d93",
                 "StarLists": "942f586b0c0a1b81a61409f1542aee2fed2dbb906b2b7f31fce8fa16ef5cbbd8",
                 "StarUnitAllocation": "68200c7acb2abd47e46167110fed24993fdaf5ea62782b669fb659527caf076d"
               },
@@ -1026,6 +883,96 @@
                 },
                 {
                   "consumer": "StarReduction",
+                  "declaration_kind": "inductive",
+                  "membership_witness": "c72a8c69f9d4c99cd7fff7ec7f588a9bc3a27c45e14043dcf0d3c7b036ba2a24",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarReduction",
+                  "declaration_kind": "definition",
+                  "membership_witness": "93fae932fb6d8a0542321025c4f16e593ad4644d83b4c1d7a74e184d16df1cdf",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.active",
+                  "semantics": "semantic_definition_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "0a17c81022a869c879dfeb8e1de91af05ab20d9d9b6986e286ec4a9e784b5bcd",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.inside",
+                  "semantics": "certified_module_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarReduction",
+                  "declaration_kind": "definition",
+                  "membership_witness": "35a7a0eb13c1266fec7db6c6c1f5804790bdf959fa228482b86eae70a95777a9",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.n",
+                  "semantics": "semantic_definition_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "983ea1dbdbfe931acf54010c8311e5b8fd1e43c65d8fdac325bfd2fba9a238b5",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.nonneg",
+                  "semantics": "certified_module_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "7fa13a2508379f883810368955cde36323466b81c480aca7839f34b2780ac79a",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.total",
+                  "semantics": "certified_module_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarReduction",
+                  "declaration_kind": "definition",
+                  "membership_witness": "0866230028aa7b6d5f740555dc6a46f66929faa1ad97c0bdfdbf3b7cb4a27a6b",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.weight",
+                  "semantics": "semantic_definition_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "6924a839cbe2f5feb50bd2d07213482323378a33afabf545d633a31f6cb14325",
+                  "owner": "OffshootAllocate",
+                  "owner_root": "1902afaf0c6023dcdfd9e12e3f60c55bf39a3b5c8c693755bfc4a1453f5b3965",
+                  "reached_declaration": "OffshootAllocate",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarReduction",
+                  "declaration_kind": "definition",
+                  "membership_witness": "d552de3d32870c4ee1560f25f10863e1365683e5ed045357c15393f374f20ee1",
+                  "owner": "OffshootMask",
+                  "owner_root": "8f9edded271a875ee496da89801d8063eb6860dd52c16506549fda61c90a8c95",
+                  "reached_declaration": "OffshootMask",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarReduction",
                   "declaration_kind": "definition",
                   "membership_witness": "c37d29871bf8a7cb608e395220dd466671efde7686f2adcc77a9df2b3df09273",
                   "owner": "PacketCritical",
@@ -1033,10 +980,80 @@
                   "reached_declaration": "PacketCritical",
                   "semantics": "principal_assumption",
                   "visibility": "exported"
+                },
+                {
+                  "consumer": "StarReduction",
+                  "declaration_kind": "definition",
+                  "membership_witness": "5472ff2364aa7e42f53313b8d97d0e331658ab4746424dee2c66fa219d840456",
+                  "owner": "PacketMass",
+                  "owner_root": "c6cf9bdadb6c66f3a44f989478a3de1a4fbb1e3978d32f7ba90a6a3c0daeeb59",
+                  "reached_declaration": "PacketMass",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "fb6e5078a4b8b3dd79091857f4b3a9a7e758235b66083c32a13f36425c96cdf6",
+                  "owner": "PacketRestriction",
+                  "owner_root": "2e208572237a21e28e7150444bf0428ac4e4529c23e6db94c1d2513b2e4885d7",
+                  "reached_declaration": "PacketRestriction",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarReduction",
+                  "declaration_kind": "definition",
+                  "membership_witness": "16c87ecb132be3dfdeca92658a88186b0806196f0a3cd2759be71176f72c39ea",
+                  "owner": "StarConfiguration",
+                  "owner_root": "b9318ab19d0e8f2dbf034dea00b4257f5f005837ac8e54801275f86d06060952",
+                  "reached_declaration": "StarConfiguration",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "e8862d6ff716293e0c37ce7a4a5304a098e2c47ac8f870c3a06701b6b70660ab",
+                  "owner": "StarCoverage",
+                  "owner_root": "e16f5c48d8e8edd65b7b779b0afa6b62e0b4141227ab163b998f54515d664312",
+                  "reached_declaration": "StarCoverage",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarReduction",
+                  "declaration_kind": "definition",
+                  "membership_witness": "cdc89b7529469134fbb16ebd83cb7534f4bd400da89f9fb71c2a84d18cdc930b",
+                  "owner": "StarDemand",
+                  "owner_root": "4df77d8cc52dca8d2b1d00881be490472307b4adcf1d550c6df7db9bcd689d93",
+                  "reached_declaration": "StarDemand",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "2eb51a954417eb2a4459849c9234cee51f8f7d65c74eb1c08744b3bf5aeba6bb",
+                  "owner": "StarLists",
+                  "owner_root": "942f586b0c0a1b81a61409f1542aee2fed2dbb906b2b7f31fce8fa16ef5cbbd8",
+                  "reached_declaration": "StarLists",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "309c4159846ab92ea16a80c082a107be7da6f000d0196601dda8d1f55c5c9347",
+                  "owner": "StarUnitAllocation",
+                  "owner_root": "68200c7acb2abd47e46167110fed24993fdaf5ea62782b669fb659527caf076d",
+                  "reached_declaration": "StarUnitAllocation",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
                 }
               ],
-              "local_module_root": "342fc10e72a8852c3a1d98bb1b44fe4b007304c89b67d5f2022b009cd0ae9333",
-              "logic_root": "878b80c4e5979496a4b2392dca48af181eb6594ff948c450069f302394c57830",
+              "local_module_root": "3b671101ef2db441739c82a2ac3dd40e32a20dbd85914bc1ce6d1e0d2a724ec3",
+              "logic_root": "23354454ce0ada94fa689b926df15730f1647c81c7f6dfe44fc483b530fa2781",
               "module_name": "Tablet.StarReduction",
               "module_owner": false,
               "node": "StarReduction",
@@ -1049,18 +1066,114 @@
                 },
                 {
                   "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.active",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.inside",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.n",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.nonneg",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.total",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.weight",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "inductive",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "OffshootAllocate",
+                  "reached_declaration": "OffshootAllocate",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "OffshootMask",
+                  "reached_declaration": "OffshootMask",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
                   "owner": "PacketCritical",
                   "reached_declaration": "PacketCritical",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "PacketMass",
+                  "reached_declaration": "PacketMass",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PacketRestriction",
+                  "reached_declaration": "PacketRestriction",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "StarConfiguration",
+                  "reached_declaration": "StarConfiguration",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "StarCoverage",
+                  "reached_declaration": "StarCoverage",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "StarDemand",
+                  "reached_declaration": "StarDemand",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "StarLists",
+                  "reached_declaration": "StarLists",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "StarUnitAllocation",
+                  "reached_declaration": "StarUnitAllocation",
                   "visibility": "exported"
                 }
               ],
               "principal_declaration": "StarReduction",
               "semantic_root": "b4f9e5f594a737e6518a0734f094c8bd0b21486e61a8fa4b188e2a96b849793c",
-              "source_sha256": "7a0e5370c44763a954cd72f955fd82e338418c7b0725b29b9a997dd3bf9594c2",
+              "source_sha256": "d23502140536788d2f8939ee5b32fa0296c1b1dba8d3eeff9fada7658eca8dce",
               "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
               "version": "node-certificate-v2",
               "visibility_manifest_roots": {
-                "exported": "d6cfc33d9588af7ed32ac1faa03c73ea00b344b88111bd470b97b10026b00fd2"
+                "exported": "e1f0ba84eaf7d938965f03d841235de8d31af9fcd972b759008ebcf18f0af5f7"
               },
               "visibility_manifests": [
                 {
@@ -1068,6 +1181,42 @@
                     {
                       "kind": "theorem",
                       "name": "StarReduction"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._proof_1_1"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._proof_1_2"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._proof_1_4"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._proof_1_5"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._proof_1_6"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._simp_1_3"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._simp_1_7"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._simp_1_8"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._simp_1_9"
                     }
                   ],
                   "level": "exported"
@@ -1078,14 +1227,50 @@
               "artifact_bundle": [
                 {
                   "level": "exported",
-                  "sha256": "530101780664164c2125fa5a8b0da313557bdf6d7284e9290dd5652399b7b2a2",
-                  "size_bytes": 22120
+                  "sha256": "7e59e59582aaa3c37f3cbd15c6d24dcb513791b655f319a4703a1de27547baa7",
+                  "size_bytes": 419496
                 }
               ],
               "declaration_manifest": [
                 {
                   "kind": "theorem",
                   "name": "StarReduction"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._proof_1_2"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._proof_1_4"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._proof_1_5"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._proof_1_6"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._simp_1_3"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._simp_1_7"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._simp_1_8"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._simp_1_9"
                 }
               ],
               "direct_imports": [
@@ -1107,8 +1292,104 @@
                 },
                 {
                   "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.active",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.inside",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.n",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.nonneg",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.total",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.weight",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "inductive",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "OffshootAllocate",
+                  "reached_declaration": "OffshootAllocate",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "OffshootMask",
+                  "reached_declaration": "OffshootMask",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
                   "owner": "PacketCritical",
                   "reached_declaration": "PacketCritical",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "PacketMass",
+                  "reached_declaration": "PacketMass",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PacketRestriction",
+                  "reached_declaration": "PacketRestriction",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "StarConfiguration",
+                  "reached_declaration": "StarConfiguration",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "StarCoverage",
+                  "reached_declaration": "StarCoverage",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "StarDemand",
+                  "reached_declaration": "StarDemand",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "StarLists",
+                  "reached_declaration": "StarLists",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "StarUnitAllocation",
+                  "reached_declaration": "StarUnitAllocation",
                   "visibility": "exported"
                 }
               ],
@@ -1118,15 +1399,87 @@
                 {
                   "kind": "theorem",
                   "name": "StarReduction"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._proof_1_2"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._proof_1_4"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._proof_1_5"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._proof_1_6"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._simp_1_3"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._simp_1_7"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._simp_1_8"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StarReduction._simp_1_9"
                 }
               ],
-              "source_sha256": "7a0e5370c44763a954cd72f955fd82e338418c7b0725b29b9a997dd3bf9594c2",
+              "source_sha256": "d23502140536788d2f8939ee5b32fa0296c1b1dba8d3eeff9fada7658eca8dce",
               "visibility_manifests": [
                 {
                   "declarations": [
                     {
                       "kind": "theorem",
                       "name": "StarReduction"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._proof_1_1"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._proof_1_2"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._proof_1_4"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._proof_1_5"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._proof_1_6"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._simp_1_3"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._simp_1_7"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._simp_1_8"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StarReduction._simp_1_9"
                     }
                   ],
                   "level": "exported"
@@ -1139,9 +1492,21 @@
             "seed_support_file_hashes": {},
             "strict_definition_deps": {
               "EffectiveDegree": "e63e734ae06e3728",
-              "PacketCritical": "9213e739d219275e"
+              "ForestPackets": "7a0c996031b9db70",
+              "OffshootMask": "77eeb78bc5341bcb",
+              "PacketCritical": "9213e739d219275e",
+              "PacketMass": "54ce609366e91214",
+              "StarConfiguration": "cc306be1dd260992",
+              "StarDemand": "4b44918b05916938"
             },
-            "strict_theorem_deps": {},
+            "strict_theorem_deps": {
+              "ForestPackets": "39b6ba69fbaab6ca",
+              "OffshootAllocate": "0aba72dcf7167db4",
+              "PacketRestriction": "15766d6ae0a19c7d",
+              "StarCoverage": "ce547bb58476aabb",
+              "StarLists": "4f27f98d169bd976",
+              "StarUnitAllocation": "1a057b3af33e4b88"
+            },
             "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
           }
         ]
@@ -1154,7 +1519,7 @@
     "outcome": "Valid",
     "proof_node_updates": {},
     "protected_semantic_change_nodes": [],
-    "request_id": 73,
+    "request_id": 75,
     "snapshot": {
       "corr_current_fingerprints": {
         "ArmNormalization": "{\"own_tex\":\"afc3b1882110be6fc63e3f17ab26251a97aa43b161a2246be46d56e79d096cce\",\"lean_semantic_closure\":\"af238f201bc74413979e7071a715f8ac0f959dd34e70be7f25d9366003d3ad41\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
@@ -1213,8 +1578,7 @@
         "PathJointLists",
         "PathReduction",
         "PathUnitAllocation",
-        "PlanarFaceBound",
-        "StarReduction"
+        "PlanarFaceBound"
       ],
       "paper_current_fingerprints": {
         "main-thm": "{\"target\":\"main-thm\",\"covering_nodes\":{\"MainTheorem\":\"d936c7957bada65f2c9be7d0117f34514ddf556515d65fb655f596f99e8ebe8c\"},\"lean_relevant_definition_descendants\":{\"FractionalArborization\":\"f2e4d00015a35c8a2492db7e004f51f13399cc00ac1e777ec943bcb2d60f5ef2\",\"FractionalVertexArboricity\":\"f5af47c34faa84f752b92b4acd1b083437552fb05e6de5388977b43ae4c630a3\",\"PlaneDrawable\":\"aa28fd20b0c10db9d4173576aada4afb2ac204740831e9ca5fb8c8b36162e26f\"},\"preamble_definition_hashes\":[]}"
@@ -1683,7 +2047,7 @@
     "staged_assumption_lean_statement": "",
     "staged_assumption_nl_statement": "",
     "status": "Ok",
-    "summary": "Closed StarCoverage by summing the packetwise demand losses for the center and each leaf in both regimes.",
+    "summary": "Closed StarReduction by constructing the degree-two star under the contrary degree bound, excluding triangles by girth, and extending the leaf-deleted packet witness to contradict packet-criticality.",
     "target_claim_updates": {},
     "transport_failure": false,
     "under_model_disproof": "",
@@ -1707,7 +2071,7 @@
     "FractionalArborization.tex": "63b95b9d87bd07b5d06c0f532ed2174281eefc0c834ef86f3317f53986427ac9",
     "FractionalVertexArboricity.lean": "5d492ad331fdde0ffb75a6ae41d80a2b4c4ca9f31a24223242dd8d623d90f115",
     "FractionalVertexArboricity.tex": "98f5a554fc84b91a6dde4bba9fa2c8d3648a4ef7c89e7bb8004669d1ebd37c6a",
-    "INDEX.md": "a12cfdf32b08dd379bec955d829ee850e8093b58e65b60e87947654fce618671",
+    "INDEX.md": "23333515193d9aa9ec35efd3a359ea4d51d463e391529e9c7d9cf8905c06a20b",
     "InducedPlanarGirth.lean": "1c2fdf1271119bc76dc8857cdf7214fadec44f67c5fc00fcd92995343a93d9b4",
     "InducedPlanarGirth.tex": "519671f355fd75e9c5a6bba7240025a8923e79ad8c0613b48e4b5c6d211bb435",
     "LightPathConfiguration.lean": "2266f997a717be7bccf04e74b3a162d566328b9d5703e2c03b355ce55a6d91c1",
@@ -1754,7 +2118,7 @@
     "PlaneDrawable.tex": "477464db89cc5ff437bbc74826a710d7800b13b066cc8368d178f9024c34b4a6",
     "Preamble.lean": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
     "Preamble.tex": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "README.md": "2fc55a0ba4d6a926d8b28299415637bd2d6eac8e6a24057e85f3ed60148eee72",
+    "README.md": "9dc0dce1da6462ef9cea9701547558b659d8efa601718c4b71a7ae698996a833",
     "StarConfiguration.lean": "3448ced841f099e65144469762be91bea93d6e1e1c06537dd4ffb0633aef15c9",
     "StarConfiguration.tex": "d070fa50cda8ce4b80ab8034a84c7c83924f3a3bf7fc202d16de9b2abfa8bbeb",
     "StarCoverage.lean": "9d9332118c0a8d405cf09d76a2121663a63cac3bcd5bbea11afa55ed06c042af",
@@ -1765,7 +2129,7 @@
     "StarGluing.tex": "fcb4d4f9b66ce0b4d199feddb02de3912d41d65181fbb331b771c6ce53c0c0d0",
     "StarLists.lean": "f27913bf4bf478ea0922fb2b92126f073eadfa3b7c0fbb992a98bcfa8a2e5e68",
     "StarLists.tex": "356370c29afb2109d72e6a1623ecf96089b1532484aaa34408b16237c5fd52f9",
-    "StarReduction.lean": "7a0e5370c44763a954cd72f955fd82e338418c7b0725b29b9a997dd3bf9594c2",
+    "StarReduction.lean": "d23502140536788d2f8939ee5b32fa0296c1b1dba8d3eeff9fada7658eca8dce",
     "StarReduction.tex": "eeb1769e95703a325195c7b1b2fe5e266be7c062c9a753388292cfbce9faad2d",
     "StarUnitAllocation.lean": "e54cfa8a83421159cae12307905a96e5da762c21447498e6a7118b77d959d180",
     "StarUnitAllocation.tex": "18675633db591140ed8bcb6a499d5d8c987f2a450db7d8dcaa9277bd0c2ca6a8",
@@ -1840,7 +2204,7 @@
       },
       "INDEX.md": {
         "kind": "file",
-        "sha256": "a12cfdf32b08dd379bec955d829ee850e8093b58e65b60e87947654fce618671"
+        "sha256": "23333515193d9aa9ec35efd3a359ea4d51d463e391529e9c7d9cf8905c06a20b"
       },
       "InducedPlanarGirth.lean": {
         "kind": "file",
@@ -2028,7 +2392,7 @@
       },
       "README.md": {
         "kind": "file",
-        "sha256": "2fc55a0ba4d6a926d8b28299415637bd2d6eac8e6a24057e85f3ed60148eee72"
+        "sha256": "9dc0dce1da6462ef9cea9701547558b659d8efa601718c4b71a7ae698996a833"
       },
       "StarConfiguration.lean": {
         "kind": "file",
@@ -2072,7 +2436,7 @@
       },
       "StarReduction.lean": {
         "kind": "file",
-        "sha256": "7a0e5370c44763a954cd72f955fd82e338418c7b0725b29b9a997dd3bf9594c2"
+        "sha256": "d23502140536788d2f8939ee5b32fa0296c1b1dba8d3eeff9fada7658eca8dce"
       },
       "StarReduction.tex": {
         "kind": "file",
@@ -2106,7 +2470,7 @@
       }
     }
   },
-  "acceptance_context_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/private/trellis_worker_73_result.acceptance.json",
+  "acceptance_context_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/private/trellis_worker_75_result.acceptance.json",
   "authoritative_repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/supervisor/repo",
   "errors": [],
   "validation_errors": [],

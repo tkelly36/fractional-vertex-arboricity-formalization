@@ -1,6 +1,6 @@
 {
 "$format": "trellis-shared-state/1",
-"event_count": 74,
+"event_count": 77,
 "metadata": {
 "repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity",
 "config_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/trellis.config.json",
@@ -11726,7 +11726,7 @@
 "committed": {
 "$r": "0afdb3ee21be9199"
 },
-"cycle": 19,
+"cycle": 20,
 "gate_kind": "None",
 "phase": "TheoremStating"
 },
@@ -11850,9 +11850,9 @@
 "kind": "paper_manuscript",
 "paper_tex_path": "paper/paper.tex"
 },
-"cycle": 19,
+"cycle": 20,
 "cycles_in_coarse_repair_mode": 0,
-"cycles_since_clean": 19,
+"cycles_since_clean": 20,
 "cycles_since_shallow_coarse_closed_count_increase": 0,
 "deps": {
 "$r": "d4964184b9c2a3c8"
@@ -11964,7 +11964,7 @@
 "last_clean_target_claims": {},
 "last_clean_verifier_mirror_ready": false,
 "last_reviewer_global_repair_request_cycle": null,
-"last_sound_response_cycle": 19,
+"last_sound_response_cycle": 20,
 "last_stuck_math_audit_dispatched_cycle": 13,
 "latest_assumptions_lane_evidence": [],
 "latest_audit_rejection_reason": "",
@@ -12164,6 +12164,18 @@
 "summary": "The NL proof establishes forest compatibility by exhausting the cycle cases from the two cited definitions and the joint forest hypothesis."
 }
 },
+"PathJointLists": {
+"v1": {
+"comments": "",
+"node": "PathJointLists",
+"overall": "APPROVE",
+"soundness": {
+"decision": "SOUND",
+"explanation": "On each packet, a maximal jointly forest-preserving set contains the old active ends, and PathGluing applies to the lists and marks constructed from it. A rejected end outside the arm-overlap events must create a cycle using both ordinary neighbors, giving the needed intersection bound. The subsequent mass calculation proves both stated endpoint bounds at the paper's level of detail."
+},
+"summary": "The cited gluing lemma and the explicit packet-mass estimates establish the full statement."
+}
+},
 "PathUnitAllocation": {
 "v1": {
 "comments": "The proof matches the paper's case split, implements the corrected outer-four-slices assignment to the free center, and explicitly covers an unavailable center.",
@@ -12253,7 +12265,7 @@
 "process_memory_seq": 4,
 "progress_history": {
 "last_dispatched_index": 11,
-"next_index": 19,
+"next_index": 20,
 "snapshots": [
 {
 "present": [
@@ -12720,6 +12732,55 @@
 "StarUnitAllocation"
 ],
 "snapshot_index": 18
+},
+{
+"present": {
+"$r": "da4a90ff10d13b65"
+},
+"progressed": [
+"ArmNormalization",
+"ChargeConservation",
+"Discharging",
+"EffectiveDegree",
+"FinalCharge",
+"ForestPackets",
+"FractionalArborization",
+{
+"$s": "7739c0bbc1984de2"
+},
+"InducedPlanarGirth",
+"LightPathConfiguration",
+"LightVertex",
+"MainTheorem",
+{
+"$s": "65938e2f6fdc3fd7"
+},
+"OffshootAllocate",
+"OffshootMask",
+"PacketCritical",
+"PacketMass",
+"PacketMinDegree",
+"PacketRealization",
+"PacketRestriction",
+"PacketTrim",
+"PathCoverage",
+"PathDemand",
+"PathGluing",
+"PathJointLists",
+"PathUnitAllocation",
+"PlanarFaceBound",
+"PlanarSparse",
+"PlaneDrawable",
+"Preamble",
+"StarConfiguration",
+"StarCoverage",
+"StarDemand",
+"StarGluing",
+"StarLists",
+"StarReduction",
+"StarUnitAllocation"
+],
+"snapshot_index": 19
 }
 ]
 },
@@ -12728,11 +12789,11 @@
 "proof_nodes": {
 "$r": "52696bbea36ee3a9"
 },
-"request_seq": 56,
+"request_seq": 58,
 "retry_outcome_kind": "None",
-"reviewer_comments": "No worker or reset is needed. PathJointLists uses maximal joint availability containing the old active ends and the normalized arm overlaps; its proof cites PacketMass and PathGluing. Leave PathReduction pending until this support has a verdict. The fixed-palette task is complete: the revised interval realization passed Sound on the missing PacketMass citation and the other measurable-arborization clauses. The other audit tasks were already dismissed; ordinary Sound verification should finish the path branch.",
+"reviewer_comments": "Check the existing PathReduction proof, especially that exterior restriction, joint lists, local masks and weighted coverage all use the same normalized packet indices and weights in the final OffshootAllocate application. No unsupported step has been identified that warrants a worker edit. A Sound pass on this remaining obligation would let the next review assess phase advancement.",
 "reviewer_requested_sound_verifier_nodes": [
-"PathJointLists"
+"PathReduction"
 ],
 "revision_context": null,
 "shallow_coarse_closed_count": 0,
@@ -12751,6 +12812,9 @@
 },
 "PathGluing": {
 "$s": "691303bdccc77c37"
+},
+"PathJointLists": {
+"$s": "9611b136705b92fe"
 },
 "PathUnitAllocation": {
 "$s": "72531c59253ee179"
@@ -12823,6 +12887,17 @@
 "PathGluing": {
 "fingerprints": {
 "$r": "b3eca002521891b1"
+},
+"lane_votes": {
+"v1": "Pass"
+},
+"origin": "VerifierPanel",
+"reviewer_action_id": null,
+"status": "VerifierPass"
+},
+"PathJointLists": {
+"fingerprints": {
+"$r": "f11f1fb048915c0e"
 },
 "lane_votes": {
 "v1": "Pass"
@@ -13139,6 +13214,7 @@
 "PacketRealization": "Pass",
 "PathCoverage": "Pass",
 "PathGluing": "Pass",
+"PathJointLists": "Pass",
 "PathUnitAllocation": "Pass",
 "PlanarFaceBound": "Pass",
 "StarCoverage": "Pass",

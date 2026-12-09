@@ -1,12 +1,12 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "PacketRealization passed Sound. Request a Sound check of PathJointLists, the remaining unchecked support of PathReduction.",
-    "comments": "No worker or reset is needed. PathJointLists uses maximal joint availability containing the old active ends and the normalized arm overlaps; its proof cites PacketMass and PathGluing. Leave PathReduction pending until this support has a verdict. The fixed-palette task is complete: the revised interval realization passed Sound on the missing PacketMass citation and the other measurable-arborization clauses. The other audit tasks were already dismissed; ordinary Sound verification should finish the path branch.",
+    "reason": "PathJointLists passed Sound, so the assembled path reduction can now go to Sound verification without a worker.",
+    "comments": "Check the existing PathReduction proof, especially that exterior restriction, joint lists, local masks and weighted coverage all use the same normalized packet indices and weights in the final OffshootAllocate application. No unsupported step has been identified that warrants a worker edit. A Sound pass on this remaining obligation would let the next review assess phase advancement.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
     "request_sound_verifier_node_ids": [
-      "PathJointLists"
+      "PathReduction"
     ],
     "next_active": "",
     "next_mode": "global",
@@ -15,20 +15,21 @@
     "difficulty_updates": {},
     "allow_new_obligations": true,
     "must_close_active": false,
-    "dismiss_audit_plan": true,
     "paper_focus_ranges": [
       {
-        "start_line": 407,
-        "end_line": 426,
-        "reason": "The endpoint rejection and marked-mass bounds used by PathJointLists."
+        "start_line": 397,
+        "end_line": 404,
+        "reason": "Use one normalized coloring for exterior restriction and offshoot data."
+      },
+      {
+        "start_line": 449,
+        "end_line": 458,
+        "reason": "Use coverage on all three vertices to obtain the extension and contradict criticality."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "Rejection misses the old unit palette of the endpoint. After removing its arm overlaps, the rejection lies in both ordinary-neighbor palettes; it reduces the union mass and is itself unavailable. The packet proof keeps these estimates with joint availability."
-    },
-    "stuck_math_audit": {
-      "notes": "The cycle-19-request-56 Lean scratch probe checked the marked-mass bound for arbitrary finite nonnegative packet weights given both unit ordinary-neighbor events, the arm-overlap bound, and the inclusion of rejection minus arm overlaps in the ordinary-neighbor intersection. It does not check the graph-theoretic derivation of that inclusion or replace the Sound verifier."
+      "basis_summary": "The paper first normalizes the overlaps in the coloring with the center deleted and restricts that coloring to the exterior. It then uses the end and center coverage bounds to obtain the offshoot extension. PathReduction assembles those steps on one normalized palette, with the joint compatibility supplied by the now-verified PathJointLists."
     }
   },
   "response": {
@@ -40,13 +41,13 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "No worker or reset is needed. PathJointLists uses maximal joint availability containing the old active ends and the normalized arm overlaps; its proof cites PacketMass and PathGluing. Leave PathReduction pending until this support has a verdict. The fixed-palette task is complete: the revised interval realization passed Sound on the missing PacketMass citation and the other measurable-arborization clauses. The other audit tasks were already dismissed; ordinary Sound verification should finish the path branch.",
+    "comments": "Check the existing PathReduction proof, especially that exterior restriction, joint lists, local masks and weighted coverage all use the same normalized packet indices and weights in the final OffshootAllocate application. No unsupported step has been identified that warrants a worker edit. A Sound pass on this remaining obligation would let the next review assess phase advancement.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 19,
+    "cycle": 20,
     "decision": "Continue",
     "difficulty_updates": {},
-    "dismiss_audit_plan": true,
+    "dismiss_audit_plan": false,
     "dismissed_tasks": [],
     "global_repair_request": null,
     "kind": "review",
@@ -57,31 +58,33 @@
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 426,
-        "reason": "The endpoint rejection and marked-mass bounds used by PathJointLists.",
-        "start_line": 407
+        "end_line": 404,
+        "reason": "Use one normalized coloring for exterior restriction and offshoot data.",
+        "start_line": 397
+      },
+      {
+        "end_line": 458,
+        "reason": "Use coverage on all three vertices to obtain the extension and contradict criticality.",
+        "start_line": 449
       }
     ],
     "paper_grounding": {
-      "basis_summary": "Rejection misses the old unit palette of the endpoint. After removing its arm overlaps, the rejection lies in both ordinary-neighbor palettes; it reduces the union mass and is itself unavailable. The packet proof keeps these estimates with joint availability.",
+      "basis_summary": "The paper first normalizes the overlaps in the coloring with the center deleted and restricts that coloring to the exterior. It then uses the end and center coverage bounds to obtain the offshoot extension. PathReduction assembles those steps on one normalized palette, with the joint compatibility supplied by the now-verified PathJointLists.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "PacketRealization passed Sound. Request a Sound check of PathJointLists, the remaining unchecked support of PathReduction.",
-    "request_id": 56,
+    "reason": "PathJointLists passed Sound, so the assembled path reduction can now go to Sound verification without a worker.",
+    "request_id": 58,
     "request_sound_verifier_nodes": [
-      "PathJointLists"
+      "PathReduction"
     ],
     "reset": "None",
     "reset_blockers": [],
     "reset_node": null,
     "status": "Ok",
-    "stuck_math_audit": {
-      "notes": "The cycle-19-request-56 Lean scratch probe checked the marked-mass bound for arbitrary finite nonnegative packet weights given both unit ordinary-neighbor events, the arm-overlap bound, and the inclusion of rejection minus arm overlaps in the ordinary-neighbor intersection. It does not check the graph-theoretic derivation of that inclusion or replace the Sound verifier.",
-      "reviewer_lean_product": null
-    },
+    "stuck_math_audit": null,
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_56_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_58_decision.context.json"
 }

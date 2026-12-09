@@ -1,6 +1,6 @@
 {
 "$format": "trellis-shared-state/1",
-"event_count": 98,
+"event_count": 101,
 "metadata": {
 "repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity",
 "config_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/trellis.config.json",
@@ -71,11 +71,9 @@
 "0a08026d35abd27c": "b271e2f26baff4fc6be098ea8e0c730ec5afc424270356dd8af5e5dc7f1d9437",
 "0a1106d2cf5c23d3": "40784849aec77a03f2d810df0dd827354ebd8f9756c29e3895c475b75f8e76fd",
 "0a11d8fdd8253a07": "f175208818b67c64c943adf987744c68b3e9354526dbb28b2f891b55f5de4fd7",
-"0a7dd5ace7f1702d": "7c2f2f474f826bf83b3dca23492bdde99ab6c67403c6b4286699195b96d81716",
 "0acefce6325ba404": "1467d5bbf15237629d3cef83aa24dd0164f58b8a6a04e7741e92e79c3209b34f",
 "0ae8b30353758511": "081e8c318c1ab58dbda0e6de0d502d86535447f7be57a2aae29af056968886f9",
 "0b62d19dcc92531a": "85bf997ccfc07b75d4d17822caf2731a89e125327d9b59a1c18a7b4f36a583fe",
-"0b6fb2a02502b505": "3c4127bdecf498512de6c444f7bd79aca455f02af4062047a0d661e404db8631",
 "0b89e77e99f867a0": "{\"own_tex\":\"60a516bcd1ce88b7ed65a8f3248d92a4f3501a7be3521a966a7054e2493ea30e\",\"lean_semantic_closure\":\"d117bd4423a16c9c08f2ba85a67ddfd17d85b8b2ba3dcdd1483a473218c419cd\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"LightVertex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"ForestPackets\",\"LightVertex\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}",
 "0bb4b05c57f1b8b6": "sound-v2:d0fabd9ce752599f8305431c64948dd1edc1a43f071a970a9e6384586d074f9c",
 "0c039ba4ba4fd356": "cff6b1715a3bcdb09c06fdcbbf041fb12d7ce684e575ee5a00231df5f179cd89",
@@ -85,7 +83,9 @@
 "0d6cd97852cf0659": "942f586b0c0a1b81a61409f1542aee2fed2dbb906b2b7f31fce8fa16ef5cbbd8",
 "0dd20d2ad5201f29": "b308124f8068f3c53323b98094d373497f42448edfdb2c5502c5d9fe73ff3c56",
 "0e25d6d22ee5222a": "1902afaf0c6023dcdfd9e12e3f60c55bf39a3b5c8c693755bfc4a1453f5b3965",
+"0e489c9e6071a88f": "ea3bd18b5deeb0e60b5e922e44d7d756394f8aab1b313502a33b88c719d50640",
 "0e7dacec9f836342": "{\"own_tex\":\"363867e4e153a48a7c103cb15e5c5a31a1f179108415bf8bae09e197fc6c629a\",\"lean_semantic_closure\":\"3c22455bcd1ff6e7836bfcb82936f639ea1d2163dcd2dccfea256716319f0a4c\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"LightVertex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"LightVertex\"],\"preamble_tex\":\"\"}",
+"0f77dc27c46f7468": "bf2a6f2fa95e927a06ec03a64a1adb02ee92ad14c20c968bfdaad4e4df997c75",
 "0f99f80785ffc22d": "5da255bca6d10cdc7d00808b138f36765ec4a9c6c42fbce09bc513cffb0f2a1c",
 "10a1e9dc2b802aaa": "{\"own_tex\":\"56c60ab51febb6e592f47ea11adda80ef735a118a30806a8a8589c86f8e245e0\",\"lean_semantic_closure\":\"678ce764c8cff03b4a2b3733fea60ecda5bda11a749ae295bd677826660d472b\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}",
 "113d9908ec30adc4": "sound-v2:83b68228358a07398b52decdeacca813444f28e8f4d9c0b44570bee3a865d6a7",
@@ -101,7 +101,6 @@
 "1394d39fbe7c0c64": "6bbc7eaa6fb8d3954a8751cef4384a1c297962af8dfea3864f30dd0314dd162e",
 "143b95b4c98ab3ec": "9cc3d7d3894cc7ceb4285a7efe561d4e98acd8ad4e01d43022a4665e0478f1b7",
 "14a53b8900136257": "{\"own_tex\":\"17e9401f5ab262dcc3c51374b51f6c97ac55f12d4234612f567163a49a4ab83b\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"joint-endpoint-availability\":\"d400abc9ae203e8485b9d67af28fb08d3756bce4507c84792c47b35e47b387a2\"}}",
-"14f5a9364d75ad2f": "3b745d851763eafd096bc5bd038d11da35c1d55dd25a6f891b2e21cedf8dcd41",
 "1538f28059a17b2c": "6427fccacdc489a586b8f04907bc7b89851017c4100f359101668e36e5a5c56d",
 "154bc6cee0a07652": "f5ddf69675b0b7be5c234911929f66ff9f2d4ffc93e9ad714645292d08ad256c",
 "15688b1e4923224b": "95270939418653760bf7c0f3aaf52001373903945716f8772a1c5f8c04c97e9e",
@@ -118,8 +117,9 @@
 "197985d4c5d640f3": "e929f500d9592d17c8f5569135afe39374d3bbb166aa733df12aa1192681bd88",
 "1a9a4f9dfd6249d7": "019064a13bb467225c5ce0d461fe1c98968a65a8fde28601c419f6ed15c8fb89",
 "1ab68d1f59796dd2": "f6bb242026fe2e4445a46a320e19964adc8bb69a619abe5e7b37dbcff4b8a7ab",
+"1d9a68495415096f": "8c3d295704734e79875b2b8357fca1e45de84031c8484438ff994440774f8942",
+"1dddd5e67774707e": "5c03aa73ff46b38695f6972e20b7162f7981241906d2e32ccd76910fbbf846af",
 "1e047829928f2fcf": "{\"own_tex\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
-"1e386aacafd8734c": "dd9dbd5962c0a145ab6a242197ed51da5ed11306dc7649672baed67026cd3a89",
 "1ecac0d8fef9f0ef": "bb0532dae3cbd35b6273d53a01f9d6da7e7ede430e96977a3b3d5cebd14d023f",
 "1efb700badecc90c": "dbbf53932e41d02ff7b2b054426d21dd804b646537c1b669860401e09b0fa893",
 "207c40ee97e079c3": "d400abc9ae203e8485b9d67af28fb08d3756bce4507c84792c47b35e47b387a2",
@@ -138,6 +138,7 @@
 "266392148ebac85f": "14f4f63561e024d4e439e8f5f4d95c5da5e0350c9da4cbfee6bcde90590eecf2",
 "26cd725420d0a3d3": "4421136cc7fcba66e385cd8392738c1fde79f54e6d9bb42c1139a23b78940d70",
 "26f5dc7c3677b8ec": "b9318ab19d0e8f2dbf034dea00b4257f5f005837ac8e54801275f86d06060952",
+"2756d1cfb519f0d4": "281d0a24db779abf114214228410bf2bee810c8af2441ec3ced92bfaaed3d1b8",
 "275b4cfe9925b564": "6eace7617202e4e026d2636893159977d400689c1395491e380c2028ab31016e",
 "27b3288542cff158": "52d5bf0f33b8aca1561a2c7bbc3627d128b388de84f68b7198e2872174744c6f",
 "28196244be7e1269": "daf3b97cc95c5f3a208bb52af6db3ea70a2141837ff6d0f675bdd21324a68a36",
@@ -146,6 +147,7 @@
 "29004ad4ed19a1ca": "6a1fa0abaac2b6cd4bdc734b5c5ba8398a8f8b006fb8ab6ea031970e7c36e1c9",
 "29181523963199ee": "{\"own_tex\":\"937dc2700384b61d3eb954e78b8274d70b2b28a7dca5fc42c22bc8a58c93d74e\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
 "2962f461bd8515c8": "e4d080175c2f0693f4cb8b2ae29d3dfd0606b6babe6f92cb4e7decdb927b925c",
+"2963ea35be694149": "878b80c4e5979496a4b2392dca48af181eb6594ff948c450069f302394c57830",
 "29c5a76e85d49bc3": "351560b3cac418551aef8610d0cf9f7122b2ac7cf9a50b2d82e8cd8b928681b6",
 "2aa07dde20846e14": "72323ddd75eb968b08fffc4aa39766e1ea6fb14bd7a5874a35bbbe5a0feea1bb",
 "2b233bce01e9b131": "477ed4c058b89226b95ee6d849ef88fc3a2d55accf60b336366d30049a227204",
@@ -168,6 +170,7 @@
 "31bdc74b633bed41": "e14c35fd69b89844108dee4d37cd5a9bf7bba791b733a461a993878c8f3acc22",
 "31c1d1dcf865ff1b": "6f72a396627e11da8c6b53054124f7ab73842f75b2b23f61e57f88597495d55b",
 "31fee64fe952a47e": "4df77d8cc52dca8d2b1d00881be490472307b4adcf1d550c6df7db9bcd689d93",
+"32c03a10dd662aa0": "5d6f29f2bdfad8d3a25153b7e9f4067fbf0156d7ecc00efc6b2f6ea72615fdf4",
 "32cbefddda43932a": "65cffeb2890f26b19c068d8d22094211f83b1ab926cc61b8d54eda7392030bc3",
 "32dd4b3e4731d728": "412fa8b7c25cae14247c2c9d4bee8f49b0efb62cd8ef27ba36cad8392c5e3cd0",
 "330ce4de87b90e8e": "43b31ec1cf32220d3bbea09fcfb9a43dc3808ef0c7298391724f9dfd11f74277",
@@ -176,7 +179,6 @@
 "3414d480c93d2484": "489ba1801912eb5afc7ceb2d7e36152c93d4f0cfffd4016adcda3a647ec71f09",
 "342b918741b7231c": "eb06e97dde4a027bc5c4769c6d19ffa77da3380fd8dc7651280450537253a0e9",
 "34591a6871f87f4e": "b8329fbe0d50811d8c4f6059858adbcf658a4c487a2b46cf190fb8a895d03183",
-"355665b4419ab81b": "720b5910e295253d190d5605230ee47265b91acb5e5ec7005deae3706178c3e1",
 "35a5dade2916139f": "{\"own_tex\":\"d8a3f93a38ecf5c389255013746196981c36dc49d5b0ad9fc69259d8f7acb4fc\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
 "362763033bf6628f": "sound-v2:53e994d9992a095be6f14d559a0528a4865e91ea885fdd6560cefcf2d34b0038",
 "36746c6ec9dd52ec": "95b924fb44276f5e781fec1576a432388f9737a25c296c9f559fd421dd4b185f",
@@ -198,6 +200,7 @@
 "3de4896de5b234ee": "25a9c5677f104d752b9f6b02145896f821d678449aeb959141074af403ba756e",
 "3e3e1eff5d02e779": "add20bc44d92fc08eaf79deb88172de5a4995054b71911b97f217e3ccdfe9626",
 "3ea3080fcfba8081": "7534923068f32cce712a923e7421c0aeee7d5d17ce6006298aa1b6ae36ab45ea",
+"3eb2f58cd04f92c5": "e06bdaf4becd2f24a271e1a44dea740c39cebb7c84d363781f78c4aaf710c4dc",
 "3f1cb82e599fdf31": "39e7f2891c2c4f61fba6247b705198958add04d06107211195e8773d70730de0",
 "3f508c5563dc12a3": "8ae2971ccb96475288fab6c6d1d47cb7a953eec3eed63b88a82201c6c409dbe9",
 "3fc1e1a73c747360": "d552de3d32870c4ee1560f25f10863e1365683e5ed045357c15393f374f20ee1",
@@ -252,12 +255,14 @@
 "51a9da8b892a743d": "8ef11433234106f12a3ed3d7785de769825bef296355b78be4ec357f510a04de",
 "51f5e6877b71d5f5": "a6275b50fad02578479b38877e8cfa132419abaa9dd58f588f6e96dab630be77",
 "520e2e5a7a0cc31a": "sound-v2:578f485489dd7fa8a953ba25150911ad123b1d8120cb53661dad3413b6aa4fd2",
+"5227538b65e2a86e": "b1bb388d764277d163772cae1c4f1959246f7d7140e066598262fdc328ead38a",
 "522a92490680254a": "35a7a0eb13c1266fec7db6c6c1f5804790bdf959fa228482b86eae70a95777a9",
 "5281b2cf15967257": "b60274ee2dd9932620ab8f5fea55584bc1c23a306014ecca9a9734097d496c4a",
 "537f6e48f7a7f424": "5b81fa19b579695f18ba12e91489b2182969a7d9ac27f0cd82735ef6c26b65da",
 "53b719293549b9f8": "sound-v2:e9372e1440ca3f4ad588c0ee62566b81e50f09dfa14fd8ac966b1b2864e173e1",
 "544cae07c60b17bd": "3d2ee4ea50fe3b9434d8b37ca72fbd995fe4a9b798a5fb8abb82cdd11e3c88a1",
 "547f8c21d8461fc4": "16e91c70f8fa48838827000043a37ee2f53180523b20ec2671137f600347ca88",
+"55041ba2ec7ec54d": "d1246a3ac92299aa5401b83bfdfff4193d740765f86098c65722ad63c9f777f3",
 "55066c02003cfed1": "95a9b680a9679f77ff00c7c1fcd8ac32fbd4853afb32b9357b77157b96092558",
 "556c970b61aa760b": "e5f1c4ac5001f4703f7532cd6e2c683e01a4464afbd8c97dcc702e7389c3d29b",
 "5583de2a1d03fed2": "881f3f3e8dc037d6a929d1f7c448911ef1b8829e021f97c08cb1ed423d6a3352",
@@ -278,7 +283,6 @@
 "5bf0c965ce3b0b51": "2ea8cb272e29ba3455d4e5fc9910ee0f493bd0e9694fa889989b472eec9c4ad1",
 "5c34dbb907d9477b": "6deb279fe5a8da80307e0c465168d0a4259bb86e588a62a40095b8ca133c696b",
 "5c37c6911021ab88": "d1f6b5658539c55f45e55e411e162cdf809365cbbc80657f2eb9e7a5d3595cfa",
-"5c3fb5a1b2c0a469": "f7422d58ce71726792f3f5f97679bcd2dea9479eeb936131f1153cf326085762",
 "5c5fa3b9deda3700": "ForestPackets.mk._flat_ctor",
 "5c9625e73a7f9861": "4ed35c6770900faaa92667beae405bd5ef186adf5095ba1bd618a3fd277aca80",
 "5cad9f93201fea71": "c968b57caaee179b08be4ed56f6d782540703b7c0a89bfef9684fd55efc15fe7",
@@ -310,7 +314,6 @@
 "6676daab576db0f0": "c71ff247d5c5d2bc5016df6637582022756aeaeaca14638b962c1fa44dcb567e",
 "66ad087d9de9e228": "36a83e2108331c68da210546a666751984acc67f8a1192b60dcb10e38ff11497",
 "67521a08a5fb8435": "8bf9a8e629b235cdea33ece89f556afad1befc1c49947784b409b831765fc1dc",
-"6769f0fabdde634d": "b149ca1a48e886523aceeb11f62568bc5f9c0b2a2f7af27716315bea3699eaac",
 "6813f65b732a345f": "{\"own_tex\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
 "682547ac14c2dfdc": "ff9340c135fbd65b83613647e04b63d994365712afc74cbc28a177493457734f",
 "68fb95beb88e64b4": "5c3836a7ea9faf490fc7ba418a57f99145b7818907fe10453c5201db026820e6",
@@ -322,7 +325,6 @@
 "6a952aeabf709220": "sound-v2:598faf697f2790e64c4f16ba2c54f9f8274889ec4da5483044c4a5560ed1c519",
 "6b50ac9b1a75866a": "edded0ed5cfa49a5cb898995f91d93bbc622a3cf0cdf578081581d09afb7e96c",
 "6b96627a2204af26": "sound-v2:91e0dc567536a27cbdea6d3a415fc4471074fe6568ad16a977005b619fc10e87",
-"6bccb72f8ca165c4": "ffed2e5c6e9ac25d03b1b56398a5e0d01e059fea5d2012201834b7c4a5ab1e48",
 "6bfe0fea51cf156f": "95df316b55cada18e2a44bc46fa1e208602eecd0d589e860d6567a3b447a93b9",
 "6c48a8817224082e": "ba82d8913a48a84fc35a09f1a7f080eac62b9e212e71988f81fab64b53d86e20",
 "6c6adfe524419402": "106e71ee77158b49facbd50439b0db09702e1ce2d8017544176644e6796c7f21",
@@ -344,6 +346,7 @@
 "72b94cc476ae92c3": "aba0f6aabe6a38966f74169d3ccfd14728d02a53206f237baeee7813dc737b96",
 "72bc0184b24309dc": "sound-v2:58df96332337a25472f452376fcf20d7aa90dc799a5ea9616eb182310cd3b428",
 "72e7b66c92eb42d0": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+"737415ad33d16bb5": "1ff9380ff10eea0adbc0e7a86ce9a4f362c6048245272f462999b9454e067c02",
 "748cb8fa17fbf6c7": "56c60ab51febb6e592f47ea11adda80ef735a118a30806a8a8589c86f8e245e0",
 "74b8ec352e36cd73": "0866230028aa7b6d5f740555dc6a46f66929faa1ad97c0bdfdbf3b7cb4a27a6b",
 "76672208773f4280": "1da2c75fa18757664f4cf1bc508c90bdf52a2a23d03b7bf2488badfdbd82557d",
@@ -399,11 +402,10 @@
 "8985e57d2aed7799": "d6cfc33d9588af7ed32ac1faa03c73ea00b344b88111bd470b97b10026b00fd2",
 "89a6d8bd069c22e5": "2e208572237a21e28e7150444bf0428ac4e4529c23e6db94c1d2513b2e4885d7",
 "89b71d38e5ef0f3a": "4ff82bb476d15530e36cfe980d9aef69bcb0640fbb950d5d0c6f0cf8455fc734",
-"8a206bc5996b8677": "d7630f7d14600fd79c8a2319de0a6ce1b7ee0613e3046e47159c9891112d4c15",
+"89da748a0079c27b": "9d9332118c0a8d405cf09d76a2121663a63cac3bcd5bbea11afa55ed06c042af",
 "8aafa53289c3b42f": "b09759e22d45a6aae3c65f3be43b8036c74c887dc1716f9835706086ca56bca8",
 "8ab9b51e49f278ee": "d47f2e08c8deeb3293abd160e6fdd20dbc350824867470d4b129f8f27ffcfa1f",
 "8b9481f971053f4b": "464d14fc2cafc50f6b791bdcecc25057c88c4ae367ee94c6515a3f6b6d1225aa",
-"8c02ec101de39461": "7447dd552e879ea206e3bd5eca09c0f3ff94edf60bac7630dd2d9a85ca7dfabe",
 "8c11867fccea50d0": "2a28c37a5b4c396d02cb08d507d53c9dbf17bb963803055712e5c22644fa4e69",
 "8c81a72dca243c7c": "{\"own_tex\":\"866debfc85b654ed6552655d0363f51c8dcde7383a1df029307c979bb987129e\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\",\"offshoot-allocation-errata\":\"2a477832d3c9b8fc1ef85c0e55a1a1671542c9f241b3ccac5c764469860f3978\"}}",
 "8cc0639ef937630c": "60a516bcd1ce88b7ed65a8f3248d92a4f3501a7be3521a966a7054e2493ea30e",
@@ -434,11 +436,11 @@
 "977a744aa40759b0": "37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926",
 "97aa88db60102b8c": "f27913bf4bf478ea0922fb2b92126f073eadfa3b7c0fbb992a98bcfa8a2e5e68",
 "97bcff9d7924e5b8": "566d8afaddf3a996f64c19d829ccc93186a2708f46aad77fb7e5f18db96ed818",
-"97c7edf0491ee54a": "5d094ba2a7fdbedb73a1112710584e280203684e0eab8a655b1c0bbd276787ee",
 "97f8f77ae03f4952": "50404bee92b81413949dfa4f2a1d4aeadde377cbbea10202cbf5a0eba8b373ab",
 "9893855fc2747893": "550a66e260a18ae510c1defb4a6ee2c9d18ba2e68932084cd885f739399d9210",
 "990d3244305cc288": "{\"own_tex\":\"55a0605ec8553b71869312dc9ef0e5f2650fdca94443669f67301a0becc6b87e\",\"lean_semantic_closure\":\"41aac6f46e08a49c0ba82d40504820e9c446871bc031515952bf3aa6b30c8151\",\"lean_relevant_definition_descendants\":{\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"StarConfiguration\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\",\"StarDemand\":\"fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93\"},\"lean_relevant_dependencies\":[\"OffshootMask\",\"PacketMass\",\"StarConfiguration\",\"StarDemand\"],\"preamble_tex\":\"\"}",
 "991306e963171151": "4d75d0379347660cafbfe206c59edd937dbc67eac70ad9e0fe8374b678662147",
+"9929de3c396c5c77": "5233251aee3b3436cc5334b9a680e1575df46b5d7cd2536edde066cbeef6d2ad",
 "993f34eda8f6f41b": "2165d45964c71b85e4cddd2561745c7faee85cd7ae8c638ab2f54eefae760fd5",
 "9a300d0bc9ca41cc": "{\"own_tex\":\"477ed4c058b89226b95ee6d849ef88fc3a2d55accf60b336366d30049a227204\",\"lean_semantic_closure\":\"75245bf7a4e4899de9b007b2b6abb88e9783771539a1f8a267492ba5300eeace\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"ForestPackets\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}",
 "9a340e4628396845": "8f7e50f892b81f2485ad9f2a2c7d00c82db4af48eaf56055ebd37cb4fd855d62",
@@ -462,7 +464,6 @@
 "a2793bd4133c4ebe": "28d3b1f3b0fc7fd023932369a1f4df70de7a44bd927415eb0543a6dcee823491",
 "a2d69dadacb2d2b3": "512a3a05192dacc6ea059eb2c439684b72eeb5d5b34cde7e5611e9cadc0c70df",
 "a2e0d23ce76b467e": "9616dceb647f26b5804bcf9366abd5f70a5c7f00eed9509d146da684531c9037",
-"a42a8d8386126e2d": "worker-result-local-closure-issuance-cycle-27",
 "a442813cb5cc20bb": "1835e684168d31d384cf5206c8eca6165abb2ce43a6592bc782320821b66e786",
 "a51a6d22f338e5b4": "e32541aa89da40d2c06905e620bbe6d9fd8b88db246ad8ad929cbae4d970d22d",
 "a5bb7706472be1fd": "{\"own_tex\":\"f4117b5b6b89ef677aa04ea09fb7cda401a568d7729b1dc79a2b6d4ccb887ecb\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
@@ -486,10 +487,8 @@
 "ab19fbd3649f726c": "c72a8c69f9d4c99cd7fff7ec7f588a9bc3a27c45e14043dcf0d3c7b036ba2a24",
 "ac7e69a565f5df61": "74e1d3010f3cec5a7a88cfdcadf817d52db9d0528430eb9ab206b6221900f7e4",
 "aca288fcbbce73ef": "sound-v2:d998f7894ddba45596668ae404837b5c41791cf638145572e595a91d1621aeda",
-"ada835052b008719": "a46ad4ec8761eb7f8ce34d6a869f4f2d63345e5140ca98898f5ac006c15bc74c",
 "adf8424ef0ffc9da": "bea8dce1a6565962175677049044bc40a32b464c68a713dc5bd63816b1b4a939",
 "ae48ce03e221dc39": "0dc64072f38468f5ac3b938cc73af88b414a37a66c0fed122f6219d3c0a2ec10",
-"ae4e047ac851e1dd": "73aa15f15b029fe4373fc083213febc2d2dc37eb935e5ac98bae53ef47ae9417",
 "aea6ab6e3bbae60c": "6062eb311de6e920bd5a69e657f31a35387068d9ea0858d63c61a600bbd17111",
 "af142318b06c9dd4": "cc9208f64b2f50a59fae26fcd3e43d6ed9b8d9ede21336e68882187d9d4c5aaf",
 "af1c2f3613d4bc19": "{\"own_tex\":\"f175208818b67c64c943adf987744c68b3e9354526dbb28b2f891b55f5de4fd7\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
@@ -509,8 +508,8 @@
 "b4d6556d85ecbdc3": "17d4471640d266878bbecb778782fe78c386f4fa504054ac445db476f714ebe9",
 "b55e6988a5f130b7": "9a95f9480a9c4618ad775afba3892846399be929fbe5a8848642debe19f9cb49",
 "b5da5b7a41f8d4ed": "8f2349816e8eb7e76ce0062d1c030e480e8056529b5c05adc2788be846029c0e",
+"b5f9fe0297cc474f": "5ab5f2cdea96b077df6d013a999ed90b7972ec957bf9b6f80589888e87a6f6b7",
 "b643b7e9698ac13b": "69e270270f5468f4a4cc6b7763658e6c8cb9336a1cf93ec6a9d1457e7af6ae8c",
-"b67c62ffcf345690": "5cc32aa78eeeb5b926fb37ae97eafbc6bc607140cb10afec657a71c86e1a0242",
 "b6e3b82ef57716c3": "3656fc5baf319f785d9977b1025e0a8b14b6b998adfab9936bb6680e797af139",
 "b730980d747cfe18": "8f1a68e44a7021e2f4b5b2f4862fe132031a52fd1946d902fa5c52982a56c00e",
 "b766dfda763efd09": "MinimalPacketObstruction has the same nonnegative rational mass hypothesis and nonempty induced packet-critical witness. PacketTrim preserves the same parent-fiber weights and mask inclusions, including pointwise membership for every originally exact vertex, even in zero-weight children. Fin-indexed families are finite palettes up to reindexing.",
@@ -521,10 +520,9 @@
 "b997510b31df8a13": "6afec33e0fe0fe307a8afef71c4f162bd184fb8d6de51945616b2085d1c08c4f",
 "b9b6e2bee55757d3": "000afbe7e13d80aa5a6c5303090b2df8836dcd08b1b1cad8f0ca8e183c19259e",
 "b9c780dcef74c637": "e64ce35861370ddb5d7e1cae7db6f22f2a24f3efe33f490f5f18c50f8f072fa7",
+"ba6db5846b68b1ad": "e16f5c48d8e8edd65b7b779b0afa6b62e0b4141227ab163b998f54515d664312",
 "ba9bbb111c060fd9": "sound-v2:d74c21fe20588c5609f4caaabfe02e130440fd98c0d75991e3c6d286d95b6ad8",
 "baeacb390082125e": "e9f8e68079308a26677e1e9a4e31b97f488b1eb3451731485a2da7900e40304e",
-"bb06db47be244da5": "7d4f188fa605aadabe7909f8430cd24f7ec68e7b48edf63cead9e9d518d1ee14",
-"bb26cf874ae8af33": "c3e1c008bbd9c1b9ae75f684fcbefe094421d88adcc937024a033e801fda46b3",
 "bb4a5b9ce848805c": "56900660408f68b50e55fc7663f38b237ca6b0d8008fc8daa101545050af7821",
 "bbc1096afdcc9d1b": "{\"own_tex\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"lean_semantic_closure\":\"a146dfa618de2816b7805fb33a0ecd9c397557407308f7e0a23a1a90f0f07c62\",\"preamble_tex\":\"\"}",
 "bbcc0b10f899ecd5": "d7210e74fdb91a724662ac0bed7e4556ae2728ae211e0a220688449f19aa5521",
@@ -602,6 +600,7 @@
 "d912807ecae3063d": "1ba6952262b7714d76acf69ea3f7b5b16442ea3d92513ece7cec6c99ec2ba6fd",
 "d9287111fc33143f": "sound-v2:e59a40f49d547210631d472ecc96f8440a334ae6487eac35e01e9d35aa2cf5c8",
 "d93b04795e411599": "99c8845326b5e0da31458630a5c4a2efc61875fb20c61d40dae8f121ee4587e1",
+"d969c71f16d6418d": "df49e388cde9efd7b8a6ed9cbf44a21352e0598818eefc56c4b92e98d13f70c1",
 "da0db263fc8afd28": "fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf",
 "da4fc0388adf0949": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
 "da9120788316ec18": "sound-v2:92ba0a0f2f52d006cfdb374c5ab32ffcc09e0825dad7e28612dccbbb434077dd",
@@ -615,6 +614,7 @@
 "dc88c34dadaefcc0": "sound-v2:f5533b85087d43c22b976d63f9341face2fb4589eae48b0940d1f602a7238f0b",
 "dcbabda85544c6d2": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
 "dd0ab15c45d1d3f6": "5d7b4b2b9d57ec5fa972c52fa03bd7d45bd68f1a637c1abd28685a633cfc6190",
+"dd18a1cbb60525c6": "worker-result-local-closure-issuance-cycle-28",
 "de2ea60e50ff904a": "a3b6ac381271932d79871e147e8515d8b4ffa7d69e8bbaed287ca03087907ae3",
 "decc4dcdcf36e35e": "26a82968c9465a02b2ecf69836379bc2a9caf1f4ed2dcfb1e5f228b99e96a803",
 "df639288331f6428": "7658d74d2ac221f149e2f9488ecd278952c44060c9f3d63e7cfb9eba3f6dadd0",
@@ -665,6 +665,7 @@
 "ee02f487b7f84855": "{\"own_tex\":\"bb1399cb58cfb29ebec31b57c27664457410d33d7affede02f5cf7feec178592\",\"lean_semantic_closure\":\"54c60ff3d23d9c24cf05edfb72d07e2a52d54fc6a70d6e20f127c80703ce5c49\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
 "ee2ce2f5dcd70261": "281b44a155dea8ae224731adf917a41fab4b21cb2213a72f1b2ff490ccd13790",
 "efbbdc31b00cfa0d": "b7da064e95aa3b533bdce515138a54dfef70669be22a89b4b7be34eaf8f2f14f",
+"efe1846bbb5fb893": "8fa6018c073bad850571e481361e78832de9c4a66a7d165bc0b1647689027b62",
 "efe62d7895f07ead": "f879167012e7d292406191a3db949bf2ad2125ee9c8471cf1235b3e1296e4fac",
 "f12e0b113e509ea5": "5ff33bd20b9b67877fab05c514a0cf71fd0016dc6df64bce5e6ec9bc65149ef4",
 "f16f3d7a9f14d73b": "{\"own_tex\":\"fb9d2ce4b8e55ce90e9147a2ff6ebe1f470a7a15dc115924adab2e6c3a130742\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
@@ -697,17 +698,16 @@
 "f7f477e303e02553": "da0757997edd32d54f6df9ab82612d9857b192c2075cb97ec63ec83fd6b7eb3a",
 "f8947eed926a602a": "0658b1a44b3384f63294c526d0abc35e58520a4dc296960b917d88862b7f51a1",
 "f89efbe11f472a44": "6dcefdfcbcf064afad7e5caf4f5aa0114af5cd908c210b3894e654554f52d5e1",
-"f90ffd3c06fd1c99": "c13a6fcf6ab253bf3644f2e6f77a52b78203c8f7c0516fad5d6f0e142ca6bc28",
 "f955cd2be499214e": "a46e05829c2dfc6f1433753228f79651f1367e33bb58d4141d123bb7b5ee85b3",
 "f9609acf8b9c054a": "65240881c2c4ef0f5151099963604efbcbc6ffb4183c8d80e0475f51ccfb24ad",
 "fa4ec1f719961d58": "5ab4b28f0cc962585731056c5bd2d92b4a18d26940e975bcf41f007d251c7177",
 "fb62c4dc09ef8b5f": "9c5cffbcc28533837415e30ab1deb45ca50e589e58924ff89f801467d6e29f51",
 "fc4fbff116c42b5f": "19c551019917757ab09baee4f2cba944f1c3a1ecf889e39b875eae26c2722136",
 "fd0f5adc9883bc17": "bc10a89c90129401412c06108be7d314e6af96aa956ff0a5006d990a6ba50477",
+"fd59caf077ac9914": "c9316dbcd691f559afca21e7b193a69950b40d979fd8ba1e191cd5d6dfce2bb7",
 "fd90700a63e56b2e": "39945b35c6e2cffd614c13453c42841dfd27169bf699cd9c9c95c1b202b42524",
 "fdaf5613372401aa": "afc3b1882110be6fc63e3f17ab26251a97aa43b161a2246be46d56e79d096cce",
 "fdb02f2b60807426": "d0c97000cf29db2d16b069bdd7cebec34043f5efa605ba57847a48edfdd63f93",
-"fdcd1fb8d26fe0ca": "168a8c45a558adabc7d0b5ee5037629bd1d9b0d3e5dc51cecd7a10ec6511c7b0",
 "ffc6f535bf17a075": "f7186343fa8bf6d1339ba33d4e003670b80f7817cc3ee93af65ee04a59e009e2"
 },
 "$pool": {
@@ -826,11 +826,6 @@
 },
 "visibility_manifests": {
 "$r": "4fba8075c60c63ce"
-}
-},
-"0274951e11d248c4": {
-"exported": {
-"$s": "f90ffd3c06fd1c99"
 }
 },
 "027a97888416887c": {
@@ -1097,6 +1092,61 @@
 "semantics": "principal_assumption",
 "visibility": "exported"
 },
+"0879253061d01202": {
+"accepted_at_snapshot_id": {
+"$s": "dd18a1cbb60525c6"
+},
+"active_decl_hash": {
+"$s": "a817e0fc4e02ffb9"
+},
+"active_statement_hash": {
+"$s": "31bdc74b633bed41"
+},
+"approved_axioms_hash": {
+"$s": "dcbabda85544c6d2"
+},
+"axcheck_status": "Agreed",
+"boundary_theorems": {},
+"checker_script_hash": {
+"$s": "4a9695e602e92476"
+},
+"closure_version": "patch_c_v1",
+"kernel_axioms": {
+"$r": "1980968932da883d"
+},
+"kernel_semantic_hashes": {
+"$r": "abb99e79d68cc142"
+},
+"lake_executable_hash": {
+"$s": "6eb9202e934e0861"
+},
+"lake_manifest_hash": {
+"$s": "bf3ed8814aacccc4"
+},
+"lean_executable_hash": {
+"$s": "5a2778d0a0ed328c"
+},
+"node": "StarReduction",
+"node_certificate": {
+"$r": "6c1075412fa92bde"
+},
+"node_certificate_evidence": {
+"$r": "37b61047aa87b0bc"
+},
+"preamble_hash": {
+"$s": "65d9bc3c0ab72cf8"
+},
+"seed_support_definition_deps": {},
+"seed_support_evidence_root": null,
+"seed_support_file_hashes": {},
+"strict_definition_deps": {
+"$r": "f764ffc4f535ccd6"
+},
+"strict_theorem_deps": {},
+"toolchain_hash": {
+"$s": "da4fc0388adf0949"
+}
+},
 "0898213e43478b2f": [
 {
 "$r": "664f5918cd0ae343"
@@ -1150,6 +1200,16 @@
 "$s": "7b1c36922e2df393"
 }
 },
+"0a59ee5ba99dc294": [
+"ArmNormalization",
+"PathCoverage",
+"PathGluing",
+"PathJointLists",
+"PathReduction",
+"PathUnitAllocation",
+"PlanarFaceBound",
+"StarReduction"
+],
 "0aac9b9039cc8bfc": {
 "consumer": "MainTheorem",
 "declaration_kind": "theorem",
@@ -1163,64 +1223,6 @@
 "reached_declaration": "Discharging",
 "semantics": "principal_assumption",
 "visibility": "exported"
-},
-"0ae0b4bf8829fc48": {
-"artifact_bundle": {
-"$r": "c22dd7ccc12b88f7"
-},
-"artifact_bundle_root": {
-"$s": "bb26cf874ae8af33"
-},
-"axiom_policy_root": {
-"$s": "7b67735588a1364f"
-},
-"build_root": {
-"$s": "8a206bc5996b8677"
-},
-"certified_node_root": {
-"$s": "8c02ec101de39461"
-},
-"declaration_manifest": {
-"$r": "5262f36dc9ec6332"
-},
-"declaration_manifest_root": {
-"$s": "0b6fb2a02502b505"
-},
-"dependency_certificate_roots": {
-"$r": "13d861004e9b87de"
-},
-"exact_use_witnesses": {
-"$r": "9c8de1c88e401639"
-},
-"local_module_root": {
-"$s": "6769f0fabdde634d"
-},
-"logic_root": {
-"$s": "97c7edf0491ee54a"
-},
-"module_name": "Tablet.StarCoverage",
-"module_owner": false,
-"node": "StarCoverage",
-"observed_declaration_uses": {
-"$r": "0bc5d7ab6f620132"
-},
-"principal_declaration": "StarCoverage",
-"semantic_root": {
-"$s": "e9da6bfa3c7b7930"
-},
-"source_sha256": {
-"$s": "6bccb72f8ca165c4"
-},
-"toolchain_root": {
-"$s": "15a30781f68b891c"
-},
-"version": "node-certificate-v2",
-"visibility_manifest_roots": {
-"$r": "0274951e11d248c4"
-},
-"visibility_manifests": {
-"$r": "911f2b7491e20d2d"
-}
 },
 "0b1147078d67724b": {
 "FinalCharge": {
@@ -1400,6 +1402,13 @@
 "semantics": "principal_assumption",
 "visibility": "exported"
 },
+"0eec4d24638c7974": {
+"level": "exported",
+"sha256": {
+"$s": "0e489c9e6071a88f"
+},
+"size_bytes": 352600
+},
 "0f08bd8d8cda5aca": {
 "level": "exported",
 "sha256": {
@@ -1431,6 +1440,61 @@
 "reached_declaration": "ForestPackets",
 "semantics": "principal_assumption",
 "visibility": "exported"
+},
+"0f86e5926434deaa": {
+"accepted_at_snapshot_id": {
+"$s": "dd18a1cbb60525c6"
+},
+"active_decl_hash": {
+"$s": "31a38f5b6dc721d5"
+},
+"active_statement_hash": {
+"$s": "93ac502bc3fbb94d"
+},
+"approved_axioms_hash": {
+"$s": "dcbabda85544c6d2"
+},
+"axcheck_status": "Agreed",
+"boundary_theorems": {},
+"checker_script_hash": {
+"$s": "4a9695e602e92476"
+},
+"closure_version": "patch_c_v1",
+"kernel_axioms": {
+"$r": "1980968932da883d"
+},
+"kernel_semantic_hashes": {
+"$r": "6b63efd04cd923b5"
+},
+"lake_executable_hash": {
+"$s": "6eb9202e934e0861"
+},
+"lake_manifest_hash": {
+"$s": "bf3ed8814aacccc4"
+},
+"lean_executable_hash": {
+"$s": "5a2778d0a0ed328c"
+},
+"node": "PathReduction",
+"node_certificate": {
+"$r": "ab2f1cb08bdd2f49"
+},
+"node_certificate_evidence": {
+"$r": "48f7a83c7b416596"
+},
+"preamble_hash": {
+"$s": "65d9bc3c0ab72cf8"
+},
+"seed_support_definition_deps": {},
+"seed_support_evidence_root": null,
+"seed_support_file_hashes": {},
+"strict_definition_deps": {
+"$r": "4bcc14eb030bac17"
+},
+"strict_theorem_deps": {},
+"toolchain_hash": {
+"$s": "da4fc0388adf0949"
+}
 },
 "11052be1b4db04c8": {
 "kind": "theorem",
@@ -1596,6 +1660,20 @@
 "reached_declaration": {
 "$s": "65938e2f6fdc3fd7"
 },
+"semantics": "principal_assumption",
+"visibility": "exported"
+},
+"1768526d9c79d4f4": {
+"consumer": "MainTheorem",
+"declaration_kind": "theorem",
+"membership_witness": {
+"$s": "8aafa53289c3b42f"
+},
+"owner": "PathReduction",
+"owner_root": {
+"$s": "2756d1cfb519f0d4"
+},
+"reached_declaration": "PathReduction",
 "semantics": "principal_assumption",
 "visibility": "exported"
 },
@@ -2359,6 +2437,12 @@
 "kind": "theorem",
 "name": "Discharging._proof_1_13"
 },
+"24079bb4f2fdadaf": {
+"declarations": {
+"$r": "f64b899a8acec36c"
+},
+"level": "exported"
+},
 "253ed67657f47086": {
 "consumer": "StarLists",
 "declaration_kind": "theorem",
@@ -2391,6 +2475,53 @@
 "semantics": "principal_assumption",
 "visibility": "exported"
 },
+"262b3bb928eafa62": [
+{
+"$r": "0aac9b9039cc8bfc"
+},
+{
+"$r": "adb23014d4826617"
+},
+{
+"$r": "52ef5ffe2aeacf44"
+},
+{
+"$r": "fc2e7a8ad1c260aa"
+},
+{
+"$r": "a5709e449d480676"
+},
+{
+"$r": "16960694caba7d4e"
+},
+{
+"$r": "551d3c0a56357674"
+},
+{
+"$r": "16d81e4ea0051870"
+},
+{
+"$r": "0ec9636b914db585"
+},
+{
+"$r": "7c42452388a4c41f"
+},
+{
+"$r": "12cb1cf5575c4b69"
+},
+{
+"$r": "1768526d9c79d4f4"
+},
+{
+"$r": "cba0dc56f2a3a3c7"
+},
+{
+"$r": "ad615f8834191e4f"
+},
+{
+"$r": "ac67a32f2e0cd264"
+}
+],
 "265766f78a1dfcae": {
 "artifact_bundle": {
 "$r": "0b8bb2b75e85382a"
@@ -2995,6 +3126,29 @@
 "semantics": "principal_assumption",
 "visibility": "exported"
 },
+"2f7a6ff06be12008": {
+"EffectiveDegree": {
+"$s": "67521a08a5fb8435"
+},
+"OffshootAllocate": {
+"$s": "0e25d6d22ee5222a"
+},
+"PacketCritical": {
+"$s": "9e9dbb509345c91c"
+},
+"PacketRestriction": {
+"$s": "89a6d8bd069c22e5"
+},
+"StarCoverage": {
+"$s": "ba6db5846b68b1ad"
+},
+"StarLists": {
+"$s": "0d6cd97852cf0659"
+},
+"StarUnitAllocation": {
+"$s": "044221cb21539dc8"
+}
+},
 "2f814332e82db071": {
 "artifact_bundle": {
 "$r": "dc9e12585bba465a"
@@ -3383,6 +3537,32 @@
 "$r": "56d7c7f09d138c0d"
 }
 ],
+"38432db2cf2bbd11": {
+"ArmNormalization": {
+"$s": "411cb0f32da3d6be"
+},
+"LightVertex": {
+"$s": "a2793bd4133c4ebe"
+},
+"PacketCritical": {
+"$s": "9e9dbb509345c91c"
+},
+"PacketRestriction": {
+"$s": "89a6d8bd069c22e5"
+},
+"PathCoverage": {
+"$s": "5c37c6911021ab88"
+},
+"PathJointLists": {
+"$s": "071022910509e627"
+},
+"PathUnitAllocation": {
+"$s": "4212a7ce5d058c05"
+},
+"StarReduction": {
+"$s": "1d9a68495415096f"
+}
+},
 "384b2fb3f33ad534": [
 "Init",
 "Tablet.ForestPackets",
@@ -3723,6 +3903,11 @@
 "$r": "67c705dd1bea0aef"
 }
 ],
+"40d51c4e2f2fb53c": [
+{
+"$r": "24079bb4f2fdadaf"
+}
+],
 "40da1cae02df02f3": [
 {
 "$r": "de65e2520b1a37a9"
@@ -3775,6 +3960,31 @@
 "reached_declaration": "ForestPackets.mk",
 "semantics": "semantic_definition_use",
 "visibility": "exported"
+},
+"41cf3f44c29219ce": {
+"artifact_bundle": {
+"$r": "b030550df77be11e"
+},
+"declaration_manifest": {
+"$r": "f64b899a8acec36c"
+},
+"direct_imports": {
+"$r": "0983181e0ce270fd"
+},
+"exact_declaration_uses": {
+"$r": "0bc5d7ab6f620132"
+},
+"premise_owners": [],
+"principal_declaration": "StarCoverage",
+"replay_declaration_manifest": {
+"$r": "f64b899a8acec36c"
+},
+"source_sha256": {
+"$s": "89da748a0079c27b"
+},
+"visibility_manifests": {
+"$r": "40d51c4e2f2fb53c"
+}
 },
 "42226b5c264c0992": [
 {
@@ -3892,31 +4102,6 @@
 "owner": "ForestPackets",
 "reached_declaration": "ForestPackets.inside",
 "visibility": "exported"
-},
-"45849c4f36fd367e": {
-"artifact_bundle": {
-"$r": "c22dd7ccc12b88f7"
-},
-"declaration_manifest": {
-"$r": "5262f36dc9ec6332"
-},
-"direct_imports": {
-"$r": "0983181e0ce270fd"
-},
-"exact_declaration_uses": {
-"$r": "0bc5d7ab6f620132"
-},
-"premise_owners": [],
-"principal_declaration": "StarCoverage",
-"replay_declaration_manifest": {
-"$r": "5262f36dc9ec6332"
-},
-"source_sha256": {
-"$s": "6bccb72f8ca165c4"
-},
-"visibility_manifests": {
-"$r": "911f2b7491e20d2d"
-}
 },
 "45f8aaeaa73836cd": {
 "declaration_kind": "theorem",
@@ -4513,11 +4698,6 @@
 "semantics": "principal_assumption",
 "visibility": "exported"
 },
-"5262f36dc9ec6332": [
-{
-"$r": "82e0ab004604a4f5"
-}
-],
 "52696bbea36ee3a9": [
 "ArmNormalization",
 "ChargeConservation",
@@ -5038,6 +5218,63 @@
 "semantics": "certified_module_use",
 "visibility": "exported"
 },
+"59550418b47bd773": {
+"accepted_at_snapshot_id": {
+"$s": "dd18a1cbb60525c6"
+},
+"active_decl_hash": {
+"$s": "c5eba7bc2cf68596"
+},
+"active_statement_hash": {
+"$s": "fd90700a63e56b2e"
+},
+"approved_axioms_hash": {
+"$s": "dcbabda85544c6d2"
+},
+"axcheck_status": "Agreed",
+"boundary_theorems": {},
+"checker_script_hash": {
+"$s": "4a9695e602e92476"
+},
+"closure_version": "patch_c_v1",
+"kernel_axioms": {
+"$r": "542d9542ea4180a9"
+},
+"kernel_semantic_hashes": {
+"$r": "2153646a2ba6e804"
+},
+"lake_executable_hash": {
+"$s": "6eb9202e934e0861"
+},
+"lake_manifest_hash": {
+"$s": "bf3ed8814aacccc4"
+},
+"lean_executable_hash": {
+"$s": "5a2778d0a0ed328c"
+},
+"node": "MainTheorem",
+"node_certificate": {
+"$r": "9e49fdcf141d9c28"
+},
+"node_certificate_evidence": {
+"$r": "da1ce868c582a176"
+},
+"preamble_hash": {
+"$s": "65d9bc3c0ab72cf8"
+},
+"seed_support_definition_deps": {},
+"seed_support_evidence_root": null,
+"seed_support_file_hashes": {},
+"strict_definition_deps": {
+"$r": "f16fa98d2a874662"
+},
+"strict_theorem_deps": {
+"$r": "c06fc8f11e36007c"
+},
+"toolchain_hash": {
+"$s": "da4fc0388adf0949"
+}
+},
 "59ed432a3bfa2555": {
 "combined_sound_fp": {
 "$s": "2f7fe59daf0a8a6f"
@@ -5060,45 +5297,6 @@
 },
 "LightVertex": {
 "$s": "e16f80ffb0e2502d"
-}
-},
-"5a429f0d1c846a6e": {
-"corr_current_fingerprints": {
-"$r": "2cc1a11d367317ba"
-},
-"coverage": {
-"main-thm": [
-"MainTheorem"
-]
-},
-"deviation_current_fingerprints": {
-"$r": "503b1ea86ff003e4"
-},
-"open_nodes": {
-"$r": "80c35dbccf4395a4"
-},
-"paper_current_fingerprints": {
-"$r": "f81feeb0842aa761"
-},
-"placeholder_definition_nodes": [],
-"present_nodes": {
-"$r": "da4a90ff10d13b65"
-},
-"protected_closure_nodes_per_target": {
-"$r": "fa809a5a187fd01b"
-},
-"sketch_proof_nodes": [],
-"sound_current_fingerprint_parts": {
-"$r": "eb18ac7a4e611ed9"
-},
-"sound_current_fingerprints": {
-"$r": "b234cbf0f334a3cf"
-},
-"substantiveness_current_fingerprints": {
-"$r": "1a063b5b4ac236e7"
-},
-"target_fingerprints": {
-"$r": "2cc1a11d367317ba"
 }
 },
 "5a6774af0cd1531a": {
@@ -5223,177 +5421,6 @@
 "owner": "ForestPackets",
 "reached_declaration": "ForestPackets.active",
 "visibility": "exported"
-},
-"5d8972c5b8ee5a73": {
-"accepted_at_snapshot_id": {
-"$s": "a42a8d8386126e2d"
-},
-"active_decl_hash": {
-"$s": "a817e0fc4e02ffb9"
-},
-"active_statement_hash": {
-"$s": "31bdc74b633bed41"
-},
-"approved_axioms_hash": {
-"$s": "dcbabda85544c6d2"
-},
-"axcheck_status": "Agreed",
-"boundary_theorems": {},
-"checker_script_hash": {
-"$s": "4a9695e602e92476"
-},
-"closure_version": "patch_c_v1",
-"kernel_axioms": {
-"$r": "1980968932da883d"
-},
-"kernel_semantic_hashes": {
-"$r": "abb99e79d68cc142"
-},
-"lake_executable_hash": {
-"$s": "6eb9202e934e0861"
-},
-"lake_manifest_hash": {
-"$s": "bf3ed8814aacccc4"
-},
-"lean_executable_hash": {
-"$s": "5a2778d0a0ed328c"
-},
-"node": "StarReduction",
-"node_certificate": {
-"$r": "fe0e5c434f8607e1"
-},
-"node_certificate_evidence": {
-"$r": "37b61047aa87b0bc"
-},
-"preamble_hash": {
-"$s": "65d9bc3c0ab72cf8"
-},
-"seed_support_definition_deps": {},
-"seed_support_evidence_root": null,
-"seed_support_file_hashes": {},
-"strict_definition_deps": {
-"$r": "f764ffc4f535ccd6"
-},
-"strict_theorem_deps": {},
-"toolchain_hash": {
-"$s": "da4fc0388adf0949"
-}
-},
-"5da4bd50c30a6ab0": {
-"ArmNormalization": {
-"$r": "e91d3d5969110ef2"
-},
-"ChargeConservation": {
-"$r": "b14bee46b7b14cbe"
-},
-"Discharging": {
-"$r": "c9f46114a7d2c2e9"
-},
-"EffectiveDegree": {
-"$r": "b530e174cb747e02"
-},
-"FinalCharge": {
-"$r": "39df22c3b89097cd"
-},
-"ForestPackets": {
-"$r": "faaa79a55dd85345"
-},
-"FractionalArborization": {
-"$r": "03fc6133657c0b4d"
-},
-"FractionalVertexArboricity": {
-"$r": "e96e3ff27f78d96e"
-},
-"InducedPlanarGirth": {
-"$r": "a3528ca26e2751e5"
-},
-"LightPathConfiguration": {
-"$r": "7ea1e587695854f0"
-},
-"LightVertex": {
-"$r": "b0a7bcde56964f18"
-},
-"MainTheorem": {
-"$r": "9c0d2294b4659ebc"
-},
-"MinimalPacketObstruction": {
-"$r": "02cc718641516bac"
-},
-"OffshootAllocate": {
-"$r": "9c13fb25e7afdbb7"
-},
-"OffshootMask": {
-"$r": "fd31f42e85df780b"
-},
-"PacketCritical": {
-"$r": "4d26bf1517a78556"
-},
-"PacketMass": {
-"$r": "7bcdb0f2fd3390eb"
-},
-"PacketMinDegree": {
-"$r": "6a0e071fc0217045"
-},
-"PacketRealization": {
-"$r": "6630c48d310bbcda"
-},
-"PacketRestriction": {
-"$r": "64f9de2048f9e4a3"
-},
-"PacketTrim": {
-"$r": "74034f0692709c10"
-},
-"PathCoverage": {
-"$r": "d23f931777544375"
-},
-"PathDemand": {
-"$r": "6e76a6df5cbc59ac"
-},
-"PathGluing": {
-"$r": "a7c80caf2231b7dd"
-},
-"PathJointLists": {
-"$r": "71f23aa7bcf8a370"
-},
-"PathReduction": {
-"$r": "a89904876d5c7ee7"
-},
-"PathUnitAllocation": {
-"$r": "c96bc988ae78f837"
-},
-"PlanarFaceBound": {
-"$r": "8d707ce81fe30da9"
-},
-"PlanarSparse": {
-"$r": "9bcf8d0c89986ce8"
-},
-"PlaneDrawable": {
-"$r": "cd5321aca7fa34c7"
-},
-"Preamble": {
-"$r": "290c2aab5637a9f3"
-},
-"StarConfiguration": {
-"$r": "f940ae80779348b2"
-},
-"StarCoverage": {
-"$r": "cbc52ccc41d9cf92"
-},
-"StarDemand": {
-"$r": "a493a55627bd82a4"
-},
-"StarGluing": {
-"$r": "6fa57889f2c262f9"
-},
-"StarLists": {
-"$r": "67f01639d3e6bc2e"
-},
-"StarReduction": {
-"$r": "5d8972c5b8ee5a73"
-},
-"StarUnitAllocation": {
-"$r": "ec6f1400907b7669"
-}
 },
 "5e29f3f9356bd374": {
 "consumer": "PacketRestriction",
@@ -5541,64 +5568,6 @@
 "reached_declaration": "PacketMass",
 "semantics": "principal_assumption",
 "visibility": "exported"
-},
-"61f7815e7f2aefc6": {
-"artifact_bundle": {
-"$r": "e62bef8fbd44697c"
-},
-"artifact_bundle_root": {
-"$s": "dfdf1c7b74b7849d"
-},
-"axiom_policy_root": {
-"$s": "7b67735588a1364f"
-},
-"build_root": {
-"$s": "5c3fb5a1b2c0a469"
-},
-"certified_node_root": {
-"$s": "1e386aacafd8734c"
-},
-"declaration_manifest": {
-"$r": "e6d4ccca0b211005"
-},
-"declaration_manifest_root": {
-"$s": "537f6e48f7a7f424"
-},
-"dependency_certificate_roots": {
-"$r": "a71ad5201ec09757"
-},
-"exact_use_witnesses": {
-"$r": "a9f08d7a55ec715f"
-},
-"local_module_root": {
-"$s": "3f1cb82e599fdf31"
-},
-"logic_root": {
-"$s": "ada835052b008719"
-},
-"module_name": "Tablet.PathReduction",
-"module_owner": false,
-"node": "PathReduction",
-"observed_declaration_uses": {
-"$r": "38383926e61a01e2"
-},
-"principal_declaration": "PathReduction",
-"semantic_root": {
-"$s": "bdf8c1752df41b9a"
-},
-"source_sha256": {
-"$s": "31a38f5b6dc721d5"
-},
-"toolchain_root": {
-"$s": "15a30781f68b891c"
-},
-"version": "node-certificate-v2",
-"visibility_manifest_roots": {
-"$r": "781e32eb93e2b1d0"
-},
-"visibility_manifests": {
-"$r": "dc67307910751a23"
-}
 },
 "622564569ba186bb": {
 "ArmNormalization": "Pass",
@@ -6186,6 +6155,64 @@
 "$r": "c0b604f656cafd15"
 }
 ],
+"6c1075412fa92bde": {
+"artifact_bundle": {
+"$r": "398eba532ded13e1"
+},
+"artifact_bundle_root": {
+"$s": "c8d27e531f886af6"
+},
+"axiom_policy_root": {
+"$s": "7b67735588a1364f"
+},
+"build_root": {
+"$s": "5227538b65e2a86e"
+},
+"certified_node_root": {
+"$s": "1d9a68495415096f"
+},
+"declaration_manifest": {
+"$r": "61bbd7a85f4385a9"
+},
+"declaration_manifest_root": {
+"$s": "c05fc7221bc6cb93"
+},
+"dependency_certificate_roots": {
+"$r": "2f7a6ff06be12008"
+},
+"exact_use_witnesses": {
+"$r": "623e8c5ad5038878"
+},
+"local_module_root": {
+"$s": "be525a4753f12c65"
+},
+"logic_root": {
+"$s": "2963ea35be694149"
+},
+"module_name": "Tablet.StarReduction",
+"module_owner": false,
+"node": "StarReduction",
+"observed_declaration_uses": {
+"$r": "4ba0a2dbce55b793"
+},
+"principal_declaration": "StarReduction",
+"semantic_root": {
+"$s": "4f31e0a6b9c85b80"
+},
+"source_sha256": {
+"$s": "a817e0fc4e02ffb9"
+},
+"toolchain_root": {
+"$s": "15a30781f68b891c"
+},
+"version": "node-certificate-v2",
+"visibility_manifest_roots": {
+"$r": "c1788520bbf7760a"
+},
+"visibility_manifests": {
+"$r": "9f875de755e9dece"
+}
+},
 "6c1821f476a93933": {
 "InducedPlanarGirth": {
 "$s": "edf466177debeb32"
@@ -6193,20 +6220,6 @@
 "PlanarFaceBound": {
 "$s": "42d32b346ca92809"
 }
-},
-"6c7ccabb7a4fe8f0": {
-"consumer": "MainTheorem",
-"declaration_kind": "theorem",
-"membership_witness": {
-"$s": "8aafa53289c3b42f"
-},
-"owner": "PathReduction",
-"owner_root": {
-"$s": "1e386aacafd8734c"
-},
-"reached_declaration": "PathReduction",
-"semantics": "principal_assumption",
-"visibility": "exported"
 },
 "6cb596dd29403da6": {
 "declarations": {
@@ -6270,64 +6283,6 @@
 },
 "visibility_manifests": {
 "$r": "fb3964e3f355ca29"
-}
-},
-"6cd5094364475792": {
-"artifact_bundle": {
-"$r": "dfc9ecb17e9235cd"
-},
-"artifact_bundle_root": {
-"$s": "b97a786507dd00d4"
-},
-"axiom_policy_root": {
-"$s": "7b67735588a1364f"
-},
-"build_root": {
-"$s": "0a7dd5ace7f1702d"
-},
-"certified_node_root": {
-"$s": "fdcd1fb8d26fe0ca"
-},
-"declaration_manifest": {
-"$r": "84fc9c303af2c8d7"
-},
-"declaration_manifest_root": {
-"$s": "871e25d5012c7ce7"
-},
-"dependency_certificate_roots": {
-"$r": "7e07d1f0ed20b74c"
-},
-"exact_use_witnesses": {
-"$r": "b6f920dd9a725f54"
-},
-"local_module_root": {
-"$s": "41db81cc267bec4b"
-},
-"logic_root": {
-"$s": "14f5a9364d75ad2f"
-},
-"module_name": "Tablet.MainTheorem",
-"module_owner": false,
-"node": "MainTheorem",
-"observed_declaration_uses": {
-"$r": "ac62e2f056672cb5"
-},
-"principal_declaration": "MainTheorem",
-"semantic_root": {
-"$s": "936099fd78bff937"
-},
-"source_sha256": {
-"$s": "c5eba7bc2cf68596"
-},
-"toolchain_root": {
-"$s": "15a30781f68b891c"
-},
-"version": "node-certificate-v2",
-"visibility_manifest_roots": {
-"$r": "db0409a98f0eb6dc"
-},
-"visibility_manifests": {
-"$r": "af83871a0a2a6566"
 }
 },
 "6d4692573bafdc89": {
@@ -6480,6 +6435,122 @@
 "strict_theorem_deps": {},
 "toolchain_hash": {
 "$s": "da4fc0388adf0949"
+}
+},
+"6fa5d129fa998c74": {
+"ArmNormalization": {
+"$r": "e91d3d5969110ef2"
+},
+"ChargeConservation": {
+"$r": "b14bee46b7b14cbe"
+},
+"Discharging": {
+"$r": "c9f46114a7d2c2e9"
+},
+"EffectiveDegree": {
+"$r": "b530e174cb747e02"
+},
+"FinalCharge": {
+"$r": "39df22c3b89097cd"
+},
+"ForestPackets": {
+"$r": "faaa79a55dd85345"
+},
+"FractionalArborization": {
+"$r": "03fc6133657c0b4d"
+},
+"FractionalVertexArboricity": {
+"$r": "e96e3ff27f78d96e"
+},
+"InducedPlanarGirth": {
+"$r": "a3528ca26e2751e5"
+},
+"LightPathConfiguration": {
+"$r": "7ea1e587695854f0"
+},
+"LightVertex": {
+"$r": "b0a7bcde56964f18"
+},
+"MainTheorem": {
+"$r": "59550418b47bd773"
+},
+"MinimalPacketObstruction": {
+"$r": "02cc718641516bac"
+},
+"OffshootAllocate": {
+"$r": "9c13fb25e7afdbb7"
+},
+"OffshootMask": {
+"$r": "fd31f42e85df780b"
+},
+"PacketCritical": {
+"$r": "4d26bf1517a78556"
+},
+"PacketMass": {
+"$r": "7bcdb0f2fd3390eb"
+},
+"PacketMinDegree": {
+"$r": "6a0e071fc0217045"
+},
+"PacketRealization": {
+"$r": "6630c48d310bbcda"
+},
+"PacketRestriction": {
+"$r": "64f9de2048f9e4a3"
+},
+"PacketTrim": {
+"$r": "74034f0692709c10"
+},
+"PathCoverage": {
+"$r": "d23f931777544375"
+},
+"PathDemand": {
+"$r": "6e76a6df5cbc59ac"
+},
+"PathGluing": {
+"$r": "a7c80caf2231b7dd"
+},
+"PathJointLists": {
+"$r": "71f23aa7bcf8a370"
+},
+"PathReduction": {
+"$r": "0f86e5926434deaa"
+},
+"PathUnitAllocation": {
+"$r": "c96bc988ae78f837"
+},
+"PlanarFaceBound": {
+"$r": "8d707ce81fe30da9"
+},
+"PlanarSparse": {
+"$r": "9bcf8d0c89986ce8"
+},
+"PlaneDrawable": {
+"$r": "cd5321aca7fa34c7"
+},
+"Preamble": {
+"$r": "290c2aab5637a9f3"
+},
+"StarConfiguration": {
+"$r": "f940ae80779348b2"
+},
+"StarCoverage": {
+"$r": "cc36616b8c409e65"
+},
+"StarDemand": {
+"$r": "a493a55627bd82a4"
+},
+"StarGluing": {
+"$r": "6fa57889f2c262f9"
+},
+"StarLists": {
+"$r": "67f01639d3e6bc2e"
+},
+"StarReduction": {
+"$r": "0879253061d01202"
+},
+"StarUnitAllocation": {
+"$r": "ec6f1400907b7669"
 }
 },
 "6faf524fdd0a01e3": [
@@ -6648,6 +6719,11 @@
 "$r": "f8fa2c9b554b6f41"
 }
 ],
+"73bb114ceca19bdd": {
+"exported": {
+"$s": "3eb2f58cd04f92c5"
+}
+},
 "73d9bc8c1aec6fd0": {
 "consumer": "PacketRestriction",
 "declaration_kind": "theorem",
@@ -6891,13 +6967,6 @@
 "reached_declaration": "StarGluing",
 "visibility": "exported"
 },
-"798b0b566c210e4f": {
-"level": "exported",
-"sha256": {
-"$s": "355665b4419ab81b"
-},
-"size_bytes": 27248
-},
 "79e96306712e4734": {
 "artifact_bundle": {
 "$r": "4f081ccb5e0e837b"
@@ -7028,53 +7097,6 @@
 },
 "own_tex_hash": {
 "$s": "1efb700badecc90c"
-}
-},
-"7e07d1f0ed20b74c": {
-"Discharging": {
-"$s": "a22187342998fca2"
-},
-"EffectiveDegree": {
-"$s": "67521a08a5fb8435"
-},
-"ForestPackets": {
-"$s": "f278093c07e49959"
-},
-"FractionalArborization": {
-"$s": "7b1c36922e2df393"
-},
-"FractionalVertexArboricity": {
-"$s": "fa4ec1f719961d58"
-},
-"InducedPlanarGirth": {
-"$s": "466f982d73b5c2ff"
-},
-"LightVertex": {
-"$s": "a2793bd4133c4ebe"
-},
-"MinimalPacketObstruction": {
-"$s": "bda06053c7cc899e"
-},
-"PacketCritical": {
-"$s": "9e9dbb509345c91c"
-},
-"PacketMinDegree": {
-"$s": "4b0c4897e70911a0"
-},
-"PacketRealization": {
-"$s": "949f7c3d0ad6610f"
-},
-"PathReduction": {
-"$s": "1e386aacafd8734c"
-},
-"PlanarSparse": {
-"$s": "473ce04396c9729e"
-},
-"PlaneDrawable": {
-"$s": "c60401be222d9f47"
-},
-"StarReduction": {
-"$s": "bb06db47be244da5"
 }
 },
 "7e5bcc876dce94ef": {
@@ -7235,17 +7257,6 @@
 "kind": "definition",
 "name": "FinalCharge"
 },
-"80c35dbccf4395a4": [
-"ArmNormalization",
-"PathCoverage",
-"PathGluing",
-"PathJointLists",
-"PathReduction",
-"PathUnitAllocation",
-"PlanarFaceBound",
-"StarCoverage",
-"StarReduction"
-],
 "82355ad851682534": {
 "kind": "theorem",
 "name": "InducedPlanarGirth"
@@ -7774,11 +7785,6 @@
 "$r": "8807217aa8e3d4d0"
 }
 },
-"911f2b7491e20d2d": [
-{
-"$r": "9d3e0b6faec4b047"
-}
-],
 "912a17011e4818ce": {
 "combined_sound_fp": {
 "$s": "893ef3d5251fbde8"
@@ -8375,63 +8381,6 @@
 "Tablet.PathUnitAllocation",
 "Tablet.StarReduction"
 ],
-"9c0d2294b4659ebc": {
-"accepted_at_snapshot_id": {
-"$s": "a42a8d8386126e2d"
-},
-"active_decl_hash": {
-"$s": "c5eba7bc2cf68596"
-},
-"active_statement_hash": {
-"$s": "fd90700a63e56b2e"
-},
-"approved_axioms_hash": {
-"$s": "dcbabda85544c6d2"
-},
-"axcheck_status": "Agreed",
-"boundary_theorems": {},
-"checker_script_hash": {
-"$s": "4a9695e602e92476"
-},
-"closure_version": "patch_c_v1",
-"kernel_axioms": {
-"$r": "542d9542ea4180a9"
-},
-"kernel_semantic_hashes": {
-"$r": "2153646a2ba6e804"
-},
-"lake_executable_hash": {
-"$s": "6eb9202e934e0861"
-},
-"lake_manifest_hash": {
-"$s": "bf3ed8814aacccc4"
-},
-"lean_executable_hash": {
-"$s": "5a2778d0a0ed328c"
-},
-"node": "MainTheorem",
-"node_certificate": {
-"$r": "6cd5094364475792"
-},
-"node_certificate_evidence": {
-"$r": "da1ce868c582a176"
-},
-"preamble_hash": {
-"$s": "65d9bc3c0ab72cf8"
-},
-"seed_support_definition_deps": {},
-"seed_support_evidence_root": null,
-"seed_support_file_hashes": {},
-"strict_definition_deps": {
-"$r": "f16fa98d2a874662"
-},
-"strict_theorem_deps": {
-"$r": "c06fc8f11e36007c"
-},
-"toolchain_hash": {
-"$s": "da4fc0388adf0949"
-}
-},
 "9c13fb25e7afdbb7": {
 "accepted_at_snapshot_id": {
 "$s": "8fbb7617de7ecfc1"
@@ -8506,12 +8455,6 @@
 "kind": "definition",
 "name": "OffshootMask"
 },
-"9d3e0b6faec4b047": {
-"declarations": {
-"$r": "5262f36dc9ec6332"
-},
-"level": "exported"
-},
 "9d7ffc9af26af8ed": [
 {
 "$r": "eb3c5c4327275e2b"
@@ -8526,6 +8469,64 @@
 "$r": "42226b5c264c0992"
 },
 "level": "exported"
+},
+"9e49fdcf141d9c28": {
+"artifact_bundle": {
+"$r": "dfc9ecb17e9235cd"
+},
+"artifact_bundle_root": {
+"$s": "b97a786507dd00d4"
+},
+"axiom_policy_root": {
+"$s": "7b67735588a1364f"
+},
+"build_root": {
+"$s": "fd59caf077ac9914"
+},
+"certified_node_root": {
+"$s": "d969c71f16d6418d"
+},
+"declaration_manifest": {
+"$r": "84fc9c303af2c8d7"
+},
+"declaration_manifest_root": {
+"$s": "871e25d5012c7ce7"
+},
+"dependency_certificate_roots": {
+"$r": "bf083092e3f843be"
+},
+"exact_use_witnesses": {
+"$r": "262b3bb928eafa62"
+},
+"local_module_root": {
+"$s": "41db81cc267bec4b"
+},
+"logic_root": {
+"$s": "0f77dc27c46f7468"
+},
+"module_name": "Tablet.MainTheorem",
+"module_owner": false,
+"node": "MainTheorem",
+"observed_declaration_uses": {
+"$r": "ac62e2f056672cb5"
+},
+"principal_declaration": "MainTheorem",
+"semantic_root": {
+"$s": "936099fd78bff937"
+},
+"source_sha256": {
+"$s": "c5eba7bc2cf68596"
+},
+"toolchain_root": {
+"$s": "15a30781f68b891c"
+},
+"version": "node-certificate-v2",
+"visibility_manifest_roots": {
+"$r": "db0409a98f0eb6dc"
+},
+"visibility_manifests": {
+"$r": "af83871a0a2a6566"
+}
 },
 "9e4f15091ab6df7f": {
 "artifact_bundle": {
@@ -8908,32 +8909,6 @@
 "$s": "977a744aa40759b0"
 }
 },
-"a71ad5201ec09757": {
-"ArmNormalization": {
-"$s": "411cb0f32da3d6be"
-},
-"LightVertex": {
-"$s": "a2793bd4133c4ebe"
-},
-"PacketCritical": {
-"$s": "9e9dbb509345c91c"
-},
-"PacketRestriction": {
-"$s": "89a6d8bd069c22e5"
-},
-"PathCoverage": {
-"$s": "5c37c6911021ab88"
-},
-"PathJointLists": {
-"$s": "071022910509e627"
-},
-"PathUnitAllocation": {
-"$s": "4212a7ce5d058c05"
-},
-"StarReduction": {
-"$s": "bb06db47be244da5"
-}
-},
 "a7791faec7100e68": [
 {
 "$r": "a7e9e7e68c1315a1"
@@ -9029,61 +9004,6 @@
 "$s": "a2793bd4133c4ebe"
 }
 },
-"a89904876d5c7ee7": {
-"accepted_at_snapshot_id": {
-"$s": "a42a8d8386126e2d"
-},
-"active_decl_hash": {
-"$s": "31a38f5b6dc721d5"
-},
-"active_statement_hash": {
-"$s": "93ac502bc3fbb94d"
-},
-"approved_axioms_hash": {
-"$s": "dcbabda85544c6d2"
-},
-"axcheck_status": "Agreed",
-"boundary_theorems": {},
-"checker_script_hash": {
-"$s": "4a9695e602e92476"
-},
-"closure_version": "patch_c_v1",
-"kernel_axioms": {
-"$r": "1980968932da883d"
-},
-"kernel_semantic_hashes": {
-"$r": "6b63efd04cd923b5"
-},
-"lake_executable_hash": {
-"$s": "6eb9202e934e0861"
-},
-"lake_manifest_hash": {
-"$s": "bf3ed8814aacccc4"
-},
-"lean_executable_hash": {
-"$s": "5a2778d0a0ed328c"
-},
-"node": "PathReduction",
-"node_certificate": {
-"$r": "61f7815e7f2aefc6"
-},
-"node_certificate_evidence": {
-"$r": "48f7a83c7b416596"
-},
-"preamble_hash": {
-"$s": "65d9bc3c0ab72cf8"
-},
-"seed_support_definition_deps": {},
-"seed_support_evidence_root": null,
-"seed_support_file_hashes": {},
-"strict_definition_deps": {
-"$r": "4bcc14eb030bac17"
-},
-"strict_theorem_deps": {},
-"toolchain_hash": {
-"$s": "da4fc0388adf0949"
-}
-},
 "a9e909bcf685ecc6": {
 "kind": "theorem",
 "name": "Discharging._proof_1_6"
@@ -9125,6 +9045,64 @@
 "exact-packet-palette": "reference/exact-packet-palette.tex",
 "joint-endpoint-availability": "reference/joint-endpoint-availability.tex",
 "offshoot-allocation-errata": "reference/offshoot-allocation-errata.tex"
+},
+"ab2f1cb08bdd2f49": {
+"artifact_bundle": {
+"$r": "e62bef8fbd44697c"
+},
+"artifact_bundle_root": {
+"$s": "dfdf1c7b74b7849d"
+},
+"axiom_policy_root": {
+"$s": "7b67735588a1364f"
+},
+"build_root": {
+"$s": "737415ad33d16bb5"
+},
+"certified_node_root": {
+"$s": "2756d1cfb519f0d4"
+},
+"declaration_manifest": {
+"$r": "e6d4ccca0b211005"
+},
+"declaration_manifest_root": {
+"$s": "537f6e48f7a7f424"
+},
+"dependency_certificate_roots": {
+"$r": "38432db2cf2bbd11"
+},
+"exact_use_witnesses": {
+"$r": "a9f08d7a55ec715f"
+},
+"local_module_root": {
+"$s": "3f1cb82e599fdf31"
+},
+"logic_root": {
+"$s": "55041ba2ec7ec54d"
+},
+"module_name": "Tablet.PathReduction",
+"module_owner": false,
+"node": "PathReduction",
+"observed_declaration_uses": {
+"$r": "38383926e61a01e2"
+},
+"principal_declaration": "PathReduction",
+"semantic_root": {
+"$s": "bdf8c1752df41b9a"
+},
+"source_sha256": {
+"$s": "31a38f5b6dc721d5"
+},
+"toolchain_root": {
+"$s": "15a30781f68b891c"
+},
+"version": "node-certificate-v2",
+"visibility_manifest_roots": {
+"$r": "781e32eb93e2b1d0"
+},
+"visibility_manifests": {
+"$r": "dc67307910751a23"
+}
 },
 "ab3a9528ebf060da": {
 "exported": {
@@ -9230,6 +9208,20 @@
 "$r": "7ed689d2eeaa1263"
 }
 ],
+"ac67a32f2e0cd264": {
+"consumer": "MainTheorem",
+"declaration_kind": "theorem",
+"membership_witness": {
+"$s": "fd0f5adc9883bc17"
+},
+"owner": "StarReduction",
+"owner_root": {
+"$s": "1d9a68495415096f"
+},
+"reached_declaration": "StarReduction",
+"semantics": "principal_assumption",
+"visibility": "exported"
+},
 "ac7791d1d1137613": {
 "exported": {
 "$s": "0f99f80785ffc22d"
@@ -9419,6 +9411,11 @@
 "Tablet.PlanarSparse",
 "Tablet.PlaneDrawable",
 "Tablet.StarReduction"
+],
+"b030550df77be11e": [
+{
+"$r": "0eec4d24638c7974"
+}
 ],
 "b0a7bcde56964f18": {
 "accepted_at_snapshot_id": {
@@ -9819,20 +9816,6 @@
 },
 "level": "exported"
 },
-"b637d5a8b244dfe0": {
-"consumer": "MainTheorem",
-"declaration_kind": "theorem",
-"membership_witness": {
-"$s": "fd0f5adc9883bc17"
-},
-"owner": "StarReduction",
-"owner_root": {
-"$s": "bb06db47be244da5"
-},
-"reached_declaration": "StarReduction",
-"semantics": "principal_assumption",
-"visibility": "exported"
-},
 "b66c7bb78978a566": [
 "ChargeConservation",
 "EffectiveDegree",
@@ -9879,53 +9862,6 @@
 "$s": "a914637dbbbbc85a"
 }
 },
-"b6f920dd9a725f54": [
-{
-"$r": "0aac9b9039cc8bfc"
-},
-{
-"$r": "adb23014d4826617"
-},
-{
-"$r": "52ef5ffe2aeacf44"
-},
-{
-"$r": "fc2e7a8ad1c260aa"
-},
-{
-"$r": "a5709e449d480676"
-},
-{
-"$r": "16960694caba7d4e"
-},
-{
-"$r": "551d3c0a56357674"
-},
-{
-"$r": "16d81e4ea0051870"
-},
-{
-"$r": "0ec9636b914db585"
-},
-{
-"$r": "7c42452388a4c41f"
-},
-{
-"$r": "12cb1cf5575c4b69"
-},
-{
-"$r": "6c7ccabb7a4fe8f0"
-},
-{
-"$r": "cba0dc56f2a3a3c7"
-},
-{
-"$r": "ad615f8834191e4f"
-},
-{
-"$r": "b637d5a8b244dfe0"
-}
-],
 "b71fcf1c790bb4fe": {
 "consumer": "PacketRestriction",
 "declaration_kind": "definition",
@@ -10264,6 +10200,53 @@
 "$r": "a11be7bfef725310"
 }
 },
+"bf083092e3f843be": {
+"Discharging": {
+"$s": "a22187342998fca2"
+},
+"EffectiveDegree": {
+"$s": "67521a08a5fb8435"
+},
+"ForestPackets": {
+"$s": "f278093c07e49959"
+},
+"FractionalArborization": {
+"$s": "7b1c36922e2df393"
+},
+"FractionalVertexArboricity": {
+"$s": "fa4ec1f719961d58"
+},
+"InducedPlanarGirth": {
+"$s": "466f982d73b5c2ff"
+},
+"LightVertex": {
+"$s": "a2793bd4133c4ebe"
+},
+"MinimalPacketObstruction": {
+"$s": "bda06053c7cc899e"
+},
+"PacketCritical": {
+"$s": "9e9dbb509345c91c"
+},
+"PacketMinDegree": {
+"$s": "4b0c4897e70911a0"
+},
+"PacketRealization": {
+"$s": "949f7c3d0ad6610f"
+},
+"PathReduction": {
+"$s": "2756d1cfb519f0d4"
+},
+"PlanarSparse": {
+"$s": "473ce04396c9729e"
+},
+"PlaneDrawable": {
+"$s": "c60401be222d9f47"
+},
+"StarReduction": {
+"$s": "1d9a68495415096f"
+}
+},
 "bf60614f7378f8a2": {
 "consumer": "PathReduction",
 "declaration_kind": "definition",
@@ -10493,11 +10476,6 @@
 "$r": "91599ddf8e36b890"
 }
 ],
-"c22dd7ccc12b88f7": [
-{
-"$r": "798b0b566c210e4f"
-}
-],
 "c24072fc20a829e2": [
 {
 "$r": "3f7776d67ef65197"
@@ -10631,6 +10609,45 @@
 "c59960d3418f69ed": {
 "kind": "theorem",
 "name": "ArmNormalization"
+},
+"c6704a2d9f041370": {
+"corr_current_fingerprints": {
+"$r": "2cc1a11d367317ba"
+},
+"coverage": {
+"main-thm": [
+"MainTheorem"
+]
+},
+"deviation_current_fingerprints": {
+"$r": "503b1ea86ff003e4"
+},
+"open_nodes": {
+"$r": "0a59ee5ba99dc294"
+},
+"paper_current_fingerprints": {
+"$r": "f81feeb0842aa761"
+},
+"placeholder_definition_nodes": [],
+"present_nodes": {
+"$r": "da4a90ff10d13b65"
+},
+"protected_closure_nodes_per_target": {
+"$r": "fa809a5a187fd01b"
+},
+"sketch_proof_nodes": [],
+"sound_current_fingerprint_parts": {
+"$r": "eb18ac7a4e611ed9"
+},
+"sound_current_fingerprints": {
+"$r": "b234cbf0f334a3cf"
+},
+"substantiveness_current_fingerprints": {
+"$r": "1a063b5b4ac236e7"
+},
+"target_fingerprints": {
+"$r": "2cc1a11d367317ba"
+}
 },
 "c69a6c6af22d425c": [
 {
@@ -10935,10 +10952,18 @@
 "semantics": "principal_assumption",
 "visibility": "exported"
 },
-"cbc52ccc41d9cf92": {
-"accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-6",
+"cc19c8d801121745": {
+"declarations": {
+"$r": "54c12b4ae5753ba7"
+},
+"level": "exported"
+},
+"cc36616b8c409e65": {
+"accepted_at_snapshot_id": {
+"$s": "dd18a1cbb60525c6"
+},
 "active_decl_hash": {
-"$s": "6bccb72f8ca165c4"
+"$s": "89da748a0079c27b"
 },
 "active_statement_hash": {
 "$s": "34591a6871f87f4e"
@@ -10953,7 +10978,7 @@
 },
 "closure_version": "patch_c_v1",
 "kernel_axioms": {
-"$r": "1980968932da883d"
+"$r": "542d9542ea4180a9"
 },
 "kernel_semantic_hashes": {
 "$r": "a8877cfd6129a4a4"
@@ -10969,10 +10994,10 @@
 },
 "node": "StarCoverage",
 "node_certificate": {
-"$r": "0ae0b4bf8829fc48"
+"$r": "ebe2ace4a2372568"
 },
 "node_certificate_evidence": {
-"$r": "45849c4f36fd367e"
+"$r": "41cf3f44c29219ce"
 },
 "preamble_hash": {
 "$s": "65d9bc3c0ab72cf8"
@@ -10987,12 +11012,6 @@
 "toolchain_hash": {
 "$s": "da4fc0388adf0949"
 }
-},
-"cc19c8d801121745": {
-"declarations": {
-"$r": "54c12b4ae5753ba7"
-},
-"level": "exported"
 },
 "cc8ecf717cc114d7": {
 "consumer": "InducedPlanarGirth",
@@ -12414,10 +12433,66 @@
 "$r": "23c53cf845ac4ac1"
 }
 ],
-"ec6f1400907b7669": {
-"accepted_at_snapshot_id": {
-"$s": "a42a8d8386126e2d"
+"ebe2ace4a2372568": {
+"artifact_bundle": {
+"$r": "b030550df77be11e"
 },
+"artifact_bundle_root": {
+"$s": "b5f9fe0297cc474f"
+},
+"axiom_policy_root": {
+"$s": "7b67735588a1364f"
+},
+"build_root": {
+"$s": "efe1846bbb5fb893"
+},
+"certified_node_root": {
+"$s": "ba6db5846b68b1ad"
+},
+"declaration_manifest": {
+"$r": "f64b899a8acec36c"
+},
+"declaration_manifest_root": {
+"$s": "1dddd5e67774707e"
+},
+"dependency_certificate_roots": {
+"$r": "13d861004e9b87de"
+},
+"exact_use_witnesses": {
+"$r": "9c8de1c88e401639"
+},
+"local_module_root": {
+"$s": "32c03a10dd662aa0"
+},
+"logic_root": {
+"$s": "9929de3c396c5c77"
+},
+"module_name": "Tablet.StarCoverage",
+"module_owner": false,
+"node": "StarCoverage",
+"observed_declaration_uses": {
+"$r": "0bc5d7ab6f620132"
+},
+"principal_declaration": "StarCoverage",
+"semantic_root": {
+"$s": "e9da6bfa3c7b7930"
+},
+"source_sha256": {
+"$s": "89da748a0079c27b"
+},
+"toolchain_root": {
+"$s": "15a30781f68b891c"
+},
+"version": "node-certificate-v2",
+"visibility_manifest_roots": {
+"$r": "73bb114ceca19bdd"
+},
+"visibility_manifests": {
+"$r": "40d51c4e2f2fb53c"
+}
+},
+"ec6f1400907b7669": {
+"accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-27",
 "active_decl_hash": {
 "$s": "eb8c7677e739793d"
 },
@@ -12766,29 +12841,14 @@
 "kind": "theorem",
 "name": "PlanarFaceBound"
 },
-"f6444fd882e7ae5b": {
-"EffectiveDegree": {
-"$s": "67521a08a5fb8435"
+"f64b899a8acec36c": [
+{
+"$r": "82e0ab004604a4f5"
 },
-"OffshootAllocate": {
-"$s": "0e25d6d22ee5222a"
-},
-"PacketCritical": {
-"$s": "9e9dbb509345c91c"
-},
-"PacketRestriction": {
-"$s": "89a6d8bd069c22e5"
-},
-"StarCoverage": {
-"$s": "8c02ec101de39461"
-},
-"StarLists": {
-"$s": "0d6cd97852cf0659"
-},
-"StarUnitAllocation": {
-"$s": "044221cb21539dc8"
+{
+"$r": "bb95c162c7338b30"
 }
-},
+],
 "f6cd783edbef853e": {
 "artifact_bundle": {
 "$r": "914e0d949b7ab5e6"
@@ -13361,64 +13421,6 @@
 "kind": "theorem",
 "name": "StarGluing"
 },
-"fe0e5c434f8607e1": {
-"artifact_bundle": {
-"$r": "398eba532ded13e1"
-},
-"artifact_bundle_root": {
-"$s": "c8d27e531f886af6"
-},
-"axiom_policy_root": {
-"$s": "7b67735588a1364f"
-},
-"build_root": {
-"$s": "ae4e047ac851e1dd"
-},
-"certified_node_root": {
-"$s": "bb06db47be244da5"
-},
-"declaration_manifest": {
-"$r": "61bbd7a85f4385a9"
-},
-"declaration_manifest_root": {
-"$s": "c05fc7221bc6cb93"
-},
-"dependency_certificate_roots": {
-"$r": "f6444fd882e7ae5b"
-},
-"exact_use_witnesses": {
-"$r": "623e8c5ad5038878"
-},
-"local_module_root": {
-"$s": "be525a4753f12c65"
-},
-"logic_root": {
-"$s": "b67c62ffcf345690"
-},
-"module_name": "Tablet.StarReduction",
-"module_owner": false,
-"node": "StarReduction",
-"observed_declaration_uses": {
-"$r": "4ba0a2dbce55b793"
-},
-"principal_declaration": "StarReduction",
-"semantic_root": {
-"$s": "4f31e0a6b9c85b80"
-},
-"source_sha256": {
-"$s": "a817e0fc4e02ffb9"
-},
-"toolchain_root": {
-"$s": "15a30781f68b891c"
-},
-"version": "node-certificate-v2",
-"visibility_manifest_roots": {
-"$r": "c1788520bbf7760a"
-},
-"visibility_manifests": {
-"$r": "9f875de755e9dece"
-}
-},
 "fe8fff972c4e9d7c": {
 "artifact_bundle": {
 "$r": "0b8bb2b75e85382a"
@@ -13511,17 +13513,17 @@
 }
 },
 "checkpoint": {
-"active_node": "StarCoverage",
+"active_node": "StarReduction",
 "committed": {
-"$r": "5a429f0d1c846a6e"
+"$r": "c6704a2d9f041370"
 },
-"cycle": 27,
+"cycle": 28,
 "gate_kind": "None",
 "phase": "ProofFormalization"
 },
 "state": {
-"active_coarse_node": "StarCoverage",
-"active_node": "StarCoverage",
+"active_coarse_node": "StarReduction",
+"active_node": "StarReduction",
 "approved_targets": {
 "configured_targets": [
 "main-thm"
@@ -13570,6 +13572,10 @@
 "closed_by": "worker",
 "cycle": 3
 },
+"StarCoverage": {
+"closed_by": "worker",
+"cycle": 28
+},
 "StarGluing": {
 "closed_by": "worker",
 "cycle": 25
@@ -13588,7 +13594,7 @@
 },
 "coarse_task_retention_enabled": true,
 "committed": {
-"$r": "5a429f0d1c846a6e"
+"$r": "c6704a2d9f041370"
 },
 "committed_deps": {
 "$r": "d4964184b9c2a3c8"
@@ -13598,7 +13604,7 @@
 },
 "committed_local_closure_failures": {},
 "committed_local_closure_records": {
-"$r": "5da4bd50c30a6ab0"
+"$r": "6fa5d129fa998c74"
 },
 "committed_local_closure_unverified_nodes": [],
 "committed_node_deviation_claims": {
@@ -13632,7 +13638,7 @@
 "kind": "paper_manuscript",
 "paper_tex_path": "paper/paper.tex"
 },
-"cycle": 27,
+"cycle": 28,
 "cycles_in_coarse_repair_mode": 0,
 "cycles_since_clean": 0,
 "cycles_since_shallow_coarse_closed_count_increase": 0,
@@ -13720,6 +13726,7 @@
 "PlaneDrawable",
 "Preamble",
 "StarConfiguration",
+"StarCoverage",
 "StarDemand",
 "StarGluing",
 "StarLists",
@@ -13739,7 +13746,7 @@
 "in_flight_request": null,
 "invalid_attempt": false,
 "last_audit_request_cycle": null,
-"last_clean_commit": "5deb36f44cd28c1d458add0e9198da7c494eac26",
+"last_clean_commit": "28b695d1809d48e93c968fd28996479932b29b29",
 "last_clean_corr_approved_fingerprints": {
 "$r": "2cc1a11d367317ba"
 },
@@ -13759,12 +13766,12 @@
 "$r": "1208c0a5f441502d"
 },
 "last_clean_live": {
-"$r": "5a429f0d1c846a6e"
+"$r": "c6704a2d9f041370"
 },
 "last_clean_local_closure_failures": {},
 "last_clean_local_closure_mirror_ready": true,
 "last_clean_local_closure_records": {
-"$r": "5da4bd50c30a6ab0"
+"$r": "6fa5d129fa998c74"
 },
 "last_clean_local_closure_unverified_nodes": [],
 "last_clean_node_deviation_claims": {
@@ -13818,19 +13825,19 @@
 "latest_stuck_math_audit_rejection_reason": "",
 "latest_substantiveness_review_nodes": [],
 "latest_substantiveness_reviewer_evidence": {},
-"latest_worker_comments": "The proof shows that every local edge meets the center, excludes cycles by their two distinct neighbors, and separates marks on every slice. It computes the masses of the full, empty, singleton, and six-slice schedules and checks the demands. Only the Lean proof body changed; there are no new helper nodes or obligations.",
+"latest_worker_comments": "Nonnegative packet weights bound the doubly marked leaf mass by the center-marked mass. The proof preserves the existing statement, imports, and TeX and adds no nodes.",
 "latest_worker_needs_restructure_suggested_nodes": [],
-"latest_worker_summary": "Closed StarUnitAllocation with seven equal packets in all four center cases. Every free leaf receives all seven packets, including in the exceptional case.",
+"latest_worker_summary": "Closed StarCoverage by summing the packetwise demand losses for the center and each leaf in both regimes.",
 "latest_worker_under_model_disproof": "",
 "latest_worker_under_model_reasoning": "",
 "latest_worker_under_model_route_opinion": "",
 "lean_statement_transforms_enabled": true,
 "live": {
-"$r": "5a429f0d1c846a6e"
+"$r": "c6704a2d9f041370"
 },
 "local_closure_failures": {},
 "local_closure_records": {
-"$r": "5da4bd50c30a6ab0"
+"$r": "6fa5d129fa998c74"
 },
 "local_closure_unverified_nodes": [],
 "max_theorem_invalid_attempt": 2,
@@ -13903,13 +13910,18 @@
 "mode": "Local",
 "must_close_active": true,
 "next_worker_context_mode": "resume",
-"node": "StarCoverage",
+"node": "StarReduction",
 "orphan_cleanup_nodes": [],
 "paper_focus_ranges": [
 {
-"end_line": 354,
-"reason": "The ordinary and exceptional coverage estimates at the center and leaves.",
-"start_line": 346
+"end_line": 264,
+"reason": "The small-star configuration chosen under the contrary degree bound.",
+"start_line": 260
+},
+{
+"end_line": 311,
+"reason": "The critical witness on the leaf-deleted graph, its exterior restriction, and compatibility with local masks.",
+"start_line": 304
 }
 ],
 "protected_semantic_change_nodes": [],
@@ -14131,7 +14143,7 @@
 "process_memory_seq": 4,
 "progress_history": {
 "last_dispatched_index": 11,
-"next_index": 27,
+"next_index": 28,
 "snapshots": [
 {
 "present": [
@@ -14710,6 +14722,15 @@
 "$r": "da4a90ff10d13b65"
 },
 "snapshot_index": 26
+},
+{
+"present": {
+"$r": "da4a90ff10d13b65"
+},
+"progressed": {
+"$r": "da4a90ff10d13b65"
+},
+"snapshot_index": 27
 }
 ]
 },
@@ -14718,12 +14739,12 @@
 "proof_nodes": {
 "$r": "52696bbea36ee3a9"
 },
-"request_seq": 72,
+"request_seq": 74,
 "retry_outcome_kind": "None",
-"reviewer_comments": "Close StarCoverage locally. For a fixed vertex, write its weighted demand as the total weight minus the weighted losses from demand one. At the center subtract the unavailable mass beta in both regimes and, in the ordinary regime only, one seventh of the center-marked mass m; use hO so these center classes do not overlap. At a leaf, subtract six sevenths of its unit marked mass in both regimes, and in the exceptional regime subtract one seventh of the mass marked at both the leaf and center. The leaf is always available by hD. Establish these identities pointwise by unfolding StarDemand, then sum using PacketMass and finite sum distributivity. Bound the intersection mass by m with nonnegative weights; in the exceptional regime m <= 2-2*beta < 14*epsilon/5. The four coverage inequalities then follow by rational linear arithmetic using the stated thresholds. Preserve the statement, TeX and imports.",
+"reviewer_comments": "Close StarReduction locally in two steps. First assume d(c) <= 9 and partition the neighbor finset into degree-two and effective neighbors using minimum degree. Choose exactly max 1 (d(c)-2) degree-two neighbors with Finset.exists_subset_card_eq; use card_sdiff_of_subset for the at-most-two exterior neighbors. For each selected leaf, Finset.card_eq_two gives its other neighbor. If that neighbor is another selected leaf, the three edges give an explicit length-three Walk.IsCycle, contradicting the girth hypothesis via egirth_le_length. This constructs StarConfiguration. Then take the critical witness p on the complement of the nonempty leaf set. Put S = insert c D and W_i = p.active i minus {c}; identify W_i with p.active i intersect S^c to use PacketRestriction for the exterior unit marginals. Use StarLists on p and one shared exceptional predicate for StarUnitAllocation and StarCoverage. Pass the seven local slices and all these facts to OffshootAllocate using p.weight throughout, then contradict the first field of PacketCritical. Nonnegativity of the local demands follows directly from StarDemand. Preserve the statement, TeX, and imports.",
 "reviewer_requested_sound_verifier_nodes": [],
 "revision_context": null,
-"shallow_coarse_closed_count": 29,
+"shallow_coarse_closed_count": 30,
 "sound_approved_fingerprints": {
 "$r": "01d6468931c3f3a3"
 },

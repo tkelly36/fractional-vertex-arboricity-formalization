@@ -35,11 +35,11 @@
 | PlanarSparse | proof | - | closed |
 | PlaneDrawable | definition | - | closed |
 | StarConfiguration | definition | - | closed |
-| StarCoverage | proof | - | open |
+| StarCoverage | proof | - | closed |
 | StarDemand | definition | - | closed |
 | StarGluing | proof | - | closed |
 | StarLists | proof | - | closed |
 | StarReduction | proof | - | open |
 | StarUnitAllocation | proof | - | closed |
 
-**Summary:** 28/37 closed
+**Summary:** 29/37 closed

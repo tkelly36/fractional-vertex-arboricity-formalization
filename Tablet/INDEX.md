@@ -34,11 +34,11 @@
 | PlaneDrawable | definition | definition | closed | - | - | Preamble |
 | Preamble | preamble | preamble | closed | - | - | - |
 | StarConfiguration | definition | definition | closed | - | - | Preamble |
-| StarCoverage | lemma | proof | open | - | - | PacketMass, StarDemand |
+| StarCoverage | lemma | proof | closed | - | - | PacketMass, StarDemand |
 | StarDemand | definition | definition | closed | - | - | Preamble |
 | StarGluing | lemma | proof | closed | - | - | OffshootMask, StarConfiguration |
 | StarLists | lemma | proof | closed | - | - | ForestPackets, StarGluing |
 | StarReduction | lemma | proof | open | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
 | StarUnitAllocation | lemma | proof | closed | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
 
-**Total:** 37 nodes | **Closed:** 28 | **Open:** 9
+**Total:** 37 nodes | **Closed:** 29 | **Open:** 8

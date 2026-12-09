@@ -1,12 +1,12 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "StarUnitAllocation closed directly, keeping free leaves on all seven slices in both regimes, without new dependencies or obligations. StarCoverage is the last open prerequisite of StarReduction and can be proved using the existing demand and mass definitions.",
-    "comments": "Close StarCoverage locally. For a fixed vertex, write its weighted demand as the total weight minus the weighted losses from demand one. At the center subtract the unavailable mass beta in both regimes and, in the ordinary regime only, one seventh of the center-marked mass m; use hO so these center classes do not overlap. At a leaf, subtract six sevenths of its unit marked mass in both regimes, and in the exceptional regime subtract one seventh of the mass marked at both the leaf and center. The leaf is always available by hD. Establish these identities pointwise by unfolding StarDemand, then sum using PacketMass and finite sum distributivity. Bound the intersection mass by m with nonnegative weights; in the exceptional regime m <= 2-2*beta < 14*epsilon/5. The four coverage inequalities then follow by rational linear arithmetic using the stated thresholds. Preserve the statement, TeX and imports.",
+    "reason": "StarCoverage closed directly by the weighted demand identities, without new dependencies or obligations. All prerequisites of StarReduction are now closed; completing it discharges the star cases of MainTheorem and supplies the star lemma needed by PathReduction.",
+    "comments": "Close StarReduction locally in two steps. First assume d(c) <= 9 and partition the neighbor finset into degree-two and effective neighbors using minimum degree. Choose exactly max 1 (d(c)-2) degree-two neighbors with Finset.exists_subset_card_eq; use card_sdiff_of_subset for the at-most-two exterior neighbors. For each selected leaf, Finset.card_eq_two gives its other neighbor. If that neighbor is another selected leaf, the three edges give an explicit length-three Walk.IsCycle, contradicting the girth hypothesis via egirth_le_length. This constructs StarConfiguration. Then take the critical witness p on the complement of the nonempty leaf set. Put S = insert c D and W_i = p.active i minus {c}; identify W_i with p.active i intersect S^c to use PacketRestriction for the exterior unit marginals. Use StarLists on p and one shared exceptional predicate for StarUnitAllocation and StarCoverage. Pass the seven local slices and all these facts to OffshootAllocate using p.weight throughout, then contradict the first field of PacketCritical. Nonnegativity of the local demands follows directly from StarDemand. Preserve the statement, TeX, and imports.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "next_active": "StarCoverage",
-    "next_active_coarse": "StarCoverage",
+    "next_active": "StarReduction",
+    "next_active_coarse": "StarReduction",
     "next_mode": "local",
     "reset": "none",
     "reset_node": "",
@@ -17,14 +17,19 @@
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "start_line": 346,
-        "end_line": 354,
-        "reason": "The ordinary and exceptional coverage estimates at the center and leaves."
+        "start_line": 260,
+        "end_line": 264,
+        "reason": "The small-star configuration chosen under the contrary degree bound."
+      },
+      {
+        "start_line": 304,
+        "end_line": 311,
+        "reason": "The critical witness on the leaf-deleted graph, its exterior restriction, and compatibility with local masks."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The manuscript uses the unavailable mass and the marked-center bound to cover the center, then bounds exceptional loss for a leaf by the overlap of its marks with the center's marks. The Lean proof can express both arguments as losses from full demand on weighted packets, preserving full demand for free leaves."
+      "basis_summary": "The manuscript presents the degree-nine case with seven selected leaves and two other neighbors. Choosing max(1,d-2) leaves handles all smaller degrees with the same interfaces. The critical witness starts on the complement of the leaves; restricting it further to the exterior keeps the palette weights fixed for the extension."
     }
   },
   "response": {
@@ -36,10 +41,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Close StarCoverage locally. For a fixed vertex, write its weighted demand as the total weight minus the weighted losses from demand one. At the center subtract the unavailable mass beta in both regimes and, in the ordinary regime only, one seventh of the center-marked mass m; use hO so these center classes do not overlap. At a leaf, subtract six sevenths of its unit marked mass in both regimes, and in the exceptional regime subtract one seventh of the mass marked at both the leaf and center. The leaf is always available by hD. Establish these identities pointwise by unfolding StarDemand, then sum using PacketMass and finite sum distributivity. Bound the intersection mass by m with nonnegative weights; in the exceptional regime m <= 2-2*beta < 14*epsilon/5. The four coverage inequalities then follow by rational linear arithmetic using the stated thresholds. Preserve the statement, TeX and imports.",
+    "comments": "Close StarReduction locally in two steps. First assume d(c) <= 9 and partition the neighbor finset into degree-two and effective neighbors using minimum degree. Choose exactly max 1 (d(c)-2) degree-two neighbors with Finset.exists_subset_card_eq; use card_sdiff_of_subset for the at-most-two exterior neighbors. For each selected leaf, Finset.card_eq_two gives its other neighbor. If that neighbor is another selected leaf, the three edges give an explicit length-three Walk.IsCycle, contradicting the girth hypothesis via egirth_le_length. This constructs StarConfiguration. Then take the critical witness p on the complement of the nonempty leaf set. Put S = insert c D and W_i = p.active i minus {c}; identify W_i with p.active i intersect S^c to use PacketRestriction for the exterior unit marginals. Use StarLists on p and one shared exceptional predicate for StarUnitAllocation and StarCoverage. Pass the seven local slices and all these facts to OffshootAllocate using p.weight throughout, then contradict the first field of PacketCritical. Nonnegativity of the local demands follows directly from StarDemand. Preserve the statement, TeX, and imports.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 27,
+    "cycle": 28,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -47,24 +52,29 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": true,
-    "next_active": "StarCoverage",
-    "next_active_coarse": "StarCoverage",
+    "next_active": "StarReduction",
+    "next_active_coarse": "StarReduction",
     "next_mode": "Local",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 354,
-        "reason": "The ordinary and exceptional coverage estimates at the center and leaves.",
-        "start_line": 346
+        "end_line": 264,
+        "reason": "The small-star configuration chosen under the contrary degree bound.",
+        "start_line": 260
+      },
+      {
+        "end_line": 311,
+        "reason": "The critical witness on the leaf-deleted graph, its exterior restriction, and compatibility with local masks.",
+        "start_line": 304
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The manuscript uses the unavailable mass and the marked-center bound to cover the center, then bounds exceptional loss for a leaf by the overlap of its marks with the center's marks. The Lean proof can express both arguments as losses from full demand on weighted packets, preserving full demand for free leaves.",
+      "basis_summary": "The manuscript presents the degree-nine case with seven selected leaves and two other neighbors. Choosing max(1,d-2) leaves handles all smaller degrees with the same interfaces. The critical witness starts on the complement of the leaves; restricting it further to the exterior keeps the palette weights fixed for the extension.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "StarUnitAllocation closed directly, keeping free leaves on all seven slices in both regimes, without new dependencies or obligations. StarCoverage is the last open prerequisite of StarReduction and can be proved using the existing demand and mass definitions.",
-    "request_id": 72,
+    "reason": "StarCoverage closed directly by the weighted demand identities, without new dependencies or obligations. All prerequisites of StarReduction are now closed; completing it discharges the star cases of MainTheorem and supplies the star lemma needed by PathReduction.",
+    "request_id": 74,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
@@ -74,5 +84,5 @@
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_72_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_74_decision.context.json"
 }

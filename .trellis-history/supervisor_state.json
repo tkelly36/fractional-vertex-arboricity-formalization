@@ -1,6 +1,6 @@
 {
 "$format": "trellis-shared-state/1",
-"event_count": 71,
+"event_count": 74,
 "metadata": {
 "repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity",
 "config_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/trellis.config.json",
@@ -48,7 +48,6 @@
 "0253cd8fa5185cea": "sound-v2:ef0a5f0eb3d0c2864fb82351493548fa14f21749883706f1b5648d8875d7e78a",
 "0285befda1d584a5": "sound-v2:f78fbf53df3ec605221c2c6fbee9aa6437491c06a13099355a18b1ad105cb748",
 "030f366fc593c9cf": "{\"own_tex\":\"37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926\",\"lean_semantic_closure\":\"80773c5665dbb11e0578a131ff8f9c425a5872a7249f16cf5ab70db029bcdc0c\",\"preamble_tex\":\"\"}",
-"03d809840beb910f": "plan review: the live plan was written at cycle 1 and has 2 task(s) still open \u2014 assess it against the Tablet as it stands and write the plan that fits",
 "047a6dde7469bcf8": "1888adc6aeadd69f0df0626919afffc2644fd688fed665f92066b204626cf9fc",
 "05196a76109fc1c7": "{\"own_tex\":\"60a516bcd1ce88b7ed65a8f3248d92a4f3501a7be3521a966a7054e2493ea30e\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
 "070dde87c31bd408": "c6764536a7231e45dff9b81f12965c0fb9e6e65cfbff666cdbecdf851ae7fe36",
@@ -108,7 +107,6 @@
 "2e8e2d85174f28b0": "4756c6d9ec19341e72f17446be37fef8bc3aa7bf4306ef4b0965ba85e7569b13",
 "2eb76120c0711c4c": "{\"own_tex\":\"d8a3f93a38ecf5c389255013746196981c36dc49d5b0ad9fc69259d8f7acb4fc\",\"lean_semantic_closure\":\"0447a84c5e6d60b8c93b3d97108320a17b58809fa161f021924600e151f84dc4\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}",
 "2f7fe59daf0a8a6f": "sound-v2:4cc2b5ef74a6072c7d0edfe942e8e2788483d9ebcd471eed64fa1c1012662fc8",
-"30da9c7b000ae18b": "sound-v2:c99de7398e03eebde82ee82950d17657aea2cff7d98aa27ce12beee6c3e4af53",
 "30e246d567b0c8e5": "1010f7da2b18d8f47a9082bbdd54a1fbea391aa73b0787e0b62cca87aea91b04",
 "31a38f5b6dc721d5": "4cf6194587be915ba561fae9d382e57aaeb8cccd05964f8d057c55d328a59c00",
 "31c1d1dcf865ff1b": "6f72a396627e11da8c6b53054124f7ab73842f75b2b23f61e57f88597495d55b",
@@ -11728,7 +11726,7 @@
 "committed": {
 "$r": "0afdb3ee21be9199"
 },
-"cycle": 18,
+"cycle": 19,
 "gate_kind": "None",
 "phase": "TheoremStating"
 },
@@ -11744,62 +11742,7 @@
 "attempt": 0,
 "audit_burst_retry_count": 0,
 "audit_lifecycle_retention_enabled": true,
-"audit_plan": {
-"cone_clean_node": null,
-"initial_plan": true,
-"need_input_audit": false,
-"probe_paths": [],
-"report": "## Claim being audited\nThere are no uncovered targets. `MainTheorem` covers `main-thm` (paper/paper.tex:144-146): every finite simple planar graph of extended girth at least five has fractional vertex-arboricity at most 2 - 1/324. All current correspondence and substantiveness verdicts pass. No new statement, target, import or deviation is needed for TheoremStating.\n\nOf the two open cycle-1 tasks, drop `assemble-target`: the Lean body already selects one nonempty minimal bad induced subgraph, applies planar sparsity and discharging to it, excludes the four alternatives by minimum degree, the star twice, and the path, then uses a witness at 647/324 and the lower bound zero on admissible palettes to apply csInf_le. This is local closure of the root, not a transitive proof of the paper. Narrow `fixed-palette` to `PacketRealization`: restriction, trimming, minimal obstruction, minimum degree and offshoot allocation are already Lean-closed. Keep the seven previously dismissed construction tasks dismissed. In particular the latest worker repaired `StarReduction`; it and all four of its star supports now pass Sound. `PlanarFaceBound` and `PathUnitAllocation` also pass Sound; their later Lean proofs are not missing theorem statements.\n\nThe seven current blockers are pending Sound verdicts (?), not recorded failures. Dispatch Sound on the unchanged `PathGluing` first, as requested; `Discharging` and `PacketRealization` can also be checked as written, independently of the path. For `Discharging` the conserved negative total gives a negative vertex. Absent the degree-at-most-one outcome, if it has degree d and r degree-two neighbors then its effective degree is d-r. Outflow is at most 4d, so d <= 9; the existing cases d = 2, 3, 4, 5 and 6 through 9 exhaust the alternatives. No new discharging work is indicated unless verification identifies a defect.\n\nFor the four path proofs identified by the reviewer, use proof-block edits only when worker edits are routed. The accepted star proofs show precisely how to name the packet weights and justify the finite sums. Preserve the authorized joint-endpoint construction at paper/paper.tex:396-420: for each packet W together with all permitted ends is a forest, not merely W together with each end separately. Thus a remaining cycle must use c; its two branches mark either both ends or c and one end, connected inside the mask. Rejection by maximality, rather than separate tests, supplies the bounds used by the paper. Keep the existing three-state allocation and the five-slice table.\n\nReview the arithmetic and normalization supports before the parent: `PathCoverage` is independent of `ArmNormalization`; `PathJointLists` uses `PathGluing` and consumes normalized overlap values. All three feed `PathReduction`, whose single normalized palette must satisfy every input to `OffshootAllocate`. Once these four and the three independent Sound obligations clear, seek the ordinary TheoremStating advance gate. Subsequent Lean closure should proceed on the open dependencies, not by rewriting `MainTheorem`; in particular the Sound pass for the Euler/face argument is not a Lean proof.",
-"revision_audit": false,
-"route_tex": "",
-"tasks": [
-{
-"body": "In the proof of PathCoverage cite PacketMass and PathDemand. For an end partition the indices into unavailable, marked and free, of masses beta, m and k-beta-m. Explain why each constant demand contributes its value times the class mass. For beta <= 1-17 eps the coverage is at least k-beta-2m/5 >= 1+(1-17 eps-beta)/5; above the threshold every available packet gives one. Each above-threshold end is marked on mass at most 40 eps, so the exceptional union E has mass at most 80 eps by nonnegativity, without disjointness. The baseline at c is 2/5 on marked mass one and 4/5 on free mass 1-eps; changing it to zero on E loses at most (4/5)mu(E), even if E meets both classes. The resulting 2/5+(4/5)(1-81 eps) is at least one, with equality at 1/324. Leave the five-slice allocation unchanged.",
-"dismissed": true,
-"dismissed_at_cycle": 15,
-"dismissed_reason": "PathCoverage now cites PacketMass and PathDemand, partitions the endpoint classes, and accounts for exceptional loss on both center classes. The edit is present; Sound remains to be checked.",
-"id": "path-coverage-weights",
-"title": "Justify the weighted path demand"
-},
-{
-"body": "Only PacketRealization remains from this task. Submit its existing interval proof to Sound; if clarification is requested, cite ForestPackets for the nonnegative weights, total and marginal, and PacketMass for the marginal sum. In packet order the real prefix sums start at zero and end at k. The disjoint open intervals have lengths w_i even for zero weights. Finite additivity gives each vertex measure one; every real has fiber exactly one forest mask or the empty set, including the unused endpoints. This is the one-way bridge used by MainTheorem. Do not add a converse, an infimum-attainment lemma, or another minimality node.",
-"dismissed": false,
-"dismissed_at_cycle": null,
-"dismissed_reason": "",
-"id": "fixed-palette",
-"title": "Verify the packet realization"
-},
-{
-"body": "In ArmNormalization unpack the current ForestPackets witness and cite PacketMass before computing with it. The two unit events in total mass 2-eps overlap on mass at least eps by finite inclusion-exclusion. Take a rational quota eps from that overlap: at each packet of weight w take min(w, remaining quota), copying the mask if a split is needed; the quota reaches zero since the weights sum to at least eps. Keep the arm on these selected portions and on the full complement of its far neighbor. This yields unit mass and overlap eps. New activations have at most one active neighbor. Child weights sum to the parent weight, so all other memberships, including each earlier arm/far joint event, retain their mass: the current arm is not an earlier arm or anyone's far neighbor. State the induction for every processed arm.",
-"dismissed": true,
-"dismissed_at_cycle": 15,
-"dismissed_reason": "ArmNormalization now states the quota invariant and tracks prior overlaps and all unchanged memberships through each split, citing both palette definitions.",
-"id": "normalize-arm-weights",
-"title": "Track arm overlaps through refinement"
-},
-{
-"body": "Keep PathGluing unchanged. In PathJointLists cite PacketMass for finite disjoint additivity and use nonnegative weights for monotonicity and the union bound. Preserve maximal R_i containing the old active ends. Rejection B is disjoint from the old unit of the rejected end; the union T of its at most two arm/far overlaps costs at most 2 eps. A rejection cycle uses that end. Unless it goes out by an arm, it uses both ordinary neighbors, hence B' = B minus T lies in their unit-event intersection P intersect Q. Subtract B' from P union Q and bound the remaining marked mass by 2-2 mu(B')+mu(T) <= 2-2 mu(B)+6 eps. This uses neither independence of the sets nor distinct exterior labels across ends. Check this proof before PathReduction.",
-"dismissed": true,
-"dismissed_at_cycle": 15,
-"dismissed_reason": "PathJointLists now derives the finite mass bounds from PacketMass while keeping maximal joint availability and the verified gluing support.",
-"id": "joint-list-weights",
-"title": "Justify the joint-list mass bounds"
-},
-{
-"body": "Finish the PathReduction proof block after its supports. ArmNormalization returns a possibly refined witness q on G-c. Cite ForestPackets for q's indices, weights, total and masks; cite PacketMass for the list statistics. For S={c,a,b}, the exterior W_i=q.active(i) minus {a,b} is q.active(i) intersect the complement of S, since c was absent. PacketRestriction therefore gives exact exterior marginals for these very indices and weights. PathJointLists provides the lists, bounds and compatibility for this W_i; PathUnitAllocation gives five allowed masks per packet, and PathCoverage gives the weighted inequality on S with the identical exceptional predicate. Discharge the remaining OffshootAllocate hypotheses (list containments and nonnegative demands included) using q, never the pre-normalization indexing. The assignment on all vertices contradicts PacketCritical. Use the passing StarReduction proof as the model for this final application; do not edit the root.",
-"dismissed": true,
-"dismissed_at_cycle": 15,
-"dismissed_reason": "PathReduction now explicitly keeps the normalized palette's exact indices and weights through restriction, local allocation, coverage and the final extension. Its Sound review still follows the support reviews.",
-"id": "path-reduction-palette",
-"title": "Use one normalized palette through the path extension"
-}
-],
-"trigger_at_write": {
-"$s": "03d809840beb910f"
-},
-"written_at_cycle": 13,
-"written_by_request": 41
-},
+"audit_plan": null,
 "audit_routing_consistency_enabled": true,
 "audited_polarity_binding_enabled": true,
 "cleanup_active_task": null,
@@ -11907,9 +11850,9 @@
 "kind": "paper_manuscript",
 "paper_tex_path": "paper/paper.tex"
 },
-"cycle": 18,
+"cycle": 19,
 "cycles_in_coarse_repair_mode": 0,
-"cycles_since_clean": 18,
+"cycles_since_clean": 19,
 "cycles_since_shallow_coarse_closed_count_increase": 0,
 "deps": {
 "$r": "d4964184b9c2a3c8"
@@ -12021,7 +11964,7 @@
 "last_clean_target_claims": {},
 "last_clean_verifier_mirror_ready": false,
 "last_reviewer_global_repair_request_cycle": null,
-"last_sound_response_cycle": 18,
+"last_sound_response_cycle": 19,
 "last_stuck_math_audit_dispatched_cycle": 13,
 "latest_assumptions_lane_evidence": [],
 "latest_audit_rejection_reason": "",
@@ -12187,14 +12130,14 @@
 },
 "PacketRealization": {
 "v1": {
-"comments": "1. At Tablet/PacketRealization.tex:5, finite additivity gives the sum of the interval lengths over indices with v in A_i. Identifying this sum with packet mass uses \\noderef{PacketMass}; the unit-marginal clause of \\noderef{ForestPackets} then gives one. PacketMass is already in the import closure, but its citation in the ForestPackets definition does not substitute for a citation in this proof block. No other blocking gaps found: nonnegative weights and total mass give containment and disjointness, and each color fiber is either the corresponding forest mask or empty.",
+"comments": "The partial sums give disjoint intervals contained in (0,k), including empty intervals for zero weights. Finite additivity gives the vertex measures. Each real color has the corresponding forest mask or the empty fiber, including at all endpoints, so every clause of \\noderef{FractionalArborization} is verified.",
 "node": "PacketRealization",
-"overall": "REJECT",
+"overall": "APPROVE",
 "soundness": {
-"decision": "STRUCTURAL",
-"explanation": "The unit-measure step uses the definition of packet mass as a sum of weights, but the proof does not cite \\noderef{PacketMass}. The citation to ForestPackets supplies the unit marginal, not the explicit citation to the definition used to compute it."
+"decision": "SOUND",
+"explanation": "The proof now cites \\noderef{PacketMass} to identify the sum of interval lengths with packet mass, then applies the unit marginal from \\noderef{ForestPackets}. This resolves the prior missing citation."
 },
-"summary": "The open-interval construction is valid, but its measure calculation omits a required dependency citation."
+"summary": "The open-interval construction rigorously realizes a fractional arborization from the given forest packets."
 }
 },
 "PathCoverage": {
@@ -12310,7 +12253,7 @@
 "process_memory_seq": 4,
 "progress_history": {
 "last_dispatched_index": 11,
-"next_index": 18,
+"next_index": 19,
 "snapshots": [
 {
 "present": [
@@ -12729,6 +12672,54 @@
 "StarUnitAllocation"
 ],
 "snapshot_index": 17
+},
+{
+"present": {
+"$r": "da4a90ff10d13b65"
+},
+"progressed": [
+"ArmNormalization",
+"ChargeConservation",
+"Discharging",
+"EffectiveDegree",
+"FinalCharge",
+"ForestPackets",
+"FractionalArborization",
+{
+"$s": "7739c0bbc1984de2"
+},
+"InducedPlanarGirth",
+"LightPathConfiguration",
+"LightVertex",
+"MainTheorem",
+{
+"$s": "65938e2f6fdc3fd7"
+},
+"OffshootAllocate",
+"OffshootMask",
+"PacketCritical",
+"PacketMass",
+"PacketMinDegree",
+"PacketRealization",
+"PacketRestriction",
+"PacketTrim",
+"PathCoverage",
+"PathDemand",
+"PathGluing",
+"PathUnitAllocation",
+"PlanarFaceBound",
+"PlanarSparse",
+"PlaneDrawable",
+"Preamble",
+"StarConfiguration",
+"StarCoverage",
+"StarDemand",
+"StarGluing",
+"StarLists",
+"StarReduction",
+"StarUnitAllocation"
+],
+"snapshot_index": 18
 }
 ]
 },
@@ -12737,11 +12728,10 @@
 "proof_nodes": {
 "$r": "52696bbea36ee3a9"
 },
-"request_seq": 54,
+"request_seq": 56,
 "retry_outcome_kind": "None",
-"reviewer_comments": "Tablet/PacketRealization.tex:7-11 now derives the selected interval-length sum by finite additivity, cites PacketMass to identify the sum, and invokes ForestPackets for the unit marginal. Request Sound on the revised proof and on PathJointLists. No worker edit or reset is warranted. Keep PathReduction pending until PathJointLists is checked, and keep the fixed-palette audit task open for the PacketRealization verdict.",
+"reviewer_comments": "No worker or reset is needed. PathJointLists uses maximal joint availability containing the old active ends and the normalized arm overlaps; its proof cites PacketMass and PathGluing. Leave PathReduction pending until this support has a verdict. The fixed-palette task is complete: the revised interval realization passed Sound on the missing PacketMass citation and the other measurable-arborization clauses. The other audit tasks were already dismissed; ordinary Sound verification should finish the path branch.",
 "reviewer_requested_sound_verifier_nodes": [
-"PacketRealization",
 "PathJointLists"
 ],
 "revision_context": null,
@@ -12754,7 +12744,7 @@
 "$s": "8203808c38e47be6"
 },
 "PacketRealization": {
-"$s": "30da9c7b000ae18b"
+"$s": "d0b2c9f6b8a84863"
 },
 "PathCoverage": {
 "$s": "42cbd07d043f16d1"
@@ -12810,23 +12800,14 @@
 },
 "PacketRealization": {
 "fingerprints": {
-"combined_sound_fp": {
-"$s": "30da9c7b000ae18b"
+"$r": "0f094920c2e7a260"
 },
-"dep_statement_hashes": {
-"ForestPackets": {
-"$s": "d21921b5d5887580"
+"lane_votes": {
+"v1": "Pass"
 },
-"FractionalArborization": {
-"$s": "da0db263fc8afd28"
-}
-},
-"own_tex_hash": "b52d2db883b52f17b63045bc24fb75e7605f1682cc8bd6f345d3f7d7d076547b"
-},
-"lane_votes": {},
-"origin": "ReviewerAction",
+"origin": "VerifierPanel",
 "reviewer_action_id": null,
-"status": "ReviewerPinnedFail"
+"status": "VerifierPass"
 },
 "PathCoverage": {
 "fingerprints": {
@@ -13155,7 +13136,7 @@
 "sound_status": {
 "ArmNormalization": "Pass",
 "Discharging": "Pass",
-"PacketRealization": "Fail",
+"PacketRealization": "Pass",
 "PathCoverage": "Pass",
 "PathGluing": "Pass",
 "PathUnitAllocation": "Pass",
@@ -13168,7 +13149,7 @@
 },
 "stage": "Start",
 "stuck_math_audit": {
-"active": true,
+"active": false,
 "active_since_cycle": 0,
 "assumptions_lane": null,
 "gap_plan_critique": null,
@@ -13177,9 +13158,7 @@
 "last_reviewer_lean_product": null,
 "need_input_audit": null,
 "revision_planning": null,
-"trigger": {
-"$s": "03d809840beb910f"
-},
+"trigger": "",
 "trigger_blockers": []
 },
 "stuck_math_audit_burst_retry_count": 0,
@@ -13340,89 +13319,55 @@
 "cone_clean_node": null,
 "initial_plan": true,
 "need_input_audit": false,
-"probe_paths": [
-".trellis/stuck-math-audit/cycle-1-request-1/gluing_example.py"
-],
-"report": "## Claim being audited\nThe only target is Theorem 1.4, `main-thm` (paper/paper.tex:144\u2013146). State it first and close it last: every finite simple planar graph with `5 \u2264 G.egirth` has fractional vertex-arboricity at most the real number `2 - 1/324`. Only Preamble is present; there is no failed worker proof. The conjectures and induced-forest bounds in the introduction need no nodes.\n\nThe public definitions should be actual planarity, pointwise induced forest, fractional k-arborization, and its infimum over admissible positive reals. In particular, forests have infinite extended girth; Mathlib's natural-valued `girth` returns zero on forests. Inside the proof I recommend finite rational packets of total mass k, each carrying an induced forest. Exact vertex marginal one gives the paper's witness by assigning consecutive disjoint open intervals of the packet lengths. This direction is sufficient: prove existence at the fixed k = 647/324 by minimal nonexistence of the packet witness, then use the infimum inequality. Do not infer existence at an infimum from its definition.\n\nThere are two branches. In the structural branch, actual planarity and girth give strict sparsity by Euler and face counting; independently, discharging turns strict sparsity into four alternatives. In the extension branch, fixed-k minimality rules out leaves, and the offshoot allocation lemma feeds first the small effective-degree star, then the three-vertex path with two light ends. The branches meet only in the contradiction on a nonempty minimal bad induced subgraph. Keep the Euler bridge, allocation tables, cycle arguments and numerical inequalities as separate obligations. Neither a density assumption at the root nor a local demand table alone proves the target.\n\n**Gluing needs a correction.** At paper/paper.tex:396\u2013405, forbidding each endpoint's cycles with the *other endpoint deleted* is insufficient. On a hexagon with opposite vertices a,b, add the path a\u2013v\u2013b and a third neighbor z of v. At one color the exterior of the hexagon can be active, a,b both active, and v absent. Each endpoint separately is safe, and there is no active a\u2013b path inside the recolored triple, but the hexagon is a cycle. The scratch example realizes this at k = 647/324 with unit marginals, a valid old coloring of G\u2212v, and local offshoot conditions at every color. This refutes the local gluing inference, not Theorem 1.4.\n\nThere is a constructive repair at the same constants. In each old packet let W be the active exterior. Extend its old active endpoints to an inclusion-maximal R \u2286 {a,b} for which W \u222a R induces a forest in G\u2212v. This is possible because the old packet is a forest. Make e unavailable precisely on packets where e \u2209 R. No old active e was rejected, and every rejected e creates a cycle when added to W \u222a R. This recovers both numerical properties used for the old blocked sets; the tasks give the bounds. Now any choice of permitted endpoints is safe without v. A remaining cycle must go through v, and its two incident branches give a marked pair on a positive-length active path in the triple. This is the offshoot obstruction that the local tables actually exclude. Prove the repaired interface explicitly and flag the change to the reviewer for the normal deviation/input process if required; do not assume the printed gluing assertion. No change to the target or to 1/324 is proposed.",
+"probe_paths": [],
+"report": "## Claim being audited\nThere are no uncovered targets. `MainTheorem` covers `main-thm` (paper/paper.tex:144-146): every finite simple planar graph of extended girth at least five has fractional vertex-arboricity at most 2 - 1/324. All current correspondence and substantiveness verdicts pass. No new statement, target, import or deviation is needed for TheoremStating.\n\nOf the two open cycle-1 tasks, drop `assemble-target`: the Lean body already selects one nonempty minimal bad induced subgraph, applies planar sparsity and discharging to it, excludes the four alternatives by minimum degree, the star twice, and the path, then uses a witness at 647/324 and the lower bound zero on admissible palettes to apply csInf_le. This is local closure of the root, not a transitive proof of the paper. Narrow `fixed-palette` to `PacketRealization`: restriction, trimming, minimal obstruction, minimum degree and offshoot allocation are already Lean-closed. Keep the seven previously dismissed construction tasks dismissed. In particular the latest worker repaired `StarReduction`; it and all four of its star supports now pass Sound. `PlanarFaceBound` and `PathUnitAllocation` also pass Sound; their later Lean proofs are not missing theorem statements.\n\nThe seven current blockers are pending Sound verdicts (?), not recorded failures. Dispatch Sound on the unchanged `PathGluing` first, as requested; `Discharging` and `PacketRealization` can also be checked as written, independently of the path. For `Discharging` the conserved negative total gives a negative vertex. Absent the degree-at-most-one outcome, if it has degree d and r degree-two neighbors then its effective degree is d-r. Outflow is at most 4d, so d <= 9; the existing cases d = 2, 3, 4, 5 and 6 through 9 exhaust the alternatives. No new discharging work is indicated unless verification identifies a defect.\n\nFor the four path proofs identified by the reviewer, use proof-block edits only when worker edits are routed. The accepted star proofs show precisely how to name the packet weights and justify the finite sums. Preserve the authorized joint-endpoint construction at paper/paper.tex:396-420: for each packet W together with all permitted ends is a forest, not merely W together with each end separately. Thus a remaining cycle must use c; its two branches mark either both ends or c and one end, connected inside the mask. Rejection by maximality, rather than separate tests, supplies the bounds used by the paper. Keep the existing three-state allocation and the five-slice table.\n\nReview the arithmetic and normalization supports before the parent: `PathCoverage` is independent of `ArmNormalization`; `PathJointLists` uses `PathGluing` and consumes normalized overlap values. All three feed `PathReduction`, whose single normalized palette must satisfy every input to `OffshootAllocate`. Once these four and the three independent Sound obligations clear, seek the ordinary TheoremStating advance gate. Subsequent Lean closure should proceed on the open dependencies, not by rewriting `MainTheorem`; in particular the Sound pass for the Euler/face argument is not a Lean proof.",
 "revision_audit": false,
 "route_tex": "",
 "tasks": [
 {
-"body": "Use finite SimpleGraph, SimpleGraph.IsAcyclic on the induced color fiber, and 5 \u2264 G.egirth (SimpleGraph.le_egirth). Define HasFracArb G k with actual subsets of Set.Ioo 0 k, Lebesgue measurable (e.g. NullMeasurableSet for real volume), volume exactly 1, and a forest for EVERY real color. Define fractional vertex-arboricity by real sInf of {k | 0 < k \u2227 HasFracArb G k}; prove a positive admissible value bounds it using 0 as lower bound. Use an actual crossing-free plane embedding/drawing predicate (distinct vertices, simple edge arcs, interiors disjoint from vertices and other edges), not Euler data or hereditary sparsity in disguise. The pinned SimpleGraph sources have Girth/Acyclic/Dart but no ready-made planar graph theorem was found. Pair the inlined main theorem statement with the paper claim as soon as its vocabulary exists; do not make connectedness, minimum degree, or a supplied counting lemma hypotheses.",
+"body": "In the proof of PathCoverage cite PacketMass and PathDemand. For an end partition the indices into unavailable, marked and free, of masses beta, m and k-beta-m. Explain why each constant demand contributes its value times the class mass. For beta <= 1-17 eps the coverage is at least k-beta-2m/5 >= 1+(1-17 eps-beta)/5; above the threshold every available packet gives one. Each above-threshold end is marked on mass at most 40 eps, so the exceptional union E has mass at most 80 eps by nonnegativity, without disjointness. The baseline at c is 2/5 on marked mass one and 4/5 on free mass 1-eps; changing it to zero on E loses at most (4/5)mu(E), even if E meets both classes. The resulting 2/5+(4/5)(1-81 eps) is at least one, with equality at 1/324. Leave the five-slice allocation unchanged.",
 "dismissed": true,
-"dismissed_at_cycle": 2,
-"dismissed_reason": "MainTheorem and its public definitions are present, and the faithfulness lane passed the sole covering claim.",
-"id": "state-target",
-"title": "State the measurable planar theorem"
+"dismissed_at_cycle": 15,
+"dismissed_reason": "PathCoverage now cites PacketMass and PathDemand, partitions the endpoint classes, and accounts for exceptional loss on both center classes. The edit is present; Sound remains to be checked.",
+"id": "path-coverage-weights",
+"title": "Justify the weighted path demand"
 },
 {
-"body": "For \u03b5=1/324 and k=2\u2212\u03b5, use a finite family of nonnegative rational masses summing to k with active vertex sets inducing forests. Prove restriction to induced subgraphs, splitting a packet without changing masses at vertices, trimming a marginal \u22651 to exactly 1 by splitting and removing that vertex, and the open-interval realization (unused endpoints have empty fiber). Work by vertex-minimal failure of this exact-witness property among induced subgraphs of a given graph. Every proper induced deletion then supplies an actual old assignment. The empty graph is feasible; an isolated or degree-one vertex can be added on packets of total mass 1 without creating a cycle, so the obstruction has minimum degree \u22652. This is the operational critical-subgraph reduction, not a claim that the paper's infimum is attained.",
+"body": "Only PacketRealization remains from this task. Submit its existing interval proof to Sound; if clarification is requested, cite ForestPackets for the nonnegative weights, total and marginal, and PacketMass for the marginal sum. In packet order the real prefix sums start at zero and end at k. The disjoint open intervals have lengths w_i even for zero weights. Finite additivity gives each vertex measure one; every real has fiber exactly one forest mask or the empty set, including the unused endpoints. This is the one-way bridge used by MainTheorem. Do not add a converse, an infimum-attainment lemma, or another minimality node.",
 "dismissed": false,
 "dismissed_at_cycle": null,
 "dismissed_reason": "",
 "id": "fixed-palette",
-"title": "Build exact witnesses and minimality"
+"title": "Verify the packet realization"
 },
 {
-"body": "Restrict a drawing to an induced subgraph and transport the girth bound by cycle containment. For a nonempty planar graph of girth \u22655 and minimum degree \u22652 prove 3\u2211d < 10|V|. It suffices componentwise: establish Euler n\u2212m+f=2 and that the facial walks count 2m darts. At degree \u22652 the facial successor never immediately reverses; a closed nonbacktracking boundary walk contains a simple cycle, hence has length \u22655 even if it repeats bridge edges. Therefore 5f\u22642m and 3m\u22645(n\u22122)<5n. Use handshaking and sum over components. If employing rotations, construct their face/Euler data from bona fide planarity or prove the necessary equivalence; do not include the desired Euler/density fact as an unproved certificate in the target. Do not apply the 5f bound to arbitrary tiny trees.",
+"body": "In ArmNormalization unpack the current ForestPackets witness and cite PacketMass before computing with it. The two unit events in total mass 2-eps overlap on mass at least eps by finite inclusion-exclusion. Take a rational quota eps from that overlap: at each packet of weight w take min(w, remaining quota), copying the mask if a split is needed; the quota reaches zero since the weights sum to at least eps. Keep the arm on these selected portions and on the full complement of its far neighbor. This yields unit mass and overlap eps. New activations have at most one active neighbor. Child weights sum to the parent weight, so all other memberships, including each earlier arm/far joint event, retain their mass: the current arm is not an earlier arm or anyone's far neighbor. State the induction for every processed arm.",
 "dismissed": true,
-"dismissed_at_cycle": 11,
-"dismissed_reason": "InducedPlanarGirth and PlanarSparse encode the componentwise density argument and PlanarFaceBound now has a Sound pass for the Euler and facial-walk step. The substantive theorem-stating task is complete; Lean closure of PlanarFaceBound remains ordinary proof-formalization work.",
-"id": "planar-sparsity",
-"title": "Prove the planar density bridge"
+"dismissed_at_cycle": 15,
+"dismissed_reason": "ArmNormalization now states the quota invariant and tracks prior overlaps and all unchanged memberships through each split, citing both palette definitions.",
+"id": "normalize-arm-weights",
+"title": "Track arm overlaps through refinement"
 },
 {
-"body": "Define effective degree as the number of neighbors of degree \u22653; light means effective degree \u22643 AND degree \u22645, heavy its complement. Prove discharging-lemma for 3\u2211d < 10|V|. Scale charges by six: start with signed 6d\u221220, transfer 4 to each degree-two neighbor and 1 from each heavy vertex to each degree-three neighbor. Prove conservation by reversing ordered incidences. At a negative final vertex split d\u22641, 2, 3, 4, 5, 6\u20139, \u226510 to obtain exactly: degree \u22641; adjacent degree-twos; degree 3\u20139 with effective degree \u22642; or degree three with two distinct light neighbors. This branch uses no coloring machinery.",
+"body": "Keep PathGluing unchanged. In PathJointLists cite PacketMass for finite disjoint additivity and use nonnegative weights for monotonicity and the union bound. Preserve maximal R_i containing the old active ends. Rejection B is disjoint from the old unit of the rejected end; the union T of its at most two arm/far overlaps costs at most 2 eps. A rejection cycle uses that end. Unless it goes out by an arm, it uses both ordinary neighbors, hence B' = B minus T lies in their unit-event intersection P intersect Q. Subtract B' from P union Q and bound the remaining marked mass by 2-2 mu(B')+mu(T) <= 2-2 mu(B)+6 eps. This uses neither independence of the sets nor distinct exterior labels across ends. Check this proof before PathReduction.",
 "dismissed": true,
-"dismissed_at_cycle": 2,
-"dismissed_reason": "FinalCharge, ChargeConservation and Discharging already express the scaled transfers and exhaust the four alternatives. Ordinary proof verification remains separate.",
-"id": "discharge",
-"title": "Derive the four configurations"
+"dismissed_at_cycle": 15,
+"dismissed_reason": "PathJointLists now derives the finite mass bounds from PacketMass while keeping maximal joint availability and the verified gluing support.",
+"id": "joint-list-weights",
+"title": "Justify the joint-list mass bounds"
 },
 {
-"body": "Keep local demand (a lower bound, possibly zero) separate from unit global marginals. A locally allowed active set induces a forest and each of its components contains at most one marked vertex: equivalently no active path with DISTINCT marked ends. For each exterior packet classify every new vertex as unavailable X, marked O, or free. With o(u) \u2286 L(u), the corresponding color cell uses outside L on X, inside o on O, and inside L minus o only on V minus (X \u222a O); the covering-equation at lines 230\u2013240 incorrectly intersects L minus o over V minus X, making nonempty O cells empty. Give unavailable vertices demand zero. Split each old packet of mass w according to a local unit distribution of admissible masks with weights p; the new masses wp preserve the exterior and give the weighted covering sum at each vertex. Trim excess. This proves the needed bounded finite-palette form of offshoot-coloring-proposition. It does not assert arbitrary exterior compatibility; prove that implication for each configuration.",
+"body": "Finish the PathReduction proof block after its supports. ArmNormalization returns a possibly refined witness q on G-c. Cite ForestPackets for q's indices, weights, total and masks; cite PacketMass for the list statistics. For S={c,a,b}, the exterior W_i=q.active(i) minus {a,b} is q.active(i) intersect the complement of S, since c was absent. PacketRestriction therefore gives exact exterior marginals for these very indices and weights. PathJointLists provides the lists, bounds and compatibility for this W_i; PathUnitAllocation gives five allowed masks per packet, and PathCoverage gives the weighted inequality on S with the identical exceptional predicate. Discharge the remaining OffshootAllocate hypotheses (list containments and nonnegative demands included) using q, never the pre-normalization indexing. The assignment on all vertices contradicts PacketCritical. Use the passing StarReduction proof as the model for this final application; do not edit the root.",
 "dismissed": true,
-"dismissed_at_cycle": 3,
-"dismissed_reason": "The three-state mask model and compatibility-conditioned weighted allocation are in the Tablet. OffshootAllocate is now Lean-closed through PacketTrim, which preserves already-exact exterior membership under refinement.",
-"id": "offshoot-allocation",
-"title": "Prove the offshoot allocation lemma"
-},
-{
-"body": "In the minimal graph with minimum degree \u22652, suppose d\u22649, effective degree \u22642 and there is a degree-two neighbor. Choose r=max(1,d\u22122) degree-two leaves, 1\u2264r\u22647; there are at most two residual neighbors. Girth makes this an induced star. Delete the leaves FIRST, retaining the old center coloring, then restrict to the exterior. Block B where adding the center alone creates a cycle; its old unit avoids B, and both residual neighbors must be active on B (B empty if fewer than two). With o the available colors meeting a residual neighbor, |B|\u22641\u2212\u03b5 and |o|\u22642\u22122|B|, where bars denote mass. Mark a leaf when its far neighbor is active. A cycle using a leaf also uses the center and must give a marked pair along the star; a cycle using just the center is blocked. Prove local and coverage lemmas: free leaves always get 1. For an ordinary marked center use 6/7 there and complementary 1/7 on marked leaves; at a free center use full mass there and distinct 1/7 slices only for marked leaves; at an unavailable center all leaves may be full. For marked center with |B|>1\u22127\u03b5/5 take center and free leaves full, marked leaves zero. This fixes the printed exceptional assignment of zero to every leaf. Center coverage is \u22651 by the threshold and leaf coverage \u22651\u2212\u03b5+(1\u221214\u03b5/5)/7 \u22651 since \u03b5\u22645/49. Conclude both no adjacent degree-twos and exclusion of discharging outcome (iii), whose hypotheses force a degree-two neighbor at minimum degree two.",
-"dismissed": true,
-"dismissed_at_cycle": 2,
-"dismissed_reason": "The star configuration, lists, gluing, local allocation, mass coverage and exclusion are now in the Tablet, with free leaves kept full. Leave their proof checks to the normal lanes.",
-"id": "star-reduction",
-"title": "Exclude the small star"
-},
-{
-"body": "For a degree-three center v with two light neighbors a,b, the star exclusion forces v to have no degree-two neighbor. Each e=a,b has exactly three neighbors of degree \u22653 (including v) and t=0,1,2 degree-two arms. Indeed light gives the upper bound and effective degree <3 would force a degree-two neighbor and invoke the star exclusion. Extract the two ordinary exterior neighbors x_e,y_e for every degree case. Girth rules out adjacent endpoints, shared arms and an arm returning to the triple; no adjacent degree-twos ensures the far ends are not arms. Do not assume all exterior labels are distinct. Start from G\u2212v. Normalize each arm to take the whole complement of its far neighbor's colors plus exactly \u03b5 from their old overlap (old overlap \u2265\u03b5). New colors have the far neighbor absent and cannot create a cycle; the far vertices do not change. On the resulting packets implement the maximal R construction in the report. Writing B_e for rejection, \u03b2_e=mass(B_e), and T_e for the union of its arm/far overlaps, obtain \u03b2_e\u22641\u2212\u03b5 and mass(T_e)\u22642\u03b5. A rejection cycle must use both x_e,y_e unless it uses an arm and its active far neighbor, so B_e minus T_e lies in the intersection of the two ordinary neighbor colors. Define o_e from the available colors in their union or T_e. Subtract B_e minus T_e from their union and use inclusion-exclusion to get mass(o_e)\u22642+6\u03b5\u22122\u03b2_e. Prove gluing: W plus any allowed endpoints is a forest; a cycle through v either uses both endpoints (both marked on exiting to W) or z and one endpoint (v and that endpoint marked). Both violate respect. This is where the strengthened availability must be used.",
-"dismissed": true,
-"dismissed_at_cycle": 2,
-"dismissed_reason": "ArmNormalization, PathJointLists and PathGluing implement the jointly compatible endpoint set and both mass bounds, with the joint-endpoint deviation authorized. The structural change is already in place.",
-"id": "joint-endpoints",
-"title": "Certify joint endpoint availability"
-},
-{
-"body": "Apply the packet lemma to a\u2013v\u2013b with L(v) the whole palette and o(v) the third neighbor z's colors of mass one. In the ordinary case give free endpoints 1, marked endpoints 3/5. For a marked center give it 2/5 disjoint from the marked ends. For a free center put marked ends in the first and last 3/5, give the CENTER the outer two fifths at each side (the complement of the middle fifth); free endpoints still get 1. This corrects the repeated endpoint label in the manuscript. If the center is unavailable the endpoints are independent; with no marked endpoints all available vertices can be full. If a marked endpoint has \u03b2_e>1\u221217\u03b5, take all available endpoints full and omit the center. Prove the endpoint lower bound k\u2212\u03b2_e\u2212(2/5)mass(o_e)\u22651 in the low-\u03b2 case and k\u2212\u03b2_e\u22651 in the high-\u03b2 case. Each exceptional endpoint costs the center a set of mass \u226440\u03b5; the union costs \u226480\u03b5. Thus center coverage \u22652/5+(4/5)(1\u221281\u03b5)=1 at \u03b5=1/324. With joint-endpoint gluing, conclude every degree-three vertex of the obstruction has at least two heavy neighbors.",
-"dismissed": true,
-"dismissed_at_cycle": 2,
-"dismissed_reason": "PathDemand, PathUnitAllocation, PathCoverage and PathReduction already encode the corrected ordinary and exceptional allocations and the final exclusion. This dismissal does not pass Sound.",
-"id": "path-reduction",
-"title": "Allocate on the three-vertex path"
-},
-{
-"body": "Apply the planar density bridge and four-outcome discharging lemma to the same nonempty minimal obstruction. The degree-\u22641 extension, star reduction (twice), and path reduction exclude the respective outcomes. Hence all the original graphs have exact fixed-k witnesses. Realize them by measurable color sets and conclude the sInf bound at the positive k=647/324. Register only main-thm as a target. Attach later helpers to this dependency cone; preserve FILESPEC's paired nodes, single BODY marker, and one mathematical statement per file.",
-"dismissed": false,
-"dismissed_at_cycle": null,
-"dismissed_reason": "",
-"id": "assemble-target",
-"title": "Close the sole target"
+"dismissed_at_cycle": 15,
+"dismissed_reason": "PathReduction now explicitly keeps the normalized palette's exact indices and weights through restriction, local allocation, coverage and the final extension. Its Sound review still follows the support reviews.",
+"id": "path-reduction-palette",
+"title": "Use one normalized palette through the path extension"
 }
 ],
-"trigger_at_write": "initial planning: fresh run \u2014 plan the DAG before the first worker burst",
-"written_at_cycle": 1,
-"written_by_request": 1
+"trigger_at_write": "plan review: the live plan was written at cycle 1 and has 2 task(s) still open \u2014 assess it against the Tablet as it stands and write the plan that fits",
+"written_at_cycle": 13,
+"written_by_request": 41
 },
 "tablet_target": "lean",
 "target_claims": {

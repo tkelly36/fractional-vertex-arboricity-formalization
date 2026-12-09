@@ -1,0 +1,16 @@
+\begin{lemma}
+Let $w=(v_0,\ldots,v_n)$ be a positive-length closed walk in a simple graph $G$.
+Suppose $v_i\ne v_{i+2}$ whenever $i+2\le n$. Then the extended girth of $G$
+is at most $n$.
+\end{lemma}
+\begin{proof}
+The endpoint pair $v_0=v_n$ is a repetition at positive distance. Choose a
+pair $v_i=v_{i+k}$ of minimum positive distance $k$ among all repetitions
+in the walk. Distance one would give a loop; distance two would violate
+the hypothesis at $i$. Thus $k\ge3$. The $k$ vertices
+$v_{i+1},\ldots,v_{i+k}$ are distinct, since any repetition among them
+has positive distance less than $k$. Consequently the segment starting at
+$v_i$ and ending at $v_{i+k}=v_i$ is a simple cycle: omitting the initial
+vertex gives a path, and the segment has at least three edges. The extended
+girth is at most this cycle's length $k$, and $i+k\le n$.
+\end{proof}

@@ -1,0 +1,25 @@
+\begin{lemma}
+Every finite simple graph admitting a plane drawing has a polygonal edge
+routing in the sense of \noderef{PolygonalEdgeRouting}.
+\end{lemma}
+\begin{proof}
+Take the vertex points and arcs supplied by \noderef{PlaneDrawable}.
+Use \noderef{DrawingVertexClearance} on the oriented arcs: they are continuous,
+their endpoints are the prescribed distinct vertex points, and their interiors
+meet no vertex point. This gives separated closed vertex squares $D_x$. For
+each unoriented edge $e$ pick one orientation $u\to v$ and retain its arc $c$.
+By the clearance inequalities its second half misses $D_u$, its first half
+misses $D_v$, and all of it misses every nonincident square.
+Apply \noderef{DrawingEdgePorts} with the radii of $D_u,D_v$ to obtain
+$0<a<1/2<b<1$ and the two boundary points $c(a),c(b)$.
+
+Set $K_e=c([a,b])$. These sets are compact and connected as continuous
+images of closed intervals. They are pairwise disjoint because we chose
+just one orientation per edge, $[a,b]\subset(0,1)$, and distinct
+edge interiors in the drawing are disjoint. The complement $A_e$ of the
+union of the finitely many nonincident closed squares is open and contains
+$K_e$ by clearance. Apply \noderef{PolygonalCoreCorridors} to these
+$K_e,A_e$. Its disjoint open sets provide the required corridors; their
+segment-chain assertion applied to $c(a),c(b)\in K_e$ provides the
+connections. These are exactly the data of \noderef{PolygonalEdgeRouting}.
+\end{proof}

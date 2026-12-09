@@ -1,0 +1,114 @@
+\begin{lemma}
+Suppose a finite connected simple graph with at least one edge is given a
+polygonal edge routing. There are permutations $\rho,\sigma$ of its darts
+such that $\rho$ restricts to a single cyclic order on the outgoing darts
+at each vertex, $\sigma(d)=\rho(\bar d)$ with $\bar d$ the reversed dart,
+and $|V|+c(\sigma)=|E|+2$, where $c$ counts the permutation cycles of
+length at least two.
+\end{lemma}
+\begin{proof}
+Use the squares, corridors and segment chains of \noderef{PolygonalEdgeRouting}.
+Here is how to obtain a polygonal embedding from this particular routing.
+Parametrize each finite segment chain in its given order. Its ports are
+distinct since the endpoint squares are disjoint. Stop at its first contact
+with the terminal closed square; before this stop take its last contact
+with the initial closed square. These extrema exist by closedness on compact
+intervals. The contacts are on the boundaries, since points immediately
+after the last contact and immediately before the first contact are outside.
+The intervening polygonal chain thus meets the endpoint squares only at its
+two ends and misses the other squares by the corridor condition.
+To erase self-intersections, subdivide the chain's segments at their endpoints,
+at isolated pairwise intersections, and at both endpoints of collinear
+overlaps; discard zero-length pieces and identify identical subsegments.
+This finite network has edges with disjoint interiors. The chain gives a
+walk in it between its two contacts; deleting portions between repeated
+vertices gives a simple path. The new path stays in the same corridor.
+Contacts from different paths at any one square are distinct, by corridor
+disjointness. Join each contact to the square's center by a radial segment.
+Their interiors lie in the open square; two different boundary points
+cannot lie on the same ray from the center, so these segments meet only
+at the center. We have disjoint simple polygonal edge arcs except at their
+prescribed common ends.
+
+Subdivide at bends to form a connected straight-segment graph $H$. Every
+subdivision adds one vertex and one edge. Around each vertex of $H$ take
+a small closed square. Choose its orientation so no incident segment points
+toward a corner. Choose sizes small enough that the squares are disjoint
+and miss all nonincident segments: each vertex has positive distance from
+the finite union of such closed segments when it is nonempty. Each incident
+segment now leaves its square at the interior of a side, at a point distinct
+from the exit points of the other incident segments. For each straight edge
+thicken the portion between its two exit points to a narrow quadrilateral
+strip. More explicitly, take short intervals on the two square sides centered
+at the exits and join their ends on corresponding sides of the edge line.
+Each exit is strictly beyond the supporting line of the other exit side
+on its exterior side (the edge crosses that line transversely there).
+Hence for sufficiently short intervals their convex hull has these intervals
+as opposite sides and lies outside both squares except along the intervals.
+Take the intervals short enough for their hulls to miss all other squares
+and each other: the truncated straight edges are disjoint compact segments,
+separated from each other and all nonincident squares, and the hulls are
+within the maximum interval half-length of their truncated segments.
+
+Count the boundary polygons of the union of the squares and strips, building
+it one strip at a time. Initially there is one oriented simple boundary per
+square, with its interior on the left. Attaching a strip removes the interiors
+of the two contact intervals from the boundary and joins the four ends by
+the two long sides. The new boundary again consists of disjoint simple
+polygons: each boundary endpoint is joined to exactly one new side and
+there are no other intersections. The orientations with material to the
+left fit together, since the strip traverses each attached interval in
+the opposite direction to the old boundary. Add the strips of a spanning
+tree first (grow it from a vertex, joining a new vertex along an edge until
+connectivity leaves none outside). Each joins two distinct components and
+merges their boundary polygons to one. After these $|V(H)|-1$ strips there
+is one boundary polygon, and the interior of the material is path connected:
+one can pass from a square to the interior of an attached strip through the
+interior of its contact interval. Further strips preserve this connectivity.
+
+We justify why both attachments of each further strip are on the same
+old boundary polygon. For a simple closed polygon $C$ there is a locally
+constant parity on its complement which takes opposite values immediately
+across the interior of a side. To see this, choose coordinates in which
+the vertices have distinct heights. At a height not through a vertex,
+count modulo two the sides crossed by the horizontal ray to the right
+from the point. Away from $C$ the count is locally unchanged until the
+ray passes a vertex height. If the vertex is to the right of the ray's
+starting point, its two incident sides either replace one another or give
+two crossings on one side of that height and zero on the other. If the
+vertex is to the left, neither nearby crossing is counted. Thus the
+adjacent parities agree off $C$ and extend over the
+exceptional heights. Crossing a side transversely at a nonexceptional
+height toggles just that side.
+
+Let $C$ contain the first attaching interval. The interior of the old
+material has constant parity relative to $C$. Near a nonexceptional point
+inside this interval, the interior of the new strip has the opposite
+parity; this holds on its entire interior since it is connected and misses
+$C$. If the second interval were on another boundary, a small ball about
+its midpoint missing $C$ would meet both interiors, contradicting their
+opposite parities. On a common oriented boundary write the two directed
+intervals as $A_0 A_1$ and $B_0 B_1$ in cyclic order. The remaining old
+pieces run from $A_1$ to $B_0$ and from $B_1$ to $A_0$. On the oriented
+strip the contact intervals run backwards, so the long sides run from
+$B_0$ to $A_1$ and from $A_0$ to $B_1$. Each old piece closes separately.
+The number of boundaries therefore increases by one per nontree strip.
+Its final value is $1+(|E(H)|-|V(H)|+1)=2+|E|-|V|$.
+
+Finally trace these oriented boundaries. Each long side is traversed
+exactly once; the two sides of a strip run in opposite directions, even
+when both lie on the same contour as happens at a bridge. At a square the
+trace goes from one attaching interval to the next in the cyclic order
+of its boundary. This gives the same next-after-the-reverse rule at every
+visit, including separate visits to a cut vertex through different sectors.
+No boundary consists of just a square since the connected graph has an
+edge and no isolated vertex. At a subdivision vertex the next attachment
+is the other of its two edges, so tracing through all bends identifies
+the traversals with the two darts of each original edge. In particular
+every contour traverses some original dart. On the original vertices take
+the cyclic orders just constructed; their union is $\rho$. Reversal and
+$\rho$ are permutations, so their composite $\sigma$ is a permutation.
+Its orbits are precisely the traces, one per boundary. A successor starts
+at the head of the preceding dart and so cannot fix that dart in a simple
+graph. Thus all the orbits enter $c(\sigma)$, proving the equality.
+\end{proof}

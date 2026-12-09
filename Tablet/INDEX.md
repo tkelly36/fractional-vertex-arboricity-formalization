@@ -5,7 +5,10 @@
 | ArmNormalization | lemma | proof | closed | - | - | ForestPackets |
 | ChargeConservation | lemma | proof | closed | - | - | FinalCharge |
 | Discharging | lemma | proof | closed | - | - | ChargeConservation |
+| DrawingEdgePorts | lemma | proof | closed | - | - | Preamble |
+| DrawingVertexClearance | lemma | proof | closed | - | - | Preamble |
 | EffectiveDegree | definition | definition | closed | - | - | Preamble |
+| FaceOrbitGirth | lemma | proof | closed | - | - | NonbacktrackingWalkGirth |
 | FinalCharge | definition | definition | closed | - | - | LightVertex |
 | ForestPackets | definition | definition | closed | - | - | PacketMass |
 | FractionalArborization | definition | definition | closed | - | - | Preamble |
@@ -15,6 +18,7 @@
 | LightVertex | definition | definition | closed | - | - | EffectiveDegree |
 | MainTheorem | theorem | proof | closed | - | - | Discharging, FractionalArborization, FractionalVertexArboricity, InducedPlanarGirth, MinimalPacketObstruction, PacketMinDegree, PacketRealization, PathReduction, PlanarSparse, PlaneDrawable, StarReduction |
 | MinimalPacketObstruction | lemma | proof | closed | - | - | PacketCritical |
+| NonbacktrackingWalkGirth | lemma | proof | closed | - | - | Preamble |
 | OffshootAllocate | lemma | proof | closed | - | - | OffshootMask, PacketTrim |
 | OffshootMask | definition | definition | closed | - | - | Preamble |
 | PacketCritical | definition | definition | closed | - | - | ForestPackets |
@@ -29,9 +33,13 @@
 | PathJointLists | lemma | proof | closed | - | - | ForestPackets, PathGluing |
 | PathReduction | lemma | proof | closed | - | - | ArmNormalization, LightVertex, PacketRestriction, PathCoverage, PathJointLists, PathUnitAllocation, StarReduction |
 | PathUnitAllocation | lemma | proof | closed | - | - | LightPathConfiguration, OffshootMask, PacketMass, PathDemand |
-| PlanarFaceBound | lemma | proof | open | - | - | PlaneDrawable |
+| PlanarFaceBound | lemma | proof | closed | - | - | FaceOrbitGirth, PlaneDrawable, PlaneDrawingRouting, PolygonalEulerRotation |
 | PlanarSparse | lemma | proof | closed | - | - | InducedPlanarGirth, PlanarFaceBound |
 | PlaneDrawable | definition | definition | closed | - | - | Preamble |
+| PlaneDrawingRouting | lemma | proof | closed | - | - | DrawingEdgePorts, DrawingVertexClearance, PlaneDrawable, PolygonalCoreCorridors, PolygonalEdgeRouting |
+| PolygonalCoreCorridors | lemma | proof | closed | - | - | Preamble |
+| PolygonalEdgeRouting | definition | definition | closed | - | - | Preamble |
+| PolygonalEulerRotation | lemma | proof | open | - | - | PolygonalEdgeRouting |
 | Preamble | preamble | preamble | closed | - | - | - |
 | StarConfiguration | definition | definition | closed | - | - | Preamble |
 | StarCoverage | lemma | proof | closed | - | - | PacketMass, StarDemand |
@@ -41,4 +49,4 @@
 | StarReduction | lemma | proof | closed | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
 | StarUnitAllocation | lemma | proof | closed | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
 
-**Total:** 37 nodes | **Closed:** 36 | **Open:** 1
+**Total:** 45 nodes | **Closed:** 44 | **Open:** 1

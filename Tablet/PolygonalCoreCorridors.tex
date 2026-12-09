@@ -1,0 +1,24 @@
+\begin{lemma}
+Suppose a finite family of pairwise disjoint compact connected subsets $K_i$
+of the plane (allowing empty sets) is given, with $K_i\subseteq A_i$ and
+$A_i$ open. There are pairwise disjoint open sets $U_i$ such that
+$K_i\subseteq U_i\subseteq A_i$. Any two points of $K_i$ can be joined
+by a finite chain of straight segments contained in $U_i$, with the empty
+chain allowed for identical points.
+\end{lemma}
+\begin{proof}
+Give empty sets empty neighborhoods. For each nonempty $K_i$, compactness
+gives positive separation from the closed complement of $A_i$ if that
+complement is nonempty, and from each nonempty $K_j$ with $j\ne i$.
+Indeed a sequence with distances tending to zero would have, on the
+compact side, a subsequence converging to a point on both sides. Take
+$\delta>0$ less than a third of all the finitely many such separations
+(any positive value if there are none). The open $\delta$-neighborhoods
+of the nonempty $K_i$ give suitable $U_i$ by the triangle inequality.
+Within $K_i$ consider the equivalence relation of being joined by a
+finite segment chain in $U_i$: chains can be reversed and concatenated.
+Each class is relatively open, since about each of its points there is a
+ball in $U_i$ and a ball contains the segment between any two of its points.
+The complement of a class is also relatively open as a union of classes.
+Connectedness precludes two nonempty classes.
+\end{proof}

@@ -1,45 +1,50 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "PathReduction closed directly without adding dependencies or obligations. PlanarFaceBound is the only remaining open proof. Its transfer from a topological drawing to a facial walk system is substantial, so accept a faithful decomposition and real partial Lean progress rather than requiring one-burst closure.",
-    "comments": "Work under PlanarFaceBound, keeping PlaneDrawable and all existing statements unchanged. Separate the geometric step (obtain facial walks and the Euler count from the given drawing, with the lengths counting the two directions of each edge) from the combinatorial step (each nonempty nonbacktracking closed walk has length at least the girth). Prioritize closing the latter in Lean: choose a repeated-vertex segment of minimum positive length, rule out lengths one and two, and extract the simple cycle. Then use the resulting length bound and the finite sum of facial lengths to derive the stated inequality. For the geometric step, a face-successor permutation on darts, or the resulting indexed family of facial walks, is a meaningful interface only if it comes from the actual PlaneDrawable witness. Specify how the cyclic orders and Euler count are obtained and how bridge sides are counted, including at cut vertices. If using polygonal replacement, justify it for the supplied continuous injective arcs; do not assume a straight-line drawing, define planarity by the desired count, or introduce an axiom for Euler's formula. A new open geometry helper is acceptable only with a detailed NL proof and real support, not a wrapper or an unsupported library claim. If the topological bridge is still unresolved, leave that obligation explicit and report the precise missing theorem together with the closed combinatorial progress.",
+    "reason": "The planar decomposition made real progress: the routing from PlaneDrawable, the girth argument, and the final dart count are proved. PolygonalEulerRotation is the sole remaining Lean obligation, with correspondence and NL soundness passed. Its geometric subarguments warrant explicit support rather than a one-burst closure requirement.",
+    "comments": "Keep the PlanarFaceBound coarse anchor and work on PolygonalEulerRotation. Preserve its approved signature, the closed routing support, and PlaneDrawable. Start by factoring and proving the clipping step for the existing routed finite segment chain: take the first hit of the target closed square and then the last hit of the source closed square before it. A segment-by-segment parameterization lets the two contact positions be defined using extrema of closed subsets of compact intervals. Keep the intervening subchain in the same corridor, with only the two boundary contacts in the endpoint squares, including the case where both cuts lie in one segment. Use this closed result in the active proof or its support. Separate further stages at their actual mathematical interfaces: finite segment subdivision and simple-path extraction; polygonal ray-crossing parity; and the oriented boundary splice count and its identification with dart cycles. The approved TeX proof specifies these steps, including repeated visits to cut vertices and both sides of a bridge. New open obligations are only for distinct subclaims with detailed self-contained or explicitly cited NL proof, not for passing the whole Euler obligation to a new node. Update the active NL proof to cite any factored support it uses. Do not assume Euler's formula, Jordan separation, or a stronger planarity model.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "next_active": "PlanarFaceBound",
-    "next_active_coarse": "PlanarFaceBound",
-    "next_mode": "local",
+    "next_active": "PolygonalEulerRotation",
+    "next_active_coarse": "",
+    "next_mode": "restructure",
     "reset": "none",
     "reset_node": "",
     "difficulty_updates": {},
     "allow_new_obligations": true,
     "must_close_active": false,
-    "authorized_node_ids": [],
+    "authorized_node_ids": [
+      "PolygonalEulerRotation"
+    ],
     "next_worker_context_mode": "resume",
+    "work_style_hint": "restructure",
     "paper_focus_ranges": [
       {
         "start_line": 510,
         "end_line": 512,
-        "reason": "Euler's formula supplies the strict planar average-degree bound used in the final contradiction."
+        "reason": "The manuscript's Euler-formula invocation that the geometric rotation count must justify."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The manuscript invokes Euler's formula to turn planarity and girth at least five into average degree strictly below 10/3. PlanarFaceBound isolates that use on connected minimum-degree-two components; PlanarSparse already performs the componentwise degree-sum deduction."
+      "basis_summary": "The paper uses Euler's formula to obtain the strict average-degree bound for a planar graph of girth at least five. The remaining work justifies the Euler face count from the existing plane-drawing witness; the combinatorial use of that count is already formalized."
     }
   },
   "response": {
     "allow_new_obligations": true,
     "assumption_authoring_request": false,
     "audit_request": null,
-    "authorized_nodes": [],
+    "authorized_nodes": [
+      "PolygonalEulerRotation"
+    ],
     "cleanup_dismiss_tasks": [],
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Work under PlanarFaceBound, keeping PlaneDrawable and all existing statements unchanged. Separate the geometric step (obtain facial walks and the Euler count from the given drawing, with the lengths counting the two directions of each edge) from the combinatorial step (each nonempty nonbacktracking closed walk has length at least the girth). Prioritize closing the latter in Lean: choose a repeated-vertex segment of minimum positive length, rule out lengths one and two, and extract the simple cycle. Then use the resulting length bound and the finite sum of facial lengths to derive the stated inequality. For the geometric step, a face-successor permutation on darts, or the resulting indexed family of facial walks, is a meaningful interface only if it comes from the actual PlaneDrawable witness. Specify how the cyclic orders and Euler count are obtained and how bridge sides are counted, including at cut vertices. If using polygonal replacement, justify it for the supplied continuous injective arcs; do not assume a straight-line drawing, define planarity by the desired count, or introduce an axiom for Euler's formula. A new open geometry helper is acceptable only with a detailed NL proof and real support, not a wrapper or an unsupported library claim. If the topological bridge is still unresolved, leave that obligation explicit and report the precise missing theorem together with the closed combinatorial progress.",
+    "comments": "Keep the PlanarFaceBound coarse anchor and work on PolygonalEulerRotation. Preserve its approved signature, the closed routing support, and PlaneDrawable. Start by factoring and proving the clipping step for the existing routed finite segment chain: take the first hit of the target closed square and then the last hit of the source closed square before it. A segment-by-segment parameterization lets the two contact positions be defined using extrema of closed subsets of compact intervals. Keep the intervening subchain in the same corridor, with only the two boundary contacts in the endpoint squares, including the case where both cuts lie in one segment. Use this closed result in the active proof or its support. Separate further stages at their actual mathematical interfaces: finite segment subdivision and simple-path extraction; polygonal ray-crossing parity; and the oriented boundary splice count and its identification with dart cycles. The approved TeX proof specifies these steps, including repeated visits to cut vertices and both sides of a bridge. New open obligations are only for distinct subclaims with detailed self-contained or explicitly cited NL proof, not for passing the whole Euler obligation to a new node. Update the active NL proof to cite any factored support it uses. Do not assume Euler's formula, Jordan separation, or a stronger planarity model.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 35,
+    "cycle": 36,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -47,24 +52,24 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": false,
-    "next_active": "PlanarFaceBound",
-    "next_active_coarse": "PlanarFaceBound",
-    "next_mode": "Local",
+    "next_active": "PolygonalEulerRotation",
+    "next_active_coarse": null,
+    "next_mode": "Restructure",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
         "end_line": 512,
-        "reason": "Euler's formula supplies the strict planar average-degree bound used in the final contradiction.",
+        "reason": "The manuscript's Euler-formula invocation that the geometric rotation count must justify.",
         "start_line": 510
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The manuscript invokes Euler's formula to turn planarity and girth at least five into average degree strictly below 10/3. PlanarFaceBound isolates that use on connected minimum-degree-two components; PlanarSparse already performs the componentwise degree-sum deduction.",
+      "basis_summary": "The paper uses Euler's formula to obtain the strict average-degree bound for a planar graph of girth at least five. The remaining work justifies the Euler face count from the existing plane-drawing witness; the combinatorial use of that count is already formalized.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "PathReduction closed directly without adding dependencies or obligations. PlanarFaceBound is the only remaining open proof. Its transfer from a topological drawing to a facial walk system is substantial, so accept a faithful decomposition and real partial Lean progress rather than requiring one-burst closure.",
-    "request_id": 88,
+    "reason": "The planar decomposition made real progress: the routing from PlaneDrawable, the girth argument, and the final dart count are proved. PolygonalEulerRotation is the sole remaining Lean obligation, with correspondence and NL soundness passed. Its geometric subarguments warrant explicit support rather than a one-burst closure requirement.",
+    "request_id": 94,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
@@ -72,7 +77,7 @@
     "status": "Ok",
     "stuck_math_audit": null,
     "task_blockers": [],
-    "work_style_hint": "none"
+    "work_style_hint": "restructure"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_88_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_94_decision.context.json"
 }

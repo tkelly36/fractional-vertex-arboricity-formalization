@@ -7,7 +7,10 @@
 | ArmNormalization | proof | - | closed |
 | ChargeConservation | proof | - | closed |
 | Discharging | proof | - | closed |
+| DrawingEdgePorts | proof | - | closed |
+| DrawingVertexClearance | proof | - | closed |
 | EffectiveDegree | definition | - | closed |
+| FaceOrbitGirth | proof | - | closed |
 | FinalCharge | definition | - | closed |
 | ForestPackets | definition | - | closed |
 | FractionalArborization | definition | - | closed |
@@ -17,6 +20,7 @@
 | LightVertex | definition | - | closed |
 | MainTheorem | proof | - | closed |
 | MinimalPacketObstruction | proof | - | closed |
+| NonbacktrackingWalkGirth | proof | - | closed |
 | OffshootAllocate | proof | - | closed |
 | OffshootMask | definition | - | closed |
 | PacketCritical | definition | - | closed |
@@ -31,9 +35,13 @@
 | PathJointLists | proof | - | closed |
 | PathReduction | proof | - | closed |
 | PathUnitAllocation | proof | - | closed |
-| PlanarFaceBound | proof | - | open |
+| PlanarFaceBound | proof | - | closed |
 | PlanarSparse | proof | - | closed |
 | PlaneDrawable | definition | - | closed |
+| PlaneDrawingRouting | proof | - | closed |
+| PolygonalCoreCorridors | proof | - | closed |
+| PolygonalEdgeRouting | definition | - | closed |
+| PolygonalEulerRotation | proof | - | open |
 | StarConfiguration | definition | - | closed |
 | StarCoverage | proof | - | closed |
 | StarDemand | definition | - | closed |
@@ -42,4 +50,4 @@
 | StarReduction | proof | - | closed |
 | StarUnitAllocation | proof | - | closed |
 
-**Summary:** 36/37 closed
+**Summary:** 44/45 closed

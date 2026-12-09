@@ -1,0 +1,23 @@
+\begin{lemma}
+Let a finite simple graph of minimum degree at least two have a permutation
+$\rho$ cycling the outgoing darts at each vertex in a single cycle, and
+let $\sigma$ be a dart permutation with $\sigma(d)=\rho(\bar d)$.
+For every nontrivial cycle factor $c$ of $\sigma$, the extended girth is
+at most the cardinality of the support of $c$.
+\end{lemma}
+\begin{proof}
+The tail of $\sigma(d)$ is the head of $d$, since $\rho$ preserves the
+tail of $\bar d$. The tail class of $\bar d$ has size equal to that
+vertex's degree, hence at least two. Its single cyclic permutation does
+not fix $\bar d$. Thus $\sigma(d)$ is not the reverse of $d$; its head
+differs from the tail of $d$, since ordered endpoints determine darts.
+
+Choose a dart $x$ of $c$ and put $n=|\operatorname{supp}(c)|$.
+The factor is the cyclic permutation on one orbit of $\sigma$, so
+$d_i=\sigma^i(x)$ satisfies $d_n=d_0$ and $n>0$. Concatenating
+$d_0,\ldots,d_{n-1}$ gives a closed walk of length $n$ whose vertex at
+index $i$ is the tail of $d_i$, including $i=n$. For $i+2\le n$, the
+tail of $d_{i+2}$ is the head of $d_{i+1}$, which differs from the tail
+of $d_i$ by the no-reversal property. Hence \noderef{NonbacktrackingWalkGirth}
+applies to this walk and gives the bound.
+\end{proof}

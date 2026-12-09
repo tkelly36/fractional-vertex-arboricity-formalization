@@ -1,0 +1,20 @@
+\begin{lemma}
+Let $c:[0,1]\to\mathbb R^2$ be continuous, and use the maximum-coordinate
+distance. Fix radii $r,s>0$. Suppose the entire second half of $c$ is at
+distance greater than $r$ from $c(0)$ and the entire first half is at
+distance greater than $s$ from $c(1)$, including the midpoint in both halves.
+There are $0<a<1/2<b<1$ such that $d(c(a),c(0))=r$ and
+$d(c(b),c(1))=s$. For $a<t<b$, the point $c(t)$ lies strictly outside
+both closed endpoint balls.
+\end{lemma}
+\begin{proof}
+The distances $f(t)=d(c(t),c(0))$ and $g(t)=d(c(t),c(1))$ are continuous.
+Since $f(0)=0<r<f(1)$ and $g(1)=0<s<g(0)$, both level sets
+$f^{-1}(r)$ and $g^{-1}(s)$ in $[0,1]$ are nonempty by the intermediate
+value theorem. They are closed and compact. Take $a$ greatest in the
+first set and $b$ least in the second. The strict half-interval bounds
+give $a<1/2<b$, and the zero endpoint values give $a>0$ and $b<1$.
+If $a<t<b$ and $f(t)\le r$, then $[t,1]$ contains a point of
+$f^{-1}(r)$ larger than $a$. Likewise $g(t)\le s$ would give a point
+of $g^{-1}(s)$ in $[0,t]$ smaller than $b$. Both contradict the choices.
+\end{proof}

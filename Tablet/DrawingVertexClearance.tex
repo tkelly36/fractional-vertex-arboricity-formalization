@@ -1,0 +1,23 @@
+\begin{lemma}
+Let $G$ be a finite simple graph, with distinct points $p_x$ in the plane for
+its vertices. For each dart $d=(u,v)$ let $a_d:[0,1]\to\mathbb R^2$ be
+continuous from $p_u$ to $p_v$, meeting no vertex point at any interior
+parameter. Use the maximum-coordinate distance. There are radii $r_x>0$
+with $r_x+r_y<d(p_x,p_y)$ for $x\ne y$. Moreover $d(a_d(t),p_x)>r_x$
+for $0\le t\le1$ whenever both of the following hold: if $x=u$ then
+$t\ge1/2$, and if $x=v$ then $t\le1/2$.
+\end{lemma}
+\begin{proof}
+For each $x$ put all other vertex points in a forbidden set $K_x$. For
+each dart also put in $K_x$ its entire image if $x$ is not an endpoint,
+the image of $[1/2,1]$ if $x$ is its tail, or the image of $[0,1/2]$ if
+$x$ is its head. These cases are disjoint since the graph has no loops.
+The resulting finite union of points and continuous images of compact
+intervals is closed. It omits $p_x$: at an interior parameter this is
+the vertex avoidance hypothesis, and an included endpoint is always
+a vertex different from $x$. Thus some open ball of radius $s_x>0$
+about $p_x$ misses $K_x$. Set $r_x=s_x/3$. For $y\ne x$ the distance
+between the centers is at least both $s_x$ and $s_y$, hence strictly
+greater than $r_x+r_y$. Every required arc point belongs to $K_x$, so
+its distance from $p_x$ is at least $s_x>r_x$.
+\end{proof}

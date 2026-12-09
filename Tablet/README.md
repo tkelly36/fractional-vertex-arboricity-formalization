@@ -4,7 +4,7 @@
 
 | Name | Kind | Title | Status |
 |------|------|-------|--------|
-| ArmNormalization | proof | - | open |
+| ArmNormalization | proof | - | closed |
 | ChargeConservation | proof | - | closed |
 | Discharging | proof | - | closed |
 | EffectiveDegree | definition | - | closed |
@@ -42,4 +42,4 @@
 | StarReduction | proof | - | closed |
 | StarUnitAllocation | proof | - | closed |
 
-**Summary:** 32/37 closed
+**Summary:** 33/37 closed

@@ -1,12 +1,12 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "PathJointLists closed directly with no new obligations, using the same jointly permitted sets for gluing and mass bounds. ArmNormalization has no open prerequisites and supplies the exact overlaps needed when PathReduction applies PathJointLists.",
-    "comments": "Close ArmNormalization locally. Use induction over the finite arm set with an existential current ForestPackets witness and exact overlap invariants for the processed arms. In the single-arm step let m be the old joint mass of u and far u; the two unit marginals and total mass give m >= epsilon by an indicator sum. Instead of formalizing the greedy quota loop, split every old packet into two children with selected weight s_i equal to (epsilon/m)*w_i on the old joint event and zero elsewhere. Take s_i = 0 throughout if m = 0 (then epsilon = 0). The other child has weight w_i-s_i; both weights are nonnegative and the selected weights sum to epsilon. Use Fin p.n plus Fin p.n and finSumFinEquiv, or the index grouping pattern in OffshootAllocate without importing it. When the far neighbor is active, leave the selected child's mask unchanged and delete u from the other child. When the far neighbor is absent, insert u on both children. Where u is newly added, it has at most one active neighbor; apply the cycle-neighbor argument used in PacketMinDegree, without a new import. Every other membership is copied, so the far-inactive mass is 1-epsilon, the marginal of u is one, and earlier overlaps are preserved since far neighbors are outside U. Preserve the statement, TeX, and imports.",
+    "reason": "ArmNormalization closed directly by proportional packet splitting and finite induction, with no new dependencies or obligations. PathUnitAllocation has all its prerequisites closed and supplies the five-slice masks needed by PathReduction.",
+    "comments": "Close PathUnitAllocation locally. Use the schedule-then-mask pattern from StarUnitAllocation without a new import: intersect each schedule with L, and use hpath to show every edge of a local mask meets c. The mask is acyclic as a subgraph of the three-vertex star; when c is absent it is edgeless, and when c is present require at most one mark on that slice. On Fin 5, put free ends on all slices. In the exceptional case or with an unavailable center, omit c and take every available end throughout. In the ordinary case with no marked ends, take all available vertices throughout. Otherwise, if c is marked, give it slices 3,4 and give marked ends 0,1,2. If c is free, give a marked a slices 0,1,2, a marked b slices 2,3,4, and omit slice 2 from c's schedule, so the ends' overlap never connects two marks. Unfold PacketMass to count the schedules and compare to PathDemand. Use only kernel-checked finite computation if needed. Preserve the statement, TeX, and imports.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "next_active": "ArmNormalization",
-    "next_active_coarse": "ArmNormalization",
+    "next_active": "PathUnitAllocation",
+    "next_active_coarse": "PathUnitAllocation",
     "next_mode": "local",
     "reset": "none",
     "reset_node": "",
@@ -17,14 +17,14 @@
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "start_line": 397,
-        "end_line": 397,
-        "reason": "The exact arm/far overlap normalization before the old palette is restricted to the exterior."
+        "start_line": 430,
+        "end_line": 447,
+        "reason": "The ordinary and exceptional demands and their five-slice path allocations."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The manuscript keeps exactly epsilon mass from the overlap and fills the rest of the arm's unit from colors absent at the far neighbor. Proportional rational splitting is a finite construction of that same quota and preserves all other palette events."
+      "basis_summary": "The manuscript uses different allocations for a marked center, a free center, and an exceptional packet. The Tablet supplies explicit slice schedules meeting the stated demands: a free end always receives all five slices, and the free center omits the possible common slice of the two marked ends."
     }
   },
   "response": {
@@ -36,10 +36,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Close ArmNormalization locally. Use induction over the finite arm set with an existential current ForestPackets witness and exact overlap invariants for the processed arms. In the single-arm step let m be the old joint mass of u and far u; the two unit marginals and total mass give m >= epsilon by an indicator sum. Instead of formalizing the greedy quota loop, split every old packet into two children with selected weight s_i equal to (epsilon/m)*w_i on the old joint event and zero elsewhere. Take s_i = 0 throughout if m = 0 (then epsilon = 0). The other child has weight w_i-s_i; both weights are nonnegative and the selected weights sum to epsilon. Use Fin p.n plus Fin p.n and finSumFinEquiv, or the index grouping pattern in OffshootAllocate without importing it. When the far neighbor is active, leave the selected child's mask unchanged and delete u from the other child. When the far neighbor is absent, insert u on both children. Where u is newly added, it has at most one active neighbor; apply the cycle-neighbor argument used in PacketMinDegree, without a new import. Every other membership is copied, so the far-inactive mass is 1-epsilon, the marginal of u is one, and earlier overlaps are preserved since far neighbors are outside U. Preserve the statement, TeX, and imports.",
+    "comments": "Close PathUnitAllocation locally. Use the schedule-then-mask pattern from StarUnitAllocation without a new import: intersect each schedule with L, and use hpath to show every edge of a local mask meets c. The mask is acyclic as a subgraph of the three-vertex star; when c is absent it is edgeless, and when c is present require at most one mark on that slice. On Fin 5, put free ends on all slices. In the exceptional case or with an unavailable center, omit c and take every available end throughout. In the ordinary case with no marked ends, take all available vertices throughout. Otherwise, if c is marked, give it slices 3,4 and give marked ends 0,1,2. If c is free, give a marked a slices 0,1,2, a marked b slices 2,3,4, and omit slice 2 from c's schedule, so the ends' overlap never connects two marks. Unfold PacketMass to count the schedules and compare to PathDemand. Use only kernel-checked finite computation if needed. Preserve the statement, TeX, and imports.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 31,
+    "cycle": 32,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -47,24 +47,24 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": true,
-    "next_active": "ArmNormalization",
-    "next_active_coarse": "ArmNormalization",
+    "next_active": "PathUnitAllocation",
+    "next_active_coarse": "PathUnitAllocation",
     "next_mode": "Local",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 397,
-        "reason": "The exact arm/far overlap normalization before the old palette is restricted to the exterior.",
-        "start_line": 397
+        "end_line": 447,
+        "reason": "The ordinary and exceptional demands and their five-slice path allocations.",
+        "start_line": 430
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The manuscript keeps exactly epsilon mass from the overlap and fills the rest of the arm's unit from colors absent at the far neighbor. Proportional rational splitting is a finite construction of that same quota and preserves all other palette events.",
+      "basis_summary": "The manuscript uses different allocations for a marked center, a free center, and an exceptional packet. The Tablet supplies explicit slice schedules meeting the stated demands: a free end always receives all five slices, and the free center omits the possible common slice of the two marked ends.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "PathJointLists closed directly with no new obligations, using the same jointly permitted sets for gluing and mass bounds. ArmNormalization has no open prerequisites and supplies the exact overlaps needed when PathReduction applies PathJointLists.",
-    "request_id": 80,
+    "reason": "ArmNormalization closed directly by proportional packet splitting and finite induction, with no new dependencies or obligations. PathUnitAllocation has all its prerequisites closed and supplies the five-slice masks needed by PathReduction.",
+    "request_id": 82,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
@@ -74,5 +74,5 @@
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_80_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_82_decision.context.json"
 }

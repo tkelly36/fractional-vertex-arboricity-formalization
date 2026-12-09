@@ -2,7 +2,7 @@
 
 | Name | Env | Kind | Status | Labels | Title | Imports |
 |------|-----|------|--------|--------|-------|---------|
-| ArmNormalization | lemma | proof | open | - | - | ForestPackets |
+| ArmNormalization | lemma | proof | closed | - | - | ForestPackets |
 | ChargeConservation | lemma | proof | closed | - | - | FinalCharge |
 | Discharging | lemma | proof | closed | - | - | ChargeConservation |
 | EffectiveDegree | definition | definition | closed | - | - | Preamble |
@@ -41,4 +41,4 @@
 | StarReduction | lemma | proof | closed | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
 | StarUnitAllocation | lemma | proof | closed | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
 
-**Total:** 37 nodes | **Closed:** 32 | **Open:** 5
+**Total:** 37 nodes | **Closed:** 33 | **Open:** 4

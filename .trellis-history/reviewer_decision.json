@@ -1,12 +1,12 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "StarReduction passed its scheduled Sound recheck. The new held target, PlanarFaceBound, is unverified and dispatchable. Request its first Sound review without assigning a repair or resetting evidence.",
-    "comments": "For PlanarFaceBound, review the passage from the actual drawing to Euler's count and the facial boundary walks, including bridge repetitions and the use of minimum degree two to rule out immediate reversal. The componentwise deduction in PlanarSparse already uses the two stated face-count relations. Leave the remaining independent obligations live.",
+    "reason": "PlanarFaceBound passed Sound. The new held target PathUnitAllocation is unverified and dispatchable, with no known failure to repair. Request its first Sound review.",
+    "comments": "Review the five-slice path allocation in both regimes, including the center's omitted middle slice when both ends can be marked. This is a local-mask proof, separate from exterior gluing and the weighted coverage estimates. No worker edit or reset is assigned, and the other unverified obligations remain live.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
     "request_sound_verifier_node_ids": [
-      "PlanarFaceBound"
+      "PathUnitAllocation"
     ],
     "next_active": "",
     "next_mode": "global",
@@ -17,22 +17,28 @@
     "must_close_active": false,
     "paper_focus_ranges": [
       {
-        "start_line": 508,
-        "end_line": 512,
-        "reason": "The final proof uses Euler's formula to supply the sparse-graph hypothesis on the minimum-degree-two obstruction."
+        "start_line": 428,
+        "end_line": 447,
+        "reason": "Path demand thresholds and the ordinary and exceptional local constructions."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The final paper proof uses Euler sparsity on the same minimum-degree-two planar graph of girth at least five to which discharging applies. PlanarFaceBound exposes the face-count step needed for that inference, while PlanarSparse handles the componentwise and degree-sum deductions."
+      "basis_summary": "The paper allocates three fifths to ordinary marked ends and either two or four fifths to the center depending on its mark. In the exceptional case it omits the center and fills the available ends. The Tablet uses five equal slices and the authorized correction places the free center on the four outer slices."
     },
     "stuck_math_audit": {
-      "notes": "The scratch checker confirmed the numerical inference from the Euler and face-length relations to 6m < 10n, that the two relations are incompatible on the counts of a two-vertex tree, and that Mathlib Connected supplies nonemptiness. This does not check the drawing-to-faces argument, which is the next Sound question. No remaining audit task is newly stale.",
+      "notes": "A kernel-checked scratch table checked all three roles for each vertex, both regimes, and the five slices. The slice counts meet the quotas, unavailable vertices stay absent, and no active center connects distinct marks. This is a finite diagnostic, not the node's Sound verdict. The planar density task is complete for theorem-stating; the fixed-palette realization and target assembly tasks remain live.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-10-request-36/probe.lean",
-        "status": "scratch checker exit 0"
+        "path": ".trellis/stuck-math-audit/cycle-11-request-38/probe.lean",
+        "status": "scratch checker exit 0; three checks using decide +kernel"
       }
-    }
+    },
+    "dismissed_tasks": [
+      {
+        "id": "planar-sparsity",
+        "reason": "InducedPlanarGirth and PlanarSparse encode the componentwise density argument and PlanarFaceBound now has a Sound pass for the Euler and facial-walk step. The substantive theorem-stating task is complete; Lean closure of PlanarFaceBound remains ordinary proof-formalization work."
+      }
+    ]
   },
   "response": {
     "allow_new_obligations": true,
@@ -43,14 +49,19 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "For PlanarFaceBound, review the passage from the actual drawing to Euler's count and the facial boundary walks, including bridge repetitions and the use of minimum degree two to rule out immediate reversal. The componentwise deduction in PlanarSparse already uses the two stated face-count relations. Leave the remaining independent obligations live.",
+    "comments": "Review the five-slice path allocation in both regimes, including the center's omitted middle slice when both ends can be marked. This is a local-mask proof, separate from exterior gluing and the weighted coverage estimates. No worker edit or reset is assigned, and the other unverified obligations remain live.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 10,
+    "cycle": 11,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
-    "dismissed_tasks": [],
+    "dismissed_tasks": [
+      {
+        "id": "planar-sparsity",
+        "reason": "InducedPlanarGirth and PlanarSparse encode the componentwise density argument and PlanarFaceBound now has a Sound pass for the Euler and facial-walk step. The substantive theorem-stating task is complete; Lean closure of PlanarFaceBound remains ordinary proof-formalization work."
+      }
+    ],
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": false,
@@ -60,34 +71,34 @@
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 512,
-        "reason": "The final proof uses Euler's formula to supply the sparse-graph hypothesis on the minimum-degree-two obstruction.",
-        "start_line": 508
+        "end_line": 447,
+        "reason": "Path demand thresholds and the ordinary and exceptional local constructions.",
+        "start_line": 428
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The final paper proof uses Euler sparsity on the same minimum-degree-two planar graph of girth at least five to which discharging applies. PlanarFaceBound exposes the face-count step needed for that inference, while PlanarSparse handles the componentwise and degree-sum deductions.",
+      "basis_summary": "The paper allocates three fifths to ordinary marked ends and either two or four fifths to the center depending on its mark. In the exceptional case it omits the center and fills the available ends. The Tablet uses five equal slices and the authorized correction places the free center on the four outer slices.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "StarReduction passed its scheduled Sound recheck. The new held target, PlanarFaceBound, is unverified and dispatchable. Request its first Sound review without assigning a repair or resetting evidence.",
-    "request_id": 36,
+    "reason": "PlanarFaceBound passed Sound. The new held target PathUnitAllocation is unverified and dispatchable, with no known failure to repair. Request its first Sound review.",
+    "request_id": 38,
     "request_sound_verifier_nodes": [
-      "PlanarFaceBound"
+      "PathUnitAllocation"
     ],
     "reset": "None",
     "reset_blockers": [],
     "reset_node": null,
     "status": "Ok",
     "stuck_math_audit": {
-      "notes": "The scratch checker confirmed the numerical inference from the Euler and face-length relations to 6m < 10n, that the two relations are incompatible on the counts of a two-vertex tree, and that Mathlib Connected supplies nonemptiness. This does not check the drawing-to-faces argument, which is the next Sound question. No remaining audit task is newly stale.",
+      "notes": "A kernel-checked scratch table checked all three roles for each vertex, both regimes, and the five slices. The slice counts meet the quotas, unavailable vertices stay absent, and no active center connects distinct marks. This is a finite diagnostic, not the node's Sound verdict. The planar density task is complete for theorem-stating; the fixed-palette realization and target assembly tasks remain live.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-10-request-36/probe.lean",
-        "status": "scratch checker exit 0"
+        "path": ".trellis/stuck-math-audit/cycle-11-request-38/probe.lean",
+        "status": "scratch checker exit 0; three checks using decide +kernel"
       }
     },
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_36_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_38_decision.context.json"
 }

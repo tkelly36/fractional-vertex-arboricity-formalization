@@ -1,6 +1,6 @@
 {
 "$format": "trellis-shared-state/1",
-"event_count": 45,
+"event_count": 48,
 "metadata": {
 "repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity",
 "config_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/trellis.config.json",
@@ -11625,7 +11625,7 @@
 "committed": {
 "$r": "8009c436b8db0609"
 },
-"cycle": 10,
+"cycle": 11,
 "gate_kind": "None",
 "phase": "TheoremStating"
 },
@@ -11670,9 +11670,9 @@
 },
 {
 "body": "Restrict a drawing to an induced subgraph and transport the girth bound by cycle containment. For a nonempty planar graph of girth \u22655 and minimum degree \u22652 prove 3\u2211d < 10|V|. It suffices componentwise: establish Euler n\u2212m+f=2 and that the facial walks count 2m darts. At degree \u22652 the facial successor never immediately reverses; a closed nonbacktracking boundary walk contains a simple cycle, hence has length \u22655 even if it repeats bridge edges. Therefore 5f\u22642m and 3m\u22645(n\u22122)<5n. Use handshaking and sum over components. If employing rotations, construct their face/Euler data from bona fide planarity or prove the necessary equivalence; do not include the desired Euler/density fact as an unproved certificate in the target. Do not apply the 5f bound to arbitrary tiny trees.",
-"dismissed": false,
-"dismissed_at_cycle": null,
-"dismissed_reason": "",
+"dismissed": true,
+"dismissed_at_cycle": 11,
+"dismissed_reason": "InducedPlanarGirth and PlanarSparse encode the componentwise density argument and PlanarFaceBound now has a Sound pass for the Euler and facial-walk step. The substantive theorem-stating task is complete; Lean closure of PlanarFaceBound remains ordinary proof-formalization work.",
 "id": "planar-sparsity",
 "title": "Prove the planar density bridge"
 },
@@ -11838,9 +11838,9 @@
 "kind": "paper_manuscript",
 "paper_tex_path": "paper/paper.tex"
 },
-"cycle": 10,
+"cycle": 11,
 "cycles_in_coarse_repair_mode": 0,
-"cycles_since_clean": 10,
+"cycles_since_clean": 11,
 "cycles_since_shallow_coarse_closed_count_increase": 0,
 "deps": {
 "$r": "d4964184b9c2a3c8"
@@ -11908,7 +11908,7 @@
 "gate_kind": "None",
 "global_repair_mode_enabled": true,
 "has_ever_been_clean": false,
-"held_target": "PlanarFaceBound",
+"held_target": "PathUnitAllocation",
 "human_input_outstanding": false,
 "in_flight_request": null,
 "invalid_attempt": false,
@@ -11952,7 +11952,7 @@
 "last_clean_target_claims": {},
 "last_clean_verifier_mirror_ready": false,
 "last_reviewer_global_repair_request_cycle": null,
-"last_sound_response_cycle": 10,
+"last_sound_response_cycle": 11,
 "last_stuck_math_audit_dispatched_cycle": 1,
 "latest_assumptions_lane_evidence": [],
 "latest_audit_rejection_reason": "",
@@ -12092,6 +12092,18 @@
 },
 "previous_paper_lane_findings": {},
 "previous_sound_lane_findings": {
+"PlanarFaceBound": {
+"v1": {
+"comments": "",
+"node": "PlanarFaceBound",
+"overall": "APPROVE",
+"soundness": {
+"decision": "SOUND",
+"explanation": "The drawing provided by \\noderef{PlaneDrawable} yields Euler's face count by spanning-tree edge addition. The cyclic successor partitions directed edges into the facial walks, counting both sides of bridges. Minimum degree two excludes immediate reversals, so a shortest repeated-vertex segment is a simple cycle of length at least five. Summing the walk lengths proves the bound."
+},
+"summary": "The natural-language proof establishes both face-count relations and exceeds the paper's detail level."
+}
+},
 "StarCoverage": {
 "v1": {
 "comments": "",
@@ -12157,7 +12169,7 @@
 "process_memory_seq": 4,
 "progress_history": {
 "last_dispatched_index": null,
-"next_index": 10,
+"next_index": 11,
 "snapshots": [
 {
 "present": [
@@ -12362,6 +12374,48 @@
 "StarUnitAllocation"
 ],
 "snapshot_index": 9
+},
+{
+"present": {
+"$r": "da4a90ff10d13b65"
+},
+"progressed": [
+"ChargeConservation",
+"EffectiveDegree",
+"FinalCharge",
+"ForestPackets",
+"FractionalArborization",
+{
+"$s": "7739c0bbc1984de2"
+},
+"InducedPlanarGirth",
+"LightPathConfiguration",
+"LightVertex",
+"MainTheorem",
+{
+"$s": "65938e2f6fdc3fd7"
+},
+"OffshootAllocate",
+"OffshootMask",
+"PacketCritical",
+"PacketMass",
+"PacketMinDegree",
+"PacketRestriction",
+"PacketTrim",
+"PathDemand",
+"PlanarFaceBound",
+"PlanarSparse",
+"PlaneDrawable",
+"Preamble",
+"StarConfiguration",
+"StarCoverage",
+"StarDemand",
+"StarGluing",
+"StarLists",
+"StarReduction",
+"StarUnitAllocation"
+],
+"snapshot_index": 10
 }
 ]
 },
@@ -12370,15 +12424,18 @@
 "proof_nodes": {
 "$r": "52696bbea36ee3a9"
 },
-"request_seq": 36,
+"request_seq": 38,
 "retry_outcome_kind": "None",
-"reviewer_comments": "For PlanarFaceBound, review the passage from the actual drawing to Euler's count and the facial boundary walks, including bridge repetitions and the use of minimum degree two to rule out immediate reversal. The componentwise deduction in PlanarSparse already uses the two stated face-count relations. Leave the remaining independent obligations live.",
+"reviewer_comments": "Review the five-slice path allocation in both regimes, including the center's omitted middle slice when both ends can be marked. This is a local-mask proof, separate from exterior gluing and the weighted coverage estimates. No worker edit or reset is assigned, and the other unverified obligations remain live.",
 "reviewer_requested_sound_verifier_nodes": [
-"PlanarFaceBound"
+"PathUnitAllocation"
 ],
 "revision_context": null,
 "shallow_coarse_closed_count": 0,
 "sound_approved_fingerprints": {
+"PlanarFaceBound": {
+"$s": "6a952aeabf709220"
+},
 "StarCoverage": {
 "$s": "6b96627a2204af26"
 },
@@ -12397,6 +12454,17 @@
 },
 "sound_assessment_schema_version": 1,
 "sound_assessments": {
+"PlanarFaceBound": {
+"fingerprints": {
+"$r": "d64d8d1d73242b05"
+},
+"lane_votes": {
+"v1": "Pass"
+},
+"origin": "VerifierPanel",
+"reviewer_action_id": null,
+"status": "VerifierPass"
+},
 "StarCoverage": {
 "fingerprints": {
 "$r": "dd93257ae2982251"
@@ -12678,6 +12746,7 @@
 }
 },
 "sound_status": {
+"PlanarFaceBound": "Pass",
 "StarCoverage": "Pass",
 "StarGluing": "Pass",
 "StarLists": "Pass",

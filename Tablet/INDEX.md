@@ -25,7 +25,7 @@
 | PacketTrim | lemma | proof | closed | - | - | ForestPackets |
 | PathCoverage | lemma | proof | open | - | - | PacketMass, PathDemand |
 | PathDemand | definition | definition | closed | - | - | Preamble |
-| PathGluing | lemma | proof | open | - | - | LightPathConfiguration, OffshootMask |
+| PathGluing | lemma | proof | closed | - | - | LightPathConfiguration, OffshootMask |
 | PathJointLists | lemma | proof | open | - | - | ForestPackets, PathGluing |
 | PathReduction | lemma | proof | open | - | - | ArmNormalization, LightVertex, PacketRestriction, PathCoverage, PathJointLists, PathUnitAllocation, StarReduction |
 | PathUnitAllocation | lemma | proof | open | - | - | LightPathConfiguration, OffshootMask, PacketMass, PathDemand |
@@ -41,4 +41,4 @@
 | StarReduction | lemma | proof | closed | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
 | StarUnitAllocation | lemma | proof | closed | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
 
-**Total:** 37 nodes | **Closed:** 30 | **Open:** 7
+**Total:** 37 nodes | **Closed:** 31 | **Open:** 6

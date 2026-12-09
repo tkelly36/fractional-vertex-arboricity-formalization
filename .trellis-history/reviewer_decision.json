@@ -1,12 +1,12 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "StarReduction closed directly with unchanged statements and imports and no new obligations. PathGluing has no open prerequisites and establishes the joint compatibility used by PathJointLists and then PathReduction.",
-    "comments": "Close PathGluing locally. Reuse the proof pattern from StarGluing, not a new import: map a hypothetical cycle to G, track its support in W union A, and use the two-neighbor count in its cycle subgraph. If the cycle avoids c, re-induce on W union R and contradict hf. At an end e on a cycle edge from c, select its other cycle neighbor. The configuration makes that other neighbor exterior. If it is an ordinary neighbor, hme marks e. If it is an arm u, its two cycle neighbors must be e and far u, by containment in that pair and cardinality two; hence both u and far u are in W and hme again marks e. The two cycle neighbors at c are either both ends, giving two marks linked inside A through c, or z and an end, giving the marked center and a marked end adjacent inside A. Both contradict OffshootMask. Preserve the joint W union R forest hypothesis and do not replace it with independent endpoint tests (pm-0001). Preserve the statement, TeX, and imports.",
+    "reason": "PathGluing closed directly with no new obligations. PathJointLists now has no open proof prerequisites and supplies the jointly compatible lists and mass bounds for PathReduction.",
+    "comments": "Close PathJointLists locally. For each exterior mask W_i choose an inclusion-maximal R_i among subsets of the two ends containing the old active ends and keeping W_i union R_i acyclic (a nonempty finite family, with the old ends as a witness). Mark as in the TeX and apply PathGluing. The old unit of an end is disjoint from its rejection set B. For a rejected end, maximality gives a cycle through it; use the cycle-subgraph neighbor count as in PathGluing. If a cycle neighbor is an arm, its far neighbor is forced, giving the arm-overlap event T. Otherwise both ordinary neighbors are active (events P and Q). For the marked-mass bound, use the pointwise indicator inequality 2*1_B + 1_marked <= 1_P + 1_Q + 3*1_T: off T, rejection requires both ordinary neighbors and marking requires at least one, while rejection and marking are disjoint. Sum against nonnegative weights, use the two unit marginals and bound the mass of T by 2*epsilon using a finite sum over the at most two normalized arms. Keep the same weights and joint R throughout; no independent endpoint tests. Preserve the statement, TeX, and imports.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "next_active": "PathGluing",
-    "next_active_coarse": "PathGluing",
+    "next_active": "PathJointLists",
+    "next_active_coarse": "PathJointLists",
     "next_mode": "local",
     "reset": "none",
     "reset_node": "",
@@ -18,13 +18,13 @@
     "paper_focus_ranges": [
       {
         "start_line": 398,
-        "end_line": 404,
-        "reason": "The path marking rules and the compatibility claim; use the approved joint-endpoint correction to the availability rule."
+        "end_line": 420,
+        "reason": "The list and marking rules and the two endpoint mass estimates, with joint availability replacing the separate blocking tests."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The manuscript marks each end via an ordinary active neighbor or a simultaneous arm/far-neighbor pair, and marks the center via z. The approved joint-endpoint availability correction supplies acyclicity when c is not used; the same marks rule out every cycle through c."
+      "basis_summary": "The paper removes the arm-overlap packets from the blocked class so rejection forces both ordinary neighbors, giving the coefficient six in the marked-mass bound. The authorized joint availability correction changes how a rejection cycle is obtained, not this cycle analysis or the mass estimates."
     }
   },
   "response": {
@@ -36,10 +36,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Close PathGluing locally. Reuse the proof pattern from StarGluing, not a new import: map a hypothetical cycle to G, track its support in W union A, and use the two-neighbor count in its cycle subgraph. If the cycle avoids c, re-induce on W union R and contradict hf. At an end e on a cycle edge from c, select its other cycle neighbor. The configuration makes that other neighbor exterior. If it is an ordinary neighbor, hme marks e. If it is an arm u, its two cycle neighbors must be e and far u, by containment in that pair and cardinality two; hence both u and far u are in W and hme again marks e. The two cycle neighbors at c are either both ends, giving two marks linked inside A through c, or z and an end, giving the marked center and a marked end adjacent inside A. Both contradict OffshootMask. Preserve the joint W union R forest hypothesis and do not replace it with independent endpoint tests (pm-0001). Preserve the statement, TeX, and imports.",
+    "comments": "Close PathJointLists locally. For each exterior mask W_i choose an inclusion-maximal R_i among subsets of the two ends containing the old active ends and keeping W_i union R_i acyclic (a nonempty finite family, with the old ends as a witness). Mark as in the TeX and apply PathGluing. The old unit of an end is disjoint from its rejection set B. For a rejected end, maximality gives a cycle through it; use the cycle-subgraph neighbor count as in PathGluing. If a cycle neighbor is an arm, its far neighbor is forced, giving the arm-overlap event T. Otherwise both ordinary neighbors are active (events P and Q). For the marked-mass bound, use the pointwise indicator inequality 2*1_B + 1_marked <= 1_P + 1_Q + 3*1_T: off T, rejection requires both ordinary neighbors and marking requires at least one, while rejection and marking are disjoint. Sum against nonnegative weights, use the two unit marginals and bound the mass of T by 2*epsilon using a finite sum over the at most two normalized arms. Keep the same weights and joint R throughout; no independent endpoint tests. Preserve the statement, TeX, and imports.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 29,
+    "cycle": 30,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -47,24 +47,24 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": true,
-    "next_active": "PathGluing",
-    "next_active_coarse": "PathGluing",
+    "next_active": "PathJointLists",
+    "next_active_coarse": "PathJointLists",
     "next_mode": "Local",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 404,
-        "reason": "The path marking rules and the compatibility claim; use the approved joint-endpoint correction to the availability rule.",
+        "end_line": 420,
+        "reason": "The list and marking rules and the two endpoint mass estimates, with joint availability replacing the separate blocking tests.",
         "start_line": 398
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The manuscript marks each end via an ordinary active neighbor or a simultaneous arm/far-neighbor pair, and marks the center via z. The approved joint-endpoint availability correction supplies acyclicity when c is not used; the same marks rule out every cycle through c.",
+      "basis_summary": "The paper removes the arm-overlap packets from the blocked class so rejection forces both ordinary neighbors, giving the coefficient six in the marked-mass bound. The authorized joint availability correction changes how a rejection cycle is obtained, not this cycle analysis or the mass estimates.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "StarReduction closed directly with unchanged statements and imports and no new obligations. PathGluing has no open prerequisites and establishes the joint compatibility used by PathJointLists and then PathReduction.",
-    "request_id": 76,
+    "reason": "PathGluing closed directly with no new obligations. PathJointLists now has no open proof prerequisites and supplies the jointly compatible lists and mass bounds for PathReduction.",
+    "request_id": 78,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
@@ -74,5 +74,5 @@
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_76_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_78_decision.context.json"
 }

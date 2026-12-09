@@ -1,36 +1,17 @@
 {
   "raw": {
-    "decision": "continue",
-    "reason": "PathJointLists passed Sound, so the assembled path reduction can now go to Sound verification without a worker.",
-    "comments": "Check the existing PathReduction proof, especially that exterior restriction, joint lists, local masks and weighted coverage all use the same normalized packet indices and weights in the final OffshootAllocate application. No unsupported step has been identified that warrants a worker edit. A Sound pass on this remaining obligation would let the next review assess phase advancement.",
+    "decision": "advance_phase",
+    "reason": "PathReduction passed Sound, clearing the last theorem-stating blocker. MainTheorem covers main-thm, and the verified support graph is ready for Lean proof-formalization.",
+    "comments": "Preserve MainTheorem's existing minimal-obstruction assembly and its exact 647/324 witness before the infimum step. Its Lean body has no local sorry, but its open dependencies still need proofs. Close the existing support nodes in dependency order. PacketRealization is an independent starting point: use disjoint prefix intervals, finite additivity, and the unit marginal; the cycle-18-request-54 scratch probe checks the measure calculation given disjointness. In the path branch keep joint endpoint compatibility and carry one normalized palette through restriction, allocation and coverage.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "request_sound_verifier_node_ids": [
-      "PathReduction"
-    ],
     "next_active": "",
     "next_mode": "global",
     "reset": "none",
     "reset_node": "",
     "difficulty_updates": {},
     "allow_new_obligations": true,
-    "must_close_active": false,
-    "paper_focus_ranges": [
-      {
-        "start_line": 397,
-        "end_line": 404,
-        "reason": "Use one normalized coloring for exterior restriction and offshoot data."
-      },
-      {
-        "start_line": 449,
-        "end_line": 458,
-        "reason": "Use coverage on all three vertices to obtain the extension and contradict criticality."
-      }
-    ],
-    "paper_grounding": {
-      "consulted_cited_ranges": true,
-      "basis_summary": "The paper first normalizes the overlaps in the coloring with the center deleted and restricts that coloring to the exterior. It then uses the end and center coverage bounds to obtain the offshoot extension. PathReduction assembles those steps on one normalized palette, with the joint compatibility supplied by the now-verified PathJointLists."
-    }
+    "must_close_active": false
   },
   "response": {
     "allow_new_obligations": true,
@@ -41,11 +22,11 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Check the existing PathReduction proof, especially that exterior restriction, joint lists, local masks and weighted coverage all use the same normalized packet indices and weights in the final OffshootAllocate application. No unsupported step has been identified that warrants a worker edit. A Sound pass on this remaining obligation would let the next review assess phase advancement.",
+    "comments": "Preserve MainTheorem's existing minimal-obstruction assembly and its exact 647/324 witness before the infimum step. Its Lean body has no local sorry, but its open dependencies still need proofs. Close the existing support nodes in dependency order. PacketRealization is an independent starting point: use disjoint prefix intervals, finite additivity, and the unit marginal; the cycle-18-request-54 scratch probe checks the measure calculation given disjointness. In the path branch keep joint endpoint compatibility and carry one normalized palette through restriction, allocation and coverage.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 20,
-    "decision": "Continue",
+    "cycle": 21,
+    "decision": "AdvancePhase",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
     "dismissed_tasks": [],
@@ -56,28 +37,15 @@
     "next_active_coarse": null,
     "next_mode": "Global",
     "next_worker_context_mode": "resume",
-    "paper_focus_ranges": [
-      {
-        "end_line": 404,
-        "reason": "Use one normalized coloring for exterior restriction and offshoot data.",
-        "start_line": 397
-      },
-      {
-        "end_line": 458,
-        "reason": "Use coverage on all three vertices to obtain the extension and contradict criticality.",
-        "start_line": 449
-      }
-    ],
+    "paper_focus_ranges": [],
     "paper_grounding": {
-      "basis_summary": "The paper first normalizes the overlaps in the coloring with the center deleted and restricts that coloring to the exterior. It then uses the end and center coverage bounds to obtain the offshoot extension. PathReduction assembles those steps on one normalized palette, with the joint compatibility supplied by the now-verified PathJointLists.",
-      "consulted_cited_ranges": true
+      "basis_summary": "",
+      "consulted_cited_ranges": false
     },
     "protected_semantic_change_nodes": [],
-    "reason": "PathJointLists passed Sound, so the assembled path reduction can now go to Sound verification without a worker.",
-    "request_id": 58,
-    "request_sound_verifier_nodes": [
-      "PathReduction"
-    ],
+    "reason": "PathReduction passed Sound, clearing the last theorem-stating blocker. MainTheorem covers main-thm, and the verified support graph is ready for Lean proof-formalization.",
+    "request_id": 60,
+    "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
     "reset_node": null,
@@ -86,5 +54,5 @@
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_58_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_60_decision.context.json"
 }

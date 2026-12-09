@@ -39,6 +39,6 @@
 | StarGluing | lemma | proof | closed | - | - | OffshootMask, StarConfiguration |
 | StarLists | lemma | proof | closed | - | - | ForestPackets, StarGluing |
 | StarReduction | lemma | proof | open | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
-| StarUnitAllocation | lemma | proof | open | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
+| StarUnitAllocation | lemma | proof | closed | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
 
-**Total:** 37 nodes | **Closed:** 27 | **Open:** 10
+**Total:** 37 nodes | **Closed:** 28 | **Open:** 9

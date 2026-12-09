@@ -40,6 +40,6 @@
 | StarGluing | proof | - | closed |
 | StarLists | proof | - | closed |
 | StarReduction | proof | - | open |
-| StarUnitAllocation | proof | - | open |
+| StarUnitAllocation | proof | - | closed |
 
-**Summary:** 27/37 closed
+**Summary:** 28/37 closed

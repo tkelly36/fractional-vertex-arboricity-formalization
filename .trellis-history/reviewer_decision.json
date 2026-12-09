@@ -1,12 +1,12 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "StarLists closed directly using StarGluing and weighted incidence counting, with no new obligations. StarUnitAllocation has all prerequisites closed and supplies the local masks needed by StarReduction.",
-    "comments": "Close StarUnitAllocation in the Lean proof body. Use four local cases: center unavailable, center free, center marked ordinary, and center marked exceptional. Restrict each slice to L and put every free leaf on all seven slices in every case, including the exceptional case (pm-0003). At a free center assign each marked leaf its own slice using an embedding D into Fin 7 (Fintype.equivFin followed by Fin.castLEEmb, with Set.fintypeCard_eq_ncard). In the ordinary marked-center case use one fixed slice for all marked leaves and its six-slice complement for c; in the exceptional case omit only marked leaves and use c throughout. In any local mask every leaf has at most one neighbor, c, because its far neighbor is exterior. A cycle cannot pass through a leaf, by the cycle-neighbor count used in StarGluing, and cannot be supported only at c. When c is absent the mask is edgeless; when c is present each slice has at most one mark. This proves OffshootMask. Unfold PacketMass once to count slices at weight 1/7 and compare with StarDemand. Preserve the statement, TeX and imports.",
+    "reason": "StarUnitAllocation closed directly, keeping free leaves on all seven slices in both regimes, without new dependencies or obligations. StarCoverage is the last open prerequisite of StarReduction and can be proved using the existing demand and mass definitions.",
+    "comments": "Close StarCoverage locally. For a fixed vertex, write its weighted demand as the total weight minus the weighted losses from demand one. At the center subtract the unavailable mass beta in both regimes and, in the ordinary regime only, one seventh of the center-marked mass m; use hO so these center classes do not overlap. At a leaf, subtract six sevenths of its unit marked mass in both regimes, and in the exceptional regime subtract one seventh of the mass marked at both the leaf and center. The leaf is always available by hD. Establish these identities pointwise by unfolding StarDemand, then sum using PacketMass and finite sum distributivity. Bound the intersection mass by m with nonnegative weights; in the exceptional regime m <= 2-2*beta < 14*epsilon/5. The four coverage inequalities then follow by rational linear arithmetic using the stated thresholds. Preserve the statement, TeX and imports.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "next_active": "StarUnitAllocation",
-    "next_active_coarse": "StarUnitAllocation",
+    "next_active": "StarCoverage",
+    "next_active_coarse": "StarCoverage",
     "next_mode": "local",
     "reset": "none",
     "reset_node": "",
@@ -17,14 +17,14 @@
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "start_line": 333,
-        "end_line": 344,
-        "reason": "The seven-slice allocations and the free demand that remains in force in both regimes."
+        "start_line": 346,
+        "end_line": 354,
+        "reason": "The ordinary and exceptional coverage estimates at the center and leaves."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "Item (i) and the all-cases rule give full demand to free leaves. Consistent with pm-0003, the exceptional marked-center allocation drops only marked leaves; free leaves still occur throughout. When the center is free, distinct sevenths are needed only for marked leaves."
+      "basis_summary": "The manuscript uses the unavailable mass and the marked-center bound to cover the center, then bounds exceptional loss for a leaf by the overlap of its marks with the center's marks. The Lean proof can express both arguments as losses from full demand on weighted packets, preserving full demand for free leaves."
     }
   },
   "response": {
@@ -36,10 +36,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Close StarUnitAllocation in the Lean proof body. Use four local cases: center unavailable, center free, center marked ordinary, and center marked exceptional. Restrict each slice to L and put every free leaf on all seven slices in every case, including the exceptional case (pm-0003). At a free center assign each marked leaf its own slice using an embedding D into Fin 7 (Fintype.equivFin followed by Fin.castLEEmb, with Set.fintypeCard_eq_ncard). In the ordinary marked-center case use one fixed slice for all marked leaves and its six-slice complement for c; in the exceptional case omit only marked leaves and use c throughout. In any local mask every leaf has at most one neighbor, c, because its far neighbor is exterior. A cycle cannot pass through a leaf, by the cycle-neighbor count used in StarGluing, and cannot be supported only at c. When c is absent the mask is edgeless; when c is present each slice has at most one mark. This proves OffshootMask. Unfold PacketMass once to count slices at weight 1/7 and compare with StarDemand. Preserve the statement, TeX and imports.",
+    "comments": "Close StarCoverage locally. For a fixed vertex, write its weighted demand as the total weight minus the weighted losses from demand one. At the center subtract the unavailable mass beta in both regimes and, in the ordinary regime only, one seventh of the center-marked mass m; use hO so these center classes do not overlap. At a leaf, subtract six sevenths of its unit marked mass in both regimes, and in the exceptional regime subtract one seventh of the mass marked at both the leaf and center. The leaf is always available by hD. Establish these identities pointwise by unfolding StarDemand, then sum using PacketMass and finite sum distributivity. Bound the intersection mass by m with nonnegative weights; in the exceptional regime m <= 2-2*beta < 14*epsilon/5. The four coverage inequalities then follow by rational linear arithmetic using the stated thresholds. Preserve the statement, TeX and imports.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 26,
+    "cycle": 27,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -47,24 +47,24 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": true,
-    "next_active": "StarUnitAllocation",
-    "next_active_coarse": "StarUnitAllocation",
+    "next_active": "StarCoverage",
+    "next_active_coarse": "StarCoverage",
     "next_mode": "Local",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 344,
-        "reason": "The seven-slice allocations and the free demand that remains in force in both regimes.",
-        "start_line": 333
+        "end_line": 354,
+        "reason": "The ordinary and exceptional coverage estimates at the center and leaves.",
+        "start_line": 346
       }
     ],
     "paper_grounding": {
-      "basis_summary": "Item (i) and the all-cases rule give full demand to free leaves. Consistent with pm-0003, the exceptional marked-center allocation drops only marked leaves; free leaves still occur throughout. When the center is free, distinct sevenths are needed only for marked leaves.",
+      "basis_summary": "The manuscript uses the unavailable mass and the marked-center bound to cover the center, then bounds exceptional loss for a leaf by the overlap of its marks with the center's marks. The Lean proof can express both arguments as losses from full demand on weighted packets, preserving full demand for free leaves.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "StarLists closed directly using StarGluing and weighted incidence counting, with no new obligations. StarUnitAllocation has all prerequisites closed and supplies the local masks needed by StarReduction.",
-    "request_id": 70,
+    "reason": "StarUnitAllocation closed directly, keeping free leaves on all seven slices in both regimes, without new dependencies or obligations. StarCoverage is the last open prerequisite of StarReduction and can be proved using the existing demand and mass definitions.",
+    "request_id": 72,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
@@ -74,5 +74,5 @@
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_70_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_72_decision.context.json"
 }

@@ -38,8 +38,8 @@
 | StarCoverage | proof | - | open |
 | StarDemand | definition | - | closed |
 | StarGluing | proof | - | closed |
-| StarLists | proof | - | open |
+| StarLists | proof | - | closed |
 | StarReduction | proof | - | open |
 | StarUnitAllocation | proof | - | open |
 
-**Summary:** 26/37 closed
+**Summary:** 27/37 closed

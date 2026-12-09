@@ -1,12 +1,12 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "StarGluing closed directly without new dependencies or obligations. StarLists now has all its prerequisites closed and supplies the packet lists and mass estimates required by StarReduction.",
-    "comments": "Close StarLists in the Lean proof body. Define W_i as the old mask minus c, B by failure of acyclicity after inserting c, and the lists and marks exactly as in the TeX. Use the induced-subgraph inclusion for the forest on W_i and invoke StarGluing for compatibility. The old center-active packets are disjoint from B and have mass one, so an indicator bound summed with nonnegative weights gives beta <= 1-epsilon. For the marked-center estimate, one way to avoid splitting the exterior-neighbor set into zero, one, and two cases is to let N be all neighbors of c outside D and count n_i = |N intersect W_i|. A blocked packet has n_i >= 2: its cycle must contain c, so rotate there and use its distinct first and last neighbors. A center-marked packet has n_i >= 1 and is not blocked. Thus 2*1_B(i) + 1_marked(i) <= n_i. Sum against the weights and swap finite sums: each vertex of N lies outside D, is not c, and contributes exactly its unit marginal, giving total |N| <= 2. The leaf mark masses similarly use the unit marginals of far neighbors. Preserve the statement, TeX and imports.",
+    "reason": "StarLists closed directly using StarGluing and weighted incidence counting, with no new obligations. StarUnitAllocation has all prerequisites closed and supplies the local masks needed by StarReduction.",
+    "comments": "Close StarUnitAllocation in the Lean proof body. Use four local cases: center unavailable, center free, center marked ordinary, and center marked exceptional. Restrict each slice to L and put every free leaf on all seven slices in every case, including the exceptional case (pm-0003). At a free center assign each marked leaf its own slice using an embedding D into Fin 7 (Fintype.equivFin followed by Fin.castLEEmb, with Set.fintypeCard_eq_ncard). In the ordinary marked-center case use one fixed slice for all marked leaves and its six-slice complement for c; in the exceptional case omit only marked leaves and use c throughout. In any local mask every leaf has at most one neighbor, c, because its far neighbor is exterior. A cycle cannot pass through a leaf, by the cycle-neighbor count used in StarGluing, and cannot be supported only at c. When c is absent the mask is edgeless; when c is present each slice has at most one mark. This proves OffshootMask. Unfold PacketMass once to count slices at weight 1/7 and compare with StarDemand. Preserve the statement, TeX and imports.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "next_active": "StarLists",
-    "next_active_coarse": "StarLists",
+    "next_active": "StarUnitAllocation",
+    "next_active_coarse": "StarUnitAllocation",
     "next_mode": "local",
     "reset": "none",
     "reset_node": "",
@@ -17,14 +17,14 @@
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "start_line": 304,
-        "end_line": 331,
-        "reason": "The exterior restriction, the star's available and marked colors, and the two mass estimates."
+        "start_line": 333,
+        "end_line": 344,
+        "reason": "The seven-slice allocations and the free demand that remains in force in both regimes."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The old center palette avoids the blocked colors, and a blocked color must occur at both exterior neighbors on the witnessing cycle. The packetwise count records the two neighbor incidences of each blocked packet and at least one for each available marked packet; this gives the manuscript's bound, including stars with fewer than two exterior neighbors."
+      "basis_summary": "Item (i) and the all-cases rule give full demand to free leaves. Consistent with pm-0003, the exceptional marked-center allocation drops only marked leaves; free leaves still occur throughout. When the center is free, distinct sevenths are needed only for marked leaves."
     }
   },
   "response": {
@@ -36,10 +36,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Close StarLists in the Lean proof body. Define W_i as the old mask minus c, B by failure of acyclicity after inserting c, and the lists and marks exactly as in the TeX. Use the induced-subgraph inclusion for the forest on W_i and invoke StarGluing for compatibility. The old center-active packets are disjoint from B and have mass one, so an indicator bound summed with nonnegative weights gives beta <= 1-epsilon. For the marked-center estimate, one way to avoid splitting the exterior-neighbor set into zero, one, and two cases is to let N be all neighbors of c outside D and count n_i = |N intersect W_i|. A blocked packet has n_i >= 2: its cycle must contain c, so rotate there and use its distinct first and last neighbors. A center-marked packet has n_i >= 1 and is not blocked. Thus 2*1_B(i) + 1_marked(i) <= n_i. Sum against the weights and swap finite sums: each vertex of N lies outside D, is not c, and contributes exactly its unit marginal, giving total |N| <= 2. The leaf mark masses similarly use the unit marginals of far neighbors. Preserve the statement, TeX and imports.",
+    "comments": "Close StarUnitAllocation in the Lean proof body. Use four local cases: center unavailable, center free, center marked ordinary, and center marked exceptional. Restrict each slice to L and put every free leaf on all seven slices in every case, including the exceptional case (pm-0003). At a free center assign each marked leaf its own slice using an embedding D into Fin 7 (Fintype.equivFin followed by Fin.castLEEmb, with Set.fintypeCard_eq_ncard). In the ordinary marked-center case use one fixed slice for all marked leaves and its six-slice complement for c; in the exceptional case omit only marked leaves and use c throughout. In any local mask every leaf has at most one neighbor, c, because its far neighbor is exterior. A cycle cannot pass through a leaf, by the cycle-neighbor count used in StarGluing, and cannot be supported only at c. When c is absent the mask is edgeless; when c is present each slice has at most one mark. This proves OffshootMask. Unfold PacketMass once to count slices at weight 1/7 and compare with StarDemand. Preserve the statement, TeX and imports.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 25,
+    "cycle": 26,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -47,24 +47,24 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": true,
-    "next_active": "StarLists",
-    "next_active_coarse": "StarLists",
+    "next_active": "StarUnitAllocation",
+    "next_active_coarse": "StarUnitAllocation",
     "next_mode": "Local",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 331,
-        "reason": "The exterior restriction, the star's available and marked colors, and the two mass estimates.",
-        "start_line": 304
+        "end_line": 344,
+        "reason": "The seven-slice allocations and the free demand that remains in force in both regimes.",
+        "start_line": 333
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The old center palette avoids the blocked colors, and a blocked color must occur at both exterior neighbors on the witnessing cycle. The packetwise count records the two neighbor incidences of each blocked packet and at least one for each available marked packet; this gives the manuscript's bound, including stars with fewer than two exterior neighbors.",
+      "basis_summary": "Item (i) and the all-cases rule give full demand to free leaves. Consistent with pm-0003, the exceptional marked-center allocation drops only marked leaves; free leaves still occur throughout. When the center is free, distinct sevenths are needed only for marked leaves.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "StarGluing closed directly without new dependencies or obligations. StarLists now has all its prerequisites closed and supplies the packet lists and mass estimates required by StarReduction.",
-    "request_id": 68,
+    "reason": "StarLists closed directly using StarGluing and weighted incidence counting, with no new obligations. StarUnitAllocation has all prerequisites closed and supplies the local masks needed by StarReduction.",
+    "request_id": 70,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
@@ -74,5 +74,5 @@
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_68_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_70_decision.context.json"
 }

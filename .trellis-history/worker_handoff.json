@@ -1,11 +1,15 @@
 {
   "raw": {
     "outcome": "valid",
-    "summary": "Closed PathCoverage in Lean by summing packetwise lower bounds for both endpoint regimes and for the center. The exceptional union has mass at most 80 times epsilon without any disjointness assumption.",
-    "comments": "Only the active Lean proof body changed. Its statement, imports, TeX, and exact-packet-palette deviation are unchanged. Both incremental-check and check-job build passed.",
-    "deleted_nodes": [],
+    "summary": "Closed PathReduction in Lean. The proof constructs the light path configuration by neighbor counts, StarReduction, and girth, then extends a single normalized packet witness to the whole graph, contradicting criticality.",
+    "comments": "Only the proof body changed; the statement, imports and TeX are unchanged. No new nodes or obligations. The incremental check and managed build for Tablet.PathReduction passed.",
+    "target_claim_updates": {},
     "difficulty_updates": {},
-    "target_claim_updates": {}
+    "deleted_nodes": [],
+    "deviation_requests": {},
+    "deviation_deletions": [],
+    "node_deviation_claims": {},
+    "memory_challenges": []
   },
   "response": {
     "acceptance_check_passed": true,
@@ -15,8 +19,8 @@
     "authored_citation_locator": "",
     "authored_claim_class": "",
     "authored_rust_justification": "",
-    "comments": "Only the active Lean proof body changed. Its statement, imports, TeX, and exact-packet-palette deviation are unchanged. Both incremental-check and check-job build passed.",
-    "cycle": 34,
+    "comments": "Only the proof body changed; the statement, imports and TeX are unchanged. No new nodes or obligations. The incremental check and managed build for Tablet.PathReduction passed.",
+    "cycle": 35,
     "deleted_nodes": [],
     "dep_updates": {},
     "deterministic_rejection_reasons": [],
@@ -30,7 +34,7 @@
         [
           "MainTheorem",
           {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-34",
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-35",
             "active_decl_hash": "5ecd043242dfeeaad47af7c49e58dd086cdd8cdb7d81ac8e0f7c7764f7faf180",
             "active_statement_hash": "39945b35c6e2cffd614c13453c42841dfd27169bf699cd9c9c95c1b202b42524",
             "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
@@ -74,8 +78,8 @@
               ],
               "artifact_bundle_root": "93f80dc13bc79df4ecd631f20f824b8ab709351962842ca0bff658bf00a91cb7",
               "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "ad4b2db4adc353ddab623860c8882e49c0d8f6a75747303431c505151d0c89cb",
-              "certified_node_root": "9f62e09db9007ba6f49058cb3e0e90a7be8ed1d04c9a97881176522879a6555e",
+              "build_root": "c6eb8f7e486ff3341e409c0da43cd3644d51c6890537653f5003f6c10c73c14f",
+              "certified_node_root": "9958a97c0ddacf8e4a9b16bf67d125c82833f7ed12f4ce0e7db62f8cffb88615",
               "declaration_manifest": [
                 {
                   "kind": "theorem",
@@ -103,7 +107,7 @@
                 "PacketCritical": "f4f3d073d9c657f951f2c77552abb9258c91e8f8fc0b3b824cb841b8200349b1",
                 "PacketMinDegree": "36393a58d6d8ed3fb5032bfdbe8dbb61f1906f19d0bdc58136137a46c2f860d2",
                 "PacketRealization": "d6f68506f3e46c6a3cf07c425af15fc7c7759660e018bc7a2e9721e3d4ab0a48",
-                "PathReduction": "77c76d93cbd6f55b0cd768b38f4c094802ee487ee05a580f6c3bcaf6c0b84122",
+                "PathReduction": "57c2ce50a1818c57ab6fa567acec0b08567a5b82553a9ee61355d079e3734d4a",
                 "PlanarSparse": "d72b4002be2d1f90c301b969cbda00708b059b9ed8fe7cd1ee3f5f71d2138713",
                 "PlaneDrawable": "cd662c33a4e7c50a3cff1c8c35e119daec733e858a08decd303e904cb29bf132",
                 "StarReduction": "ad9ee983235f37484100b4dde30274fd7c1f0342ab0440f2bd346751d05424dd"
@@ -222,9 +226,9 @@
                 {
                   "consumer": "MainTheorem",
                   "declaration_kind": "theorem",
-                  "membership_witness": "b09759e22d45a6aae3c65f3be43b8036c74c887dc1716f9835706086ca56bca8",
+                  "membership_witness": "de264dabfaa819b1a31fbd7f862f7a7c528b92df690da7b4778b752947e4f086",
                   "owner": "PathReduction",
-                  "owner_root": "77c76d93cbd6f55b0cd768b38f4c094802ee487ee05a580f6c3bcaf6c0b84122",
+                  "owner_root": "57c2ce50a1818c57ab6fa567acec0b08567a5b82553a9ee61355d079e3734d4a",
                   "reached_declaration": "PathReduction",
                   "semantics": "principal_assumption",
                   "visibility": "exported"
@@ -261,7 +265,7 @@
                 }
               ],
               "local_module_root": "8ca160e5b4c3a734890f6acc27ed0428d5fd5fb5d6cf785a9e5c93577730c7ae",
-              "logic_root": "f68d611346e1abdfaae2589b310e61bcea26cd53f950a7643d00174a91f6f0e8",
+              "logic_root": "a380e834640f9838c1c11b01216da0b1b9ab2c12ca9a971b2b8d999775e989b4",
               "module_name": "Tablet.MainTheorem",
               "module_owner": false,
               "node": "MainTheorem",
@@ -578,11 +582,11 @@
           }
         ],
         [
-          "PathCoverage",
+          "PathReduction",
           {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-34",
-            "active_decl_hash": "a7d0b9d071fb8cad001c178934a2625cb821f0aa9d139543ea2f408821313864",
-            "active_statement_hash": "c71ff247d5c5d2bc5016df6637582022756aeaeaca14638b962c1fa44dcb567e",
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-35",
+            "active_decl_hash": "c0f932c3567e86b6d692212a863a31e804c12c9d9f6f0b87a912e77f11551d48",
+            "active_statement_hash": "a45eff6b110ff5bffe1518eaacc653185628747be491c65dbdf95e9e342091ea",
             "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
             "axcheck_status": "Agreed",
             "boundary_theorems": {},
@@ -594,223 +598,21 @@
               "propext"
             ],
             "kernel_semantic_hashes": {
-              "PacketMass": "{\"own_tex\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"lean_semantic_closure\":\"dd98ef9903d7f01cf44c75322c19ddcebb27734f7bb01bdd38269779d69e94ab\",\"preamble_tex\":\"\"}",
-              "PathDemand": "{\"own_tex\":\"37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926\",\"lean_semantic_closure\":\"80773c5665dbb11e0578a131ff8f9c425a5872a7249f16cf5ab70db029bcdc0c\",\"preamble_tex\":\"\"}"
-            },
-            "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
-            "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
-            "lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
-            "node": "PathCoverage",
-            "node_certificate": {
-              "artifact_bundle": [
-                {
-                  "level": "exported",
-                  "sha256": "39b07cf141143c01c39408f3549e5d100f9d76083cc99c41e0d2c96e744e679c",
-                  "size_bytes": 414328
-                }
-              ],
-              "artifact_bundle_root": "28c2f7cceb624d96d046a71875be20ba27ec64931e7b72ca465a176753590297",
-              "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "cbec05b37275a7ab196f00b947a5d559241292073f0f96db8870fdfaa4c91bc4",
-              "certified_node_root": "e98ed759041cd07fbb6b537eef086e4a85fa22f6b9066b86cde14ffb7e1dbf1e",
-              "declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "PacketMass.eq_1"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "PathCoverage"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "PathDemand.eq_1"
-                }
-              ],
-              "declaration_manifest_root": "b307e51e4c1c60266a4b7a0c791838d3138be4a91100f8a3bb5ffff111b60d40",
-              "dependency_certificate_roots": {
-                "PacketMass": "c6cf9bdadb6c66f3a44f989478a3de1a4fbb1e3978d32f7ba90a6a3c0daeeb59",
-                "PathDemand": "6427fccacdc489a586b8f04907bc7b89851017c4100f359101668e36e5a5c56d"
-              },
-              "exact_use_witnesses": [
-                {
-                  "consumer": "PathCoverage",
-                  "declaration_kind": "definition",
-                  "membership_witness": "5472ff2364aa7e42f53313b8d97d0e331658ab4746424dee2c66fa219d840456",
-                  "owner": "PacketMass",
-                  "owner_root": "c6cf9bdadb6c66f3a44f989478a3de1a4fbb1e3978d32f7ba90a6a3c0daeeb59",
-                  "reached_declaration": "PacketMass",
-                  "semantics": "principal_assumption",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PathCoverage",
-                  "declaration_kind": "definition",
-                  "membership_witness": "cff6b1715a3bcdb09c06fdcbbf041fb12d7ce684e575ee5a00231df5f179cd89",
-                  "owner": "PathDemand",
-                  "owner_root": "6427fccacdc489a586b8f04907bc7b89851017c4100f359101668e36e5a5c56d",
-                  "reached_declaration": "PathDemand",
-                  "semantics": "principal_assumption",
-                  "visibility": "exported"
-                }
-              ],
-              "local_module_root": "d858c43100167dd2f778e534eac2746c2267a6b60b43f5b01c5a5673267c8d5f",
-              "logic_root": "845bda6acc146c7d8f2cdbb5ceffd97d61964ce966cff21b6a76f7b62dfff67b",
-              "module_name": "Tablet.PathCoverage",
-              "module_owner": false,
-              "node": "PathCoverage",
-              "observed_declaration_uses": [
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PacketMass",
-                  "reached_declaration": "PacketMass",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PathDemand",
-                  "reached_declaration": "PathDemand",
-                  "visibility": "exported"
-                }
-              ],
-              "principal_declaration": "PathCoverage",
-              "semantic_root": "2a28c37a5b4c396d02cb08d507d53c9dbf17bb963803055712e5c22644fa4e69",
-              "source_sha256": "a7d0b9d071fb8cad001c178934a2625cb821f0aa9d139543ea2f408821313864",
-              "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
-              "version": "node-certificate-v2",
-              "visibility_manifest_roots": {
-                "exported": "586abe583073841b45600d882dea815adf920c234df840a39acf6a8641429a01"
-              },
-              "visibility_manifests": [
-                {
-                  "declarations": [
-                    {
-                      "kind": "theorem",
-                      "name": "PacketMass.eq_1"
-                    },
-                    {
-                      "kind": "theorem",
-                      "name": "PathCoverage"
-                    },
-                    {
-                      "kind": "theorem",
-                      "name": "PathDemand.eq_1"
-                    }
-                  ],
-                  "level": "exported"
-                }
-              ]
-            },
-            "node_certificate_evidence": {
-              "artifact_bundle": [
-                {
-                  "level": "exported",
-                  "sha256": "39b07cf141143c01c39408f3549e5d100f9d76083cc99c41e0d2c96e744e679c",
-                  "size_bytes": 414328
-                }
-              ],
-              "declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "PacketMass.eq_1"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "PathCoverage"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "PathDemand.eq_1"
-                }
-              ],
-              "direct_imports": [
-                "Init",
-                "Tablet.PacketMass",
-                "Tablet.PathDemand"
-              ],
-              "exact_declaration_uses": [
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PacketMass",
-                  "reached_declaration": "PacketMass",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PathDemand",
-                  "reached_declaration": "PathDemand",
-                  "visibility": "exported"
-                }
-              ],
-              "premise_owners": [],
-              "principal_declaration": "PathCoverage",
-              "replay_declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "PacketMass.eq_1"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "PathCoverage"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "PathDemand.eq_1"
-                }
-              ],
-              "source_sha256": "a7d0b9d071fb8cad001c178934a2625cb821f0aa9d139543ea2f408821313864",
-              "visibility_manifests": [
-                {
-                  "declarations": [
-                    {
-                      "kind": "theorem",
-                      "name": "PacketMass.eq_1"
-                    },
-                    {
-                      "kind": "theorem",
-                      "name": "PathCoverage"
-                    },
-                    {
-                      "kind": "theorem",
-                      "name": "PathDemand.eq_1"
-                    }
-                  ],
-                  "level": "exported"
-                }
-              ]
-            },
-            "preamble_hash": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
-            "seed_support_definition_deps": {},
-            "seed_support_evidence_root": null,
-            "seed_support_file_hashes": {},
-            "strict_definition_deps": {
-              "PacketMass": "54ce609366e91214",
-              "PathDemand": "ad7775376252b35f"
-            },
-            "strict_theorem_deps": {},
-            "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
-          }
-        ],
-        [
-          "PathReduction",
-          {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-34",
-            "active_decl_hash": "4cf6194587be915ba561fae9d382e57aaeb8cccd05964f8d057c55d328a59c00",
-            "active_statement_hash": "a45eff6b110ff5bffe1518eaacc653185628747be491c65dbdf95e9e342091ea",
-            "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
-            "axcheck_status": "Agreed",
-            "boundary_theorems": {},
-            "checker_script_hash": "c8e4a03273e23b9a8f2e141020652a4e0b7b0a8ab0883366ea9d031ca3f37aa1",
-            "closure_version": "patch_c_v1",
-            "kernel_axioms": [
-              "Classical.choice",
-              "Quot.sound",
-              "propext",
-              "sorryAx"
-            ],
-            "kernel_semantic_hashes": {
+              "ArmNormalization": "{\"own_tex\":\"afc3b1882110be6fc63e3f17ab26251a97aa43b161a2246be46d56e79d096cce\",\"lean_semantic_closure\":\"af238f201bc74413979e7071a715f8ac0f959dd34e70be7f25d9366003d3ad41\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+              "EffectiveDegree": "{\"own_tex\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"lean_semantic_closure\":\"34652e68431077f1e725e4c04510718a48b9dfaed7ead0b0f9127fcdd19fae3e\",\"preamble_tex\":\"\"}",
+              "ForestPackets": "{\"own_tex\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"lean_semantic_closure\":\"0c23a4658114b793ad790d469c8f433e23979f82a38b52fbeaaeaf195c360258\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"PacketMass\"],\"preamble_tex\":\"\"}",
+              "LightPathConfiguration": "{\"own_tex\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"lean_semantic_closure\":\"440e85361ed9337fece8d4dabce7420c187a2499f5a96067c346c226318028ea\",\"preamble_tex\":\"\"}",
               "LightVertex": "{\"own_tex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\",\"lean_semantic_closure\":\"b23a6cdb978ef8b6cc47cbf58e26bdff64bbff3442839a00e1dbce7dd2ea8a19\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\"],\"preamble_tex\":\"\"}",
-              "PacketCritical": "{\"own_tex\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"lean_semantic_closure\":\"12d26510e9f4041436b2c54c2afbcfcf155051290d9864ef3b5aeac2f796338d\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}"
+              "OffshootAllocate": "{\"own_tex\":\"2b9b1fd231e8bae10396a98f03aadb27dc05dbf08d597f73161a1b1edbbbfa61\",\"lean_semantic_closure\":\"ab2eeef6a568eeb56fa3fc9d6f35e976bdcb814c0b4613afc331830f080cd45d\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"OffshootMask\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+              "OffshootMask": "{\"own_tex\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"lean_semantic_closure\":\"a146dfa618de2816b7805fb33a0ecd9c397557407308f7e0a23a1a90f0f07c62\",\"preamble_tex\":\"\"}",
+              "PacketCritical": "{\"own_tex\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"lean_semantic_closure\":\"12d26510e9f4041436b2c54c2afbcfcf155051290d9864ef3b5aeac2f796338d\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+              "PacketMass": "{\"own_tex\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"lean_semantic_closure\":\"dd98ef9903d7f01cf44c75322c19ddcebb27734f7bb01bdd38269779d69e94ab\",\"preamble_tex\":\"\"}",
+              "PacketRestriction": "{\"own_tex\":\"07b6c94c440775c81cfe52f4b5489e269df8725ed1a91a98de78e76ee4743524\",\"lean_semantic_closure\":\"4adab5ab343290729e1a9449dab67037c80690eb935bf8eb8a34e055f057efd4\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+              "PathCoverage": "{\"own_tex\":\"f175208818b67c64c943adf987744c68b3e9354526dbb28b2f891b55f5de4fd7\",\"lean_semantic_closure\":\"bb3717795db0663bc952191cef01f04d3e7363552759e7ecf6dda0076a9b79f4\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"PathDemand\":\"37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926\"},\"lean_relevant_dependencies\":[\"PacketMass\",\"PathDemand\"],\"preamble_tex\":\"\"}",
+              "PathDemand": "{\"own_tex\":\"37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926\",\"lean_semantic_closure\":\"80773c5665dbb11e0578a131ff8f9c425a5872a7249f16cf5ab70db029bcdc0c\",\"preamble_tex\":\"\"}",
+              "PathJointLists": "{\"own_tex\":\"f5ddf69675b0b7be5c234911929f66ff9f2d4ffc93e9ad714645292d08ad256c\",\"lean_semantic_closure\":\"f0ebb8c50c134be759ba0a415594418ea12bb74ebb0702144405f2bb00a12486\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"LightPathConfiguration\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"LightPathConfiguration\",\"OffshootMask\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+              "PathUnitAllocation": "{\"own_tex\":\"866debfc85b654ed6552655d0363f51c8dcde7383a1df029307c979bb987129e\",\"lean_semantic_closure\":\"7aebf93fb6c9dd213ff53a2fdd5846c6cfd30e45fea7b5b8ebed52301de24563\",\"lean_relevant_definition_descendants\":{\"LightPathConfiguration\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"PathDemand\":\"37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926\"},\"lean_relevant_dependencies\":[\"LightPathConfiguration\",\"OffshootMask\",\"PacketMass\",\"PathDemand\"],\"preamble_tex\":\"\"}",
+              "StarReduction": "{\"own_tex\":\"477ed4c058b89226b95ee6d849ef88fc3a2d55accf60b336366d30049a227204\",\"lean_semantic_closure\":\"75245bf7a4e4899de9b007b2b6abb88e9783771539a1f8a267492ba5300eeace\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"ForestPackets\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}"
             },
             "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
             "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
@@ -820,32 +622,231 @@
               "artifact_bundle": [
                 {
                   "level": "exported",
-                  "sha256": "87fa6571b6e9fd5ad2ae550c732cff0bb9506cfb77f5afc9fa5a2f0f5ce9aeee",
-                  "size_bytes": 22888
+                  "sha256": "f9d619616d7a25a41386e86ff6204c0a68ef86bbbcc0909859742383ab37ddbe",
+                  "size_bytes": 878672
                 }
               ],
-              "artifact_bundle_root": "5b8b195395c1578d5977bad148a57e8bdadda087dc55d72e3205b33109ecc8c9",
+              "artifact_bundle_root": "8918650d628f291457c0f6ed0474622292e9417cba968cda48808ace4e8e28c5",
               "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "7daddb2e44ee0ae590a67321a9cd64ea7920a7b559a30dbc6cea3b74b171c9ee",
-              "certified_node_root": "77c76d93cbd6f55b0cd768b38f4c094802ee487ee05a580f6c3bcaf6c0b84122",
+              "build_root": "53263bcbf7864437777ca4e7a930e6635bd50b458669caf0e2e6403d0db0907d",
+              "certified_node_root": "57c2ce50a1818c57ab6fa567acec0b08567a5b82553a9ee61355d079e3734d4a",
               "declaration_manifest": [
                 {
                   "kind": "theorem",
+                  "name": "EffectiveDegree.congr_simp"
+                },
+                {
+                  "kind": "theorem",
                   "name": "PathReduction"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_10"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_12"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_13"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_14"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_15"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_16"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_19"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_20"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_21"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_3"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_4"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_5"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_6"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_7"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_8"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_9"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._simp_1_11"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._simp_1_17"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._simp_1_18"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._simp_1_22"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._simp_1_23"
                 }
               ],
-              "declaration_manifest_root": "5b81fa19b579695f18ba12e91489b2182969a7d9ac27f0cd82735ef6c26b65da",
+              "declaration_manifest_root": "144a271fc5f2a036f77e81429b15eb71e19843e096a8bfe6e45e549423175c1a",
               "dependency_certificate_roots": {
                 "ArmNormalization": "eb30e9f62f60a008bc514a60aa0ea97233edc19d45555038913bb379c96dbec0",
+                "EffectiveDegree": "8bf9a8e629b235cdea33ece89f556afad1befc1c49947784b409b831765fc1dc",
+                "ForestPackets": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                "LightPathConfiguration": "9dd7c0bd3c0f90c019d23962aaa097bc521fd43c7d76af5290db7b5d90dd5f68",
                 "LightVertex": "28d3b1f3b0fc7fd023932369a1f4df70de7a44bd927415eb0543a6dcee823491",
+                "OffshootAllocate": "1902afaf0c6023dcdfd9e12e3f60c55bf39a3b5c8c693755bfc4a1453f5b3965",
+                "OffshootMask": "8f9edded271a875ee496da89801d8063eb6860dd52c16506549fda61c90a8c95",
                 "PacketCritical": "f4f3d073d9c657f951f2c77552abb9258c91e8f8fc0b3b824cb841b8200349b1",
+                "PacketMass": "c6cf9bdadb6c66f3a44f989478a3de1a4fbb1e3978d32f7ba90a6a3c0daeeb59",
                 "PacketRestriction": "2e208572237a21e28e7150444bf0428ac4e4529c23e6db94c1d2513b2e4885d7",
                 "PathCoverage": "e98ed759041cd07fbb6b537eef086e4a85fa22f6b9066b86cde14ffb7e1dbf1e",
+                "PathDemand": "6427fccacdc489a586b8f04907bc7b89851017c4100f359101668e36e5a5c56d",
                 "PathJointLists": "c6da10e641a011986796a5fe4804dbd3e5d7adfe6c809395ea6454c15d039cbd",
                 "PathUnitAllocation": "20c4cdeef9a209f94d7cfa8b9395913086ae545b8075b6eeb4117c5adf32e069",
                 "StarReduction": "ad9ee983235f37484100b4dde30274fd7c1f0342ab0440f2bd346751d05424dd"
               },
               "exact_use_witnesses": [
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "83232503819000bc8b635f1a8ea87dcaf99e28a7155a08871f04037724fa07b4",
+                  "owner": "ArmNormalization",
+                  "owner_root": "eb30e9f62f60a008bc514a60aa0ea97233edc19d45555038913bb379c96dbec0",
+                  "reached_declaration": "ArmNormalization",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "definition",
+                  "membership_witness": "65240881c2c4ef0f5151099963604efbcbc6ffb4183c8d80e0475f51ccfb24ad",
+                  "owner": "EffectiveDegree",
+                  "owner_root": "8bf9a8e629b235cdea33ece89f556afad1befc1c49947784b409b831765fc1dc",
+                  "reached_declaration": "EffectiveDegree",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "inductive",
+                  "membership_witness": "c72a8c69f9d4c99cd7fff7ec7f588a9bc3a27c45e14043dcf0d3c7b036ba2a24",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "definition",
+                  "membership_witness": "93fae932fb6d8a0542321025c4f16e593ad4644d83b4c1d7a74e184d16df1cdf",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.active",
+                  "semantics": "semantic_definition_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "0a17c81022a869c879dfeb8e1de91af05ab20d9d9b6986e286ec4a9e784b5bcd",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.inside",
+                  "semantics": "certified_module_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "definition",
+                  "membership_witness": "35a7a0eb13c1266fec7db6c6c1f5804790bdf959fa228482b86eae70a95777a9",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.n",
+                  "semantics": "semantic_definition_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "983ea1dbdbfe931acf54010c8311e5b8fd1e43c65d8fdac325bfd2fba9a238b5",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.nonneg",
+                  "semantics": "certified_module_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "7fa13a2508379f883810368955cde36323466b81c480aca7839f34b2780ac79a",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.total",
+                  "semantics": "certified_module_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "definition",
+                  "membership_witness": "0866230028aa7b6d5f740555dc6a46f66929faa1ad97c0bdfdbf3b7cb4a27a6b",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.weight",
+                  "semantics": "semantic_definition_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "definition",
+                  "membership_witness": "694519c445ff41d77cb43e9742b852d7c656d412f30633ac886ec2670c34d25a",
+                  "owner": "LightPathConfiguration",
+                  "owner_root": "9dd7c0bd3c0f90c019d23962aaa097bc521fd43c7d76af5290db7b5d90dd5f68",
+                  "reached_declaration": "LightPathConfiguration",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
                 {
                   "consumer": "PathReduction",
                   "declaration_kind": "definition",
@@ -858,6 +859,26 @@
                 },
                 {
                   "consumer": "PathReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "6924a839cbe2f5feb50bd2d07213482323378a33afabf545d633a31f6cb14325",
+                  "owner": "OffshootAllocate",
+                  "owner_root": "1902afaf0c6023dcdfd9e12e3f60c55bf39a3b5c8c693755bfc4a1453f5b3965",
+                  "reached_declaration": "OffshootAllocate",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "definition",
+                  "membership_witness": "d552de3d32870c4ee1560f25f10863e1365683e5ed045357c15393f374f20ee1",
+                  "owner": "OffshootMask",
+                  "owner_root": "8f9edded271a875ee496da89801d8063eb6860dd52c16506549fda61c90a8c95",
+                  "reached_declaration": "OffshootMask",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
                   "declaration_kind": "definition",
                   "membership_witness": "c37d29871bf8a7cb608e395220dd466671efde7686f2adcc77a9df2b3df09273",
                   "owner": "PacketCritical",
@@ -865,14 +886,144 @@
                   "reached_declaration": "PacketCritical",
                   "semantics": "principal_assumption",
                   "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "definition",
+                  "membership_witness": "5472ff2364aa7e42f53313b8d97d0e331658ab4746424dee2c66fa219d840456",
+                  "owner": "PacketMass",
+                  "owner_root": "c6cf9bdadb6c66f3a44f989478a3de1a4fbb1e3978d32f7ba90a6a3c0daeeb59",
+                  "reached_declaration": "PacketMass",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "fb6e5078a4b8b3dd79091857f4b3a9a7e758235b66083c32a13f36425c96cdf6",
+                  "owner": "PacketRestriction",
+                  "owner_root": "2e208572237a21e28e7150444bf0428ac4e4529c23e6db94c1d2513b2e4885d7",
+                  "reached_declaration": "PacketRestriction",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "874104864e74abe0b5f0b46fef3f3876c33c9cfbefe6807ebc42ab627e1d8668",
+                  "owner": "PathCoverage",
+                  "owner_root": "e98ed759041cd07fbb6b537eef086e4a85fa22f6b9066b86cde14ffb7e1dbf1e",
+                  "reached_declaration": "PathCoverage",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "definition",
+                  "membership_witness": "cff6b1715a3bcdb09c06fdcbbf041fb12d7ce684e575ee5a00231df5f179cd89",
+                  "owner": "PathDemand",
+                  "owner_root": "6427fccacdc489a586b8f04907bc7b89851017c4100f359101668e36e5a5c56d",
+                  "reached_declaration": "PathDemand",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "2525dd991edaccc7517521df8c799da5d3508d01b4489e50249734ff3fbd67d7",
+                  "owner": "PathJointLists",
+                  "owner_root": "c6da10e641a011986796a5fe4804dbd3e5d7adfe6c809395ea6454c15d039cbd",
+                  "reached_declaration": "PathJointLists",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "1aa05b95854c12ee64cfc3528f194b629bf4bc4536fdc9d764f9f20db0f9fca8",
+                  "owner": "PathUnitAllocation",
+                  "owner_root": "20c4cdeef9a209f94d7cfa8b9395913086ae545b8075b6eeb4117c5adf32e069",
+                  "reached_declaration": "PathUnitAllocation",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PathReduction",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "f88306b3bc63896fc296b7d6ee91853cea35ac307928ee806f86424bf0ff645f",
+                  "owner": "StarReduction",
+                  "owner_root": "ad9ee983235f37484100b4dde30274fd7c1f0342ab0440f2bd346751d05424dd",
+                  "reached_declaration": "StarReduction",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
                 }
               ],
-              "local_module_root": "39e7f2891c2c4f61fba6247b705198958add04d06107211195e8773d70730de0",
-              "logic_root": "184b37e98559154be06b0ae4fe056411c398250365ab411aaca09102e64cabe1",
+              "local_module_root": "7a12dc4ad8c0dc19e20915e51802addd258e4d8d43de93425b581d4d55be8277",
+              "logic_root": "086a3bdddcde44df67ed44eab1b8022cd957da64803afaead159fc71104bf7a6",
               "module_name": "Tablet.PathReduction",
               "module_owner": false,
               "node": "PathReduction",
               "observed_declaration_uses": [
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ArmNormalization",
+                  "reached_declaration": "ArmNormalization",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "EffectiveDegree",
+                  "reached_declaration": "EffectiveDegree",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.active",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.inside",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.n",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.nonneg",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.total",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.weight",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "inductive",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "LightPathConfiguration",
+                  "reached_declaration": "LightPathConfiguration",
+                  "visibility": "exported"
+                },
                 {
                   "declaration_kind": "definition",
                   "owner": "LightVertex",
@@ -880,26 +1031,172 @@
                   "visibility": "exported"
                 },
                 {
+                  "declaration_kind": "theorem",
+                  "owner": "OffshootAllocate",
+                  "reached_declaration": "OffshootAllocate",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "OffshootMask",
+                  "reached_declaration": "OffshootMask",
+                  "visibility": "exported"
+                },
+                {
                   "declaration_kind": "definition",
                   "owner": "PacketCritical",
                   "reached_declaration": "PacketCritical",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "PacketMass",
+                  "reached_declaration": "PacketMass",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PacketRestriction",
+                  "reached_declaration": "PacketRestriction",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PathCoverage",
+                  "reached_declaration": "PathCoverage",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "PathDemand",
+                  "reached_declaration": "PathDemand",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PathJointLists",
+                  "reached_declaration": "PathJointLists",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PathUnitAllocation",
+                  "reached_declaration": "PathUnitAllocation",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "StarReduction",
+                  "reached_declaration": "StarReduction",
                   "visibility": "exported"
                 }
               ],
               "principal_declaration": "PathReduction",
               "semantic_root": "c8c8aba75664c48301dabf867532daf18141d06cf09b0dd43a0017fcfa8f44d9",
-              "source_sha256": "4cf6194587be915ba561fae9d382e57aaeb8cccd05964f8d057c55d328a59c00",
+              "source_sha256": "c0f932c3567e86b6d692212a863a31e804c12c9d9f6f0b87a912e77f11551d48",
               "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
               "version": "node-certificate-v2",
               "visibility_manifest_roots": {
-                "exported": "550a66e260a18ae510c1defb4a6ee2c9d18ba2e68932084cd885f739399d9210"
+                "exported": "94d3b4fd323fcfd2c6aa472c4bcbc0f7f43d74a5ad3885e998139e9723f9e008"
               },
               "visibility_manifests": [
                 {
                   "declarations": [
                     {
                       "kind": "theorem",
+                      "name": "EffectiveDegree.congr_simp"
+                    },
+                    {
+                      "kind": "theorem",
                       "name": "PathReduction"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_1"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_10"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_12"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_13"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_14"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_15"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_16"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_19"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_20"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_21"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_3"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_4"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_5"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_6"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_7"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_8"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_9"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._simp_1_11"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._simp_1_17"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._simp_1_18"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._simp_1_22"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._simp_1_23"
                     }
                   ],
                   "level": "exported"
@@ -910,14 +1207,106 @@
               "artifact_bundle": [
                 {
                   "level": "exported",
-                  "sha256": "87fa6571b6e9fd5ad2ae550c732cff0bb9506cfb77f5afc9fa5a2f0f5ce9aeee",
-                  "size_bytes": 22888
+                  "sha256": "f9d619616d7a25a41386e86ff6204c0a68ef86bbbcc0909859742383ab37ddbe",
+                  "size_bytes": 878672
                 }
               ],
               "declaration_manifest": [
                 {
                   "kind": "theorem",
+                  "name": "EffectiveDegree.congr_simp"
+                },
+                {
+                  "kind": "theorem",
                   "name": "PathReduction"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_10"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_12"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_13"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_14"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_15"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_16"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_19"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_20"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_21"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_3"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_4"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_5"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_6"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_7"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_8"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_9"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._simp_1_11"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._simp_1_17"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._simp_1_18"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._simp_1_22"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._simp_1_23"
                 }
               ],
               "direct_imports": [
@@ -932,15 +1321,129 @@
               ],
               "exact_declaration_uses": [
                 {
+                  "declaration_kind": "theorem",
+                  "owner": "ArmNormalization",
+                  "reached_declaration": "ArmNormalization",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "EffectiveDegree",
+                  "reached_declaration": "EffectiveDegree",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.active",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.inside",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.n",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.nonneg",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.total",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.weight",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "inductive",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "LightPathConfiguration",
+                  "reached_declaration": "LightPathConfiguration",
+                  "visibility": "exported"
+                },
+                {
                   "declaration_kind": "definition",
                   "owner": "LightVertex",
                   "reached_declaration": "LightVertex",
                   "visibility": "exported"
                 },
                 {
+                  "declaration_kind": "theorem",
+                  "owner": "OffshootAllocate",
+                  "reached_declaration": "OffshootAllocate",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "OffshootMask",
+                  "reached_declaration": "OffshootMask",
+                  "visibility": "exported"
+                },
+                {
                   "declaration_kind": "definition",
                   "owner": "PacketCritical",
                   "reached_declaration": "PacketCritical",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "PacketMass",
+                  "reached_declaration": "PacketMass",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PacketRestriction",
+                  "reached_declaration": "PacketRestriction",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PathCoverage",
+                  "reached_declaration": "PathCoverage",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "PathDemand",
+                  "reached_declaration": "PathDemand",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PathJointLists",
+                  "reached_declaration": "PathJointLists",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PathUnitAllocation",
+                  "reached_declaration": "PathUnitAllocation",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "StarReduction",
+                  "reached_declaration": "StarReduction",
                   "visibility": "exported"
                 }
               ],
@@ -949,16 +1452,200 @@
               "replay_declaration_manifest": [
                 {
                   "kind": "theorem",
+                  "name": "EffectiveDegree.congr_simp"
+                },
+                {
+                  "kind": "theorem",
                   "name": "PathReduction"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_10"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_12"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_13"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_14"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_15"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_16"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_19"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_20"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_21"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_3"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_4"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_5"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_6"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_7"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_8"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._proof_1_9"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._simp_1_11"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._simp_1_17"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._simp_1_18"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._simp_1_22"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PathReduction._simp_1_23"
                 }
               ],
-              "source_sha256": "4cf6194587be915ba561fae9d382e57aaeb8cccd05964f8d057c55d328a59c00",
+              "source_sha256": "c0f932c3567e86b6d692212a863a31e804c12c9d9f6f0b87a912e77f11551d48",
               "visibility_manifests": [
                 {
                   "declarations": [
                     {
                       "kind": "theorem",
+                      "name": "EffectiveDegree.congr_simp"
+                    },
+                    {
+                      "kind": "theorem",
                       "name": "PathReduction"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_1"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_10"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_12"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_13"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_14"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_15"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_16"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_19"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_20"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_21"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_3"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_4"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_5"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_6"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_7"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_8"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._proof_1_9"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._simp_1_11"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._simp_1_17"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._simp_1_18"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._simp_1_22"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PathReduction._simp_1_23"
                     }
                   ],
                   "level": "exported"
@@ -970,10 +1657,25 @@
             "seed_support_evidence_root": null,
             "seed_support_file_hashes": {},
             "strict_definition_deps": {
+              "EffectiveDegree": "e63e734ae06e3728",
+              "ForestPackets": "62daf633ef511df5",
+              "LightPathConfiguration": "b75d97d5bc09e257",
               "LightVertex": "5f6699df65b4fbe2",
-              "PacketCritical": "9213e739d219275e"
+              "OffshootMask": "77eeb78bc5341bcb",
+              "PacketCritical": "9213e739d219275e",
+              "PacketMass": "54ce609366e91214",
+              "PathDemand": "ad7775376252b35f"
             },
-            "strict_theorem_deps": {},
+            "strict_theorem_deps": {
+              "ArmNormalization": "3eb9b54f56dffb43",
+              "ForestPackets": "39b6ba69fbaab6ca",
+              "OffshootAllocate": "0aba72dcf7167db4",
+              "PacketRestriction": "15766d6ae0a19c7d",
+              "PathCoverage": "af4ca978ed2e3668",
+              "PathJointLists": "0d4af011664583e3",
+              "PathUnitAllocation": "fae33d023d336462",
+              "StarReduction": "a0f7df8f6b027f3d"
+            },
             "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
           }
         ]
@@ -986,7 +1688,7 @@
     "outcome": "Valid",
     "proof_node_updates": {},
     "protected_semantic_change_nodes": [],
-    "request_id": 85,
+    "request_id": 87,
     "snapshot": {
       "corr_current_fingerprints": {
         "ArmNormalization": "{\"own_tex\":\"afc3b1882110be6fc63e3f17ab26251a97aa43b161a2246be46d56e79d096cce\",\"lean_semantic_closure\":\"af238f201bc74413979e7071a715f8ac0f959dd34e70be7f25d9366003d3ad41\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
@@ -1039,7 +1741,6 @@
         "offshoot-allocation-errata": "2a477832d3c9b8fc1ef85c0e55a1a1671542c9f241b3ccac5c764469860f3978"
       },
       "open_nodes": [
-        "PathReduction",
         "PlanarFaceBound"
       ],
       "paper_current_fingerprints": {
@@ -1509,7 +2210,7 @@
     "staged_assumption_lean_statement": "",
     "staged_assumption_nl_statement": "",
     "status": "Ok",
-    "summary": "Closed PathCoverage in Lean by summing packetwise lower bounds for both endpoint regimes and for the center. The exceptional union has mass at most 80 times epsilon without any disjointness assumption.",
+    "summary": "Closed PathReduction in Lean. The proof constructs the light path configuration by neighbor counts, StarReduction, and girth, then extends a single normalized packet witness to the whole graph, contradicting criticality.",
     "target_claim_updates": {},
     "transport_failure": false,
     "under_model_disproof": "",
@@ -1533,7 +2234,7 @@
     "FractionalArborization.tex": "63b95b9d87bd07b5d06c0f532ed2174281eefc0c834ef86f3317f53986427ac9",
     "FractionalVertexArboricity.lean": "5d492ad331fdde0ffb75a6ae41d80a2b4c4ca9f31a24223242dd8d623d90f115",
     "FractionalVertexArboricity.tex": "98f5a554fc84b91a6dde4bba9fa2c8d3648a4ef7c89e7bb8004669d1ebd37c6a",
-    "INDEX.md": "f9682c12902fa13f9f53d53215fd43669765292c6647463e1eb66953e8d00385",
+    "INDEX.md": "85ec12dc2295f5b27178a38a7efca108764a3332cd492649561ccc9af8f23282",
     "InducedPlanarGirth.lean": "1c2fdf1271119bc76dc8857cdf7214fadec44f67c5fc00fcd92995343a93d9b4",
     "InducedPlanarGirth.tex": "519671f355fd75e9c5a6bba7240025a8923e79ad8c0613b48e4b5c6d211bb435",
     "LightPathConfiguration.lean": "2266f997a717be7bccf04e74b3a162d566328b9d5703e2c03b355ce55a6d91c1",
@@ -1568,7 +2269,7 @@
     "PathGluing.tex": "682bdcabafe385fbde6aa2171207371edc85d19863879b3e026fceccc165ccb0",
     "PathJointLists.lean": "d356462650e2f16c81a05f1b38e7c292ad7453a76608cc66e953999530535041",
     "PathJointLists.tex": "daf3b97cc95c5f3a208bb52af6db3ea70a2141837ff6d0f675bdd21324a68a36",
-    "PathReduction.lean": "4cf6194587be915ba561fae9d382e57aaeb8cccd05964f8d057c55d328a59c00",
+    "PathReduction.lean": "c0f932c3567e86b6d692212a863a31e804c12c9d9f6f0b87a912e77f11551d48",
     "PathReduction.tex": "4f5195fb6211083cd96b1a1fc379ddbf764f528cd5536eac97ccdccab4465772",
     "PathUnitAllocation.lean": "60f80731f406f18ce858194ca91551878530d1716be03d2374e8c249550f29fc",
     "PathUnitAllocation.tex": "a2666a9271de8cacce422d0d334c277600ee81ef6a1d7e2534cb09f7ec952528",
@@ -1580,7 +2281,7 @@
     "PlaneDrawable.tex": "477464db89cc5ff437bbc74826a710d7800b13b066cc8368d178f9024c34b4a6",
     "Preamble.lean": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
     "Preamble.tex": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "README.md": "6fc15de7604f287c904ed2361aa84f340f98662388dfdff4e5e25ba8589d0d5a",
+    "README.md": "defe12af15e5572aa0c5f74219999960698540e50ae969b3c79507cb61a94e69",
     "StarConfiguration.lean": "3448ced841f099e65144469762be91bea93d6e1e1c06537dd4ffb0633aef15c9",
     "StarConfiguration.tex": "d070fa50cda8ce4b80ab8034a84c7c83924f3a3bf7fc202d16de9b2abfa8bbeb",
     "StarCoverage.lean": "9d9332118c0a8d405cf09d76a2121663a63cac3bcd5bbea11afa55ed06c042af",
@@ -1666,7 +2367,7 @@
       },
       "INDEX.md": {
         "kind": "file",
-        "sha256": "f9682c12902fa13f9f53d53215fd43669765292c6647463e1eb66953e8d00385"
+        "sha256": "85ec12dc2295f5b27178a38a7efca108764a3332cd492649561ccc9af8f23282"
       },
       "InducedPlanarGirth.lean": {
         "kind": "file",
@@ -1806,7 +2507,7 @@
       },
       "PathReduction.lean": {
         "kind": "file",
-        "sha256": "4cf6194587be915ba561fae9d382e57aaeb8cccd05964f8d057c55d328a59c00"
+        "sha256": "c0f932c3567e86b6d692212a863a31e804c12c9d9f6f0b87a912e77f11551d48"
       },
       "PathReduction.tex": {
         "kind": "file",
@@ -1854,7 +2555,7 @@
       },
       "README.md": {
         "kind": "file",
-        "sha256": "6fc15de7604f287c904ed2361aa84f340f98662388dfdff4e5e25ba8589d0d5a"
+        "sha256": "defe12af15e5572aa0c5f74219999960698540e50ae969b3c79507cb61a94e69"
       },
       "StarConfiguration.lean": {
         "kind": "file",
@@ -1932,7 +2633,7 @@
       }
     }
   },
-  "acceptance_context_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/private/trellis_worker_85_result.acceptance.json",
+  "acceptance_context_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/private/trellis_worker_87_result.acceptance.json",
   "authoritative_repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/supervisor/repo",
   "errors": [],
   "validation_errors": [],

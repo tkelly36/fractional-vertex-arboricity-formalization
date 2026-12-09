@@ -27,7 +27,7 @@
 | PathDemand | definition | definition | closed | - | - | Preamble |
 | PathGluing | lemma | proof | closed | - | - | LightPathConfiguration, OffshootMask |
 | PathJointLists | lemma | proof | closed | - | - | ForestPackets, PathGluing |
-| PathReduction | lemma | proof | open | - | - | ArmNormalization, LightVertex, PacketRestriction, PathCoverage, PathJointLists, PathUnitAllocation, StarReduction |
+| PathReduction | lemma | proof | closed | - | - | ArmNormalization, LightVertex, PacketRestriction, PathCoverage, PathJointLists, PathUnitAllocation, StarReduction |
 | PathUnitAllocation | lemma | proof | closed | - | - | LightPathConfiguration, OffshootMask, PacketMass, PathDemand |
 | PlanarFaceBound | lemma | proof | open | - | - | PlaneDrawable |
 | PlanarSparse | lemma | proof | closed | - | - | InducedPlanarGirth, PlanarFaceBound |
@@ -41,4 +41,4 @@
 | StarReduction | lemma | proof | closed | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
 | StarUnitAllocation | lemma | proof | closed | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
 
-**Total:** 37 nodes | **Closed:** 35 | **Open:** 2
+**Total:** 37 nodes | **Closed:** 36 | **Open:** 1

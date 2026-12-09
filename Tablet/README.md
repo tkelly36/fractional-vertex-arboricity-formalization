@@ -29,7 +29,7 @@
 | PathDemand | definition | - | closed |
 | PathGluing | proof | - | closed |
 | PathJointLists | proof | - | closed |
-| PathReduction | proof | - | open |
+| PathReduction | proof | - | closed |
 | PathUnitAllocation | proof | - | closed |
 | PlanarFaceBound | proof | - | open |
 | PlanarSparse | proof | - | closed |
@@ -42,4 +42,4 @@
 | StarReduction | proof | - | closed |
 | StarUnitAllocation | proof | - | closed |
 
-**Summary:** 35/37 closed
+**Summary:** 36/37 closed

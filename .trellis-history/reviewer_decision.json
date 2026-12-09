@@ -1,39 +1,34 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "PathCoverage closed directly without adding dependencies or obligations. All prerequisites of PathReduction are now closed, so the next burst can finish the second reducibility argument used by MainTheorem.",
-    "comments": "Close PathReduction locally in two parts. First construct LightPathConfiguration. Use the partition of each neighbor finset into degree-two and effective neighbors (as in StarReduction) and StarReduction itself to exclude adjacent degree-two vertices, any degree-two neighbor of c, and effective degree below three at either light end. Erase a,b from the three neighbors of c to choose z, and erase c from the three effective neighbors of each end to get its two ordinary neighbors. The degree-two neighbors form the arm sets of size at most two. Explicit length-three and length-four cycles exclude adjacency of the ends and an arm adjacent to c or both ends; the exclusion of adjacent degree-two vertices puts every far neighbor outside both arm sets. No exterior labels from different ends need to be distinct. Then take the critical packet witness on G-c and normalize once with ArmNormalization. Use the resulting q, not the old witness, for PacketRestriction, PathJointLists, PathCoverage and OffshootAllocate. Show q.active i minus the ends equals its intersection with the exterior. Use one packetwise exceptional predicate for PathCoverage and the five slices from PathUnitAllocation, then contradict PacketCritical with OffshootAllocate. Preserve the statement, TeX, and imports.",
+    "reason": "PathReduction closed directly without adding dependencies or obligations. PlanarFaceBound is the only remaining open proof. Its transfer from a topological drawing to a facial walk system is substantial, so accept a faithful decomposition and real partial Lean progress rather than requiring one-burst closure.",
+    "comments": "Work under PlanarFaceBound, keeping PlaneDrawable and all existing statements unchanged. Separate the geometric step (obtain facial walks and the Euler count from the given drawing, with the lengths counting the two directions of each edge) from the combinatorial step (each nonempty nonbacktracking closed walk has length at least the girth). Prioritize closing the latter in Lean: choose a repeated-vertex segment of minimum positive length, rule out lengths one and two, and extract the simple cycle. Then use the resulting length bound and the finite sum of facial lengths to derive the stated inequality. For the geometric step, a face-successor permutation on darts, or the resulting indexed family of facial walks, is a meaningful interface only if it comes from the actual PlaneDrawable witness. Specify how the cyclic orders and Euler count are obtained and how bridge sides are counted, including at cut vertices. If using polygonal replacement, justify it for the supplied continuous injective arcs; do not assume a straight-line drawing, define planarity by the desired count, or introduce an axiom for Euler's formula. A new open geometry helper is acceptable only with a detailed NL proof and real support, not a wrapper or an unsupported library claim. If the topological bridge is still unresolved, leave that obligation explicit and report the precise missing theorem together with the closed combinatorial progress.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "next_active": "PathReduction",
-    "next_active_coarse": "PathReduction",
+    "next_active": "PlanarFaceBound",
+    "next_active_coarse": "PlanarFaceBound",
     "next_mode": "local",
     "reset": "none",
     "reset_node": "",
     "difficulty_updates": {},
-    "allow_new_obligations": false,
-    "must_close_active": true,
+    "allow_new_obligations": true,
+    "must_close_active": false,
     "authorized_node_ids": [],
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "start_line": 357,
-        "end_line": 363,
-        "reason": "How the first reduction and girth constrain the two light neighbors, their ordinary neighbors, and their arms."
-      },
-      {
-        "start_line": 397,
-        "end_line": 397,
-        "reason": "Normalize the arm overlaps in the center-deleted witness before restricting to the exterior."
+        "start_line": 510,
+        "end_line": 512,
+        "reason": "Euler's formula supplies the strict planar average-degree bound used in the final contradiction."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The paper treats degree-five light ends as the largest case; the Tablet handles all allowed degrees by using at most two degree-two arms per end. It follows the order of normalization before restriction, so the joint lists and all subsequent demands and extensions use the refined packet indices and weights."
+      "basis_summary": "The manuscript invokes Euler's formula to turn planarity and girth at least five into average degree strictly below 10/3. PlanarFaceBound isolates that use on connected minimum-degree-two components; PlanarSparse already performs the componentwise degree-sum deduction."
     }
   },
   "response": {
-    "allow_new_obligations": false,
+    "allow_new_obligations": true,
     "assumption_authoring_request": false,
     "audit_request": null,
     "authorized_nodes": [],
@@ -41,40 +36,35 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Close PathReduction locally in two parts. First construct LightPathConfiguration. Use the partition of each neighbor finset into degree-two and effective neighbors (as in StarReduction) and StarReduction itself to exclude adjacent degree-two vertices, any degree-two neighbor of c, and effective degree below three at either light end. Erase a,b from the three neighbors of c to choose z, and erase c from the three effective neighbors of each end to get its two ordinary neighbors. The degree-two neighbors form the arm sets of size at most two. Explicit length-three and length-four cycles exclude adjacency of the ends and an arm adjacent to c or both ends; the exclusion of adjacent degree-two vertices puts every far neighbor outside both arm sets. No exterior labels from different ends need to be distinct. Then take the critical packet witness on G-c and normalize once with ArmNormalization. Use the resulting q, not the old witness, for PacketRestriction, PathJointLists, PathCoverage and OffshootAllocate. Show q.active i minus the ends equals its intersection with the exterior. Use one packetwise exceptional predicate for PathCoverage and the five slices from PathUnitAllocation, then contradict PacketCritical with OffshootAllocate. Preserve the statement, TeX, and imports.",
+    "comments": "Work under PlanarFaceBound, keeping PlaneDrawable and all existing statements unchanged. Separate the geometric step (obtain facial walks and the Euler count from the given drawing, with the lengths counting the two directions of each edge) from the combinatorial step (each nonempty nonbacktracking closed walk has length at least the girth). Prioritize closing the latter in Lean: choose a repeated-vertex segment of minimum positive length, rule out lengths one and two, and extract the simple cycle. Then use the resulting length bound and the finite sum of facial lengths to derive the stated inequality. For the geometric step, a face-successor permutation on darts, or the resulting indexed family of facial walks, is a meaningful interface only if it comes from the actual PlaneDrawable witness. Specify how the cyclic orders and Euler count are obtained and how bridge sides are counted, including at cut vertices. If using polygonal replacement, justify it for the supplied continuous injective arcs; do not assume a straight-line drawing, define planarity by the desired count, or introduce an axiom for Euler's formula. A new open geometry helper is acceptable only with a detailed NL proof and real support, not a wrapper or an unsupported library claim. If the topological bridge is still unresolved, leave that obligation explicit and report the precise missing theorem together with the closed combinatorial progress.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 34,
+    "cycle": 35,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
     "dismissed_tasks": [],
     "global_repair_request": null,
     "kind": "review",
-    "must_close_active": true,
-    "next_active": "PathReduction",
-    "next_active_coarse": "PathReduction",
+    "must_close_active": false,
+    "next_active": "PlanarFaceBound",
+    "next_active_coarse": "PlanarFaceBound",
     "next_mode": "Local",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 363,
-        "reason": "How the first reduction and girth constrain the two light neighbors, their ordinary neighbors, and their arms.",
-        "start_line": 357
-      },
-      {
-        "end_line": 397,
-        "reason": "Normalize the arm overlaps in the center-deleted witness before restricting to the exterior.",
-        "start_line": 397
+        "end_line": 512,
+        "reason": "Euler's formula supplies the strict planar average-degree bound used in the final contradiction.",
+        "start_line": 510
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The paper treats degree-five light ends as the largest case; the Tablet handles all allowed degrees by using at most two degree-two arms per end. It follows the order of normalization before restriction, so the joint lists and all subsequent demands and extensions use the refined packet indices and weights.",
+      "basis_summary": "The manuscript invokes Euler's formula to turn planarity and girth at least five into average degree strictly below 10/3. PlanarFaceBound isolates that use on connected minimum-degree-two components; PlanarSparse already performs the componentwise degree-sum deduction.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "PathCoverage closed directly without adding dependencies or obligations. All prerequisites of PathReduction are now closed, so the next burst can finish the second reducibility argument used by MainTheorem.",
-    "request_id": 86,
+    "reason": "PathReduction closed directly without adding dependencies or obligations. PlanarFaceBound is the only remaining open proof. Its transfer from a topological drawing to a facial walk system is substantial, so accept a faithful decomposition and real partial Lean progress rather than requiring one-burst closure.",
+    "request_id": 88,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
@@ -84,5 +74,5 @@
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_86_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_88_decision.context.json"
 }

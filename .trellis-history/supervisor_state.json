@@ -1,6 +1,6 @@
 {
 "$format": "trellis-shared-state/1",
-"event_count": 21,
+"event_count": 24,
 "metadata": {
 "repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity",
 "config_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/trellis.config.json",
@@ -11549,7 +11549,7 @@
 "committed": {
 "$r": "d1e285fd88be3665"
 },
-"cycle": 3,
+"cycle": 4,
 "gate_kind": "None",
 "phase": "TheoremStating"
 },
@@ -11762,9 +11762,9 @@
 "kind": "paper_manuscript",
 "paper_tex_path": "paper/paper.tex"
 },
-"cycle": 3,
+"cycle": 4,
 "cycles_in_coarse_repair_mode": 0,
-"cycles_since_clean": 3,
+"cycles_since_clean": 4,
 "cycles_since_shallow_coarse_closed_count_increase": 0,
 "deps": {
 "$r": "d4964184b9c2a3c8"
@@ -11832,7 +11832,7 @@
 "gate_kind": "None",
 "global_repair_mode_enabled": true,
 "has_ever_been_clean": false,
-"held_target": "StarUnitAllocation",
+"held_target": "StarReduction",
 "human_input_outstanding": false,
 "in_flight_request": null,
 "invalid_attempt": false,
@@ -11876,7 +11876,7 @@
 "last_clean_target_claims": {},
 "last_clean_verifier_mirror_ready": false,
 "last_reviewer_global_repair_request_cycle": null,
-"last_sound_response_cycle": 3,
+"last_sound_response_cycle": 4,
 "last_stuck_math_audit_dispatched_cycle": 1,
 "latest_assumptions_lane_evidence": [],
 "latest_audit_rejection_reason": "",
@@ -12027,13 +12027,25 @@
 },
 "summary": "The proof exhausts the cycle cases using the stated availability and marking hypotheses and the two cited definitions. It supplies the cycle argument behind the paper's gluing assertion."
 }
+},
+"StarUnitAllocation": {
+"v1": {
+"comments": "Unavailable vertices receive zero slices and free vertices receive all seven. A marked center receives six slices in the ordinary regime and seven in the exceptional regime. Marked leaves receive at least one slice except with an exceptional marked center, when their demand is zero. The proof gives the paper's case split with the corrected full allocation to free leaves.",
+"node": "StarUnitAllocation",
+"overall": "APPROVE",
+"soundness": {
+"decision": "SOUND",
+"explanation": "The cited star definition gives an induced star, so every slice induces a forest. With the center absent, all active leaves are isolated. With the center free, the distinct marked-leaf slices allow at most one mark in its component. With the center marked, it never shares a slice with a marked leaf. These checks establish the cited offshoot-mask condition."
+},
+"summary": "The explicit seven-slice construction meets every unit demand in both regimes."
+}
 }
 },
 "previous_substantiveness_lane_findings": {},
 "process_memory_seq": 4,
 "progress_history": {
 "last_dispatched_index": null,
-"next_index": 3,
+"next_index": 4,
 "snapshots": [
 {
 "present": [
@@ -12113,6 +12125,44 @@
 "StarGluing"
 ],
 "snapshot_index": 2
+},
+{
+"present": {
+"$r": "da4a90ff10d13b65"
+},
+"progressed": [
+"ChargeConservation",
+"EffectiveDegree",
+"FinalCharge",
+"ForestPackets",
+"FractionalArborization",
+{
+"$s": "7739c0bbc1984de2"
+},
+"InducedPlanarGirth",
+"LightPathConfiguration",
+"LightVertex",
+"MainTheorem",
+{
+"$s": "65938e2f6fdc3fd7"
+},
+"OffshootAllocate",
+"OffshootMask",
+"PacketCritical",
+"PacketMass",
+"PacketMinDegree",
+"PacketRestriction",
+"PacketTrim",
+"PathDemand",
+"PlanarSparse",
+"PlaneDrawable",
+"Preamble",
+"StarConfiguration",
+"StarDemand",
+"StarGluing",
+"StarUnitAllocation"
+],
+"snapshot_index": 3
 }
 ]
 },
@@ -12121,17 +12171,22 @@
 "proof_nodes": {
 "$r": "52696bbea36ee3a9"
 },
-"request_seq": 19,
+"request_seq": 21,
 "retry_outcome_kind": "None",
-"reviewer_comments": "The packet refinement and rationality repairs are in the Tablet; keep them and the existing statements. The automatic cycle-3 Sound run checked StarGluing, not StarUnitAllocation. Request the held allocation proof's first Sound review and leave the rest of the backlog live for ordinary scheduling.",
+"reviewer_comments": "Request the rest of the star branch together: StarLists supplies availability, marking bounds and compatibility; StarCoverage converts the mass bounds to unit demand coverage; StarReduction combines these with the verified slice allocation and the closed OffshootAllocate lemma. These are related verification requests, not an instruction to edit or a guarantee of simultaneous dispatch. Leave the other unverified obligations live.",
 "reviewer_requested_sound_verifier_nodes": [
-"StarUnitAllocation"
+"StarCoverage",
+"StarLists",
+"StarReduction"
 ],
 "revision_context": null,
 "shallow_coarse_closed_count": 0,
 "sound_approved_fingerprints": {
 "StarGluing": {
 "$s": "893ef3d5251fbde8"
+},
+"StarUnitAllocation": {
+"$s": "ba9bbb111c060fd9"
 }
 },
 "sound_assessment_schema_version": 1,
@@ -12139,6 +12194,17 @@
 "StarGluing": {
 "fingerprints": {
 "$r": "912a17011e4818ce"
+},
+"lane_votes": {
+"v1": "Pass"
+},
+"origin": "VerifierPanel",
+"reviewer_action_id": null,
+"status": "VerifierPass"
+},
+"StarUnitAllocation": {
+"fingerprints": {
+"$r": "f16fedf650c7e31d"
 },
 "lane_votes": {
 "v1": "Pass"
@@ -12373,7 +12439,8 @@
 }
 },
 "sound_status": {
-"StarGluing": "Pass"
+"StarGluing": "Pass",
+"StarUnitAllocation": "Pass"
 },
 "stage": "Start",
 "stuck_math_audit": {

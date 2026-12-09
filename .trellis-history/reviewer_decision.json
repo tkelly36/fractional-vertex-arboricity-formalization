@@ -1,12 +1,14 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "Request verification only for the held StarUnitAllocation node. StarGluing passed, all remaining Sound obligations are FreshUnknown, and StarUnitAllocation is dispatchable now. No worker repair or evidence reset is warranted.",
-    "comments": "The packet refinement and rationality repairs are in the Tablet; keep them and the existing statements. The automatic cycle-3 Sound run checked StarGluing, not StarUnitAllocation. Request the held allocation proof's first Sound review and leave the rest of the backlog live for ordinary scheduling.",
+    "reason": "Verification only: StarUnitAllocation passed, and the held StarReduction and its remaining star-specific inputs StarLists and StarCoverage are all first-time Sound candidates that can be dispatched now. No current failure warrants a worker assignment or a reset.",
+    "comments": "Request the rest of the star branch together: StarLists supplies availability, marking bounds and compatibility; StarCoverage converts the mass bounds to unit demand coverage; StarReduction combines these with the verified slice allocation and the closed OffshootAllocate lemma. These are related verification requests, not an instruction to edit or a guarantee of simultaneous dispatch. Leave the other unverified obligations live.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
     "request_sound_verifier_node_ids": [
-      "StarUnitAllocation"
+      "StarLists",
+      "StarCoverage",
+      "StarReduction"
     ],
     "next_active": "",
     "next_mode": "global",
@@ -17,28 +19,32 @@
     "must_close_active": false,
     "paper_focus_ranges": [
       {
-        "start_line": 333,
-        "end_line": 344,
-        "reason": "Small-star local demands and seven-slice allocations, including the exceptional marked-center case."
+        "start_line": 258,
+        "end_line": 264,
+        "reason": "Effective-degree exclusion and extraction of the small star."
+      },
+      {
+        "start_line": 304,
+        "end_line": 331,
+        "reason": "The deletion palette, availability and marking, and both center mass bounds."
+      },
+      {
+        "start_line": 346,
+        "end_line": 354,
+        "reason": "Unit coverage at center and leaves and the resulting extension contradiction."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The paper assigns demand one to free vertices, uses sixth-sevenths for the ordinary marked center, and changes the allocation for an exceptional marked center. The authorized allocation errata retain full mass on free leaves in that last case. StarUnitAllocation presents the local masks separately from exterior gluing and global mass coverage."
+      "basis_summary": "The paper retains the old center assignment before restricting to the exterior. It uses the resulting blocked- and marked-mass bounds to meet unit coverage in both regimes, then contradicts criticality by extending the palette. These steps correspond to the three remaining Sound requests in the star branch."
     },
     "stuck_math_audit": {
-      "notes": "The scratch check passed for the finite role table: the seven slices meet the center and leaf quotas, a marked center never shares a slice with a marked leaf, and distinct marked leaves never share a slice while the center is active. This is an arithmetic and case-table diagnostic, not a Sound verdict for the actual theorem. The pending node is verifier-ready, with no identified gap requiring a worker now.",
+      "notes": "The scratch checker verified the four rational inequalities for ordinary and exceptional center and leaf coverage, and that the exceptional regime forces positive epsilon from the stated blocked-mass bound. This checks the arithmetic, not the packet identities or the Sound verdict. The fixed-palette realization, planar density, and target assembly tasks remain live; none is newly stale after this verifier-only turn.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-3-request-19/probe.lean",
-        "status": "scratch checker exit 0; four finite checks using decide +kernel"
+        "path": ".trellis/stuck-math-audit/cycle-4-request-21/probe.lean",
+        "status": "scratch checker exit 0"
       }
-    },
-    "dismissed_tasks": [
-      {
-        "id": "offshoot-allocation",
-        "reason": "The three-state mask model and compatibility-conditioned weighted allocation are in the Tablet. OffshootAllocate is now Lean-closed through PacketTrim, which preserves already-exact exterior membership under refinement."
-      }
-    ]
+    }
   },
   "response": {
     "allow_new_obligations": true,
@@ -49,19 +55,14 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "The packet refinement and rationality repairs are in the Tablet; keep them and the existing statements. The automatic cycle-3 Sound run checked StarGluing, not StarUnitAllocation. Request the held allocation proof's first Sound review and leave the rest of the backlog live for ordinary scheduling.",
+    "comments": "Request the rest of the star branch together: StarLists supplies availability, marking bounds and compatibility; StarCoverage converts the mass bounds to unit demand coverage; StarReduction combines these with the verified slice allocation and the closed OffshootAllocate lemma. These are related verification requests, not an instruction to edit or a guarantee of simultaneous dispatch. Leave the other unverified obligations live.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 3,
+    "cycle": 4,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
-    "dismissed_tasks": [
-      {
-        "id": "offshoot-allocation",
-        "reason": "The three-state mask model and compatibility-conditioned weighted allocation are in the Tablet. OffshootAllocate is now Lean-closed through PacketTrim, which preserves already-exact exterior membership under refinement."
-      }
-    ],
+    "dismissed_tasks": [],
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": false,
@@ -71,34 +72,46 @@
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 344,
-        "reason": "Small-star local demands and seven-slice allocations, including the exceptional marked-center case.",
-        "start_line": 333
+        "end_line": 264,
+        "reason": "Effective-degree exclusion and extraction of the small star.",
+        "start_line": 258
+      },
+      {
+        "end_line": 331,
+        "reason": "The deletion palette, availability and marking, and both center mass bounds.",
+        "start_line": 304
+      },
+      {
+        "end_line": 354,
+        "reason": "Unit coverage at center and leaves and the resulting extension contradiction.",
+        "start_line": 346
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The paper assigns demand one to free vertices, uses sixth-sevenths for the ordinary marked center, and changes the allocation for an exceptional marked center. The authorized allocation errata retain full mass on free leaves in that last case. StarUnitAllocation presents the local masks separately from exterior gluing and global mass coverage.",
+      "basis_summary": "The paper retains the old center assignment before restricting to the exterior. It uses the resulting blocked- and marked-mass bounds to meet unit coverage in both regimes, then contradicts criticality by extending the palette. These steps correspond to the three remaining Sound requests in the star branch.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "Request verification only for the held StarUnitAllocation node. StarGluing passed, all remaining Sound obligations are FreshUnknown, and StarUnitAllocation is dispatchable now. No worker repair or evidence reset is warranted.",
-    "request_id": 19,
+    "reason": "Verification only: StarUnitAllocation passed, and the held StarReduction and its remaining star-specific inputs StarLists and StarCoverage are all first-time Sound candidates that can be dispatched now. No current failure warrants a worker assignment or a reset.",
+    "request_id": 21,
     "request_sound_verifier_nodes": [
-      "StarUnitAllocation"
+      "StarCoverage",
+      "StarLists",
+      "StarReduction"
     ],
     "reset": "None",
     "reset_blockers": [],
     "reset_node": null,
     "status": "Ok",
     "stuck_math_audit": {
-      "notes": "The scratch check passed for the finite role table: the seven slices meet the center and leaf quotas, a marked center never shares a slice with a marked leaf, and distinct marked leaves never share a slice while the center is active. This is an arithmetic and case-table diagnostic, not a Sound verdict for the actual theorem. The pending node is verifier-ready, with no identified gap requiring a worker now.",
+      "notes": "The scratch checker verified the four rational inequalities for ordinary and exceptional center and leaf coverage, and that the exceptional regime forces positive epsilon from the stated blocked-mass bound. This checks the arithmetic, not the packet identities or the Sound verdict. The fixed-palette realization, planar density, and target assembly tasks remain live; none is newly stale after this verifier-only turn.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-3-request-19/probe.lean",
-        "status": "scratch checker exit 0; four finite checks using decide +kernel"
+        "path": ".trellis/stuck-math-audit/cycle-4-request-21/probe.lean",
+        "status": "scratch checker exit 0"
       }
     },
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_19_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_21_decision.context.json"
 }

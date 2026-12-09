@@ -1,6 +1,6 @@
 {
 "$format": "trellis-shared-state/1",
-"event_count": 24,
+"event_count": 27,
 "metadata": {
 "repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity",
 "config_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/trellis.config.json",
@@ -8349,6 +8349,38 @@
 },
 "level": "exported"
 },
+"b66c7bb78978a566": [
+"ChargeConservation",
+"EffectiveDegree",
+"FinalCharge",
+"ForestPackets",
+"FractionalArborization",
+{
+"$s": "7739c0bbc1984de2"
+},
+"InducedPlanarGirth",
+"LightPathConfiguration",
+"LightVertex",
+"MainTheorem",
+{
+"$s": "65938e2f6fdc3fd7"
+},
+"OffshootAllocate",
+"OffshootMask",
+"PacketCritical",
+"PacketMass",
+"PacketMinDegree",
+"PacketRestriction",
+"PacketTrim",
+"PathDemand",
+"PlanarSparse",
+"PlaneDrawable",
+"Preamble",
+"StarConfiguration",
+"StarDemand",
+"StarGluing",
+"StarUnitAllocation"
+],
 "b6ac16564f65982b": {
 "ForestPackets": "60944e862c3007e1",
 "PacketCritical": "9213e739d219275e",
@@ -11545,17 +11577,17 @@
 }
 },
 "checkpoint": {
-"active_node": null,
+"active_node": "StarCoverage",
 "committed": {
 "$r": "d1e285fd88be3665"
 },
-"cycle": 4,
+"cycle": 5,
 "gate_kind": "None",
 "phase": "TheoremStating"
 },
 "state": {
 "active_coarse_node": null,
-"active_node": null,
+"active_node": "StarCoverage",
 "approved_targets": {
 "configured_targets": [],
 "coverage": {},
@@ -11762,9 +11794,9 @@
 "kind": "paper_manuscript",
 "paper_tex_path": "paper/paper.tex"
 },
-"cycle": 4,
+"cycle": 5,
 "cycles_in_coarse_repair_mode": 0,
-"cycles_since_clean": 4,
+"cycles_since_clean": 5,
 "cycles_since_shallow_coarse_closed_count_increase": 0,
 "deps": {
 "$r": "d4964184b9c2a3c8"
@@ -11876,7 +11908,7 @@
 "last_clean_target_claims": {},
 "last_clean_verifier_mirror_ready": false,
 "last_reviewer_global_repair_request_cycle": null,
-"last_sound_response_cycle": 4,
+"last_sound_response_cycle": 5,
 "last_stuck_math_audit_dispatched_cycle": 1,
 "latest_assumptions_lane_evidence": [],
 "latest_audit_rejection_reason": "",
@@ -11972,8 +12004,38 @@
 "pending_global_repair_request": null,
 "pending_protected_reapproval_nodes": [],
 "pending_protected_semantic_scope_confirmation": null,
-"pending_task": null,
-"pending_verifier_only_continuation": true,
+"pending_task": {
+"allow_new_obligations": true,
+"authorized_nodes": [],
+"consumed_global_repair_grant": false,
+"mode": "Targeted",
+"must_close_active": false,
+"next_worker_context_mode": "resume",
+"node": "StarCoverage",
+"orphan_cleanup_nodes": [],
+"paper_focus_ranges": [
+{
+"end_line": 354,
+"reason": "The center coverage and the leaf coverage with the exceptional marked-class loss.",
+"start_line": 346
+}
+],
+"protected_semantic_change_nodes": [],
+"task_blockers": [
+{
+"deferred": false,
+"fingerprint": {
+"$s": "b68689a7911c3fa5"
+},
+"kind": "Soundness",
+"object": {
+"node": "StarCoverage",
+"otype": "node"
+}
+}
+],
+"work_style_hint": "none"
+},
 "pending_worker_audit_request": null,
 "phase": "TheoremStating",
 "plan_review_cadence_enabled": true,
@@ -12016,6 +12078,18 @@
 },
 "previous_paper_lane_findings": {},
 "previous_sound_lane_findings": {
+"StarCoverage": {
+"v1": {
+"comments": "1. Cite \\noderef{PacketMass} in the proof block to justify counting each packet class by the sum of its weights, as used in the center's available mass and the leaf's free and exceptional marked masses. No other independent blocking gap was found.",
+"node": "StarCoverage",
+"overall": "REJECT",
+"soundness": {
+"decision": "STRUCTURAL",
+"explanation": "The proof converts packet-set masses into contributions to the weighted demand sum using the imported PacketMass definition, but the proof block does not cite \\noderef{PacketMass}."
+},
+"summary": "The center and leaf estimates are valid in both regimes, but the proof omits a required dependency citation."
+}
+},
 "StarGluing": {
 "v1": {
 "comments": "",
@@ -12045,7 +12119,7 @@
 "process_memory_seq": 4,
 "progress_history": {
 "last_dispatched_index": null,
-"next_index": 4,
+"next_index": 5,
 "snapshots": [
 {
 "present": [
@@ -12130,39 +12204,19 @@
 "present": {
 "$r": "da4a90ff10d13b65"
 },
-"progressed": [
-"ChargeConservation",
-"EffectiveDegree",
-"FinalCharge",
-"ForestPackets",
-"FractionalArborization",
-{
-"$s": "7739c0bbc1984de2"
+"progressed": {
+"$r": "b66c7bb78978a566"
 },
-"InducedPlanarGirth",
-"LightPathConfiguration",
-"LightVertex",
-"MainTheorem",
-{
-"$s": "65938e2f6fdc3fd7"
-},
-"OffshootAllocate",
-"OffshootMask",
-"PacketCritical",
-"PacketMass",
-"PacketMinDegree",
-"PacketRestriction",
-"PacketTrim",
-"PathDemand",
-"PlanarSparse",
-"PlaneDrawable",
-"Preamble",
-"StarConfiguration",
-"StarDemand",
-"StarGluing",
-"StarUnitAllocation"
-],
 "snapshot_index": 3
+},
+{
+"present": {
+"$r": "da4a90ff10d13b65"
+},
+"progressed": {
+"$r": "b66c7bb78978a566"
+},
+"snapshot_index": 4
 }
 ]
 },
@@ -12171,17 +12225,19 @@
 "proof_nodes": {
 "$r": "52696bbea36ee3a9"
 },
-"request_seq": 21,
+"request_seq": 23,
 "retry_outcome_kind": "None",
-"reviewer_comments": "Request the rest of the star branch together: StarLists supplies availability, marking bounds and compatibility; StarCoverage converts the mass bounds to unit demand coverage; StarReduction combines these with the verified slice allocation and the closed OffshootAllocate lemma. These are related verification requests, not an instruction to edit or a guarantee of simultaneous dispatch. Leave the other unverified obligations live.",
+"reviewer_comments": "Repair the proof block of Tablet/StarCoverage.tex. Cite \\noderef{PacketMass} at the finite-sum decomposition and keep \\noderef{StarDemand} for the per-class demand values. Make explicit that disjoint packet classes contribute their constant demand times their mass. For the center, availability has mass 2-epsilon-beta and the marked class is contained in it. For a leaf, the free class is the complement of its unit marked class; in the exceptional regime only the intersection of that leaf's marked class with the center's marked class loses its one-seventh contribution. Nonnegative packet weights bound the intersection mass by m. Keep both statements, the Lean imports, and the authorized deviation unchanged. No new support node is needed. Leave the remaining unverified obligations live and let Sound check the edited support proof without resubmitting its unchanged parent as a repair.",
 "reviewer_requested_sound_verifier_nodes": [
-"StarCoverage",
 "StarLists",
 "StarReduction"
 ],
 "revision_context": null,
 "shallow_coarse_closed_count": 0,
 "sound_approved_fingerprints": {
+"StarCoverage": {
+"$s": "b68689a7911c3fa5"
+},
 "StarGluing": {
 "$s": "893ef3d5251fbde8"
 },
@@ -12191,6 +12247,15 @@
 },
 "sound_assessment_schema_version": 1,
 "sound_assessments": {
+"StarCoverage": {
+"fingerprints": {
+"$r": "04bdd85bcb9e166c"
+},
+"lane_votes": {},
+"origin": "ReviewerAction",
+"reviewer_action_id": null,
+"status": "ReviewerPinnedFail"
+},
 "StarGluing": {
 "fingerprints": {
 "$r": "912a17011e4818ce"
@@ -12439,6 +12504,7 @@
 }
 },
 "sound_status": {
+"StarCoverage": "Fail",
 "StarGluing": "Pass",
 "StarUnitAllocation": "Pass"
 },
@@ -12617,7 +12683,7 @@
 "target_claims": {
 "$r": "29336ad40504922b"
 },
-"target_edit_mode": "Global",
+"target_edit_mode": "Targeted",
 "theorem_verifier_only_continuation_enabled": true,
 "transport_attempt": 0,
 "transport_invalid_review_threshold": 5,

@@ -1,47 +1,36 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "Verification only: StarUnitAllocation passed, and the held StarReduction and its remaining star-specific inputs StarLists and StarCoverage are all first-time Sound candidates that can be dispatched now. No current failure warrants a worker assignment or a reset.",
-    "comments": "Request the rest of the star branch together: StarLists supplies availability, marking bounds and compatibility; StarCoverage converts the mass bounds to unit demand coverage; StarReduction combines these with the verified slice allocation and the closed OffshootAllocate lemma. These are related verification requests, not an instruction to edit or a guarantee of simultaneous dispatch. Leave the other unverified obligations live.",
-    "task_blocker_ids": [],
-    "reset_blocker_ids": [],
-    "request_sound_verifier_node_ids": [
-      "StarLists",
-      "StarCoverage",
-      "StarReduction"
+    "reason": "Assign the confirmed StarCoverage proof citation gap in Targeted mode. PacketMass is already a direct Lean dependency, but the TeX proof does not cite it when translating packet-class masses into weighted contributions. No statement change or broader restructure is warranted.",
+    "comments": "Repair the proof block of Tablet/StarCoverage.tex. Cite \\noderef{PacketMass} at the finite-sum decomposition and keep \\noderef{StarDemand} for the per-class demand values. Make explicit that disjoint packet classes contribute their constant demand times their mass. For the center, availability has mass 2-epsilon-beta and the marked class is contained in it. For a leaf, the free class is the complement of its unit marked class; in the exceptional regime only the intersection of that leaf's marked class with the center's marked class loses its one-seventh contribution. Nonnegative packet weights bound the intersection mass by m. Keep both statements, the Lean imports, and the authorized deviation unchanged. No new support node is needed. Leave the remaining unverified obligations live and let Sound check the edited support proof without resubmitting its unchanged parent as a repair.",
+    "task_blocker_ids": [
+      "soundness:node:StarCoverage:sound-v2:f5b3f7aafb03221182ee950238d9aa43a343afac6b6c3fdbf3cc391c647296d8"
     ],
-    "next_active": "",
-    "next_mode": "global",
+    "reset_blocker_ids": [],
+    "request_sound_verifier_node_ids": [],
+    "next_active": "StarCoverage",
+    "next_mode": "targeted",
     "reset": "none",
     "reset_node": "",
     "difficulty_updates": {},
     "allow_new_obligations": true,
     "must_close_active": false,
+    "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
-      {
-        "start_line": 258,
-        "end_line": 264,
-        "reason": "Effective-degree exclusion and extraction of the small star."
-      },
-      {
-        "start_line": 304,
-        "end_line": 331,
-        "reason": "The deletion palette, availability and marking, and both center mass bounds."
-      },
       {
         "start_line": 346,
         "end_line": 354,
-        "reason": "Unit coverage at center and leaves and the resulting extension contradiction."
+        "reason": "The center coverage and the leaf coverage with the exceptional marked-class loss."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The paper retains the old center assignment before restricting to the exterior. It uses the resulting blocked- and marked-mass bounds to meet unit coverage in both regimes, then contradicts criticality by extending the palette. These steps correspond to the three remaining Sound requests in the star branch."
+      "basis_summary": "The paper computes coverage by weighting disjoint color classes with their local demands. In the authorized packet model, PacketMass supplies the corresponding sum identities; this is the dependency the proof must cite. The two numerical estimates and their thresholds are unchanged."
     },
     "stuck_math_audit": {
-      "notes": "The scratch checker verified the four rational inequalities for ordinary and exceptional center and leaf coverage, and that the exceptional regime forces positive epsilon from the stated blocked-mass bound. This checks the arithmetic, not the packet identities or the Sound verdict. The fixed-palette realization, planar density, and target assembly tasks remain live; none is newly stale after this verifier-only turn.",
+      "notes": "A scratch proof using the actual PacketMass and StarDemand definitions checked the ordinary-center and exceptional-leaf weighted-sum identities. The verifier's stated issue is a missing citation, not a false inequality or a broken statement. The remaining fixed-palette, planar-sparsity and assembly tasks are still live.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-4-request-21/probe.lean",
+        "path": ".trellis/stuck-math-audit/cycle-5-request-23/probe.lean",
         "status": "scratch checker exit 0"
       }
     }
@@ -55,10 +44,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Request the rest of the star branch together: StarLists supplies availability, marking bounds and compatibility; StarCoverage converts the mass bounds to unit demand coverage; StarReduction combines these with the verified slice allocation and the closed OffshootAllocate lemma. These are related verification requests, not an instruction to edit or a guarantee of simultaneous dispatch. Leave the other unverified obligations live.",
+    "comments": "Repair the proof block of Tablet/StarCoverage.tex. Cite \\noderef{PacketMass} at the finite-sum decomposition and keep \\noderef{StarDemand} for the per-class demand values. Make explicit that disjoint packet classes contribute their constant demand times their mass. For the center, availability has mass 2-epsilon-beta and the marked class is contained in it. For a leaf, the free class is the complement of its unit marked class; in the exceptional regime only the intersection of that leaf's marked class with the center's marked class loses its one-seventh contribution. Nonnegative packet weights bound the intersection mass by m. Keep both statements, the Lean imports, and the authorized deviation unchanged. No new support node is needed. Leave the remaining unverified obligations live and let Sound check the edited support proof without resubmitting its unchanged parent as a repair.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 4,
+    "cycle": 5,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -66,52 +55,48 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": false,
-    "next_active": null,
+    "next_active": "StarCoverage",
     "next_active_coarse": null,
-    "next_mode": "Global",
+    "next_mode": "Targeted",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 264,
-        "reason": "Effective-degree exclusion and extraction of the small star.",
-        "start_line": 258
-      },
-      {
-        "end_line": 331,
-        "reason": "The deletion palette, availability and marking, and both center mass bounds.",
-        "start_line": 304
-      },
-      {
         "end_line": 354,
-        "reason": "Unit coverage at center and leaves and the resulting extension contradiction.",
+        "reason": "The center coverage and the leaf coverage with the exceptional marked-class loss.",
         "start_line": 346
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The paper retains the old center assignment before restricting to the exterior. It uses the resulting blocked- and marked-mass bounds to meet unit coverage in both regimes, then contradicts criticality by extending the palette. These steps correspond to the three remaining Sound requests in the star branch.",
+      "basis_summary": "The paper computes coverage by weighting disjoint color classes with their local demands. In the authorized packet model, PacketMass supplies the corresponding sum identities; this is the dependency the proof must cite. The two numerical estimates and their thresholds are unchanged.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "Verification only: StarUnitAllocation passed, and the held StarReduction and its remaining star-specific inputs StarLists and StarCoverage are all first-time Sound candidates that can be dispatched now. No current failure warrants a worker assignment or a reset.",
-    "request_id": 21,
-    "request_sound_verifier_nodes": [
-      "StarCoverage",
-      "StarLists",
-      "StarReduction"
-    ],
+    "reason": "Assign the confirmed StarCoverage proof citation gap in Targeted mode. PacketMass is already a direct Lean dependency, but the TeX proof does not cite it when translating packet-class masses into weighted contributions. No statement change or broader restructure is warranted.",
+    "request_id": 23,
+    "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
     "reset_node": null,
     "status": "Ok",
     "stuck_math_audit": {
-      "notes": "The scratch checker verified the four rational inequalities for ordinary and exceptional center and leaf coverage, and that the exceptional regime forces positive epsilon from the stated blocked-mass bound. This checks the arithmetic, not the packet identities or the Sound verdict. The fixed-palette realization, planar density, and target assembly tasks remain live; none is newly stale after this verifier-only turn.",
+      "notes": "A scratch proof using the actual PacketMass and StarDemand definitions checked the ordinary-center and exceptional-leaf weighted-sum identities. The verifier's stated issue is a missing citation, not a false inequality or a broken statement. The remaining fixed-palette, planar-sparsity and assembly tasks are still live.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-4-request-21/probe.lean",
+        "path": ".trellis/stuck-math-audit/cycle-5-request-23/probe.lean",
         "status": "scratch checker exit 0"
       }
     },
-    "task_blockers": [],
+    "task_blockers": [
+      {
+        "deferred": false,
+        "fingerprint": "sound-v2:f5b3f7aafb03221182ee950238d9aa43a343afac6b6c3fdbf3cc391c647296d8",
+        "kind": "Soundness",
+        "object": {
+          "node": "StarCoverage",
+          "otype": "node"
+        }
+      }
+    ],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_21_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_23_decision.context.json"
 }

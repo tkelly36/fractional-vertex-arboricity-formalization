@@ -1,0 +1,14 @@
+\begin{lemma}
+Let $G$ be a finite simple graph with $3\sum_v d(v)<10|V(G)|$. Then $G$ has a vertex of degree at most one; or two adjacent degree-two vertices; or a vertex of degree between three and nine with effective degree at most two; or a degree-three vertex with two distinct light neighbors.
+\end{lemma}
+\begin{proof}
+The sum of the initial charges is $6\sum_v d(v)-20|V|<0$, so by \noderef{ChargeConservation} there is a vertex $v$ with negative final charge. We may assume the graph has no vertex of degree at most one, since otherwise the first conclusion already holds. Write $d=d(v)$ and $r$ for the number of its degree-two neighbors, so its effective degree is $d-r$ by \noderef{EffectiveDegree}. Use the charges of \noderef{FinalCharge}. No neighbor receives two types of transfer from $v$, so the total sent is at most $4d$; the incoming transfers are nonnegative. Thus $2d-20<0$ and $d\le9$.
+
+If $d=2$, $v$ receives eight and is light by \noderef{LightVertex}. Unless $r\ge1$ it sends nothing and has final charge $12-20+8=0$. If $r\ge1$ there are adjacent degree-two vertices.
+
+If $d=3$ and $r\ge1$, the effective degree is at most two. Otherwise $v$ is light and sends nothing, and if it had at least two heavy neighbors it would receive at least two, making its charge at least $18-20+2=0$. With fewer than two heavy neighbors it has at least two light neighbors.
+
+If $d=4$ and $r=0$, it sends at most four units, leaving charge at least $24-20-4=0$. If $r=1$, the effective degree is three, so $v$ is light and sends just four, again impossible. Thus $r\ge2$. If $d=5$ and $r\le1$, the outgoing charge is at most $4r+(5-r)\le8$, leaving charge at least $30-20-8>0$. If $r=2$ then $v$ is light and sends eight, again impossible. Thus $r\ge3$. In both degrees four and five the remaining possibility has effective degree at most two.
+
+Finally, for $6\le d\le9$, if $r\le d-3$, then the outgoing charge is at most $4r+(d-r)\le4d-9$, leaving final charge at least $6d-20-(4d-9)=2d-11>0$. Consequently $r\ge d-2$ and the effective degree is at most two, as required.
+\end{proof}

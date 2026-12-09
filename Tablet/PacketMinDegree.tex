@@ -1,0 +1,6 @@
+\begin{lemma}
+A finite simple graph packet-critical at $k\ge 1$ has minimum degree at least two, in the sense that every vertex has degree at least two.
+\end{lemma}
+\begin{proof}
+If $v$ has at most one neighbor, take the assignment on $V(G)\setminus\{v\}$ provided by \noderef{PacketCritical}. Add $v$ to every mask. A cycle avoiding $v$ would already have existed, and a cycle through $v$ would require two distinct neighbors of $v$. The old vertices still have marginal one and $v$ now has marginal $k\ge1$. Apply \noderef{PacketTrim} on the whole vertex set to obtain an assignment, contradicting packet-criticality.
+\end{proof}

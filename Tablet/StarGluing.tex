@@ -1,0 +1,6 @@
+\begin{lemma}
+Let $c,D,f$ be a small degree-two star in $G$. Fix an exterior active forest $W$ disjoint from the star, a set $L$ of available local vertices, and a set $O$ of marked vertices (only marks in $L$ can occur in a mask). If $c$ is available, $W\cup\{c\}$ must induce a forest; moreover, an available $c$ with a neighbor in $W$ must be marked. Every leaf whose far neighbor is in $W$ must be marked. Then adding any allowed offshoot mask for $L,O$ to $W$ induces a forest.
+\end{lemma}
+\begin{proof}
+Let $A$ be such a mask. A cycle with no leaf lies in $W$ or, if $c\in A$, in $W\cup\{c\}$, both excluded. If a cycle uses a leaf $u$, both of its neighbors $c,f(u)$ must occur on it by \noderef{StarConfiguration}. Thus the leaf is marked. The cycle uses another edge incident with $c$. If this edge goes to $W$, the available $c$ is also marked, and $cu$ is a path with distinct marked ends in $A$. If the edge goes to another leaf $u'$, then $f(u')$ lies in $W$ and $u'$ is marked, making $u c u'$ such a path. There are no other possibilities for the second edge. Both paths are excluded by \noderef{OffshootMask}.
+\end{proof}

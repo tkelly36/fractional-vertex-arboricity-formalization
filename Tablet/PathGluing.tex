@@ -1,0 +1,6 @@
+\begin{lemma}
+For the three-vertex path configuration, fix an active set $W$ disjoint from the triple and a jointly permitted set $R\subseteq\{a,b\}$ for which $W\cup R$ induces a forest. Let $L\subseteq\{c\}\cup R$. Mark the center if it is in $L$ and $z\in W$, and mark each end in $R$ with either ordinary neighbor in $W$ or an arm and its far neighbor both in $W$. Then the union of $W$ with any allowed offshoot mask for $L$ and any set of marks containing the required marks induces a forest.
+\end{lemma}
+\begin{proof}
+Let $A$ be an allowed mask. A cycle avoiding $c$ is impossible because it lies in the forest on $W\cup R$. Any cycle using $c$ uses two different neighbors among $a,b,z$ by \noderef{LightPathConfiguration}. At an end $e\in\{a,b\}$ reached from $c$ in the cycle, its next vertex is exterior. If it is an ordinary neighbor, the end is marked. If it is an arm, the arm must leave the cycle edge from $e$ by its other edge, to its far neighbor; so the arm and far neighbor are both active and $e$ is again marked. Thus if both incident cycle branches from $c$ go to ends, those ends are two marks joined within $A$ by the path $acb$. If one branch goes to $z$, then $c$ is marked as well and is adjacent inside $A$ to the marked end on the other branch. Both contradict \noderef{OffshootMask}.
+\end{proof}

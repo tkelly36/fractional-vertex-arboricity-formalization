@@ -1,0 +1,15 @@
+\paragraph{Departure (paper lines 196--243, 316--353 and 438--456).}
+Use distinct ends when testing marked paths, take the defining cell intersection of $L(u)\setminus o(u)$ only over free vertices, and in the local star and path assignments use the corrected allocations below. The affected nodes are \texttt{OffshootMask}, \texttt{OffshootAllocate}, \texttt{StarDemand}, \texttt{StarUnitAllocation}, \texttt{StarCoverage}, and \texttt{PathUnitAllocation}.
+
+\paragraph{Return to the paper.}
+The offshoot test addresses paths with two different marked local vertices; cycles using a single local vertex are handled by the availability and gluing tests instead. Prohibiting length-zero paths would prohibit every marked singleton and contradict the paper's local allocations. With $o(u)\subseteq L(u)$ there are exactly three disjoint states at a color: unavailable outside $L(u)$, marked in $o(u)$, and free in $L(u)\setminus o(u)$. For disjoint $X,O$ the corrected cell is
+\[
+\Bigl(\bigcap_{u\in X}(\mathbb R\setminus L(u))\Bigr)
+\cap\Bigl(\bigcap_{u\in O}o(u)\Bigr)
+\cap\Bigl(\bigcap_{u\notin X\cup O}(L(u)\setminus o(u))\Bigr).
+\]
+Cells partition the palette, even when marks are present; unavailable vertices have demand zero. For a bounded measurable cell $C$, a unit allocation using finitely many equal slices is transported to $C$ by partitioning it measurably into equally measured pieces (cuts of the continuous cumulative Lebesgue measure of $C$ suffice). The marginal is then the unit fraction times $\mu(C)$, and each piece has an allowed mask. The union across cells gives the paper's covering sum with the corrected cells. Any excess can be removed one vertex at a time by the same nonatomic measure property, without creating a forbidden active path or cycle.
+
+In the star put every free leaf in every slice, including in the exceptional marked-center case; only the marked leaves are omitted there. At a free center use distinct seventh slices for the marked leaves only. A free leaf cannot be an internal vertex on a local path between distinct marks, and is not itself marked. These assignments therefore respect the marks and supply the full free mass $1-\varepsilon$ at each leaf. In the exceptional regime the marked center occupies a set of mass at most $14\varepsilon/5$, so each leaf gains at least $(1-14\varepsilon/5)/7$ more. The resulting bound is at least one for $\varepsilon\le5/49$, as required by the original estimate.
+
+In the ordinary path case with free center, give the outer four fifth-slices to the center, not to the second end. Use the first and last three slices for the respective marked ends, leaving any free end on all five slices. The marked ends intersect only on the excluded middle slice, so there is no active path connecting them. The center still receives $4/5$ and each marked end $3/5$, exactly the covering lower bounds used downstream. These corrections need no change in either numerical threshold or in the target.

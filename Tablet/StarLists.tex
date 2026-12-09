@@ -1,0 +1,8 @@
+\begin{lemma}
+Let $c,D,f$ be a small degree-two star in a finite simple graph $G$, and let $p$ be a rational forest-packet assignment of total $2-\varepsilon$ on the graph with $D$ deleted. Write $W_i$ for its $i$th mask with $c$ removed. There are packetwise available sets $L_i$ within the star, containing all leaves, and marked sets $O_i\subseteq L_i$ with the following properties. Every leaf is marked on mass one. The mass $\beta$ where $c$ is unavailable is at most $1-\varepsilon$, and the mass where $c$ is marked is at most $2-2\beta$. On every packet, the union of $W_i$ and any allowed offshoot mask induces a forest.
+\end{lemma}
+\begin{proof}
+With the masks of \noderef{ForestPackets}, put $i\in B$ if adding $c$ to $W_i$ creates a cycle. Make $c$ available outside $B$ and mark it where available and adjacent to $W_i$. Make each leaf available throughout and mark it exactly when its far neighbor belongs to $W_i$. The hypotheses of \noderef{StarGluing} hold, so these lists give the forest assertion. Each far neighbor is exterior by \noderef{StarConfiguration}, hence its old marginal is one and so is the marked mass of the corresponding leaf. Where $c$ was active in the old mask, adding it back leaves a forest. Consequently $B$ is disjoint from the old unit of $c$ and $\beta=\mu(B)\le 1-\varepsilon$.
+
+If the center has zero or one residual neighbor, $B$ is empty: a cycle through $c$ would require two distinct neighbors. Its marked mass is then at most one. Otherwise, let $P,Q$ be the sets of packets containing each of its two residual neighbors. Both have mass one, and a cycle through $c$ with no leaf forces $B\subseteq P\cap Q$. The center is marked exactly on $(P\cup Q)\setminus B$, of mass $2-\mu(P\cap Q)-\beta\le2-2\beta$.
+\end{proof}

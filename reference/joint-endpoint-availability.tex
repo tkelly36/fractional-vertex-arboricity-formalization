@@ -1,0 +1,15 @@
+\paragraph{Departure (paper lines 397--420).}
+Replace the separate endpoint blocking rules, which test each endpoint with the other deleted, by joint selection. Separate tests can both pass on a color where the endpoints are opposite vertices of a hexagon, its other four vertices are active, and the center of the local path is absent: adding both endpoints produces the hexagon. The local path test does not detect it. The affected nodes are \texttt{PathJointLists} and \texttt{PathGluing}.
+
+\paragraph{Return to the paper.}
+At a color let $W$ be the old active exterior and enlarge the old active ends to an inclusion-maximal $R\subseteq\{a,b\}$ for which $W\cup R$ induces a forest in $G-c$. A choice is possible because the old mask was acyclic. The choice depends only on the old mask and a fixed tie-break, so in the original measurable setting it is constant on each cell specified by membership in the finitely many old vertex palettes. Declare $e$ unavailable precisely on $B_e=\{\alpha:e\notin R\}$. The old unit of $e$ avoids $B_e$, giving $\beta_e=\mu(B_e)\le1-\varepsilon$.
+
+Any rejected end would close a cycle if added to $W\cup R$. Let $T_e$ be the union of its arm/far-neighbor overlaps, of mass at most $2\varepsilon$ after the paper's normalization to $\varepsilon$ per arm. If the rejection cycle leaves $e$ by an arm, it must also traverse that arm's far neighbor. Otherwise the cycle uses both ordinary neighbors of $e$. Consequently $B'_e=B_e\setminus T_e$ lies in the intersection of their old units $P_e,Q_e$. Use the paper's marked set $(P_e\cup Q_e\cup T_e)\setminus B_e$. It has mass at most
+\[
+\mu(P_e\cup Q_e)-\mu(B'_e)+\mu(T_e)
+\le 2-2\mu(B'_e)+\mu(T_e)
+\le 2+6\varepsilon-2\beta_e .
+\]
+Thus both inequalities feeding the path allocation are the original ones.
+
+For gluing, any permitted choice of ends is a subset of $R$ and cannot create a cycle without $c$. A cycle through $c$ either uses both ends or uses the third neighbor $z$ and one end. Any end used on such a cycle is marked: the cycle exits via an ordinary active neighbor or via an active arm followed by its active far neighbor. In the first case the two marks are connected along the active local path through $c$. In the second case the active $z$ marks $c$, and the marked end is adjacent to it. Either case violates the distinct-marked-ends condition. Hence the original path covering inequalities still suffice, with the same $1/324$, and the replacement supplies the forest compatibility needed at paper line 404.

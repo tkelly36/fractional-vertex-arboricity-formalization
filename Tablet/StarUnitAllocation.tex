@@ -1,0 +1,6 @@
+\begin{lemma}
+On a small degree-two star with available local vertices $L$ and marked set $O\subseteq L$, seven equal slices suffice to give allowed offshoot masks meeting the small-star unit demands, in either regime.
+\end{lemma}
+\begin{proof}
+Use the induced star from \noderef{StarConfiguration}; no two leaves are adjacent since each far neighbor is exterior. Put free leaves in all seven slices and never include any unavailable vertex. If $c$ is unavailable, take every available leaf on every slice. They are isolated. If $c$ is free, use it throughout and assign each marked leaf its own distinct slice, possible because there are at most seven leaves. Each component then has at most one mark. If $c$ is marked in the ordinary regime, give it the first six slices and give every marked leaf the seventh; no slice has both a marked leaf and the marked center. If $c$ is marked in the exceptional regime, give it all seven slices and omit marked leaves. Then the only mark that occurs is $c$. In every case the masks are forests respecting the marked vertices as in \noderef{OffshootMask}, and the fractions just counted dominate \noderef{StarDemand} at every vertex.
+\end{proof}

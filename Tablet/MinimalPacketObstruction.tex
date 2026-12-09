@@ -1,0 +1,6 @@
+\begin{lemma}
+If a finite simple graph has no rational forest-packet assignment of total mass $k\ge0$ on all vertices, then it has a nonempty induced subgraph that is packet-critical at $k$.
+\end{lemma}
+\begin{proof}
+Among vertex subsets with no assignment choose one, $S$, of minimum cardinality. Such subsets exist since the whole set is one. The empty set has the one packet of weight $k$ with empty mask, so $S$ is nonempty. A palette on $T\subseteq S$ in $G$ and a palette on the corresponding vertex subset of $G[S]$ are interchangeable: use the same weights and transport each mask by identifying the subtype vertices with the original vertices; the induced adjacencies and each vertex's marginal are unchanged. Thus there is no assignment on all of $G[S]$, and each proper subset has one because its cardinality is smaller. This is \noderef{PacketCritical}.
+\end{proof}

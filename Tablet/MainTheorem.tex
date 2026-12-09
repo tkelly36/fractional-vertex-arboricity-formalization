@@ -1,0 +1,10 @@
+\begin{theorem}
+The fractional vertex-arboricity (\noderef{FractionalVertexArboricity}, with admissible palettes as in \noderef{FractionalArborization}) of every finite simple planar graph (\noderef{PlaneDrawable}) of girth at least five is at most $2-1/324$. The girth condition means that every simple cycle has length at least five; it holds also when the graph has no cycles.
+\end{theorem}
+\begin{proof}
+Put $\varepsilon=1/324$ and $k=2-\varepsilon=647/324$. If the graph lacks a rational forest-packet assignment of total mass $k$, \noderef{MinimalPacketObstruction} gives a nonempty induced subgraph $H$ packet-critical at $k$ in the sense of \noderef{PacketCritical}. It has minimum degree at least two by \noderef{PacketMinDegree}, since $k\ge1$. Planarity and the girth condition pass to $H$ by \noderef{InducedPlanarGirth}. By \noderef{PlanarSparse}, $H$ satisfies $3\sum_v d_H(v)<10|V(H)|$.
+
+Apply \noderef{Discharging} to $H$. Its first alternative contradicts minimum degree. In its second alternative, either vertex of an adjacent degree-two pair has effective degree at most two by \noderef{EffectiveDegree} and has a degree-two neighbor, contrary to \noderef{StarReduction} since $2<10$. In the third alternative, a vertex of degree at least three and effective degree at most two has a neighbor of degree below three, necessarily of degree two by minimum degree. Its degree at most nine again contradicts \noderef{StarReduction}, which applies since $\varepsilon\le5/49$. Finally, the fourth alternative contradicts \noderef{PathReduction} at $\varepsilon=1/324$.
+
+Thus the original graph has a packet assignment at $k$. By \noderef{PacketRealization} this gives a measurable fractional $k$-arborization in the sense of \noderef{FractionalArborization}. The positive admissible palettes form a set bounded below by zero, and $k>0$ belongs to it. Therefore its real infimum, as defined in \noderef{FractionalVertexArboricity}, is at most $k=2-1/324$.
+\end{proof}

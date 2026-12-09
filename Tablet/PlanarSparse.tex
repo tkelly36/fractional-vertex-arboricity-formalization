@@ -1,0 +1,6 @@
+\begin{lemma}
+If a nonempty finite simple planar graph has extended girth at least five and every vertex has degree at least two, then $3\sum_v d(v)<10|V|$.
+\end{lemma}
+\begin{proof}
+In each connected component of the graph let $n$ and $m$ denote its vertex and edge counts. It is an induced subgraph and inherits planarity and girth by \noderef{InducedPlanarGirth}; it also inherits all degrees, since every neighbor of a component vertex lies in that component. Apply \noderef{PlanarFaceBound} to obtain $n+f=m+2$ and $5f\le2m$. Hence $3m+10\le5n$, and in particular $6m<10n$. Counting each edge once at each endpoint gives $\sum d(v)=2m$ within that component. Summing the strict inequalities over the nonempty family of components proves the claim.
+\end{proof}

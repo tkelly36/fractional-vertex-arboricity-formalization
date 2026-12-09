@@ -2,6 +2,43 @@
 
 | Name | Env | Kind | Status | Labels | Title | Imports |
 |------|-----|------|--------|--------|-------|---------|
+| ArmNormalization | lemma | proof | open | - | - | ForestPackets |
+| ChargeConservation | lemma | proof | closed | - | - | FinalCharge |
+| Discharging | lemma | proof | open | - | - | ChargeConservation |
+| EffectiveDegree | definition | definition | closed | - | - | Preamble |
+| FinalCharge | definition | definition | closed | - | - | LightVertex |
+| ForestPackets | definition | definition | closed | - | - | PacketMass |
+| FractionalArborization | definition | definition | closed | - | - | Preamble |
+| FractionalVertexArboricity | definition | definition | closed | - | - | FractionalArborization |
+| InducedPlanarGirth | lemma | proof | closed | - | - | PlaneDrawable |
+| LightPathConfiguration | definition | definition | closed | - | - | Preamble |
+| LightVertex | definition | definition | closed | - | - | EffectiveDegree |
+| MainTheorem | theorem | proof | closed | - | - | Discharging, FractionalArborization, FractionalVertexArboricity, InducedPlanarGirth, MinimalPacketObstruction, PacketMinDegree, PacketRealization, PathReduction, PlanarSparse, PlaneDrawable, StarReduction |
+| MinimalPacketObstruction | lemma | proof | closed | - | - | PacketCritical |
+| OffshootAllocate | lemma | proof | open | - | - | OffshootMask, PacketTrim |
+| OffshootMask | definition | definition | closed | - | - | Preamble |
+| PacketCritical | definition | definition | closed | - | - | ForestPackets |
+| PacketMass | definition | definition | closed | - | - | Preamble |
+| PacketMinDegree | lemma | proof | open | - | - | PacketCritical, PacketTrim |
+| PacketRealization | lemma | proof | open | - | - | ForestPackets, FractionalArborization |
+| PacketRestriction | lemma | proof | closed | - | - | ForestPackets |
+| PacketTrim | lemma | proof | open | - | - | ForestPackets |
+| PathCoverage | lemma | proof | open | - | - | PacketMass, PathDemand |
+| PathDemand | definition | definition | closed | - | - | Preamble |
+| PathGluing | lemma | proof | open | - | - | LightPathConfiguration, OffshootMask |
+| PathJointLists | lemma | proof | open | - | - | ForestPackets, PathGluing |
+| PathReduction | lemma | proof | open | - | - | ArmNormalization, LightVertex, PacketRestriction, PathCoverage, PathJointLists, PathUnitAllocation, StarReduction |
+| PathUnitAllocation | lemma | proof | open | - | - | LightPathConfiguration, OffshootMask, PacketMass, PathDemand |
+| PlanarFaceBound | lemma | proof | open | - | - | PlaneDrawable |
+| PlanarSparse | lemma | proof | closed | - | - | InducedPlanarGirth, PlanarFaceBound |
+| PlaneDrawable | definition | definition | closed | - | - | Preamble |
 | Preamble | preamble | preamble | closed | - | - | - |
+| StarConfiguration | definition | definition | closed | - | - | Preamble |
+| StarCoverage | lemma | proof | open | - | - | PacketMass, StarDemand |
+| StarDemand | definition | definition | closed | - | - | Preamble |
+| StarGluing | lemma | proof | open | - | - | OffshootMask, StarConfiguration |
+| StarLists | lemma | proof | open | - | - | ForestPackets, StarGluing |
+| StarReduction | lemma | proof | open | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
+| StarUnitAllocation | lemma | proof | open | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
 
-**Total:** 0 nodes | **Closed:** 0 | **Open:** 0
+**Total:** 37 nodes | **Closed:** 20 | **Open:** 17

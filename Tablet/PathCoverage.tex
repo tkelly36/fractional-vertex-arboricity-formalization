@@ -1,0 +1,12 @@
+\begin{lemma}
+Let $0\le\varepsilon\le1/324$ and let the packet weights be nonnegative with total $2-\varepsilon$. The center $c$, distinct from the ends $a,b$, is always available and marked on mass one; marks are always available. Suppose that for each end $e$ its unavailable mass $\beta_e$ is at most $1-\varepsilon$ and its marked mass $m_e$ is at most $2+6\varepsilon-2\beta_e$. Declare a packet exceptional if it marks an end with $\beta_e>1-17\varepsilon$. Then the weighted sums of the path unit demands at $c,a,b$ are all at least one.
+\end{lemma}
+\begin{proof}
+By \noderef{PathDemand}, an end with $\beta_e>1-17\varepsilon$ gets demand one whenever available: if marked there, the packet is exceptional. Thus its coverage is $2-\varepsilon-\beta_e\ge1$. For $\beta_e\le1-17\varepsilon$, the end gets one when free and at least $3/5$ when marked. Its coverage is at least
+\[
+2-\varepsilon-\beta_e-\tfrac25m_e
+\ge 1+\tfrac15(1-17\varepsilon-\beta_e)\ge1 .
+\]
+
+For an end with $\beta_e>1-17\varepsilon$ the assumed bound gives $m_e\le40\varepsilon$. Thus the union of exceptional packet sets has mass at most $80\varepsilon$: it is the union over the at most two ends satisfying the strict inequality. Before accounting for exceptions the center receives $2/5$ on mass one and $4/5$ on the remaining mass $1-\varepsilon$. On exceptions it loses at most $4/5$ per unit of mass. Its coverage is therefore at least $2/5+(4/5)(1-81\varepsilon)\ge1$.
+\end{proof}

@@ -1,0 +1,6 @@
+\begin{lemma}
+A rational forest-packet assignment of total mass $k$ on all vertices of $G$ gives a fractional $k$-arborization in the measurable sense.
+\end{lemma}
+\begin{proof}
+In the order of the packet indices of \noderef{ForestPackets}, put $s_0=0$ and $s_{i+1}=s_i+w_i$, with the rational weights viewed as reals. The intervals $J_i=(s_i,s_{i+1})$ are disjoint, lie in $(0,k)$, and have length $w_i$, including when $w_i=0$. Assign $v$ the union of $J_i$ over packets with $v\in A_i$. This finite union is measurable and its measure is the marginal one. A real color either belongs to exactly one $J_i$, in which case its fiber is $A_i$, or to none, in which case its fiber is empty. Both fibers induce forests. This gives all clauses of \noderef{FractionalArborization}, including the pointwise clause at the unused endpoints.
+\end{proof}

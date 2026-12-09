@@ -1,153 +1,186 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "The configured target main-thm has an empty covering set: only Preamble exists, with no prior worker attempt or verifier finding. Use the initial Global burst to state the exact target and establish the foundations of its support DAG.",
-    "comments": "Create a paired main theorem node and register it as the covering node for main-thm. State exactly the real infimum bound 2 - 1/324 for every finite simple planar graph of girth at least five, with no connectedness, nonemptiness, minimum-degree, density, or Euler-certificate hypothesis. Cite and import the paired definitions it actually uses: bona fide crossing-free planarity, measurable unit vertex color sets contained in (0,k) with an induced forest at every real color, and the infimum over positive admissible k. Use extended girth (or the equivalent condition on all simple cycles), which includes forests. Do not use finite packets as the public definition or a stronger exact-witness theorem as a second covering claim.\n\nStart bottom-up with the actual definitions and manageable support nodes. Internally use finite rational packet weights of total k=647/324 with forest masks and exact unit marginals, realize them by disjoint open intervals, and use a vertex-minimal bad induced subgraph, not attainment of the infimum, to get witnesses on proper deletions. Develop the planar Euler/sparsity and four-case discharging branch independently of the packet restriction/extension branch. Within reducibility, separate the offshoot allocation, the local star and path allocations, their mass estimates, and the gluing interfaces. Aim for the requested initial scaffold scale of 15-50 meaningful proof-bearing nodes as feasible; it is fine to leave part of the support DAG for later rather than invent contracts or duplicate the target. Use initial scaffold placeholders only as permitted by the worker contract.\n\nKeep the live audit plan and process memory in view. In particular, do not use individual endpoint blocking as a joint forest guarantee: the documented hexagon refutes it. When developing that branch, use the maximal jointly compatible endpoint set containing the old active endpoints on each packet and show the rejection-cycle dichotomy recovers the original mass bounds before applying the unchanged path allocation. Flag the local departures from the printed argument for the deviation process; do not treat this routing decision as deviation approval. Retain the corrected three-state offshoot partition and full allocations to free leaves. Prioritize the target statement package and its vocabulary over NL proof polishing.",
+    "reason": "Both substantiveness failures remain valid on the live statements. MinimalPacketObstruction omits rationality in TeX, and PacketTrim exports an existence-only conclusion subsumed by OffshootAllocate. Repair them together without changing the passing main-thm covering statement.",
+    "comments": "Use the substantive findings from burst 8. For MinimalPacketObstruction, quantify explicitly over a nonnegative rational k in TeX, matching the already closed Lean statement. The empty-mask witness has one rational weight k; an irrational k would rule out even this witness and invalidate the nonempty conclusion. Keep the Lean statement and proof, the exact-packet deviation, and the vertex-minimal induced-subgraph route.\n\nFor PacketTrim, state in both languages the actual refinement proved by the quota-splitting construction, not just existence of some assignment. Produce p : ForestPackets G k S and a parent index map from its packets to the original packets, with the sum of child weights of each original packet i equal to w i and every child mask contained in its parent's old mask. The existing assignment type enforces exact unit marginals. The NL proof should track the parent through every split and explain why processing each vertex preserves parent weights, forest masks, and the other marginals. It is natural to leave initially exact vertices untouched, in particular the exterior vertices when used by OffshootAllocate. Do not derive this primitive from OffshootAllocate: the specialization demonstrates subsumption of the old statement, not a proof route. Keep OffshootAllocate and PacketMinDegree statements unchanged; adapt their proof uses if necessary by extracting the assignment from the refinement. Keep the authorized exact-packet deviation claim. Leave MainTheorem and unrelated Sound work alone; let the updated statement fingerprints go through the ordinary verifier lanes.",
     "task_blocker_ids": [
-      "paperfaithfulness:target:main-thm:"
+      "substantiveness:node:MinimalPacketObstruction:{\"own_tex\":\"29335ff565d2685e67618504ce778c96105018136013ea67f0011d07a5d538e0\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
+      "substantiveness:node:PacketTrim:{\"own_tex\":\"d986a64ef81d2e60bd4866ec596241e00093d78fdf8c47291c538ee62a068119\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}"
     ],
     "reset_blocker_ids": [],
-    "next_active": "",
-    "next_mode": "global",
+    "next_active": "OffshootAllocate",
+    "next_mode": "restructure",
+    "authorized_node_ids": [
+      "OffshootAllocate",
+      "PacketTrim",
+      "PacketMinDegree",
+      "MinimalPacketObstruction"
+    ],
     "reset": "none",
     "reset_node": "",
     "difficulty_updates": {},
     "allow_new_obligations": true,
     "must_close_active": false,
     "next_worker_context_mode": "resume",
+    "work_style_hint": "restructure",
     "paper_focus_ranges": [
       {
         "start_line": 96,
         "end_line": 96,
-        "reason": "Measurable pointwise arborization and positive-palette infimum definitions."
+        "reason": "The public fractional arborization needs exactly unit vertex color measure."
       },
       {
-        "start_line": 144,
-        "end_line": 146,
-        "reason": "Exact statement and label of the only configured target."
+        "start_line": 225,
+        "end_line": 244,
+        "reason": "Local demands give lower bounds; scaling and combining cells precede restoring exact units."
       },
       {
         "start_line": 254,
-        "end_line": 264,
-        "reason": "Critical-subgraph reduction, effective degree, and hypothesis of the star exclusion."
-      },
-      {
-        "start_line": 397,
-        "end_line": 404,
-        "reason": "The separate endpoint lists and gluing assertion that must not be reused uncorrected."
-      },
-      {
-        "start_line": 476,
-        "end_line": 493,
-        "reason": "Four structural alternatives and the two charge transfers."
-      },
-      {
-        "start_line": 508,
-        "end_line": 512,
-        "reason": "Where Euler sparsity and the reducibility results meet on the same obstruction."
+        "end_line": 258,
+        "reason": "The critical-subgraph argument uses a rational palette parameter."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The paper defines fractional vertex-arboricity as an infimum of positive measurable palette sizes and states the bound for planar graphs of girth at least five without proof-specific side conditions. Its proof combines planar sparsity and discharging with exclusion of configurations in a minimal obstruction. Keep exact fixed-palette minimality internal, and repair joint gluing without changing the bound."
+      "basis_summary": "The paper quantifies critical palettes over rationals and uses a local-demand covering inequality to supply exact-unit arborizations. The authorized exact-packet representation preserves these roles: rationality gives the empty-subgraph base case, and packetwise trimming realizes exact units after an allocation meets lower bounds. The refinement is an intermediate operation, not an alternate target."
     },
     "stuck_math_audit": {
-      "notes": "This is the initial scaffold review, not a repeated mathematical failure. No task in the initial plan is stale because no ordinary nodes exist. A scratch check passed for the measurable interface and positive-witness infimum inequality, and proved that any acyclic graph satisfies 5 <= egirth but not 5 <= girth. This checks the vocabulary, not the theorem or the gluing repair.",
+      "notes": "The two failures are local and do not invalidate the initial plan. The scratch checker printed the rational k binder of MinimalPacketObstruction and elaborated the all-local, no-marks specialization of OffshootAllocate deriving the old trim conclusion on the whole vertex set. For a subset the same specialization applies to the induced graph. The probe checks implication between interfaces, not soundness of the still-open OffshootAllocate proof.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-1-request-2/probe.lean",
-        "status": "scratch checker exit 0",
-        "finding": "The pinned Girth and Lebesgue.Basic imports support the literal set-valued definition using NullMeasurableSet and volume, the csInf_le bridge, and the forest check for extended girth."
+        "path": ".trellis/stuck-math-audit/cycle-2-request-14/probe.lean",
+        "status": "scratch checker exit 0"
       }
-    }
+    },
+    "dismissed_tasks": [
+      {
+        "id": "state-target",
+        "reason": "MainTheorem and its public definitions are present, and the faithfulness lane passed the sole covering claim."
+      },
+      {
+        "id": "discharge",
+        "reason": "FinalCharge, ChargeConservation and Discharging already express the scaled transfers and exhaust the four alternatives. Ordinary proof verification remains separate."
+      },
+      {
+        "id": "star-reduction",
+        "reason": "The star configuration, lists, gluing, local allocation, mass coverage and exclusion are now in the Tablet, with free leaves kept full. Leave their proof checks to the normal lanes."
+      },
+      {
+        "id": "joint-endpoints",
+        "reason": "ArmNormalization, PathJointLists and PathGluing implement the jointly compatible endpoint set and both mass bounds, with the joint-endpoint deviation authorized. The structural change is already in place."
+      },
+      {
+        "id": "path-reduction",
+        "reason": "PathDemand, PathUnitAllocation, PathCoverage and PathReduction already encode the corrected ordinary and exceptional allocations and the final exclusion. This dismissal does not pass Sound."
+      }
+    ]
   },
   "response": {
     "allow_new_obligations": true,
     "assumption_authoring_request": false,
     "audit_request": null,
-    "authorized_nodes": [],
+    "authorized_nodes": [
+      "MinimalPacketObstruction",
+      "OffshootAllocate",
+      "PacketMinDegree",
+      "PacketTrim"
+    ],
     "cleanup_dismiss_tasks": [],
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Create a paired main theorem node and register it as the covering node for main-thm. State exactly the real infimum bound 2 - 1/324 for every finite simple planar graph of girth at least five, with no connectedness, nonemptiness, minimum-degree, density, or Euler-certificate hypothesis. Cite and import the paired definitions it actually uses: bona fide crossing-free planarity, measurable unit vertex color sets contained in (0,k) with an induced forest at every real color, and the infimum over positive admissible k. Use extended girth (or the equivalent condition on all simple cycles), which includes forests. Do not use finite packets as the public definition or a stronger exact-witness theorem as a second covering claim.\n\nStart bottom-up with the actual definitions and manageable support nodes. Internally use finite rational packet weights of total k=647/324 with forest masks and exact unit marginals, realize them by disjoint open intervals, and use a vertex-minimal bad induced subgraph, not attainment of the infimum, to get witnesses on proper deletions. Develop the planar Euler/sparsity and four-case discharging branch independently of the packet restriction/extension branch. Within reducibility, separate the offshoot allocation, the local star and path allocations, their mass estimates, and the gluing interfaces. Aim for the requested initial scaffold scale of 15-50 meaningful proof-bearing nodes as feasible; it is fine to leave part of the support DAG for later rather than invent contracts or duplicate the target. Use initial scaffold placeholders only as permitted by the worker contract.\n\nKeep the live audit plan and process memory in view. In particular, do not use individual endpoint blocking as a joint forest guarantee: the documented hexagon refutes it. When developing that branch, use the maximal jointly compatible endpoint set containing the old active endpoints on each packet and show the rejection-cycle dichotomy recovers the original mass bounds before applying the unchanged path allocation. Flag the local departures from the printed argument for the deviation process; do not treat this routing decision as deviation approval. Retain the corrected three-state offshoot partition and full allocations to free leaves. Prioritize the target statement package and its vocabulary over NL proof polishing.",
+    "comments": "Use the substantive findings from burst 8. For MinimalPacketObstruction, quantify explicitly over a nonnegative rational k in TeX, matching the already closed Lean statement. The empty-mask witness has one rational weight k; an irrational k would rule out even this witness and invalidate the nonempty conclusion. Keep the Lean statement and proof, the exact-packet deviation, and the vertex-minimal induced-subgraph route.\n\nFor PacketTrim, state in both languages the actual refinement proved by the quota-splitting construction, not just existence of some assignment. Produce p : ForestPackets G k S and a parent index map from its packets to the original packets, with the sum of child weights of each original packet i equal to w i and every child mask contained in its parent's old mask. The existing assignment type enforces exact unit marginals. The NL proof should track the parent through every split and explain why processing each vertex preserves parent weights, forest masks, and the other marginals. It is natural to leave initially exact vertices untouched, in particular the exterior vertices when used by OffshootAllocate. Do not derive this primitive from OffshootAllocate: the specialization demonstrates subsumption of the old statement, not a proof route. Keep OffshootAllocate and PacketMinDegree statements unchanged; adapt their proof uses if necessary by extracting the assignment from the refinement. Keep the authorized exact-packet deviation claim. Leave MainTheorem and unrelated Sound work alone; let the updated statement fingerprints go through the ordinary verifier lanes.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 1,
+    "cycle": 2,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
-    "dismissed_tasks": [],
+    "dismissed_tasks": [
+      {
+        "id": "state-target",
+        "reason": "MainTheorem and its public definitions are present, and the faithfulness lane passed the sole covering claim."
+      },
+      {
+        "id": "discharge",
+        "reason": "FinalCharge, ChargeConservation and Discharging already express the scaled transfers and exhaust the four alternatives. Ordinary proof verification remains separate."
+      },
+      {
+        "id": "star-reduction",
+        "reason": "The star configuration, lists, gluing, local allocation, mass coverage and exclusion are now in the Tablet, with free leaves kept full. Leave their proof checks to the normal lanes."
+      },
+      {
+        "id": "joint-endpoints",
+        "reason": "ArmNormalization, PathJointLists and PathGluing implement the jointly compatible endpoint set and both mass bounds, with the joint-endpoint deviation authorized. The structural change is already in place."
+      },
+      {
+        "id": "path-reduction",
+        "reason": "PathDemand, PathUnitAllocation, PathCoverage and PathReduction already encode the corrected ordinary and exceptional allocations and the final exclusion. This dismissal does not pass Sound."
+      }
+    ],
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": false,
-    "next_active": null,
+    "next_active": "OffshootAllocate",
     "next_active_coarse": null,
-    "next_mode": "Global",
+    "next_mode": "Restructure",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
         "end_line": 96,
-        "reason": "Measurable pointwise arborization and positive-palette infimum definitions.",
+        "reason": "The public fractional arborization needs exactly unit vertex color measure.",
         "start_line": 96
       },
       {
-        "end_line": 146,
-        "reason": "Exact statement and label of the only configured target.",
-        "start_line": 144
+        "end_line": 244,
+        "reason": "Local demands give lower bounds; scaling and combining cells precede restoring exact units.",
+        "start_line": 225
       },
       {
-        "end_line": 264,
-        "reason": "Critical-subgraph reduction, effective degree, and hypothesis of the star exclusion.",
+        "end_line": 258,
+        "reason": "The critical-subgraph argument uses a rational palette parameter.",
         "start_line": 254
-      },
-      {
-        "end_line": 404,
-        "reason": "The separate endpoint lists and gluing assertion that must not be reused uncorrected.",
-        "start_line": 397
-      },
-      {
-        "end_line": 493,
-        "reason": "Four structural alternatives and the two charge transfers.",
-        "start_line": 476
-      },
-      {
-        "end_line": 512,
-        "reason": "Where Euler sparsity and the reducibility results meet on the same obstruction.",
-        "start_line": 508
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The paper defines fractional vertex-arboricity as an infimum of positive measurable palette sizes and states the bound for planar graphs of girth at least five without proof-specific side conditions. Its proof combines planar sparsity and discharging with exclusion of configurations in a minimal obstruction. Keep exact fixed-palette minimality internal, and repair joint gluing without changing the bound.",
+      "basis_summary": "The paper quantifies critical palettes over rationals and uses a local-demand covering inequality to supply exact-unit arborizations. The authorized exact-packet representation preserves these roles: rationality gives the empty-subgraph base case, and packetwise trimming realizes exact units after an allocation meets lower bounds. The refinement is an intermediate operation, not an alternate target.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "The configured target main-thm has an empty covering set: only Preamble exists, with no prior worker attempt or verifier finding. Use the initial Global burst to state the exact target and establish the foundations of its support DAG.",
-    "request_id": 2,
+    "reason": "Both substantiveness failures remain valid on the live statements. MinimalPacketObstruction omits rationality in TeX, and PacketTrim exports an existence-only conclusion subsumed by OffshootAllocate. Repair them together without changing the passing main-thm covering statement.",
+    "request_id": 14,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
     "reset_node": null,
     "status": "Ok",
     "stuck_math_audit": {
-      "notes": "This is the initial scaffold review, not a repeated mathematical failure. No task in the initial plan is stale because no ordinary nodes exist. A scratch check passed for the measurable interface and positive-witness infimum inequality, and proved that any acyclic graph satisfies 5 <= egirth but not 5 <= girth. This checks the vocabulary, not the theorem or the gluing repair.",
+      "notes": "The two failures are local and do not invalidate the initial plan. The scratch checker printed the rational k binder of MinimalPacketObstruction and elaborated the all-local, no-marks specialization of OffshootAllocate deriving the old trim conclusion on the whole vertex set. For a subset the same specialization applies to the induced graph. The probe checks implication between interfaces, not soundness of the still-open OffshootAllocate proof.",
       "reviewer_lean_product": {
-        "finding": "The pinned Girth and Lebesgue.Basic imports support the literal set-valued definition using NullMeasurableSet and volume, the csInf_le bridge, and the forest check for extended girth.",
-        "path": ".trellis/stuck-math-audit/cycle-1-request-2/probe.lean",
+        "path": ".trellis/stuck-math-audit/cycle-2-request-14/probe.lean",
         "status": "scratch checker exit 0"
       }
     },
     "task_blockers": [
       {
         "deferred": false,
-        "fingerprint": "",
-        "kind": "PaperFaithfulness",
+        "fingerprint": "{\"own_tex\":\"29335ff565d2685e67618504ce778c96105018136013ea67f0011d07a5d538e0\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
+        "kind": "Substantiveness",
         "object": {
-          "otype": "target",
-          "target": "main-thm"
+          "node": "MinimalPacketObstruction",
+          "otype": "node"
+        }
+      },
+      {
+        "deferred": false,
+        "fingerprint": "{\"own_tex\":\"d986a64ef81d2e60bd4866ec596241e00093d78fdf8c47291c538ee62a068119\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
+        "kind": "Substantiveness",
+        "object": {
+          "node": "PacketTrim",
+          "otype": "node"
         }
       }
     ],
-    "work_style_hint": "none"
+    "work_style_hint": "restructure"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_2_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_14_decision.context.json"
 }

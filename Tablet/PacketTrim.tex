@@ -1,0 +1,6 @@
+\begin{lemma}
+Let $S$ be a vertex set in a finite simple graph. Suppose a finite palette of nonnegative rational weights sums to $k$, every active set lies in $S$ and induces a forest, and the marginal of every vertex of $S$ is at least one. Then there is a rational forest-packet assignment of total mass $k$ on $S$.
+\end{lemma}
+\begin{proof}
+Process the vertices of $S$ in any order. For the current vertex $v$, go through the packets containing it in order, retaining it on as much of each packet as needed, up to a cumulative mass of one. More precisely, with remaining quota $q$ and packet weight $w$, split the packet into weights $\min(q,w)$ and $w-\min(q,w)$; put $v$ only on the first part and subtract $\min(q,w)$ from $q$. Both parts initially copy the old mask, so removing $v$ from the second preserves the forest condition. The initial quota is one, and the available mass is at least one, so the quota finishes at zero. Splitting and this erasure preserve every other vertex's marginal and the total mass. All new weights are nonnegative rationals. After all vertices have been processed, the resulting family satisfies \noderef{ForestPackets}.
+\end{proof}

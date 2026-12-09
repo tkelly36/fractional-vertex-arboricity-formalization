@@ -1,0 +1,8 @@
+\begin{lemma}
+Let $\varepsilon\le5/49$. In a finite simple graph of extended girth at least five and minimum degree at least two, packet-critical at $2-\varepsilon$, a vertex of effective degree at most two with a degree-two neighbor has degree at least ten.
+\end{lemma}
+\begin{proof}
+Suppose $c$ has degree $d\le9$. By minimum degree and \noderef{EffectiveDegree}, at least $d-2$ of its neighbors have degree two, and by hypothesis at least one does. Choose $r=\max(1,d-2)$ of them as $D$, so $1\le r\le7$ and at most two neighbors remain. For each $u\in D$ let $f(u)$ be its other neighbor. If $f(u)$ were also in $D$, then $c,u,f(u)$ would form a triangle. Thus these data form a small degree-two star as in \noderef{StarConfiguration}.
+
+The nonempty deletion $D$ gives an old palette $p$ on its complement by \noderef{PacketCritical}. Apply \noderef{StarLists}. In particular this gives available and marked sets, the two center bounds, the leaf marked mass, and compatibility with the exterior masks $W_i$. These masks are the intersections of the old masks with the exterior, so their marginals there are one by \noderef{PacketRestriction}. For each $i$ use the seven masks of \noderef{StarUnitAllocation}, in the exceptional regime if and only if the mass where $c$ is unavailable exceeds $1-7\varepsilon/5$. The local demands of \noderef{StarDemand} are nonnegative and have weighted sum at least one at each star vertex by \noderef{StarCoverage}. All hypotheses of \noderef{OffshootAllocate} now hold on the star; its conclusion contradicts packet-criticality.
+\end{proof}

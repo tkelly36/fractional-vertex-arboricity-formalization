@@ -1,12 +1,12 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "PacketRealization is a direct prerequisite of MainTheorem with no open proof dependencies. Its verified interval construction and the measure lemmas available through the existing imports make a one-burst Lean closure realistic.",
-    "comments": "Close the Lean proof body of PacketRealization using the verified TeX proof. Define each left endpoint as the sum over strictly earlier Fin indices and the right endpoint by adding that packet's weight. Nonnegativity and prefix inclusion give containment in (0,k) and pairwise disjointness. For each vertex use the finite union over its active indices; Real.volume_Ioo, MeasureTheory.measure_biUnion_finset, Rat.cast_sum, and ENNReal.ofReal_sum_of_nonneg are available from the existing imports. Unfold PacketMass to get the unit marginal. For each real color show that its fiber is the active set of its unique interval, or is empty (including at all endpoints). Preserve the statement, TeX, and existing imports; no other node needs editing.",
+    "reason": "PacketRealization closed by a direct proof with no new obligations or statement changes. Advance the coarse anchor to Discharging, which has no open proof dependencies and supplies the four configuration cases used by MainTheorem.",
+    "comments": "Close Discharging in the Lean proof body. Use ChargeConservation and the strict degree-sum inequality (cast once to integers) to choose a vertex of negative final charge. After excluding degrees at most one, split its neighbor finset by degree two versus effective neighbors: if d is its degree and r the degree-two count, the effective count is d-r. Expand FinalCharge once, then use local inequalities for nonnegative incoming charge, outgoing charge at most 4d or 4r+(d-r), and outgoing charge exactly 4r when light. These bounds give d <= 9 and handle degrees 4, 5, and 6 through 9 by arithmetic. For degree two, the incoming sum is exactly eight; for degree three with no degree-two neighbor, the vertex is light and its incoming sum counts heavy neighbors. Use complementary filter cardinalities and Finset.one_lt_card for two distinct light neighbors in the latter case. Preserve the existing statements and support graph; no new proof obligations are needed.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "next_active": "PacketRealization",
-    "next_active_coarse": "PacketRealization",
+    "next_active": "Discharging",
+    "next_active_coarse": "Discharging",
     "next_mode": "local",
     "reset": "none",
     "reset_node": "",
@@ -17,14 +17,14 @@
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "start_line": 96,
-        "end_line": 96,
-        "reason": "The measurable fractional k-arborization that the packet witness must realize."
+        "start_line": 486,
+        "end_line": 506,
+        "reason": "Charge transfers, the negative vertex, and the degree cases that produce the four outcomes."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The paper requires vertex palettes of Lebesgue measure one inside (0,k), with an induced forest for every real color. The disjoint open intervals meet all three requirements at the exact packet mass k, without needing an almost-everywhere exception."
+      "basis_summary": "The manuscript conserves total charge and then analyzes a negative vertex by degree. The Tablet uses six times those charges: initial charge 6d-20 and transfers 4 and 1. The same degree cases apply with integer sums."
     }
   },
   "response": {
@@ -36,10 +36,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Close the Lean proof body of PacketRealization using the verified TeX proof. Define each left endpoint as the sum over strictly earlier Fin indices and the right endpoint by adding that packet's weight. Nonnegativity and prefix inclusion give containment in (0,k) and pairwise disjointness. For each vertex use the finite union over its active indices; Real.volume_Ioo, MeasureTheory.measure_biUnion_finset, Rat.cast_sum, and ENNReal.ofReal_sum_of_nonneg are available from the existing imports. Unfold PacketMass to get the unit marginal. For each real color show that its fiber is the active set of its unique interval, or is empty (including at all endpoints). Preserve the statement, TeX, and existing imports; no other node needs editing.",
+    "comments": "Close Discharging in the Lean proof body. Use ChargeConservation and the strict degree-sum inequality (cast once to integers) to choose a vertex of negative final charge. After excluding degrees at most one, split its neighbor finset by degree two versus effective neighbors: if d is its degree and r the degree-two count, the effective count is d-r. Expand FinalCharge once, then use local inequalities for nonnegative incoming charge, outgoing charge at most 4d or 4r+(d-r), and outgoing charge exactly 4r when light. These bounds give d <= 9 and handle degrees 4, 5, and 6 through 9 by arithmetic. For degree two, the incoming sum is exactly eight; for degree three with no degree-two neighbor, the vertex is light and its incoming sum counts heavy neighbors. Use complementary filter cardinalities and Finset.one_lt_card for two distinct light neighbors in the latter case. Preserve the existing statements and support graph; no new proof obligations are needed.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 22,
+    "cycle": 23,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -47,24 +47,24 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": true,
-    "next_active": "PacketRealization",
-    "next_active_coarse": "PacketRealization",
+    "next_active": "Discharging",
+    "next_active_coarse": "Discharging",
     "next_mode": "Local",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 96,
-        "reason": "The measurable fractional k-arborization that the packet witness must realize.",
-        "start_line": 96
+        "end_line": 506,
+        "reason": "Charge transfers, the negative vertex, and the degree cases that produce the four outcomes.",
+        "start_line": 486
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The paper requires vertex palettes of Lebesgue measure one inside (0,k), with an induced forest for every real color. The disjoint open intervals meet all three requirements at the exact packet mass k, without needing an almost-everywhere exception.",
+      "basis_summary": "The manuscript conserves total charge and then analyzes a negative vertex by degree. The Tablet uses six times those charges: initial charge 6d-20 and transfers 4 and 1. The same degree cases apply with integer sums.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "PacketRealization is a direct prerequisite of MainTheorem with no open proof dependencies. Its verified interval construction and the measure lemmas available through the existing imports make a one-burst Lean closure realistic.",
-    "request_id": 62,
+    "reason": "PacketRealization closed by a direct proof with no new obligations or statement changes. Advance the coarse anchor to Discharging, which has no open proof dependencies and supplies the four configuration cases used by MainTheorem.",
+    "request_id": 64,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
@@ -74,5 +74,5 @@
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_62_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_64_decision.context.json"
 }

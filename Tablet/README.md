@@ -22,7 +22,7 @@
 | PacketCritical | definition | - | closed |
 | PacketMass | definition | - | closed |
 | PacketMinDegree | proof | - | closed |
-| PacketRealization | proof | - | open |
+| PacketRealization | proof | - | closed |
 | PacketRestriction | proof | - | closed |
 | PacketTrim | proof | - | closed |
 | PathCoverage | proof | - | open |
@@ -42,4 +42,4 @@
 | StarReduction | proof | - | open |
 | StarUnitAllocation | proof | - | open |
 
-**Summary:** 23/37 closed
+**Summary:** 24/37 closed

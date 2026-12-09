@@ -20,7 +20,7 @@
 | PacketCritical | definition | definition | closed | - | - | ForestPackets |
 | PacketMass | definition | definition | closed | - | - | Preamble |
 | PacketMinDegree | lemma | proof | closed | - | - | PacketCritical, PacketTrim |
-| PacketRealization | lemma | proof | open | - | - | ForestPackets, FractionalArborization |
+| PacketRealization | lemma | proof | closed | - | - | ForestPackets, FractionalArborization |
 | PacketRestriction | lemma | proof | closed | - | - | ForestPackets |
 | PacketTrim | lemma | proof | closed | - | - | ForestPackets |
 | PathCoverage | lemma | proof | open | - | - | PacketMass, PathDemand |
@@ -41,4 +41,4 @@
 | StarReduction | lemma | proof | open | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
 | StarUnitAllocation | lemma | proof | open | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
 
-**Total:** 37 nodes | **Closed:** 23 | **Open:** 14
+**Total:** 37 nodes | **Closed:** 24 | **Open:** 13

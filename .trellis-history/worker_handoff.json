@@ -1,14 +1,10 @@
 {
   "raw": {
     "outcome": "valid",
-    "summary": "Repaired only the StarCoverage proof block: disjoint packet contributions, center availability, and the exceptional leaf loss are explicit.",
-    "comments": "Soundness audit of the outside facts:\n\n| Fact used | Cited node | Exact statement clause |\n| --- | --- | --- |\n| Packet mass is a finite sum; factoring a constant demand and disjoint additivity follow from this definition. | \\noderef{PacketMass} | For a finite palette of packets indexed by $I$, with rational weight $w_i$ for packet $i$, the mass of a set of packets $S\\subseteq I$ is $\\mu_w(S)=\\sum_{i\\in S}w_i$. |\n| Unavailable and free demands. | \\noderef{StarDemand} | For the small-star unit allocation, unavailable vertices have demand zero and free vertices have demand one. |\n| Marked center demands. | \\noderef{StarDemand} | A marked center has demand $6/7$ in the ordinary regime and one in the exceptional regime. |\n| Marked leaf demands, including the joint mark exception. | \\noderef{StarDemand} | A marked leaf has demand $1/7$ except when the regime is exceptional and the center itself is marked, in which case the leaf's demand is zero. |\n\nThe mass comparisons use the stated nonnegative weights, and the final bounds use the stated thresholds. Both statements, Lean imports, authorized deviations, and the StarReduction parent are unchanged. Other obligations remain live.",
+    "summary": "Repaired only the StarLists TeX proof: cited PacketMass, bounded the blocked class by disjointness from the center's old unit class, and used inclusion-exclusion and nonnegative weights for the two-neighbor marking bound.",
+    "comments": "Soundness audit (support -> statement clause used): PacketMass -> 'the mass of a set of packets' is its weight sum; disjoint additivity and inclusion-exclusion are derived in the proof. ForestPackets -> 'nonnegative rational weights' and 'active sets' contained in the vertex domain; 'The weights sum to k, each A_i induces a forest', and the marginal 'is exactly one' for each vertex in the domain. StarConfiguration -> 'leaves not containing c', far-neighbor values 'lie outside' the star, and 'the center has at most two neighbors outside D'. StarGluing -> 'adding any allowed offshoot mask for L,O to W induces a forest' under the exterior-forest, availability, and marking conditions, each checked for the constructed lists. No statement, Lean file, import, or deviation changed. StarCoverage already proves the partition step and was left untouched for Sound; no parent verification requested.",
     "target_claim_updates": {},
-    "difficulty_updates": {},
-    "deleted_nodes": [],
-    "deviation_requests": {},
-    "node_deviation_claims": {},
-    "deviation_deletions": []
+    "deleted_nodes": []
   },
   "response": {
     "acceptance_check_passed": true,
@@ -18,8 +14,8 @@
     "authored_citation_locator": "",
     "authored_claim_class": "",
     "authored_rust_justification": "",
-    "comments": "Soundness audit of the outside facts:\n\n| Fact used | Cited node | Exact statement clause |\n| --- | --- | --- |\n| Packet mass is a finite sum; factoring a constant demand and disjoint additivity follow from this definition. | \\noderef{PacketMass} | For a finite palette of packets indexed by $I$, with rational weight $w_i$ for packet $i$, the mass of a set of packets $S\\subseteq I$ is $\\mu_w(S)=\\sum_{i\\in S}w_i$. |\n| Unavailable and free demands. | \\noderef{StarDemand} | For the small-star unit allocation, unavailable vertices have demand zero and free vertices have demand one. |\n| Marked center demands. | \\noderef{StarDemand} | A marked center has demand $6/7$ in the ordinary regime and one in the exceptional regime. |\n| Marked leaf demands, including the joint mark exception. | \\noderef{StarDemand} | A marked leaf has demand $1/7$ except when the regime is exceptional and the center itself is marked, in which case the leaf's demand is zero. |\n\nThe mass comparisons use the stated nonnegative weights, and the final bounds use the stated thresholds. Both statements, Lean imports, authorized deviations, and the StarReduction parent are unchanged. Other obligations remain live.",
-    "cycle": 6,
+    "comments": "Soundness audit (support -> statement clause used): PacketMass -> 'the mass of a set of packets' is its weight sum; disjoint additivity and inclusion-exclusion are derived in the proof. ForestPackets -> 'nonnegative rational weights' and 'active sets' contained in the vertex domain; 'The weights sum to k, each A_i induces a forest', and the marginal 'is exactly one' for each vertex in the domain. StarConfiguration -> 'leaves not containing c', far-neighbor values 'lie outside' the star, and 'the center has at most two neighbors outside D'. StarGluing -> 'adding any allowed offshoot mask for L,O to W induces a forest' under the exterior-forest, availability, and marking conditions, each checked for the constructed lists. No statement, Lean file, import, or deviation changed. StarCoverage already proves the partition step and was left untouched for Sound; no parent verification requested.",
+    "cycle": 7,
     "deleted_nodes": [],
     "dep_updates": {},
     "deterministic_rejection_reasons": [],
@@ -31,11 +27,11 @@
     "local_closure_revalidation": {
       "refreshed": [
         [
-          "StarCoverage",
+          "StarLists",
           {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-6",
-            "active_decl_hash": "ffed2e5c6e9ac25d03b1b56398a5e0d01e059fea5d2012201834b7c4a5ab1e48",
-            "active_statement_hash": "b8329fbe0d50811d8c4f6059858adbcf658a4c487a2b46cf190fb8a895d03183",
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-7",
+            "active_decl_hash": "6c0acd0151f485a8425f5f598506be2111b857786e3f771159ce826c5b6634a2",
+            "active_statement_hash": "53f5552dbbe1db9ba53327cacb4c2e8d45b08c045af6c5de815f2fc3fe61c8c5",
             "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
             "axcheck_status": "Agreed",
             "boundary_theorems": {},
@@ -48,39 +44,94 @@
               "sorryAx"
             ],
             "kernel_semantic_hashes": {
+              "ForestPackets": "{\"own_tex\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"lean_semantic_closure\":\"0c23a4658114b793ad790d469c8f433e23979f82a38b52fbeaaeaf195c360258\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"PacketMass\"],\"preamble_tex\":\"\"}",
+              "OffshootMask": "{\"own_tex\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"lean_semantic_closure\":\"a146dfa618de2816b7805fb33a0ecd9c397557407308f7e0a23a1a90f0f07c62\",\"preamble_tex\":\"\"}",
               "PacketMass": "{\"own_tex\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"lean_semantic_closure\":\"dd98ef9903d7f01cf44c75322c19ddcebb27734f7bb01bdd38269779d69e94ab\",\"preamble_tex\":\"\"}",
-              "StarDemand": "{\"own_tex\":\"fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93\",\"lean_semantic_closure\":\"077f099b971a1d3d20df962d9befa815d1e6074507a9b9b468d295d042cf0684\",\"preamble_tex\":\"\"}"
+              "StarConfiguration": "{\"own_tex\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\",\"lean_semantic_closure\":\"49ddbc7a005cd998397a518da33a281f36a849cae445c488148a516da96b8995\",\"preamble_tex\":\"\"}"
             },
             "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
             "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
             "lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
-            "node": "StarCoverage",
+            "node": "StarLists",
             "node_certificate": {
               "artifact_bundle": [
                 {
                   "level": "exported",
-                  "sha256": "720b5910e295253d190d5605230ee47265b91acb5e5ec7005deae3706178c3e1",
-                  "size_bytes": 27248
+                  "sha256": "5920d7518d6fef3d8f83315ebee67ac449756dd967eaf6325fa0482a5785623f",
+                  "size_bytes": 31504
                 }
               ],
-              "artifact_bundle_root": "c3e1c008bbd9c1b9ae75f684fcbefe094421d88adcc937024a033e801fda46b3",
+              "artifact_bundle_root": "80d148b0353681c2a1c0de8c7c58134a98fa3ab064dd3f9d1838d8cc6ecf8625",
               "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "d7630f7d14600fd79c8a2319de0a6ce1b7ee0613e3046e47159c9891112d4c15",
-              "certified_node_root": "7447dd552e879ea206e3bd5eca09c0f3ff94edf60bac7630dd2d9a85ca7dfabe",
+              "build_root": "0bd34a03cb31704285ae19e16677fb96ed50026d299b6ad09d40c92ae1b7cce7",
+              "certified_node_root": "b70e64db1043168150e291f633f92643243843a37f905debd5a87c8c7d0989cf",
               "declaration_manifest": [
                 {
                   "kind": "theorem",
-                  "name": "StarCoverage"
+                  "name": "StarLists"
                 }
               ],
-              "declaration_manifest_root": "3c4127bdecf498512de6c444f7bd79aca455f02af4062047a0d661e404db8631",
+              "declaration_manifest_root": "56971e60d284ab122d3c86298fbf75f037c286192a8deda699e0cc67252aefef",
               "dependency_certificate_roots": {
+                "ForestPackets": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                "OffshootMask": "8f9edded271a875ee496da89801d8063eb6860dd52c16506549fda61c90a8c95",
                 "PacketMass": "c6cf9bdadb6c66f3a44f989478a3de1a4fbb1e3978d32f7ba90a6a3c0daeeb59",
-                "StarDemand": "4df77d8cc52dca8d2b1d00881be490472307b4adcf1d550c6df7db9bcd689d93"
+                "StarConfiguration": "b9318ab19d0e8f2dbf034dea00b4257f5f005837ac8e54801275f86d06060952",
+                "StarGluing": "6f9a69d4921166efa302ff23d98e3615938c510c38ace66f4d45e7e96aefbcc1"
               },
               "exact_use_witnesses": [
                 {
-                  "consumer": "StarCoverage",
+                  "consumer": "StarLists",
+                  "declaration_kind": "inductive",
+                  "membership_witness": "c72a8c69f9d4c99cd7fff7ec7f588a9bc3a27c45e14043dcf0d3c7b036ba2a24",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarLists",
+                  "declaration_kind": "definition",
+                  "membership_witness": "93fae932fb6d8a0542321025c4f16e593ad4644d83b4c1d7a74e184d16df1cdf",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.active",
+                  "semantics": "semantic_definition_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarLists",
+                  "declaration_kind": "definition",
+                  "membership_witness": "35a7a0eb13c1266fec7db6c6c1f5804790bdf959fa228482b86eae70a95777a9",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.n",
+                  "semantics": "semantic_definition_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarLists",
+                  "declaration_kind": "definition",
+                  "membership_witness": "0866230028aa7b6d5f740555dc6a46f66929faa1ad97c0bdfdbf3b7cb4a27a6b",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets.weight",
+                  "semantics": "semantic_definition_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarLists",
+                  "declaration_kind": "definition",
+                  "membership_witness": "d552de3d32870c4ee1560f25f10863e1365683e5ed045357c15393f374f20ee1",
+                  "owner": "OffshootMask",
+                  "owner_root": "8f9edded271a875ee496da89801d8063eb6860dd52c16506549fda61c90a8c95",
+                  "reached_declaration": "OffshootMask",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "StarLists",
                   "declaration_kind": "definition",
                   "membership_witness": "5472ff2364aa7e42f53313b8d97d0e331658ab4746424dee2c66fa219d840456",
                   "owner": "PacketMass",
@@ -90,22 +141,52 @@
                   "visibility": "exported"
                 },
                 {
-                  "consumer": "StarCoverage",
+                  "consumer": "StarLists",
                   "declaration_kind": "definition",
-                  "membership_witness": "cdc89b7529469134fbb16ebd83cb7534f4bd400da89f9fb71c2a84d18cdc930b",
-                  "owner": "StarDemand",
-                  "owner_root": "4df77d8cc52dca8d2b1d00881be490472307b4adcf1d550c6df7db9bcd689d93",
-                  "reached_declaration": "StarDemand",
+                  "membership_witness": "16c87ecb132be3dfdeca92658a88186b0806196f0a3cd2759be71176f72c39ea",
+                  "owner": "StarConfiguration",
+                  "owner_root": "b9318ab19d0e8f2dbf034dea00b4257f5f005837ac8e54801275f86d06060952",
+                  "reached_declaration": "StarConfiguration",
                   "semantics": "principal_assumption",
                   "visibility": "exported"
                 }
               ],
-              "local_module_root": "b149ca1a48e886523aceeb11f62568bc5f9c0b2a2f7af27716315bea3699eaac",
-              "logic_root": "5d094ba2a7fdbedb73a1112710584e280203684e0eab8a655b1c0bbd276787ee",
-              "module_name": "Tablet.StarCoverage",
+              "local_module_root": "f2bb71a49563f024ee573e07fed36528a2ecc245444026228b01357ebadd28ca",
+              "logic_root": "69183bc50d546b4ca990c4e5b46738eb07bbc62beed6e7a341fdfa21ca0a330c",
+              "module_name": "Tablet.StarLists",
               "module_owner": false,
-              "node": "StarCoverage",
+              "node": "StarLists",
               "observed_declaration_uses": [
+                {
+                  "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.active",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.n",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.weight",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "inductive",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "OffshootMask",
+                  "reached_declaration": "OffshootMask",
+                  "visibility": "exported"
+                },
                 {
                   "declaration_kind": "definition",
                   "owner": "PacketMass",
@@ -114,25 +195,25 @@
                 },
                 {
                   "declaration_kind": "definition",
-                  "owner": "StarDemand",
-                  "reached_declaration": "StarDemand",
+                  "owner": "StarConfiguration",
+                  "reached_declaration": "StarConfiguration",
                   "visibility": "exported"
                 }
               ],
-              "principal_declaration": "StarCoverage",
-              "semantic_root": "4c55d1af13dc8949de4cfc421dd7df65b6ae223b52fe4975db64b3c2a01ed562",
-              "source_sha256": "ffed2e5c6e9ac25d03b1b56398a5e0d01e059fea5d2012201834b7c4a5ab1e48",
+              "principal_declaration": "StarLists",
+              "semantic_root": "5594c41176d11486336e0ee54fb8d300cf02d3d93ebe78f5f4f3070b18aa4635",
+              "source_sha256": "6c0acd0151f485a8425f5f598506be2111b857786e3f771159ce826c5b6634a2",
               "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
               "version": "node-certificate-v2",
               "visibility_manifest_roots": {
-                "exported": "c13a6fcf6ab253bf3644f2e6f77a52b78203c8f7c0516fad5d6f0e142ca6bc28"
+                "exported": "2cf80a37ca7d5f951320b147009efec5caa11ebe630cf1bef6ac7ed80fc6d74a"
               },
               "visibility_manifests": [
                 {
                   "declarations": [
                     {
                       "kind": "theorem",
-                      "name": "StarCoverage"
+                      "name": "StarLists"
                     }
                   ],
                   "level": "exported"
@@ -143,22 +224,52 @@
               "artifact_bundle": [
                 {
                   "level": "exported",
-                  "sha256": "720b5910e295253d190d5605230ee47265b91acb5e5ec7005deae3706178c3e1",
-                  "size_bytes": 27248
+                  "sha256": "5920d7518d6fef3d8f83315ebee67ac449756dd967eaf6325fa0482a5785623f",
+                  "size_bytes": 31504
                 }
               ],
               "declaration_manifest": [
                 {
                   "kind": "theorem",
-                  "name": "StarCoverage"
+                  "name": "StarLists"
                 }
               ],
               "direct_imports": [
                 "Init",
-                "Tablet.PacketMass",
-                "Tablet.StarDemand"
+                "Tablet.ForestPackets",
+                "Tablet.StarGluing"
               ],
               "exact_declaration_uses": [
+                {
+                  "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.active",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.n",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets.weight",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "inductive",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "OffshootMask",
+                  "reached_declaration": "OffshootMask",
+                  "visibility": "exported"
+                },
                 {
                   "declaration_kind": "definition",
                   "owner": "PacketMass",
@@ -167,26 +278,26 @@
                 },
                 {
                   "declaration_kind": "definition",
-                  "owner": "StarDemand",
-                  "reached_declaration": "StarDemand",
+                  "owner": "StarConfiguration",
+                  "reached_declaration": "StarConfiguration",
                   "visibility": "exported"
                 }
               ],
               "premise_owners": [],
-              "principal_declaration": "StarCoverage",
+              "principal_declaration": "StarLists",
               "replay_declaration_manifest": [
                 {
                   "kind": "theorem",
-                  "name": "StarCoverage"
+                  "name": "StarLists"
                 }
               ],
-              "source_sha256": "ffed2e5c6e9ac25d03b1b56398a5e0d01e059fea5d2012201834b7c4a5ab1e48",
+              "source_sha256": "6c0acd0151f485a8425f5f598506be2111b857786e3f771159ce826c5b6634a2",
               "visibility_manifests": [
                 {
                   "declarations": [
                     {
                       "kind": "theorem",
-                      "name": "StarCoverage"
+                      "name": "StarLists"
                     }
                   ],
                   "level": "exported"
@@ -198,8 +309,10 @@
             "seed_support_evidence_root": null,
             "seed_support_file_hashes": {},
             "strict_definition_deps": {
+              "ForestPackets": "7a0c996031b9db70",
+              "OffshootMask": "77eeb78bc5341bcb",
               "PacketMass": "54ce609366e91214",
-              "StarDemand": "4b44918b05916938"
+              "StarConfiguration": "cc306be1dd260992"
             },
             "strict_theorem_deps": {},
             "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
@@ -208,7 +321,7 @@
         [
           "StarReduction",
           {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-6",
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-7",
             "active_decl_hash": "7a0e5370c44763a954cd72f955fd82e338418c7b0725b29b9a997dd3bf9594c2",
             "active_statement_hash": "e14c35fd69b89844108dee4d37cd5a9bf7bba791b733a461a993878c8f3acc22",
             "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
@@ -399,7 +512,7 @@
     "outcome": "Valid",
     "proof_node_updates": {},
     "protected_semantic_change_nodes": [],
-    "request_id": 24,
+    "request_id": 27,
     "snapshot": {
       "corr_current_fingerprints": {
         "ArmNormalization": "{\"own_tex\":\"afc3b1882110be6fc63e3f17ab26251a97aa43b161a2246be46d56e79d096cce\",\"lean_semantic_closure\":\"af238f201bc74413979e7071a715f8ac0f959dd34e70be7f25d9366003d3ad41\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
@@ -768,13 +881,14 @@
           "own_tex_hash": "fcb4d4f9b66ce0b4d199feddb02de3912d41d65181fbb331b771c6ce53c0c0d0"
         },
         "StarLists": {
-          "combined_sound_fp": "sound-v2:433349321187b04a39971f1ceb573ea5e48b8ccf8590fc432903ab1bde10c4d6",
+          "combined_sound_fp": "sound-v2:d0fabd9ce752599f8305431c64948dd1edc1a43f071a970a9e6384586d074f9c",
           "dep_statement_hashes": {
             "ForestPackets": "e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013",
+            "PacketMass": "a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6",
             "StarConfiguration": "f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f",
             "StarGluing": "85bf997ccfc07b75d4d17822caf2731a89e125327d9b59a1c18a7b4f36a583fe"
           },
-          "own_tex_hash": "dceebbc98862a2434c58fb61f8d5ad4775eba48f5d4f9d2d579ff77a9cb7c973"
+          "own_tex_hash": "356370c29afb2109d72e6a1623ecf96089b1532484aaa34408b16237c5fd52f9"
         },
         "StarReduction": {
           "combined_sound_fp": "sound-v2:c0ee438c9ccf90aedb28aca12445de80de213ad59a391148c9e914d05354284b",
@@ -836,7 +950,7 @@
         "StarCoverage": "sound-v2:91e0dc567536a27cbdea6d3a415fc4471074fe6568ad16a977005b619fc10e87",
         "StarDemand": "sound-v2:762387208752f72b2770650aac8ed3c8ec7deec749919f0b55f1f0e70b939788",
         "StarGluing": "sound-v2:19437843b43f47bc8042668b940718dd7f1454cf75e05d10419333821de04814",
-        "StarLists": "sound-v2:433349321187b04a39971f1ceb573ea5e48b8ccf8590fc432903ab1bde10c4d6",
+        "StarLists": "sound-v2:d0fabd9ce752599f8305431c64948dd1edc1a43f071a970a9e6384586d074f9c",
         "StarReduction": "sound-v2:c0ee438c9ccf90aedb28aca12445de80de213ad59a391148c9e914d05354284b",
         "StarUnitAllocation": "sound-v2:d74c21fe20588c5609f4caaabfe02e130440fd98c0d75991e3c6d286d95b6ad8"
       },
@@ -924,7 +1038,7 @@
     "staged_assumption_lean_statement": "",
     "staged_assumption_nl_statement": "",
     "status": "Ok",
-    "summary": "Repaired only the StarCoverage proof block: disjoint packet contributions, center availability, and the exceptional leaf loss are explicit.",
+    "summary": "Repaired only the StarLists TeX proof: cited PacketMass, bounded the blocked class by disjointness from the center's old unit class, and used inclusion-exclusion and nonnegative weights for the two-neighbor marking bound.",
     "target_claim_updates": {},
     "transport_failure": false,
     "under_model_disproof": "",
@@ -1005,7 +1119,7 @@
     "StarGluing.lean": "fca585d1cd9a46c4404e185a8fa83a292e15294253ea531fb62ef8b69a9046ec",
     "StarGluing.tex": "fcb4d4f9b66ce0b4d199feddb02de3912d41d65181fbb331b771c6ce53c0c0d0",
     "StarLists.lean": "6c0acd0151f485a8425f5f598506be2111b857786e3f771159ce826c5b6634a2",
-    "StarLists.tex": "dceebbc98862a2434c58fb61f8d5ad4775eba48f5d4f9d2d579ff77a9cb7c973",
+    "StarLists.tex": "356370c29afb2109d72e6a1623ecf96089b1532484aaa34408b16237c5fd52f9",
     "StarReduction.lean": "7a0e5370c44763a954cd72f955fd82e338418c7b0725b29b9a997dd3bf9594c2",
     "StarReduction.tex": "335cba8b0b68d32d8a052008b227176f93eaae98edd21c66106dc0c01e500dc7",
     "StarUnitAllocation.lean": "1010f7da2b18d8f47a9082bbdd54a1fbea391aa73b0787e0b62cca87aea91b04",
@@ -1309,7 +1423,7 @@
       },
       "StarLists.tex": {
         "kind": "file",
-        "sha256": "dceebbc98862a2434c58fb61f8d5ad4775eba48f5d4f9d2d579ff77a9cb7c973"
+        "sha256": "356370c29afb2109d72e6a1623ecf96089b1532484aaa34408b16237c5fd52f9"
       },
       "StarReduction.lean": {
         "kind": "file",
@@ -1347,7 +1461,7 @@
       }
     }
   },
-  "acceptance_context_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/private/trellis_worker_24_result.acceptance.json",
+  "acceptance_context_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/private/trellis_worker_27_result.acceptance.json",
   "authoritative_repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/supervisor/repo",
   "errors": [],
   "validation_errors": [],

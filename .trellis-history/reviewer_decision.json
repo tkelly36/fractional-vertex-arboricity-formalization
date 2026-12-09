@@ -1,43 +1,40 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "Assign the confirmed missing PacketMass citation in StarLists. The prior StarCoverage citation repair is present and is awaiting its Sound recheck, so request that recheck rather than reassigning its old finding.",
-    "comments": "In Tablet/StarLists.tex cite \\noderef{PacketMass} when defining the mass of a packet set as the sum of its weights. Use the disjoint union of B and the old unit of the center for their combined mass bound. In the two-neighbor case apply inclusion-exclusion to P and Q, subtract B from the union, and use nonnegative weights and B contained in P intersect Q to obtain the stated bound. PacketMass is already reachable through ForestPackets; no DAG rewrite is needed. Preserve the statements and the list/gluing construction, and keep this a local proof repair. StarCoverage already cites PacketMass and supplies the missing partition argument, so route it to Sound, not back to the worker. Do not add a parent verification request while the support proofs are still being checked.",
-    "task_blocker_ids": [
-      "soundness:node:StarLists:sound-v2:433349321187b04a39971f1ceb573ea5e48b8ccf8590fc432903ab1bde10c4d6"
-    ],
+    "reason": "Verification only: StarCoverage passed, and the repaired StarLists proof is dispatchable with status SelfEditUnknown. Request its current-fingerprint Sound review before explicitly requesting a review of the held parent StarReduction.",
+    "comments": "The live StarLists proof cites PacketMass and now derives disjoint additivity, subtraction and the two-neighbor inclusion-exclusion bound. The old finding is not a failure on the edited proof. No worker action or reset is needed; preserve the statements and leave the other unverified obligations live.",
+    "task_blocker_ids": [],
     "reset_blocker_ids": [],
     "request_sound_verifier_node_ids": [
-      "StarCoverage"
+      "StarLists"
     ],
-    "next_active": "StarLists",
-    "next_mode": "targeted",
+    "next_active": "",
+    "next_mode": "global",
     "reset": "none",
     "reset_node": "",
     "difficulty_updates": {},
     "allow_new_obligations": true,
     "must_close_active": false,
-    "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
         "start_line": 304,
         "end_line": 311,
-        "reason": "Deletion palette and offshoot-list construction for the star."
+        "reason": "The star's deletion witness, available and marked lists, and required gluing property."
       },
       {
         "start_line": 313,
         "end_line": 331,
-        "reason": "The disjointness and inclusion-exclusion bounds to justify using PacketMass."
+        "reason": "The two mass estimates in the edited supporting proof."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The printed argument derives the blocked-mass bound from disjointness with the center's old unit, and the marked-mass bound by subtracting the blocked colors from the union of the two residual neighbors' colors. In the authorized finite packet presentation these are exactly finite-additive and monotone mass calculations from PacketMass."
+      "basis_summary": "The paper bounds the blocked mass by disjointness from the center's old unit and bounds the marked mass by subtracting blocked colors from the residual neighbors' union. StarLists now explicitly justifies the analogous finite mass calculations before the held parent uses these bounds."
     },
     "stuck_math_audit": {
-      "notes": "A scratch proof confirmed inclusion-exclusion, set subtraction and monotonicity for the actual PacketMass definition, then checked the two-neighbor marked-mass bound. This supports the verifier's citation-only diagnosis. The repaired StarCoverage proof is SelfEditUnknown, not a second known failure. The three remaining audit tasks are unchanged.",
+      "notes": "The new scratch proof checks the blocked-mass bound from the actual PacketMass definition, nonnegative weights, total mass, and disjointness from a unit class, without invoking StarLists. The preceding scratch probe checked the other mass bound. These checks do not replace the Sound verdict. No remaining audit task became stale in this cycle.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-6-request-26/probe.lean",
+        "path": ".trellis/stuck-math-audit/cycle-7-request-29/probe.lean",
         "status": "scratch checker exit 0"
       }
     }
@@ -51,10 +48,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "In Tablet/StarLists.tex cite \\noderef{PacketMass} when defining the mass of a packet set as the sum of its weights. Use the disjoint union of B and the old unit of the center for their combined mass bound. In the two-neighbor case apply inclusion-exclusion to P and Q, subtract B from the union, and use nonnegative weights and B contained in P intersect Q to obtain the stated bound. PacketMass is already reachable through ForestPackets; no DAG rewrite is needed. Preserve the statements and the list/gluing construction, and keep this a local proof repair. StarCoverage already cites PacketMass and supplies the missing partition argument, so route it to Sound, not back to the worker. Do not add a parent verification request while the support proofs are still being checked.",
+    "comments": "The live StarLists proof cites PacketMass and now derives disjoint additivity, subtraction and the two-neighbor inclusion-exclusion bound. The old finding is not a failure on the edited proof. No worker action or reset is needed; preserve the statements and leave the other unverified obligations live.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 6,
+    "cycle": 7,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -62,55 +59,45 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": false,
-    "next_active": "StarLists",
+    "next_active": null,
     "next_active_coarse": null,
-    "next_mode": "Targeted",
+    "next_mode": "Global",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
         "end_line": 311,
-        "reason": "Deletion palette and offshoot-list construction for the star.",
+        "reason": "The star's deletion witness, available and marked lists, and required gluing property.",
         "start_line": 304
       },
       {
         "end_line": 331,
-        "reason": "The disjointness and inclusion-exclusion bounds to justify using PacketMass.",
+        "reason": "The two mass estimates in the edited supporting proof.",
         "start_line": 313
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The printed argument derives the blocked-mass bound from disjointness with the center's old unit, and the marked-mass bound by subtracting the blocked colors from the union of the two residual neighbors' colors. In the authorized finite packet presentation these are exactly finite-additive and monotone mass calculations from PacketMass.",
+      "basis_summary": "The paper bounds the blocked mass by disjointness from the center's old unit and bounds the marked mass by subtracting blocked colors from the residual neighbors' union. StarLists now explicitly justifies the analogous finite mass calculations before the held parent uses these bounds.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "Assign the confirmed missing PacketMass citation in StarLists. The prior StarCoverage citation repair is present and is awaiting its Sound recheck, so request that recheck rather than reassigning its old finding.",
-    "request_id": 26,
+    "reason": "Verification only: StarCoverage passed, and the repaired StarLists proof is dispatchable with status SelfEditUnknown. Request its current-fingerprint Sound review before explicitly requesting a review of the held parent StarReduction.",
+    "request_id": 29,
     "request_sound_verifier_nodes": [
-      "StarCoverage"
+      "StarLists"
     ],
     "reset": "None",
     "reset_blockers": [],
     "reset_node": null,
     "status": "Ok",
     "stuck_math_audit": {
-      "notes": "A scratch proof confirmed inclusion-exclusion, set subtraction and monotonicity for the actual PacketMass definition, then checked the two-neighbor marked-mass bound. This supports the verifier's citation-only diagnosis. The repaired StarCoverage proof is SelfEditUnknown, not a second known failure. The three remaining audit tasks are unchanged.",
+      "notes": "The new scratch proof checks the blocked-mass bound from the actual PacketMass definition, nonnegative weights, total mass, and disjointness from a unit class, without invoking StarLists. The preceding scratch probe checked the other mass bound. These checks do not replace the Sound verdict. No remaining audit task became stale in this cycle.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-6-request-26/probe.lean",
+        "path": ".trellis/stuck-math-audit/cycle-7-request-29/probe.lean",
         "status": "scratch checker exit 0"
       }
     },
-    "task_blockers": [
-      {
-        "deferred": false,
-        "fingerprint": "sound-v2:433349321187b04a39971f1ceb573ea5e48b8ccf8590fc432903ab1bde10c4d6",
-        "kind": "Soundness",
-        "object": {
-          "node": "StarLists",
-          "otype": "node"
-        }
-      }
-    ],
+    "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_26_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_29_decision.context.json"
 }

@@ -25,7 +25,7 @@
 | PacketRealization | proof | - | closed |
 | PacketRestriction | proof | - | closed |
 | PacketTrim | proof | - | closed |
-| PathCoverage | proof | - | open |
+| PathCoverage | proof | - | closed |
 | PathDemand | definition | - | closed |
 | PathGluing | proof | - | closed |
 | PathJointLists | proof | - | closed |
@@ -42,4 +42,4 @@
 | StarReduction | proof | - | closed |
 | StarUnitAllocation | proof | - | closed |
 
-**Summary:** 34/37 closed
+**Summary:** 35/37 closed

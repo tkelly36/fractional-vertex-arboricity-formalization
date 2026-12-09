@@ -1,12 +1,12 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "PathUnitAllocation closed directly with the middle-slice separation and no new obligations. PathCoverage is the last open prerequisite of PathReduction and depends only on the existing demand and mass definitions.",
-    "comments": "Close PathCoverage locally using weighted indicator inequalities. For an end e with beta_e > 1-17*epsilon, all packets marking e are exceptional, so its demand is the availability indicator and its coverage is 2-epsilon-beta_e >= 1. Otherwise use the pointwise lower bound of full demand minus the unavailable indicator and 2/5 times the marked indicator; hO ensures the two loss classes are disjoint. Sum with nonnegative weights and use the given marked-mass bound. For the center, split the exceptional event into the union of the two endpoint mark events restricted to endpoints whose beta exceeds the threshold. Each restricted event has mass <= 40*epsilon by hme (or zero); the union costs at most 80*epsilon even with overlap. Since c is always available, lower-bound its demand pointwise by 4/5 minus 2/5 times its own mark indicator minus 4/5 times the exceptional indicator. This accounts for exceptional losses in both center classes. Sum using hmc and ht, and finish by linear arithmetic with epsilon <= 1/324. Preserve the statement, TeX, and imports.",
+    "reason": "PathCoverage closed directly without adding dependencies or obligations. All prerequisites of PathReduction are now closed, so the next burst can finish the second reducibility argument used by MainTheorem.",
+    "comments": "Close PathReduction locally in two parts. First construct LightPathConfiguration. Use the partition of each neighbor finset into degree-two and effective neighbors (as in StarReduction) and StarReduction itself to exclude adjacent degree-two vertices, any degree-two neighbor of c, and effective degree below three at either light end. Erase a,b from the three neighbors of c to choose z, and erase c from the three effective neighbors of each end to get its two ordinary neighbors. The degree-two neighbors form the arm sets of size at most two. Explicit length-three and length-four cycles exclude adjacency of the ends and an arm adjacent to c or both ends; the exclusion of adjacent degree-two vertices puts every far neighbor outside both arm sets. No exterior labels from different ends need to be distinct. Then take the critical packet witness on G-c and normalize once with ArmNormalization. Use the resulting q, not the old witness, for PacketRestriction, PathJointLists, PathCoverage and OffshootAllocate. Show q.active i minus the ends equals its intersection with the exterior. Use one packetwise exceptional predicate for PathCoverage and the five slices from PathUnitAllocation, then contradict PacketCritical with OffshootAllocate. Preserve the statement, TeX, and imports.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "next_active": "PathCoverage",
-    "next_active_coarse": "PathCoverage",
+    "next_active": "PathReduction",
+    "next_active_coarse": "PathReduction",
     "next_mode": "local",
     "reset": "none",
     "reset_node": "",
@@ -17,14 +17,19 @@
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "start_line": 449,
-        "end_line": 458,
-        "reason": "Endpoint coverage in both regimes and the center's exceptional-packet loss."
+        "start_line": 357,
+        "end_line": 363,
+        "reason": "How the first reduction and girth constrain the two light neighbors, their ordinary neighbors, and their arms."
+      },
+      {
+        "start_line": 397,
+        "end_line": 397,
+        "reason": "Normalize the arm overlaps in the center-deleted witness before restricting to the exterior."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The manuscript splits endpoint coverage at the 1-17 epsilon threshold and bounds each exceptional mark contribution by 40 epsilon. Charging at most four fifths per unit of exceptional mass gives its center lower bound without assuming that exceptional packets belong only to the free center class."
+      "basis_summary": "The paper treats degree-five light ends as the largest case; the Tablet handles all allowed degrees by using at most two degree-two arms per end. It follows the order of normalization before restriction, so the joint lists and all subsequent demands and extensions use the refined packet indices and weights."
     }
   },
   "response": {
@@ -36,10 +41,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Close PathCoverage locally using weighted indicator inequalities. For an end e with beta_e > 1-17*epsilon, all packets marking e are exceptional, so its demand is the availability indicator and its coverage is 2-epsilon-beta_e >= 1. Otherwise use the pointwise lower bound of full demand minus the unavailable indicator and 2/5 times the marked indicator; hO ensures the two loss classes are disjoint. Sum with nonnegative weights and use the given marked-mass bound. For the center, split the exceptional event into the union of the two endpoint mark events restricted to endpoints whose beta exceeds the threshold. Each restricted event has mass <= 40*epsilon by hme (or zero); the union costs at most 80*epsilon even with overlap. Since c is always available, lower-bound its demand pointwise by 4/5 minus 2/5 times its own mark indicator minus 4/5 times the exceptional indicator. This accounts for exceptional losses in both center classes. Sum using hmc and ht, and finish by linear arithmetic with epsilon <= 1/324. Preserve the statement, TeX, and imports.",
+    "comments": "Close PathReduction locally in two parts. First construct LightPathConfiguration. Use the partition of each neighbor finset into degree-two and effective neighbors (as in StarReduction) and StarReduction itself to exclude adjacent degree-two vertices, any degree-two neighbor of c, and effective degree below three at either light end. Erase a,b from the three neighbors of c to choose z, and erase c from the three effective neighbors of each end to get its two ordinary neighbors. The degree-two neighbors form the arm sets of size at most two. Explicit length-three and length-four cycles exclude adjacency of the ends and an arm adjacent to c or both ends; the exclusion of adjacent degree-two vertices puts every far neighbor outside both arm sets. No exterior labels from different ends need to be distinct. Then take the critical packet witness on G-c and normalize once with ArmNormalization. Use the resulting q, not the old witness, for PacketRestriction, PathJointLists, PathCoverage and OffshootAllocate. Show q.active i minus the ends equals its intersection with the exterior. Use one packetwise exceptional predicate for PathCoverage and the five slices from PathUnitAllocation, then contradict PacketCritical with OffshootAllocate. Preserve the statement, TeX, and imports.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 33,
+    "cycle": 34,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -47,24 +52,29 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": true,
-    "next_active": "PathCoverage",
-    "next_active_coarse": "PathCoverage",
+    "next_active": "PathReduction",
+    "next_active_coarse": "PathReduction",
     "next_mode": "Local",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 458,
-        "reason": "Endpoint coverage in both regimes and the center's exceptional-packet loss.",
-        "start_line": 449
+        "end_line": 363,
+        "reason": "How the first reduction and girth constrain the two light neighbors, their ordinary neighbors, and their arms.",
+        "start_line": 357
+      },
+      {
+        "end_line": 397,
+        "reason": "Normalize the arm overlaps in the center-deleted witness before restricting to the exterior.",
+        "start_line": 397
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The manuscript splits endpoint coverage at the 1-17 epsilon threshold and bounds each exceptional mark contribution by 40 epsilon. Charging at most four fifths per unit of exceptional mass gives its center lower bound without assuming that exceptional packets belong only to the free center class.",
+      "basis_summary": "The paper treats degree-five light ends as the largest case; the Tablet handles all allowed degrees by using at most two degree-two arms per end. It follows the order of normalization before restriction, so the joint lists and all subsequent demands and extensions use the refined packet indices and weights.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "PathUnitAllocation closed directly with the middle-slice separation and no new obligations. PathCoverage is the last open prerequisite of PathReduction and depends only on the existing demand and mass definitions.",
-    "request_id": 84,
+    "reason": "PathCoverage closed directly without adding dependencies or obligations. All prerequisites of PathReduction are now closed, so the next burst can finish the second reducibility argument used by MainTheorem.",
+    "request_id": 86,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
@@ -74,5 +84,5 @@
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_84_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_86_decision.context.json"
 }

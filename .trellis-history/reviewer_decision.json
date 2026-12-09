@@ -1,49 +1,37 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "ArmNormalization passed. Continue with verification only for dispatchable PathCoverage, PathJointLists and PacketRealization. The held PathReduction is still unverified and should follow its two remaining path supports.",
-    "comments": "Preserve the current proofs. PathCoverage justifies the end coverage and bounded loss from the exceptional packets at the center; PathJointLists derives both mass bounds from joint endpoint availability and the normalized overlaps. PacketRealization is independent and returns exact packet witnesses to the measurable definition. No worker task or reset is assigned, and no Sound review of the parent is requested before the supports are checked.",
-    "task_blocker_ids": [],
+    "reason": "Repair the verified missing PacketMass citation in PacketRealization's unit-measure calculation. Keep the independent path supports queued for Sound before PathReduction.",
+    "comments": "Edit only the proof block of Tablet/PacketRealization.tex. At line 5 the proof jumps from a finite interval union to marginal one. For each vertex v, finite additivity on the disjoint measurable intervals gives the sum of their lengths over the indices with v in A_i. Those lengths are w_i; cite \\noderef{PacketMass} to identify this sum with the packet mass (viewed in the reals), then use the unit marginal in \\noderef{ForestPackets} to get one. PacketMass is already in the import closure via ForestPackets; the reference inside that definition is not a proof-block citation. Preserve the open intervals, zero weights, unused endpoints, statements and imports. No helper, restatement, or Lean closure attempt is needed. Recheck the repaired proof in Sound after the edit; keep the fixed-palette audit task live until then.",
+    "task_blocker_ids": [
+      "soundness:node:PacketRealization:sound-v2:c99de7398e03eebde82ee82950d17657aea2cff7d98aa27ce12beee6c3e4af53"
+    ],
     "reset_blocker_ids": [],
     "request_sound_verifier_node_ids": [
       "PathCoverage",
-      "PathJointLists",
-      "PacketRealization"
+      "PathJointLists"
     ],
-    "next_active": "",
-    "next_mode": "global",
+    "next_active": "PacketRealization",
+    "next_mode": "targeted",
     "reset": "none",
     "reset_node": "",
     "difficulty_updates": {},
     "allow_new_obligations": true,
     "must_close_active": false,
+    "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
         "start_line": 96,
         "end_line": 96,
-        "reason": "The measurable definition used by the packet realization bridge."
-      },
-      {
-        "start_line": 407,
-        "end_line": 426,
-        "reason": "List mass bounds using the ordinary neighbors and the arm overlap sets."
-      },
-      {
-        "start_line": 449,
-        "end_line": 458,
-        "reason": "Coverage of the ends and center, including the exceptional mass loss."
+        "reason": "The measurable witness must have unit measure, lie in (0,k), and have forest fibers at every real color."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The paper uses the list bounds to meet unit coverage at both ends and the center. The authorized joint-endpoint construction preserves those bounds and is kept intact. Separately the exact finite palette must realize the paper's measurable sets and pointwise forest fibers."
+      "basis_summary": "The paper defines fractional k-arborization by measurable sets of measure one inside (0,k) and a pointwise induced-forest condition. The one-way interval realization meets that definition at the same k; the selected-weight sum is the step that proves measure one."
     },
     "stuck_math_audit": {
-      "notes": "A scratch proof over the actual PacketMass definition checked that zeroing the center demand on an arbitrary exceptional set loses at most four fifths of its mass, without assuming that the exceptional set avoids either of the center's two classes. This isolates the finite weighted estimate and is not a Sound verdict. The sole live audit task, verifying PacketRealization, is not stale.",
-      "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-16-request-49/probe.lean",
-        "status": "scratch checker exit 0"
-      }
+      "notes": "The cycle-17-request-51 scratch check verified that the real-valued sum of weights over the packets active at a vertex is one by unfolding PacketMass and casting the ForestPackets marginal. This checks the disputed calculation, not the full Lean theorem or the revised NL proof. The current verifier finding warrants a local citation repair, not a new decomposition or a reset."
     }
   },
   "response": {
@@ -55,10 +43,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Preserve the current proofs. PathCoverage justifies the end coverage and bounded loss from the exceptional packets at the center; PathJointLists derives both mass bounds from joint endpoint availability and the normalized overlaps. PacketRealization is independent and returns exact packet witnesses to the measurable definition. No worker task or reset is assigned, and no Sound review of the parent is requested before the supports are checked.",
+    "comments": "Edit only the proof block of Tablet/PacketRealization.tex. At line 5 the proof jumps from a finite interval union to marginal one. For each vertex v, finite additivity on the disjoint measurable intervals gives the sum of their lengths over the indices with v in A_i. Those lengths are w_i; cite \\noderef{PacketMass} to identify this sum with the packet mass (viewed in the reals), then use the unit marginal in \\noderef{ForestPackets} to get one. PacketMass is already in the import closure via ForestPackets; the reference inside that definition is not a proof-block citation. Preserve the open intervals, zero weights, unused endpoints, statements and imports. No helper, restatement, or Lean closure attempt is needed. Recheck the repaired proof in Sound after the edit; keep the fixed-palette audit task live until then.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 16,
+    "cycle": 17,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -66,36 +54,25 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": false,
-    "next_active": null,
+    "next_active": "PacketRealization",
     "next_active_coarse": null,
-    "next_mode": "Global",
+    "next_mode": "Targeted",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
         "end_line": 96,
-        "reason": "The measurable definition used by the packet realization bridge.",
+        "reason": "The measurable witness must have unit measure, lie in (0,k), and have forest fibers at every real color.",
         "start_line": 96
-      },
-      {
-        "end_line": 426,
-        "reason": "List mass bounds using the ordinary neighbors and the arm overlap sets.",
-        "start_line": 407
-      },
-      {
-        "end_line": 458,
-        "reason": "Coverage of the ends and center, including the exceptional mass loss.",
-        "start_line": 449
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The paper uses the list bounds to meet unit coverage at both ends and the center. The authorized joint-endpoint construction preserves those bounds and is kept intact. Separately the exact finite palette must realize the paper's measurable sets and pointwise forest fibers.",
+      "basis_summary": "The paper defines fractional k-arborization by measurable sets of measure one inside (0,k) and a pointwise induced-forest condition. The one-way interval realization meets that definition at the same k; the selected-weight sum is the step that proves measure one.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "ArmNormalization passed. Continue with verification only for dispatchable PathCoverage, PathJointLists and PacketRealization. The held PathReduction is still unverified and should follow its two remaining path supports.",
-    "request_id": 49,
+    "reason": "Repair the verified missing PacketMass citation in PacketRealization's unit-measure calculation. Keep the independent path supports queued for Sound before PathReduction.",
+    "request_id": 51,
     "request_sound_verifier_nodes": [
-      "PacketRealization",
       "PathCoverage",
       "PathJointLists"
     ],
@@ -104,14 +81,21 @@
     "reset_node": null,
     "status": "Ok",
     "stuck_math_audit": {
-      "notes": "A scratch proof over the actual PacketMass definition checked that zeroing the center demand on an arbitrary exceptional set loses at most four fifths of its mass, without assuming that the exceptional set avoids either of the center's two classes. This isolates the finite weighted estimate and is not a Sound verdict. The sole live audit task, verifying PacketRealization, is not stale.",
-      "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-16-request-49/probe.lean",
-        "status": "scratch checker exit 0"
-      }
+      "notes": "The cycle-17-request-51 scratch check verified that the real-valued sum of weights over the packets active at a vertex is one by unfolding PacketMass and casting the ForestPackets marginal. This checks the disputed calculation, not the full Lean theorem or the revised NL proof. The current verifier finding warrants a local citation repair, not a new decomposition or a reset.",
+      "reviewer_lean_product": null
     },
-    "task_blockers": [],
+    "task_blockers": [
+      {
+        "deferred": false,
+        "fingerprint": "sound-v2:c99de7398e03eebde82ee82950d17657aea2cff7d98aa27ce12beee6c3e4af53",
+        "kind": "Soundness",
+        "object": {
+          "node": "PacketRealization",
+          "otype": "node"
+        }
+      }
+    ],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_49_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_51_decision.context.json"
 }

@@ -1,6 +1,6 @@
 {
 "$format": "trellis-shared-state/1",
-"event_count": 64,
+"event_count": 67,
 "metadata": {
 "repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity",
 "config_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/trellis.config.json",
@@ -9002,6 +9002,46 @@
 "reached_declaration": "PlaneDrawable",
 "visibility": "exported"
 },
+"c3ff6c49a0343347": [
+"ArmNormalization",
+"ChargeConservation",
+"Discharging",
+"EffectiveDegree",
+"FinalCharge",
+"ForestPackets",
+"FractionalArborization",
+{
+"$s": "7739c0bbc1984de2"
+},
+"InducedPlanarGirth",
+"LightPathConfiguration",
+"LightVertex",
+"MainTheorem",
+{
+"$s": "65938e2f6fdc3fd7"
+},
+"OffshootAllocate",
+"OffshootMask",
+"PacketCritical",
+"PacketMass",
+"PacketMinDegree",
+"PacketRestriction",
+"PacketTrim",
+"PathDemand",
+"PathGluing",
+"PathUnitAllocation",
+"PlanarFaceBound",
+"PlanarSparse",
+"PlaneDrawable",
+"Preamble",
+"StarConfiguration",
+"StarCoverage",
+"StarDemand",
+"StarGluing",
+"StarLists",
+"StarReduction",
+"StarUnitAllocation"
+],
 "c5379364cfb24020": [
 {
 "$r": "fda81b36e774168f"
@@ -11679,17 +11719,17 @@
 }
 },
 "checkpoint": {
-"active_node": null,
+"active_node": "PacketRealization",
 "committed": {
 "$r": "21d54c92b7251647"
 },
-"cycle": 16,
+"cycle": 17,
 "gate_kind": "None",
 "phase": "TheoremStating"
 },
 "state": {
 "active_coarse_node": null,
-"active_node": null,
+"active_node": "PacketRealization",
 "approved_targets": {
 "configured_targets": [],
 "coverage": {},
@@ -11862,9 +11902,9 @@
 "kind": "paper_manuscript",
 "paper_tex_path": "paper/paper.tex"
 },
-"cycle": 16,
+"cycle": 17,
 "cycles_in_coarse_repair_mode": 0,
-"cycles_since_clean": 16,
+"cycles_since_clean": 17,
 "cycles_since_shallow_coarse_closed_count_increase": 0,
 "deps": {
 "$r": "d4964184b9c2a3c8"
@@ -11976,7 +12016,7 @@
 "last_clean_target_claims": {},
 "last_clean_verifier_mirror_ready": false,
 "last_reviewer_global_repair_request_cycle": null,
-"last_sound_response_cycle": 16,
+"last_sound_response_cycle": 17,
 "last_stuck_math_audit_dispatched_cycle": 13,
 "latest_assumptions_lane_evidence": [],
 "latest_audit_rejection_reason": "",
@@ -12072,8 +12112,38 @@
 "pending_global_repair_request": null,
 "pending_protected_reapproval_nodes": [],
 "pending_protected_semantic_scope_confirmation": null,
-"pending_task": null,
-"pending_verifier_only_continuation": true,
+"pending_task": {
+"allow_new_obligations": true,
+"authorized_nodes": [],
+"consumed_global_repair_grant": false,
+"mode": "Targeted",
+"must_close_active": false,
+"next_worker_context_mode": "resume",
+"node": "PacketRealization",
+"orphan_cleanup_nodes": [],
+"paper_focus_ranges": [
+{
+"end_line": 96,
+"reason": "The measurable witness must have unit measure, lie in (0,k), and have forest fibers at every real color.",
+"start_line": 96
+}
+],
+"protected_semantic_change_nodes": [],
+"task_blockers": [
+{
+"deferred": false,
+"fingerprint": {
+"$s": "30da9c7b000ae18b"
+},
+"kind": "Soundness",
+"object": {
+"node": "PacketRealization",
+"otype": "node"
+}
+}
+],
+"work_style_hint": "none"
+},
 "pending_worker_audit_request": null,
 "phase": "TheoremStating",
 "plan_review_cadence_enabled": true,
@@ -12138,6 +12208,18 @@
 "explanation": "Charge conservation gives a vertex with negative final charge, and the bound of four units sent per neighbor forces its degree to be at most nine. With minimum degree at least two, the proof exhausts degrees two through nine: each case yields a listed configuration or a nonnegative final charge."
 },
 "summary": "The cited statements justify the transfers and classifications, and the exhaustive degree analysis meets the paper's detail floor."
+}
+},
+"PacketRealization": {
+"v1": {
+"comments": "1. At Tablet/PacketRealization.tex:5, finite additivity gives the sum of the interval lengths over indices with v in A_i. Identifying this sum with packet mass uses \\noderef{PacketMass}; the unit-marginal clause of \\noderef{ForestPackets} then gives one. PacketMass is already in the import closure, but its citation in the ForestPackets definition does not substitute for a citation in this proof block. No other blocking gaps found: nonnegative weights and total mass give containment and disjointness, and each color fiber is either the corresponding forest mask or empty.",
+"node": "PacketRealization",
+"overall": "REJECT",
+"soundness": {
+"decision": "STRUCTURAL",
+"explanation": "The unit-measure step uses the definition of packet mass as a sum of weights, but the proof does not cite \\noderef{PacketMass}. The citation to ForestPackets supplies the unit marginal, not the explicit citation to the definition used to compute it."
+},
+"summary": "The open-interval construction is valid, but its measure calculation omits a required dependency citation."
 }
 },
 "PathGluing": {
@@ -12241,7 +12323,7 @@
 "process_memory_seq": 4,
 "progress_history": {
 "last_dispatched_index": 11,
-"next_index": 16,
+"next_index": 17,
 "snapshots": [
 {
 "present": [
@@ -12600,47 +12682,19 @@
 "present": {
 "$r": "da4a90ff10d13b65"
 },
-"progressed": [
-"ArmNormalization",
-"ChargeConservation",
-"Discharging",
-"EffectiveDegree",
-"FinalCharge",
-"ForestPackets",
-"FractionalArborization",
-{
-"$s": "7739c0bbc1984de2"
+"progressed": {
+"$r": "c3ff6c49a0343347"
 },
-"InducedPlanarGirth",
-"LightPathConfiguration",
-"LightVertex",
-"MainTheorem",
-{
-"$s": "65938e2f6fdc3fd7"
-},
-"OffshootAllocate",
-"OffshootMask",
-"PacketCritical",
-"PacketMass",
-"PacketMinDegree",
-"PacketRestriction",
-"PacketTrim",
-"PathDemand",
-"PathGluing",
-"PathUnitAllocation",
-"PlanarFaceBound",
-"PlanarSparse",
-"PlaneDrawable",
-"Preamble",
-"StarConfiguration",
-"StarCoverage",
-"StarDemand",
-"StarGluing",
-"StarLists",
-"StarReduction",
-"StarUnitAllocation"
-],
 "snapshot_index": 15
+},
+{
+"present": {
+"$r": "da4a90ff10d13b65"
+},
+"progressed": {
+"$r": "c3ff6c49a0343347"
+},
+"snapshot_index": 16
 }
 ]
 },
@@ -12649,11 +12703,10 @@
 "proof_nodes": {
 "$r": "52696bbea36ee3a9"
 },
-"request_seq": 49,
+"request_seq": 51,
 "retry_outcome_kind": "None",
-"reviewer_comments": "Preserve the current proofs. PathCoverage justifies the end coverage and bounded loss from the exceptional packets at the center; PathJointLists derives both mass bounds from joint endpoint availability and the normalized overlaps. PacketRealization is independent and returns exact packet witnesses to the measurable definition. No worker task or reset is assigned, and no Sound review of the parent is requested before the supports are checked.",
+"reviewer_comments": "Edit only the proof block of Tablet/PacketRealization.tex. At line 5 the proof jumps from a finite interval union to marginal one. For each vertex v, finite additivity on the disjoint measurable intervals gives the sum of their lengths over the indices with v in A_i. Those lengths are w_i; cite \\noderef{PacketMass} to identify this sum with the packet mass (viewed in the reals), then use the unit marginal in \\noderef{ForestPackets} to get one. PacketMass is already in the import closure via ForestPackets; the reference inside that definition is not a proof-block citation. Preserve the open intervals, zero weights, unused endpoints, statements and imports. No helper, restatement, or Lean closure attempt is needed. Recheck the repaired proof in Sound after the edit; keep the fixed-palette audit task live until then.",
 "reviewer_requested_sound_verifier_nodes": [
-"PacketRealization",
 "PathCoverage",
 "PathJointLists"
 ],
@@ -12665,6 +12718,9 @@
 },
 "Discharging": {
 "$s": "8203808c38e47be6"
+},
+"PacketRealization": {
+"$s": "30da9c7b000ae18b"
 },
 "PathGluing": {
 "$s": "691303bdccc77c37"
@@ -12714,6 +12770,15 @@
 "origin": "VerifierPanel",
 "reviewer_action_id": null,
 "status": "VerifierPass"
+},
+"PacketRealization": {
+"fingerprints": {
+"$r": "8658672fd54e5b61"
+},
+"lane_votes": {},
+"origin": "ReviewerAction",
+"reviewer_action_id": null,
+"status": "ReviewerPinnedFail"
 },
 "PathGluing": {
 "fingerprints": {
@@ -13031,6 +13096,7 @@
 "sound_status": {
 "ArmNormalization": "Pass",
 "Discharging": "Pass",
+"PacketRealization": "Fail",
 "PathGluing": "Pass",
 "PathUnitAllocation": "Pass",
 "PlanarFaceBound": "Pass",
@@ -13302,7 +13368,7 @@
 "target_claims": {
 "$r": "29336ad40504922b"
 },
-"target_edit_mode": "Global",
+"target_edit_mode": "Targeted",
 "theorem_verifier_only_continuation_enabled": true,
 "transport_attempt": 0,
 "transport_invalid_review_threshold": 5,

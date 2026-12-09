@@ -1,0 +1,30 @@
+\begin{lemma}
+Let $F$ be a finite family of straight segments specified by ordered
+endpoint pairs in the plane. There is a simple graph $H$ on plane
+points with only finitely many nonisolated vertices such that each edge
+is a segment contained in a member of $F$. Each $[p,q]\in F$ can be
+traversed from $p$ to $q$ by a finite chain of $H$-edges lying in that
+segment. Any point common to two different unoriented $H$-edges is an
+endpoint of both.
+\end{lemma}
+\begin{proof}
+Take the finite marks $M$ of \noderef{SegmentArrangementMarks}.
+Join distinct marks when their segment is contained in an original
+segment and has no other mark on it. This is symmetric, has no loops,
+and every nonisolated vertex belongs to $M$. On each nonconstant
+original segment, list all marks on it in affine parameter order,
+starting and ending with its marked endpoints. Every successive pair
+forms an edge by construction, so the list gives the required chain.
+A constant segment needs no edges.
+
+Consider two edges $[p,q]$ and $[a,b]$ contained respectively in
+original segments $E,F'$ and meeting at $z$. If $z$ is marked it must
+be an endpoint of both edges. Otherwise it is interior to both.
+The nonempty intersection $E\cap F'$ is a segment $[l,r]$ with marked
+ends by the choice of $M$. In $E$, apply \noderef{MarkedIntervalCoversPiece}
+to the elementary piece $[p,q]$ and the interval $[l,r]$ at $z$:
+$[p,q]$ lies in $[l,r]$, hence in $F'$. In $F'$ apply the same lemma
+to the elementary piece $[a,b]$ and the marked interval $[p,q]$.
+Thus $a,b$ are distinct marks on $[p,q]$, hence are precisely $p,q$
+in some order. In this case the two unoriented edges were identical.
+\end{proof}

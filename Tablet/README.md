@@ -19,10 +19,13 @@
 | LightPathConfiguration | definition | - | closed |
 | LightVertex | definition | - | closed |
 | MainTheorem | proof | - | closed |
+| MarkedIntervalCoversPiece | proof | - | closed |
 | MinimalPacketObstruction | proof | - | closed |
 | NonbacktrackingWalkGirth | proof | - | closed |
 | OffshootAllocate | proof | - | closed |
 | OffshootMask | definition | - | closed |
+| OrientedBoundarySplice | proof | - | closed |
+| OrientedContourDartCycles | proof | - | closed |
 | PacketCritical | definition | - | closed |
 | PacketMass | definition | - | closed |
 | PacketMinDegree | proof | - | closed |
@@ -42,6 +45,12 @@
 | PolygonalCoreCorridors | proof | - | closed |
 | PolygonalEdgeRouting | definition | - | closed |
 | PolygonalEulerRotation | proof | - | open |
+| PolygonalRayCrossingParity | proof | - | closed |
+| RoutedChainClipping | proof | - | closed |
+| SegmentArrangementMarks | proof | - | closed |
+| SegmentArrangementSubdivision | proof | - | closed |
+| SegmentChainFirstContact | proof | - | closed |
+| SimplePolygonalChainExtraction | proof | - | closed |
 | StarConfiguration | definition | - | closed |
 | StarCoverage | proof | - | closed |
 | StarDemand | definition | - | closed |
@@ -50,4 +59,4 @@
 | StarReduction | proof | - | closed |
 | StarUnitAllocation | proof | - | closed |
 
-**Summary:** 44/45 closed
+**Summary:** 53/54 closed

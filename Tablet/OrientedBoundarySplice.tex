@@ -1,0 +1,23 @@
+\begin{lemma}
+Suppose oriented contours are recorded by a successor permutation $\pi$
+on finitely many marks, counting its cycles including singletons. Splice
+at distinct marks $a,b$ by giving $a$ the old successor of $b$ and $b$
+the old successor of $a$, leaving other successors unchanged. If $a,b$
+were on the same cycle, the new count is one more than the old count.
+If they were on different cycles, the old count is one more than the
+new count.
+\end{lemma}
+\begin{proof}
+The new permutation is $\pi\circ(a\ b)$. A cycle containing neither
+mark is unchanged. In the common-cycle case write the old cycle as the
+cyclic list $(a,P,b,Q)$, cutting just before $a$, where $P,Q$ are
+the intervening lists and either can be empty. The new lists are
+$(a,Q)$ and $(b,P)$: from $a$ take the old step out of $b$, run along
+$Q$ to $a$, and from $b$ take the old step out of $a$, run along $P$
+to $b$. When the intervening list is empty the corresponding cycle is
+a singleton. These lists are disjoint and exhaust exactly the old
+cycle's positions. If instead the old cycles were $(a,P)$ and $(b,Q)$,
+the same successor calculation gives the single list $(a,Q,b,P)$.
+Again this uses precisely all old positions, including if one or both
+old cycles were singletons. The stated changes in the total count follow.
+\end{proof}

@@ -1,0 +1,17 @@
+\begin{lemma}
+Let $p,q,a,b$ belong to one straight segment $[s,t]$ in the plane.
+For a set $M$ of marks suppose $a,b\in M$, and that every mark on
+$[p,q]$ equals $p$ or $q$. If $[a,b]$ and $[p,q]$ have a common
+unmarked point $z$ distinct from $p,q$, then $[p,q]\subseteq[a,b]$.
+\end{lemma}
+\begin{proof}
+The containing segment cannot be a singleton since $z\ne p$.
+Parametrize it injectively by $r\mapsto(1-r)s+rt$ on $[0,1]$
+and order the points by this coordinate. Interchanging the names of
+the ends of either subsegment as necessary gives $p<z<q$ and
+$a<z<b$; the latter inequalities are strict since $z$ is unmarked.
+If $p<a$, then $a$ is an interior mark of $[p,q]$. If $b<q$, the
+same is true of $b$. Both are excluded, so $a\le p<q\le b$ in this
+coordinate. The affine parametrization carries that interval inclusion
+to the asserted inclusion of segments.
+\end{proof}

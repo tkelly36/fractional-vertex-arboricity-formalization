@@ -1,0 +1,49 @@
+\begin{lemma}
+In coordinates with distinct vertex heights, let a closed polygon with
+$n\ge3$ vertices be described as follows. A single cyclic permutation
+$r$ orders the vertices; vertex $i$ has height $h_i$. Side $i$ is the
+graph $(X_i(y),y)$ of an affine function on the closed interval between
+$h_i$ and $h_{r(i)}$. Its terminal abscissa agrees with the initial
+abscissa of the next side. Suppose intersections between distinct sides
+occur only at endpoints. There is a parity function on the plane with
+values in $\mathbb Z/2$, locally constant off the union of the sides,
+whose values at $(x-t,y)$ and $(x+t,y)$ differ for every sufficiently
+small $t>0$ whenever $(x,y)$ lies on a side at a nonvertex height.
+\end{lemma}
+\begin{proof}
+At a height different from all vertex heights, count modulo two the sides
+intersecting the horizontal ray strictly to the right of the point.
+Fix a point off the sides at such a height. In a sufficiently small
+open rectangle about it, the set of sides whose height intervals contain
+the current height is constant: there are only finitely many endpoints
+of height intervals. For each of those sides the continuous difference
+$X_i(y)-x$ has nonzero value at the point and so keeps its sign on some
+smaller rectangle. Intersect these finitely many rectangles. The ray
+count is constant there.
+
+At a point off the sides on a vertex height, there is exactly one vertex
+at that height. Choose a rectangle avoiding every other vertex height.
+For nonincident sides, either their height interval misses that rectangle
+after shrinking it, or they cross its middle height and have nonzero
+$X_i(y)-x$ there at the chosen point. Shrink again so their contributions
+are constant. The chosen point is not the vertex. On the two incident
+sides, $X_i(y)-x$ has the same nonzero sign at the chosen point, by
+agreement at the vertex, and this sign persists on a smaller rectangle.
+If the vertex is to the left neither side is counted. If it is to the
+right and the two neighbors have heights on opposite sides of the vertex
+height, exactly one incident side contributes just above it and exactly
+one just below. If both neighbors are on the same side of that height,
+the counts are two and zero, again equal modulo two. Thus all regular
+points of this rectangle have the same parity. Assign this parity at
+its middle height off the polygon. This assignment is independent of
+the rectangle, since the intersection of two such neighborhoods contains
+regular heights. It gives local constancy on the complement, including
+at those exceptional heights. On the sides themselves assign arbitrary
+values.
+
+Finally, at a nonvertex height a point on a side belongs to no other
+side. There are finitely many other side crossings at that height, none
+with the given abscissa. For all sufficiently small positive horizontal
+displacements the two ray counts thus agree on every side but this one,
+which is counted precisely from the displaced point to its left.
+\end{proof}

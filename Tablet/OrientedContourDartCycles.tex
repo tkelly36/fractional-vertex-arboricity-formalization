@@ -1,0 +1,21 @@
+\begin{lemma}
+Let $G$ be a finite simple graph and let $\rho$ be a permutation of
+its darts preserving the starting vertex. Suppose $m$ nonempty cyclic
+lists partition the darts into positions: each dart labels exactly one
+position in exactly one list. If the entry following $d$ in its list
+is $\rho(\bar d)$, where $\bar d$ reverses $d$, there is a permutation
+$\sigma$ with $\sigma(d)=\rho(\bar d)$ and exactly $m$ cycles of
+length at least two.
+\end{lemma}
+\begin{proof}
+Compose reversal with $\rho$ in that order. The result is a permutation
+and its value on $d$ starts at the head of $d$, not the tail, since
+$G$ has no loops. Thus it fixes no dart. By induction, $k$ applications
+to the first dart of a list give its position $k$ modulo the list's
+length. These positions exhaust the list and do not leave it.
+Consequently the list is exactly one orbit; different lists give different
+orbits since no dart labels two positions. Every orbit arises since every
+dart labels a position. There are $m$ orbits and none is a singleton,
+which proves the count. The argument distinguishes positions by dart,
+not by vertex or by unoriented edge.
+\end{proof}

@@ -1,0 +1,24 @@
+\begin{lemma}
+Let a finite segment chain in a plane set $U$ join distinct $x,y$.
+Then there are $n>0$ and distinct points $f_0,\ldots,f_n$ with
+$f_0=x$, $f_n=y$ and $[f_i,f_{i+1}]\subseteq U$ for each $i<n$.
+For $i\ne j$, every common point of $[f_i,f_{i+1}]$ and
+$[f_j,f_{j+1}]$ is an endpoint of both.
+\end{lemma}
+\begin{proof}
+Take $F$ to consist of the ordered endpoint pairs of the given steps,
+including each distinct pair just once. By \noderef{SegmentArrangementSubdivision}
+there is a graph whose edges are subsegments of members of $F$,
+in which each given step can be replaced by a walk along that step.
+Concatenate those walks in the order of the chain. Whenever a vertex
+occurs twice in the resulting walk, delete the part from its first to
+its second occurrence, retaining one copy of the repeated vertex.
+Incidence at the join and both endpoints of the walk are unchanged;
+the number of steps strictly decreases. At termination the vertices
+$f_0,\ldots,f_n$ are distinct, and $n>0$ because $x\ne y$.
+Every surviving edge lies in some segment of $F$ and hence in $U$.
+Distinct steps of this simple path cannot be the same unoriented edge:
+their pairs of consecutive vertex indices are different and the vertices
+are distinct. Thus the intersection condition for the graph's distinct
+edges in \noderef{SegmentArrangementSubdivision} gives the last claim.
+\end{proof}

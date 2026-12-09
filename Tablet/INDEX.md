@@ -17,10 +17,13 @@
 | LightPathConfiguration | definition | definition | closed | - | - | Preamble |
 | LightVertex | definition | definition | closed | - | - | EffectiveDegree |
 | MainTheorem | theorem | proof | closed | - | - | Discharging, FractionalArborization, FractionalVertexArboricity, InducedPlanarGirth, MinimalPacketObstruction, PacketMinDegree, PacketRealization, PathReduction, PlanarSparse, PlaneDrawable, StarReduction |
+| MarkedIntervalCoversPiece | lemma | proof | closed | - | - | Preamble |
 | MinimalPacketObstruction | lemma | proof | closed | - | - | PacketCritical |
 | NonbacktrackingWalkGirth | lemma | proof | closed | - | - | Preamble |
 | OffshootAllocate | lemma | proof | closed | - | - | OffshootMask, PacketTrim |
 | OffshootMask | definition | definition | closed | - | - | Preamble |
+| OrientedBoundarySplice | lemma | proof | closed | - | - | Preamble |
+| OrientedContourDartCycles | lemma | proof | closed | - | - | Preamble |
 | PacketCritical | definition | definition | closed | - | - | ForestPackets |
 | PacketMass | definition | definition | closed | - | - | Preamble |
 | PacketMinDegree | lemma | proof | closed | - | - | PacketCritical, PacketTrim |
@@ -39,8 +42,14 @@
 | PlaneDrawingRouting | lemma | proof | closed | - | - | DrawingEdgePorts, DrawingVertexClearance, PlaneDrawable, PolygonalCoreCorridors, PolygonalEdgeRouting |
 | PolygonalCoreCorridors | lemma | proof | closed | - | - | Preamble |
 | PolygonalEdgeRouting | definition | definition | closed | - | - | Preamble |
-| PolygonalEulerRotation | lemma | proof | open | - | - | PolygonalEdgeRouting |
+| PolygonalEulerRotation | lemma | proof | open | - | - | OrientedBoundarySplice, OrientedContourDartCycles, PolygonalEdgeRouting, PolygonalRayCrossingParity, RoutedChainClipping, SimplePolygonalChainExtraction |
+| PolygonalRayCrossingParity | lemma | proof | closed | - | - | Preamble |
 | Preamble | preamble | preamble | closed | - | - | - |
+| RoutedChainClipping | lemma | proof | closed | - | - | PolygonalEdgeRouting, SegmentChainFirstContact |
+| SegmentArrangementMarks | lemma | proof | closed | - | - | Preamble |
+| SegmentArrangementSubdivision | lemma | proof | closed | - | - | MarkedIntervalCoversPiece, SegmentArrangementMarks |
+| SegmentChainFirstContact | lemma | proof | closed | - | - | Preamble |
+| SimplePolygonalChainExtraction | lemma | proof | closed | - | - | SegmentArrangementSubdivision |
 | StarConfiguration | definition | definition | closed | - | - | Preamble |
 | StarCoverage | lemma | proof | closed | - | - | PacketMass, StarDemand |
 | StarDemand | definition | definition | closed | - | - | Preamble |
@@ -49,4 +58,4 @@
 | StarReduction | lemma | proof | closed | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
 | StarUnitAllocation | lemma | proof | closed | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
 
-**Total:** 45 nodes | **Closed:** 44 | **Open:** 1
+**Total:** 54 nodes | **Closed:** 53 | **Open:** 1

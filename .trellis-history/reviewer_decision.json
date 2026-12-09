@@ -1,8 +1,8 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "The planar decomposition made real progress: the routing from PlaneDrawable, the girth argument, and the final dart count are proved. PolygonalEulerRotation is the sole remaining Lean obligation, with correspondence and NL soundness passed. Its geometric subarguments warrant explicit support rather than a one-burst closure requirement.",
-    "comments": "Keep the PlanarFaceBound coarse anchor and work on PolygonalEulerRotation. Preserve its approved signature, the closed routing support, and PlaneDrawable. Start by factoring and proving the clipping step for the existing routed finite segment chain: take the first hit of the target closed square and then the last hit of the source closed square before it. A segment-by-segment parameterization lets the two contact positions be defined using extrema of closed subsets of compact intervals. Keep the intervening subchain in the same corridor, with only the two boundary contacts in the endpoint squares, including the case where both cuts lie in one segment. Use this closed result in the active proof or its support. Separate further stages at their actual mathematical interfaces: finite segment subdivision and simple-path extraction; polygonal ray-crossing parity; and the oriented boundary splice count and its identification with dart cycles. The approved TeX proof specifies these steps, including repeated visits to cut vertices and both sides of a bridge. New open obligations are only for distinct subclaims with detailed self-contained or explicitly cited NL proof, not for passing the whole Euler obligation to a new node. Update the active NL proof to cite any factored support it uses. Do not assume Euler's formula, Jordan separation, or a stronger planarity model.",
+    "reason": "The nine new helpers are Lean-closed and isolate real steps of the accepted Euler argument. The remaining gap is the geometric realization of the contours. The already-proved clipped edge cores make the straight-segment subdivision a concrete next closure target without opening further obligations.",
+    "comments": "Continue under PlanarFaceBound with only PolygonalEulerRotation authorized among existing nodes. Preserve its signature and the verified route, parity, splice, and dart-count supports. Close and wire in the straight-segment subdivision step from the existing cores witness: use original vertices plus edge-indexed copies of the finite core vertices, join each port radially to its endpoint center, and use the consecutive core segments as the other subdivision edges. Prove injectivity of the positions and that segments meet only at a shared endpoint, using corridor disjointness across edges, core simplicity, the closed-square contact clauses, and distinct boundary ports on distinct rays within each square. Retain the original-edge-to-subdivision-path data, connectivity, and the vertex/edge count relation: a core with n segments contributes n+1 new vertices and n+2 subdivision edges. This is the input for the small squares and narrow strips in the accepted TeX proof. If there is time to begin the thickening, keep its geometric separation and positive-length contact intervals explicit. Do not redo the closed permutation or parity work, or replace the remaining contour construction with an equivalent open helper. Incorporate proved support in the active Lean proof and cite it in the NL proof where used.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
     "next_active": "PolygonalEulerRotation",
@@ -11,7 +11,7 @@
     "reset": "none",
     "reset_node": "",
     "difficulty_updates": {},
-    "allow_new_obligations": true,
+    "allow_new_obligations": false,
     "must_close_active": false,
     "authorized_node_ids": [
       "PolygonalEulerRotation"
@@ -20,18 +20,18 @@
     "work_style_hint": "restructure",
     "paper_focus_ranges": [
       {
-        "start_line": 510,
-        "end_line": 512,
-        "reason": "The manuscript's Euler-formula invocation that the geometric rotation count must justify."
+        "start_line": 511,
+        "end_line": 511,
+        "reason": "The Euler-formula use behind the remaining contour construction."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The paper uses Euler's formula to obtain the strict average-degree bound for a planar graph of girth at least five. The remaining work justifies the Euler face count from the existing plane-drawing witness; the combinatorial use of that count is already formalized."
+      "basis_summary": "The manuscript invokes Euler's formula to bound the average degree. The straight-segment subdivision prepares the boundary construction for that count and preserves the edge-minus-vertex difference, so the eventual count is for the original graph."
     }
   },
   "response": {
-    "allow_new_obligations": true,
+    "allow_new_obligations": false,
     "assumption_authoring_request": false,
     "audit_request": null,
     "authorized_nodes": [
@@ -41,10 +41,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Keep the PlanarFaceBound coarse anchor and work on PolygonalEulerRotation. Preserve its approved signature, the closed routing support, and PlaneDrawable. Start by factoring and proving the clipping step for the existing routed finite segment chain: take the first hit of the target closed square and then the last hit of the source closed square before it. A segment-by-segment parameterization lets the two contact positions be defined using extrema of closed subsets of compact intervals. Keep the intervening subchain in the same corridor, with only the two boundary contacts in the endpoint squares, including the case where both cuts lie in one segment. Use this closed result in the active proof or its support. Separate further stages at their actual mathematical interfaces: finite segment subdivision and simple-path extraction; polygonal ray-crossing parity; and the oriented boundary splice count and its identification with dart cycles. The approved TeX proof specifies these steps, including repeated visits to cut vertices and both sides of a bridge. New open obligations are only for distinct subclaims with detailed self-contained or explicitly cited NL proof, not for passing the whole Euler obligation to a new node. Update the active NL proof to cite any factored support it uses. Do not assume Euler's formula, Jordan separation, or a stronger planarity model.",
+    "comments": "Continue under PlanarFaceBound with only PolygonalEulerRotation authorized among existing nodes. Preserve its signature and the verified route, parity, splice, and dart-count supports. Close and wire in the straight-segment subdivision step from the existing cores witness: use original vertices plus edge-indexed copies of the finite core vertices, join each port radially to its endpoint center, and use the consecutive core segments as the other subdivision edges. Prove injectivity of the positions and that segments meet only at a shared endpoint, using corridor disjointness across edges, core simplicity, the closed-square contact clauses, and distinct boundary ports on distinct rays within each square. Retain the original-edge-to-subdivision-path data, connectivity, and the vertex/edge count relation: a core with n segments contributes n+1 new vertices and n+2 subdivision edges. This is the input for the small squares and narrow strips in the accepted TeX proof. If there is time to begin the thickening, keep its geometric separation and positive-length contact intervals explicit. Do not redo the closed permutation or parity work, or replace the remaining contour construction with an equivalent open helper. Incorporate proved support in the active Lean proof and cite it in the NL proof where used.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 36,
+    "cycle": 37,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -58,18 +58,18 @@
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 512,
-        "reason": "The manuscript's Euler-formula invocation that the geometric rotation count must justify.",
-        "start_line": 510
+        "end_line": 511,
+        "reason": "The Euler-formula use behind the remaining contour construction.",
+        "start_line": 511
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The paper uses Euler's formula to obtain the strict average-degree bound for a planar graph of girth at least five. The remaining work justifies the Euler face count from the existing plane-drawing witness; the combinatorial use of that count is already formalized.",
+      "basis_summary": "The manuscript invokes Euler's formula to bound the average degree. The straight-segment subdivision prepares the boundary construction for that count and preserves the edge-minus-vertex difference, so the eventual count is for the original graph.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "The planar decomposition made real progress: the routing from PlaneDrawable, the girth argument, and the final dart count are proved. PolygonalEulerRotation is the sole remaining Lean obligation, with correspondence and NL soundness passed. Its geometric subarguments warrant explicit support rather than a one-burst closure requirement.",
-    "request_id": 94,
+    "reason": "The nine new helpers are Lean-closed and isolate real steps of the accepted Euler argument. The remaining gap is the geometric realization of the contours. The already-proved clipped edge cores make the straight-segment subdivision a concrete next closure target without opening further obligations.",
+    "request_id": 99,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
@@ -79,5 +79,5 @@
     "task_blockers": [],
     "work_style_hint": "restructure"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_94_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_99_decision.context.json"
 }

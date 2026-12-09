@@ -1,0 +1,20 @@
+\begin{lemma}
+Let $D$ be closed in the plane, let $U$ be a subset of the plane, and
+suppose that $x\notin D$ and $y\in D$ are joined by a finite chain of
+segments in $U$. There is a point $c\in U\cap\partial D$ joined to $x$
+by a finite chain in $U$ all of whose points belonging to $D$ equal $c$.
+\end{lemma}
+\begin{proof}
+Read the segments in order from $x$. There is at least one, as $x\ne y$,
+and some segment hits $D$, since the last contains $y$. Keep all segments
+before the first one that hits $D$. The initial point $p$ of this first
+intersecting segment is outside $D$: it is either $x$ or the endpoint of
+a preceding segment disjoint from $D$. Parametrize the segment from $p$
+to its other end $q$ by $f(t)=(1-t)p+tq$ for $0\le t\le1$. The preimage
+of $D$ in this compact interval is closed and nonempty, hence has a
+smallest element $s$, and $s>0$. Then $c=f(s)$ lies in $D$ and is the
+limit of points $f(t)$ outside $D$ as $t$ increases to $s$. Thus $c$
+belongs to the boundary. Append $[p,c]=f([0,s])$ to the kept segments.
+It is contained in $[p,q]\subseteq U$ and has no point of $D$ other
+than $c$ by the choice of $s$.
+\end{proof}

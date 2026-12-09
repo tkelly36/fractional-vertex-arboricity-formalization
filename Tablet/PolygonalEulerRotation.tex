@@ -9,20 +9,16 @@ length at least two.
 \begin{proof}
 Use the squares, corridors and segment chains of \noderef{PolygonalEdgeRouting}.
 Here is how to obtain a polygonal embedding from this particular routing.
-Parametrize each finite segment chain in its given order. Its ports are
-distinct since the endpoint squares are disjoint. Stop at its first contact
-with the terminal closed square; before this stop take its last contact
-with the initial closed square. These extrema exist by closedness on compact
-intervals. The contacts are on the boundaries, since points immediately
-after the last contact and immediately before the first contact are outside.
-The intervening polygonal chain thus meets the endpoint squares only at its
-two ends and misses the other squares by the corridor condition.
-To erase self-intersections, subdivide the chain's segments at their endpoints,
-at isolated pairwise intersections, and at both endpoints of collinear
-overlaps; discard zero-length pieces and identify identical subsegments.
-This finite network has edges with disjoint interiors. The chain gives a
-walk in it between its two contacts; deleting portions between repeated
-vertices gives a simple path. The new path stays in the same corridor.
+Apply \noderef{RoutedChainClipping} to each edge. Its resulting chain
+lies in the same corridor and its only points in the endpoint squares
+are its two respective boundary contacts. These are distinct by square
+separation. The chain misses the other squares by the corridor condition.
+Apply \noderef{SimplePolygonalChainExtraction} with the allowable set
+equal to the corridor minus the two closed endpoint squares except for
+their respective contacts. The resulting segments meet this same
+constraint. They form a simple arc: all its vertices are distinct,
+and the only possible intersections of different segments are at
+common endpoints, which occur only for consecutive segments.
 Contacts from different paths at any one square are distinct, by corridor
 disjointness. Join each contact to the square's center by a radial segment.
 Their interiors lie in the open square; two different boundary points
@@ -58,7 +54,19 @@ the two long sides. The new boundary again consists of disjoint simple
 polygons: each boundary endpoint is joined to exactly one new side and
 there are no other intersections. The orientations with material to the
 left fit together, since the strip traverses each attached interval in
-the opposite direction to the old boundary. Add the strips of a spanning
+the opposite direction to the old boundary. To record the splice, mark
+each as yet unattached interval once, and each long side of an installed
+strip once. Initially every square has a mark, since the connected graph
+with an edge has no isolated vertex. Transfer the marks of the two
+attaching intervals to the long sides departing their respective squares.
+The directed side departing the first square now joins the old contour
+just after the second interval, and conversely, because on the strip
+the two intervals are traversed backwards. Thus on the set of marks
+precisely the two successors are exchanged. No unmarked contour is
+created: every changed contour contains a new long side and all others
+retain their marks. By \noderef{OrientedBoundarySplice} the oriented
+contour count goes down by one for different old contours and up by
+one for a common old contour. Add the strips of a spanning
 tree first (grow it from a vertex, joining a new vertex along an edge until
 connectivity leaves none outside). Each joins two distinct components and
 merges their boundary polygons to one. After these $|V(H)|-1$ strips there
@@ -67,19 +75,14 @@ one can pass from a square to the interior of an attached strip through the
 interior of its contact interval. Further strips preserve this connectivity.
 
 We justify why both attachments of each further strip are on the same
-old boundary polygon. For a simple closed polygon $C$ there is a locally
-constant parity on its complement which takes opposite values immediately
-across the interior of a side. To see this, choose coordinates in which
-the vertices have distinct heights. At a height not through a vertex,
-count modulo two the sides crossed by the horizontal ray to the right
-from the point. Away from $C$ the count is locally unchanged until the
-ray passes a vertex height. If the vertex is to the right of the ray's
-starting point, its two incident sides either replace one another or give
-two crossings on one side of that height and zero on the other. If the
-vertex is to the left, neither nearby crossing is counted. Thus the
-adjacent parities agree off $C$ and extend over the
-exceptional heights. Crossing a side transversely at a nonexceptional
-height toggles just that side.
+old boundary polygon. For a simple closed boundary polygon $C$ choose
+coordinates in which the vertices have distinct heights: exclude the
+finitely many vertical-axis directions orthogonal to vertex differences.
+Each side then has abscissa affine in height between its endpoints, and
+the side interiors are disjoint from the other sides.
+By \noderef{PolygonalRayCrossingParity}, parity is locally constant on
+the complement of $C$ and takes opposite values immediately to the left
+and right of a side at a nonvertex height.
 
 Let $C$ contain the first attaching interval. The interior of the old
 material has constant parity relative to $C$. Near a nonexceptional point
@@ -87,12 +90,8 @@ inside this interval, the interior of the new strip has the opposite
 parity; this holds on its entire interior since it is connected and misses
 $C$. If the second interval were on another boundary, a small ball about
 its midpoint missing $C$ would meet both interiors, contradicting their
-opposite parities. On a common oriented boundary write the two directed
-intervals as $A_0 A_1$ and $B_0 B_1$ in cyclic order. The remaining old
-pieces run from $A_1$ to $B_0$ and from $B_1$ to $A_0$. On the oriented
-strip the contact intervals run backwards, so the long sides run from
-$B_0$ to $A_1$ and from $A_0$ to $B_1$. Each old piece closes separately.
-The number of boundaries therefore increases by one per nontree strip.
+opposite parities. The common-contour case of the splice therefore
+increases the number of boundaries by one per nontree strip.
 Its final value is $1+(|E(H)|-|V(H)|+1)=2+|E|-|V|$.
 
 Finally trace these oriented boundaries. Each long side is traversed
@@ -106,9 +105,10 @@ edge and no isolated vertex. At a subdivision vertex the next attachment
 is the other of its two edges, so tracing through all bends identifies
 the traversals with the two darts of each original edge. In particular
 every contour traverses some original dart. On the original vertices take
-the cyclic orders just constructed; their union is $\rho$. Reversal and
-$\rho$ are permutations, so their composite $\sigma$ is a permutation.
-Its orbits are precisely the traces, one per boundary. A successor starts
-at the head of the preceding dart and so cannot fix that dart in a simple
-graph. Thus all the orbits enter $c(\sigma)$, proving the equality.
+the cyclic orders just constructed; their union is $\rho$. Index the
+nonempty cyclic lists by their contours. They list each original dart
+once and follow the successor $\rho(\bar d)$, so
+\noderef{OrientedContourDartCycles} gives the permutation $\sigma$
+and counts exactly these lists among its nontrivial cycles. The contour
+count above proves the equality.
 \end{proof}

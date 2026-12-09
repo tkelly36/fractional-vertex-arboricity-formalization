@@ -1,0 +1,20 @@
+\begin{lemma}
+For a finite family $F$ of straight segments in the plane (specified
+by ordered endpoint pairs) there is a finite set $M$ containing their
+endpoints such that each pair of segments has intersection either empty
+or a closed segment with both endpoints in $M$. The two endpoints of
+an intersection segment may coincide.
+\end{lemma}
+\begin{proof}
+For a pair with nonempty intersection, write the first segment as the
+image of $[0,1]$ under its affine parametrization $L$. Within $[0,1]$
+the preimage of the second segment is closed, since that segment is a
+continuous image of a compact interval in the plane, hence closed.
+This preimage is convex, since the second segment is convex and $L$ is
+affine. It is nonempty, so has a least and a greatest parameter $s,t$
+by compactness, and contains all of $[s,t]$ by convexity. Its image is
+therefore $[L(s),L(t)]$, precisely the intersection. This also works
+for constant parametrizations. Take all the original endpoints and both
+endpoints just obtained for each intersecting pair. There are finitely
+many pairs, so this gives the required finite set.
+\end{proof}

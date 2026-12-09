@@ -1,0 +1,28 @@
+\begin{lemma}
+In a polygonal edge routing, let an edge $e$ be oriented $u\to v$.
+There are contacts $a,b$ on the boundaries of the respective closed
+vertex squares $D_u,D_v$ and a finite segment chain from $a$ to $b$
+in the corridor $U_e$. Every point of the chain in $D_u$ equals $a$,
+and every point of the chain in $D_v$ equals $b$.
+\end{lemma}
+\begin{proof}
+By \noderef{PolygonalEdgeRouting} the ports lie on their respective
+squares and are joined in $U_e$ by a finite segment chain. The centers
+of the two squares are farther apart than the sum of their radii
+($u\ne v$ since the graph has no loops), so the triangle inequality
+makes the squares disjoint.
+Apply \noderef{SegmentChainFirstContact} to this chain and $D_v$:
+the source port is outside $D_v$ and the target port lies in it.
+The resulting chain ends at $b\in\partial D_v$ and lies in
+$U'=U_e\cap((\mathbb R^2\setminus D_v)\cup\{b\})$.
+Read it backwards from $b$, which is outside $D_u$, to the source port
+in $D_u$. Apply \noderef{SegmentChainFirstContact} in $U'$ to $D_u$,
+obtaining $a\in\partial D_u$. Reverse the resulting chain. Its points
+are still in $U'$ and only $a$ can belong to $D_u$. Concretely, in
+each direction one scans to the first intersecting segment and retains
+it up to the minimum of the nonempty closed set of contact parameters
+in $[0,1]$. The backward scan on the retained prefix therefore takes
+the last source contact before the first target contact. If both fall
+on one segment, this scan starts at the new endpoint of the already
+shortened segment, so it retains exactly the portion between the cuts.
+\end{proof}

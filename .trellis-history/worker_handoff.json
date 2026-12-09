@@ -1,11 +1,11 @@
 {
   "raw": {
     "outcome": "valid",
-    "summary": "Closed PacketRealization using disjoint open intervals with rational packet weights as their lengths. Finite additivity and the unit marginals give measure one at each vertex; every color fiber is a packet forest or is empty.",
-    "comments": "Only the Lean proof body changed. The existing statement, imports, TeX, and exact-packet-palette deviation are unchanged.",
+    "summary": "Closed Discharging from charge conservation and the local transfer rules. The proof counts degree-two and effective neighbors, bounds outgoing charge, and extracts the required configurations from a vertex of negative final charge.",
+    "comments": "Only the Lean proof body changed. The original statement, TeX, and support graph are preserved, with no new obligations.",
     "target_claim_updates": {},
-    "difficulty_updates": {},
-    "deleted_nodes": []
+    "deleted_nodes": [],
+    "difficulty_updates": {}
   },
   "response": {
     "acceptance_check_passed": true,
@@ -15,8 +15,8 @@
     "authored_citation_locator": "",
     "authored_claim_class": "",
     "authored_rust_justification": "",
-    "comments": "Only the Lean proof body changed. The existing statement, imports, TeX, and exact-packet-palette deviation are unchanged.",
-    "cycle": 23,
+    "comments": "Only the Lean proof body changed. The original statement, TeX, and support graph are preserved, with no new obligations.",
+    "cycle": 24,
     "deleted_nodes": [],
     "dep_updates": {},
     "deterministic_rejection_reasons": [],
@@ -28,9 +28,513 @@
     "local_closure_revalidation": {
       "refreshed": [
         [
+          "Discharging",
+          {
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-24",
+            "active_decl_hash": "cc9208f64b2f50a59fae26fcd3e43d6ed9b8d9ede21336e68882187d9d4c5aaf",
+            "active_statement_hash": "ac31299ae9b7a71d82269938010df8b7ef2a0226ca6bddca924b78a1b32b0ed6",
+            "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
+            "axcheck_status": "Agreed",
+            "boundary_theorems": {},
+            "checker_script_hash": "c8e4a03273e23b9a8f2e141020652a4e0b7b0a8ab0883366ea9d031ca3f37aa1",
+            "closure_version": "patch_c_v1",
+            "kernel_axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "kernel_semantic_hashes": {
+              "ChargeConservation": "{\"own_tex\":\"c46b62ee7ea6ff4a9f8c6aeabb31a2350058b5d75a682a3a3e43a35a3a111a1e\",\"lean_semantic_closure\":\"cb7b3b99491efb9061920cf73642364a6754bb957f6c692e65f9c890e4c5db50\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"FinalCharge\":\"fb9d2ce4b8e55ce90e9147a2ff6ebe1f470a7a15dc115924adab2e6c3a130742\",\"LightVertex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"FinalCharge\",\"LightVertex\"],\"preamble_tex\":\"\"}",
+              "EffectiveDegree": "{\"own_tex\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"lean_semantic_closure\":\"34652e68431077f1e725e4c04510718a48b9dfaed7ead0b0f9127fcdd19fae3e\",\"preamble_tex\":\"\"}",
+              "FinalCharge": "{\"own_tex\":\"fb9d2ce4b8e55ce90e9147a2ff6ebe1f470a7a15dc115924adab2e6c3a130742\",\"lean_semantic_closure\":\"e060aab9d40079c80bf299fa8d7bfc8bff460b0ac2650954489fee3093e1d28b\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"LightVertex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"LightVertex\"],\"preamble_tex\":\"\"}",
+              "LightVertex": "{\"own_tex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\",\"lean_semantic_closure\":\"b23a6cdb978ef8b6cc47cbf58e26bdff64bbff3442839a00e1dbce7dd2ea8a19\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\"],\"preamble_tex\":\"\"}"
+            },
+            "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
+            "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
+            "lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+            "node": "Discharging",
+            "node_certificate": {
+              "artifact_bundle": [
+                {
+                  "level": "exported",
+                  "sha256": "1597cc16d938d5b0cf7585f7998fd171ef7abbca388240df4c6e2da8f7f8957f",
+                  "size_bytes": 524808
+                }
+              ],
+              "artifact_bundle_root": "ffb30562a93418909aea3a840166565652df0d47374f113db424064b2c5fb0ef",
+              "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
+              "build_root": "3eb380a603cc6732678c443038a0730a66f74e34ea51e17f0efd99af93bf2eb5",
+              "certified_node_root": "5fd36a9615f4b7a3888176261aa2bb525f0ca6d021805e556d78643da0013d62",
+              "declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "Discharging"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_10"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_11"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_12"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_13"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_14"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_3"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_4"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_6"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_7"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_8"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_9"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FinalCharge.congr_simp"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "LightVertex.congr_simp"
+                }
+              ],
+              "declaration_manifest_root": "02238858c1d1a21bfc813b8b0524e394e7a7d45f7ee6cb611e105d849a14f6b9",
+              "dependency_certificate_roots": {
+                "ChargeConservation": "f7186343fa8bf6d1339ba33d4e003670b80f7817cc3ee93af65ee04a59e009e2",
+                "EffectiveDegree": "8bf9a8e629b235cdea33ece89f556afad1befc1c49947784b409b831765fc1dc",
+                "FinalCharge": "d5e5e641f1d453f3009849b82d71aa5ac16f9b50ac8a511def45c608cefc37f9",
+                "LightVertex": "28d3b1f3b0fc7fd023932369a1f4df70de7a44bd927415eb0543a6dcee823491"
+              },
+              "exact_use_witnesses": [
+                {
+                  "consumer": "Discharging",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "962246cf5cb5d81776a792ea65856b8d80c0d63ee50bbd61e2ef018e34334f09",
+                  "owner": "ChargeConservation",
+                  "owner_root": "f7186343fa8bf6d1339ba33d4e003670b80f7817cc3ee93af65ee04a59e009e2",
+                  "reached_declaration": "ChargeConservation",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "Discharging",
+                  "declaration_kind": "definition",
+                  "membership_witness": "65240881c2c4ef0f5151099963604efbcbc6ffb4183c8d80e0475f51ccfb24ad",
+                  "owner": "EffectiveDegree",
+                  "owner_root": "8bf9a8e629b235cdea33ece89f556afad1befc1c49947784b409b831765fc1dc",
+                  "reached_declaration": "EffectiveDegree",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "Discharging",
+                  "declaration_kind": "definition",
+                  "membership_witness": "cb344f5721c06bbbef4cab27b7db40e8b1410ea831ba5dabad02954da73a8131",
+                  "owner": "FinalCharge",
+                  "owner_root": "d5e5e641f1d453f3009849b82d71aa5ac16f9b50ac8a511def45c608cefc37f9",
+                  "reached_declaration": "FinalCharge",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "Discharging",
+                  "declaration_kind": "definition",
+                  "membership_witness": "0d9251298e1682226622086454fc00249c6022ac8b452588a40bd630d1e4f8d0",
+                  "owner": "LightVertex",
+                  "owner_root": "28d3b1f3b0fc7fd023932369a1f4df70de7a44bd927415eb0543a6dcee823491",
+                  "reached_declaration": "LightVertex",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                }
+              ],
+              "local_module_root": "671a61cd5d7e0b504578c9214292e837068324d7f80daef6dee3cf0009048bc9",
+              "logic_root": "35141455b28765ef9eb9f64f483ec8c77fcc9346fbc9a78329651eecd8b28a85",
+              "module_name": "Tablet.Discharging",
+              "module_owner": false,
+              "node": "Discharging",
+              "observed_declaration_uses": [
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ChargeConservation",
+                  "reached_declaration": "ChargeConservation",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "EffectiveDegree",
+                  "reached_declaration": "EffectiveDegree",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "FinalCharge",
+                  "reached_declaration": "FinalCharge",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "LightVertex",
+                  "reached_declaration": "LightVertex",
+                  "visibility": "exported"
+                }
+              ],
+              "principal_declaration": "Discharging",
+              "semantic_root": "1f4c4b9d5c20fb93dc01dcf6cf6abb630ff9e540554147a99618273b165015d1",
+              "source_sha256": "cc9208f64b2f50a59fae26fcd3e43d6ed9b8d9ede21336e68882187d9d4c5aaf",
+              "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
+              "version": "node-certificate-v2",
+              "visibility_manifest_roots": {
+                "exported": "3601d78f8effa175b240d814981503c9bf32b540102c17b1a3f61cad83026b3c"
+              },
+              "visibility_manifests": [
+                {
+                  "declarations": [
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_1"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_10"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_11"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_12"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_13"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_14"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_3"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_4"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_6"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_7"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_8"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_9"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FinalCharge.congr_simp"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "LightVertex.congr_simp"
+                    }
+                  ],
+                  "level": "exported"
+                }
+              ]
+            },
+            "node_certificate_evidence": {
+              "artifact_bundle": [
+                {
+                  "level": "exported",
+                  "sha256": "1597cc16d938d5b0cf7585f7998fd171ef7abbca388240df4c6e2da8f7f8957f",
+                  "size_bytes": 524808
+                }
+              ],
+              "declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "Discharging"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_10"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_11"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_12"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_13"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_14"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_3"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_4"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_6"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_7"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_8"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_9"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FinalCharge.congr_simp"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "LightVertex.congr_simp"
+                }
+              ],
+              "direct_imports": [
+                "Init",
+                "Tablet.ChargeConservation"
+              ],
+              "exact_declaration_uses": [
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "ChargeConservation",
+                  "reached_declaration": "ChargeConservation",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "EffectiveDegree",
+                  "reached_declaration": "EffectiveDegree",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "FinalCharge",
+                  "reached_declaration": "FinalCharge",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "LightVertex",
+                  "reached_declaration": "LightVertex",
+                  "visibility": "exported"
+                }
+              ],
+              "premise_owners": [],
+              "principal_declaration": "Discharging",
+              "replay_declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "Discharging"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_10"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_11"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_12"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_13"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_14"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_3"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_4"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_6"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_7"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_8"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "Discharging._proof_1_9"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FinalCharge.congr_simp"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "LightVertex.congr_simp"
+                }
+              ],
+              "source_sha256": "cc9208f64b2f50a59fae26fcd3e43d6ed9b8d9ede21336e68882187d9d4c5aaf",
+              "visibility_manifests": [
+                {
+                  "declarations": [
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_1"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_10"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_11"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_12"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_13"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_14"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_3"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_4"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_6"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_7"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_8"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "Discharging._proof_1_9"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FinalCharge.congr_simp"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "LightVertex.congr_simp"
+                    }
+                  ],
+                  "level": "exported"
+                }
+              ]
+            },
+            "preamble_hash": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
+            "seed_support_definition_deps": {},
+            "seed_support_evidence_root": null,
+            "seed_support_file_hashes": {},
+            "strict_definition_deps": {
+              "EffectiveDegree": "e63e734ae06e3728",
+              "FinalCharge": "536342f262aebb49",
+              "LightVertex": "5f6699df65b4fbe2"
+            },
+            "strict_theorem_deps": {
+              "ChargeConservation": "2bd7dbc83ca3e0f5"
+            },
+            "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          }
+        ],
+        [
           "MainTheorem",
           {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-23",
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-24",
             "active_decl_hash": "5ecd043242dfeeaad47af7c49e58dd086cdd8cdb7d81ac8e0f7c7764f7faf180",
             "active_statement_hash": "39945b35c6e2cffd614c13453c42841dfd27169bf699cd9c9c95c1b202b42524",
             "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
@@ -74,8 +578,8 @@
               ],
               "artifact_bundle_root": "93f80dc13bc79df4ecd631f20f824b8ab709351962842ca0bff658bf00a91cb7",
               "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "f3ffcc261dbc13d4dabe294225336ea6c558827e6c25ed9bc976dde459fa7adc",
-              "certified_node_root": "eef63f5cf6ec1143c30a65bc0339605c4ab8c9e4a734b41eab868b4501840122",
+              "build_root": "b0e463f77e194c76577fb270099d28bdb08473b90adb6631752b4c65b02a51b9",
+              "certified_node_root": "63114dcf07a54140c782d6ec65455b905c2da53391fe7ce33627f97b044a773c",
               "declaration_manifest": [
                 {
                   "kind": "theorem",
@@ -92,7 +596,7 @@
               ],
               "declaration_manifest_root": "5ea742a89e97bd4a4174c2776256c99ac229d2d28b0973d7854b7e5721ed80ab",
               "dependency_certificate_roots": {
-                "Discharging": "2dd403a27c1eb0e9b2422d2c60f5c2fee77eda2be74bb33e74e3d638e2646d13",
+                "Discharging": "5fd36a9615f4b7a3888176261aa2bb525f0ca6d021805e556d78643da0013d62",
                 "EffectiveDegree": "8bf9a8e629b235cdea33ece89f556afad1befc1c49947784b409b831765fc1dc",
                 "ForestPackets": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
                 "FractionalArborization": "6667bcabf53e94c11bdd4dedfd3de1764d7137a06c116852854d0aa932e7cf00",
@@ -112,9 +616,9 @@
                 {
                   "consumer": "MainTheorem",
                   "declaration_kind": "theorem",
-                  "membership_witness": "71ff66af1b611157f5eb863d36fd0ee30f22909e5e4d1c95d3be5ea9bc005f8f",
+                  "membership_witness": "f1224638b914a5501ade32d505558e50978f232757d3a88a69480682b96c9cfa",
                   "owner": "Discharging",
-                  "owner_root": "2dd403a27c1eb0e9b2422d2c60f5c2fee77eda2be74bb33e74e3d638e2646d13",
+                  "owner_root": "5fd36a9615f4b7a3888176261aa2bb525f0ca6d021805e556d78643da0013d62",
                   "reached_declaration": "Discharging",
                   "semantics": "principal_assumption",
                   "visibility": "exported"
@@ -261,7 +765,7 @@
                 }
               ],
               "local_module_root": "8ca160e5b4c3a734890f6acc27ed0428d5fd5fb5d6cf785a9e5c93577730c7ae",
-              "logic_root": "1aa46faf9cee1ebc9a2260b5ad88edc965f722157afb18906da8e1795715cd9f",
+              "logic_root": "a8b17e0a829c2c2dfddfc7e86b6d47dad96deddbb7fb4ad6c3da70f3c565f1f2",
               "module_name": "Tablet.MainTheorem",
               "module_owner": false,
               "node": "MainTheorem",
@@ -576,381 +1080,6 @@
             },
             "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
           }
-        ],
-        [
-          "PacketRealization",
-          {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-23",
-            "active_decl_hash": "19c551019917757ab09baee4f2cba944f1c3a1ecf889e39b875eae26c2722136",
-            "active_statement_hash": "512a3a05192dacc6ea059eb2c439684b72eeb5d5b34cde7e5611e9cadc0c70df",
-            "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
-            "axcheck_status": "Agreed",
-            "boundary_theorems": {},
-            "checker_script_hash": "c8e4a03273e23b9a8f2e141020652a4e0b7b0a8ab0883366ea9d031ca3f37aa1",
-            "closure_version": "patch_c_v1",
-            "kernel_axioms": [
-              "Classical.choice",
-              "Quot.sound",
-              "propext"
-            ],
-            "kernel_semantic_hashes": {
-              "ForestPackets": "{\"own_tex\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"lean_semantic_closure\":\"0c23a4658114b793ad790d469c8f433e23979f82a38b52fbeaaeaf195c360258\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"PacketMass\"],\"preamble_tex\":\"\"}",
-              "FractionalArborization": "{\"own_tex\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\",\"lean_semantic_closure\":\"9c4efcb167fb84e1f71545ea5f45ec729a6c6ea52936058bbf7415e46f6a986e\",\"preamble_tex\":\"\"}",
-              "PacketMass": "{\"own_tex\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"lean_semantic_closure\":\"dd98ef9903d7f01cf44c75322c19ddcebb27734f7bb01bdd38269779d69e94ab\",\"preamble_tex\":\"\"}"
-            },
-            "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
-            "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
-            "lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
-            "node": "PacketRealization",
-            "node_certificate": {
-              "artifact_bundle": [
-                {
-                  "level": "exported",
-                  "sha256": "f41c76a35c6ecd99c5a6a8e943eea7248ab684ccc120285dc00303fdb88ced76",
-                  "size_bytes": 142336
-                }
-              ],
-              "artifact_bundle_root": "4414903ce11d03c0a7b5cfa5e69d803b2c4f5ea55c7db0722df33e3d9f24f7f9",
-              "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "1835e684168d31d384cf5206c8eca6165abb2ce43a6592bc782320821b66e786",
-              "certified_node_root": "d6f68506f3e46c6a3cf07c425af15fc7c7759660e018bc7a2e9721e3d4ab0a48",
-              "declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "PacketMass.eq_1"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "PacketRealization"
-                }
-              ],
-              "declaration_manifest_root": "36a83e2108331c68da210546a666751984acc67f8a1192b60dcb10e38ff11497",
-              "dependency_certificate_roots": {
-                "ForestPackets": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                "FractionalArborization": "6667bcabf53e94c11bdd4dedfd3de1764d7137a06c116852854d0aa932e7cf00",
-                "PacketMass": "c6cf9bdadb6c66f3a44f989478a3de1a4fbb1e3978d32f7ba90a6a3c0daeeb59"
-              },
-              "exact_use_witnesses": [
-                {
-                  "consumer": "PacketRealization",
-                  "declaration_kind": "inductive",
-                  "membership_witness": "c72a8c69f9d4c99cd7fff7ec7f588a9bc3a27c45e14043dcf0d3c7b036ba2a24",
-                  "owner": "ForestPackets",
-                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                  "reached_declaration": "ForestPackets",
-                  "semantics": "principal_assumption",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PacketRealization",
-                  "declaration_kind": "definition",
-                  "membership_witness": "93fae932fb6d8a0542321025c4f16e593ad4644d83b4c1d7a74e184d16df1cdf",
-                  "owner": "ForestPackets",
-                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                  "reached_declaration": "ForestPackets.active",
-                  "semantics": "semantic_definition_use",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PacketRealization",
-                  "declaration_kind": "theorem",
-                  "membership_witness": "6cbc4547a737fac5a85a7f40ce9e734b302de5f09ac1efb010cbe04577cfaaae",
-                  "owner": "ForestPackets",
-                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                  "reached_declaration": "ForestPackets.forest",
-                  "semantics": "certified_module_use",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PacketRealization",
-                  "declaration_kind": "theorem",
-                  "membership_witness": "aba0f6aabe6a38966f74169d3ccfd14728d02a53206f237baeee7813dc737b96",
-                  "owner": "ForestPackets",
-                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                  "reached_declaration": "ForestPackets.marginal",
-                  "semantics": "certified_module_use",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PacketRealization",
-                  "declaration_kind": "definition",
-                  "membership_witness": "35a7a0eb13c1266fec7db6c6c1f5804790bdf959fa228482b86eae70a95777a9",
-                  "owner": "ForestPackets",
-                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                  "reached_declaration": "ForestPackets.n",
-                  "semantics": "semantic_definition_use",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PacketRealization",
-                  "declaration_kind": "theorem",
-                  "membership_witness": "983ea1dbdbfe931acf54010c8311e5b8fd1e43c65d8fdac325bfd2fba9a238b5",
-                  "owner": "ForestPackets",
-                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                  "reached_declaration": "ForestPackets.nonneg",
-                  "semantics": "certified_module_use",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PacketRealization",
-                  "declaration_kind": "theorem",
-                  "membership_witness": "7fa13a2508379f883810368955cde36323466b81c480aca7839f34b2780ac79a",
-                  "owner": "ForestPackets",
-                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                  "reached_declaration": "ForestPackets.total",
-                  "semantics": "certified_module_use",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PacketRealization",
-                  "declaration_kind": "definition",
-                  "membership_witness": "0866230028aa7b6d5f740555dc6a46f66929faa1ad97c0bdfdbf3b7cb4a27a6b",
-                  "owner": "ForestPackets",
-                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
-                  "reached_declaration": "ForestPackets.weight",
-                  "semantics": "semantic_definition_use",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PacketRealization",
-                  "declaration_kind": "definition",
-                  "membership_witness": "5f1c73ea24ede16a4df0e87af0aa2faae31ee82f168fc14dd4090de3e86652c0",
-                  "owner": "FractionalArborization",
-                  "owner_root": "6667bcabf53e94c11bdd4dedfd3de1764d7137a06c116852854d0aa932e7cf00",
-                  "reached_declaration": "FractionalArborization",
-                  "semantics": "principal_assumption",
-                  "visibility": "exported"
-                },
-                {
-                  "consumer": "PacketRealization",
-                  "declaration_kind": "definition",
-                  "membership_witness": "5472ff2364aa7e42f53313b8d97d0e331658ab4746424dee2c66fa219d840456",
-                  "owner": "PacketMass",
-                  "owner_root": "c6cf9bdadb6c66f3a44f989478a3de1a4fbb1e3978d32f7ba90a6a3c0daeeb59",
-                  "reached_declaration": "PacketMass",
-                  "semantics": "principal_assumption",
-                  "visibility": "exported"
-                }
-              ],
-              "local_module_root": "6eace7617202e4e026d2636893159977d400689c1395491e380c2028ab31016e",
-              "logic_root": "c2a4153667bfe954b031847c12b6919cbf2ca4a2a635666da23ac281f72485a1",
-              "module_name": "Tablet.PacketRealization",
-              "module_owner": false,
-              "node": "PacketRealization",
-              "observed_declaration_uses": [
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.active",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "theorem",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.forest",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "theorem",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.marginal",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.n",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "theorem",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.nonneg",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "theorem",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.total",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.weight",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "inductive",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "FractionalArborization",
-                  "reached_declaration": "FractionalArborization",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PacketMass",
-                  "reached_declaration": "PacketMass",
-                  "visibility": "exported"
-                }
-              ],
-              "principal_declaration": "PacketRealization",
-              "semantic_root": "7b1f8f91dc058870a7eeb8818a1f780186439fc243e69686df6fc4bab65b2643",
-              "source_sha256": "19c551019917757ab09baee4f2cba944f1c3a1ecf889e39b875eae26c2722136",
-              "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
-              "version": "node-certificate-v2",
-              "visibility_manifest_roots": {
-                "exported": "f88c66c597f066aa299e4700629848bf795b2ba1371abb8dd844d97fba85b41d"
-              },
-              "visibility_manifests": [
-                {
-                  "declarations": [
-                    {
-                      "kind": "theorem",
-                      "name": "PacketMass.eq_1"
-                    },
-                    {
-                      "kind": "theorem",
-                      "name": "PacketRealization"
-                    }
-                  ],
-                  "level": "exported"
-                }
-              ]
-            },
-            "node_certificate_evidence": {
-              "artifact_bundle": [
-                {
-                  "level": "exported",
-                  "sha256": "f41c76a35c6ecd99c5a6a8e943eea7248ab684ccc120285dc00303fdb88ced76",
-                  "size_bytes": 142336
-                }
-              ],
-              "declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "PacketMass.eq_1"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "PacketRealization"
-                }
-              ],
-              "direct_imports": [
-                "Init",
-                "Tablet.ForestPackets",
-                "Tablet.FractionalArborization"
-              ],
-              "exact_declaration_uses": [
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.active",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "theorem",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.forest",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "theorem",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.marginal",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.n",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "theorem",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.nonneg",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "theorem",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.total",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets.weight",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "inductive",
-                  "owner": "ForestPackets",
-                  "reached_declaration": "ForestPackets",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "FractionalArborization",
-                  "reached_declaration": "FractionalArborization",
-                  "visibility": "exported"
-                },
-                {
-                  "declaration_kind": "definition",
-                  "owner": "PacketMass",
-                  "reached_declaration": "PacketMass",
-                  "visibility": "exported"
-                }
-              ],
-              "premise_owners": [],
-              "principal_declaration": "PacketRealization",
-              "replay_declaration_manifest": [
-                {
-                  "kind": "theorem",
-                  "name": "PacketMass.eq_1"
-                },
-                {
-                  "kind": "theorem",
-                  "name": "PacketRealization"
-                }
-              ],
-              "source_sha256": "19c551019917757ab09baee4f2cba944f1c3a1ecf889e39b875eae26c2722136",
-              "visibility_manifests": [
-                {
-                  "declarations": [
-                    {
-                      "kind": "theorem",
-                      "name": "PacketMass.eq_1"
-                    },
-                    {
-                      "kind": "theorem",
-                      "name": "PacketRealization"
-                    }
-                  ],
-                  "level": "exported"
-                }
-              ]
-            },
-            "preamble_hash": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
-            "seed_support_definition_deps": {},
-            "seed_support_evidence_root": null,
-            "seed_support_file_hashes": {},
-            "strict_definition_deps": {
-              "ForestPackets": "62daf633ef511df5",
-              "FractionalArborization": "12037ddc2347b1b4",
-              "PacketMass": "54ce609366e91214"
-            },
-            "strict_theorem_deps": {
-              "ForestPackets": "39b6ba69fbaab6ca"
-            },
-            "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
-          }
         ]
       ],
       "still_unverified": []
@@ -961,7 +1090,7 @@
     "outcome": "Valid",
     "proof_node_updates": {},
     "protected_semantic_change_nodes": [],
-    "request_id": 63,
+    "request_id": 65,
     "snapshot": {
       "corr_current_fingerprints": {
         "ArmNormalization": "{\"own_tex\":\"afc3b1882110be6fc63e3f17ab26251a97aa43b161a2246be46d56e79d096cce\",\"lean_semantic_closure\":\"af238f201bc74413979e7071a715f8ac0f959dd34e70be7f25d9366003d3ad41\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
@@ -1015,7 +1144,6 @@
       },
       "open_nodes": [
         "ArmNormalization",
-        "Discharging",
         "PathCoverage",
         "PathGluing",
         "PathJointLists",
@@ -1495,7 +1623,7 @@
     "staged_assumption_lean_statement": "",
     "staged_assumption_nl_statement": "",
     "status": "Ok",
-    "summary": "Closed PacketRealization using disjoint open intervals with rational packet weights as their lengths. Finite additivity and the unit marginals give measure one at each vertex; every color fiber is a packet forest or is empty.",
+    "summary": "Closed Discharging from charge conservation and the local transfer rules. The proof counts degree-two and effective neighbors, bounds outgoing charge, and extracts the required configurations from a vertex of negative final charge.",
     "target_claim_updates": {},
     "transport_failure": false,
     "under_model_disproof": "",
@@ -1507,7 +1635,7 @@
     "ArmNormalization.tex": "dbbf53932e41d02ff7b2b054426d21dd804b646537c1b669860401e09b0fa893",
     "ChargeConservation.lean": "12dabd2cd296ca39ba201fbdf3f24075aa657c0175786d9a7c1b3d92bf20d57c",
     "ChargeConservation.tex": "a8a028f9f7b0345aff897d730d0ddcb34f7514912182f1df0b9284af2cfd35a6",
-    "Discharging.lean": "1116f74f1595ffd32b276d90da44e8e0978d5369d635436487f4075d74baf149",
+    "Discharging.lean": "cc9208f64b2f50a59fae26fcd3e43d6ed9b8d9ede21336e68882187d9d4c5aaf",
     "Discharging.tex": "723bcb0be8d8bfb07c67e0c7eff24d3e4cdce7bc0a24eda4e7105a5f3373f79d",
     "EffectiveDegree.lean": "d782fd461246d66ece236ab0856bf96f04ebf1a76d785402c6c6978d8b19b7aa",
     "EffectiveDegree.tex": "ed2ffa359f7560d89fb688560204dcc93efe1b0b844265c58b80b8bca1bfbeed",
@@ -1519,7 +1647,7 @@
     "FractionalArborization.tex": "63b95b9d87bd07b5d06c0f532ed2174281eefc0c834ef86f3317f53986427ac9",
     "FractionalVertexArboricity.lean": "5d492ad331fdde0ffb75a6ae41d80a2b4c4ca9f31a24223242dd8d623d90f115",
     "FractionalVertexArboricity.tex": "98f5a554fc84b91a6dde4bba9fa2c8d3648a4ef7c89e7bb8004669d1ebd37c6a",
-    "INDEX.md": "e729384b1e4a1af6230efa9618d0edb126a23bcd1317f1244148dc1cd248ad0b",
+    "INDEX.md": "bc3b414764d85313d28c9e439bf28e7f3780ad3dae184e1502a7e9e3e124db95",
     "InducedPlanarGirth.lean": "1c2fdf1271119bc76dc8857cdf7214fadec44f67c5fc00fcd92995343a93d9b4",
     "InducedPlanarGirth.tex": "519671f355fd75e9c5a6bba7240025a8923e79ad8c0613b48e4b5c6d211bb435",
     "LightPathConfiguration.lean": "2266f997a717be7bccf04e74b3a162d566328b9d5703e2c03b355ce55a6d91c1",
@@ -1566,7 +1694,7 @@
     "PlaneDrawable.tex": "477464db89cc5ff437bbc74826a710d7800b13b066cc8368d178f9024c34b4a6",
     "Preamble.lean": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
     "Preamble.tex": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "README.md": "9eabcd391c2c1c6ace92ace2bcc5387485bb134a62faa68f8d8f8cda6202b2ed",
+    "README.md": "a423ba20ec6089f72a5987f857c2b9804ca37ea622c09ecdbb726d791c084c0e",
     "StarConfiguration.lean": "3448ced841f099e65144469762be91bea93d6e1e1c06537dd4ffb0633aef15c9",
     "StarConfiguration.tex": "d070fa50cda8ce4b80ab8034a84c7c83924f3a3bf7fc202d16de9b2abfa8bbeb",
     "StarCoverage.lean": "ffed2e5c6e9ac25d03b1b56398a5e0d01e059fea5d2012201834b7c4a5ab1e48",
@@ -1604,7 +1732,7 @@
       },
       "Discharging.lean": {
         "kind": "file",
-        "sha256": "1116f74f1595ffd32b276d90da44e8e0978d5369d635436487f4075d74baf149"
+        "sha256": "cc9208f64b2f50a59fae26fcd3e43d6ed9b8d9ede21336e68882187d9d4c5aaf"
       },
       "Discharging.tex": {
         "kind": "file",
@@ -1652,7 +1780,7 @@
       },
       "INDEX.md": {
         "kind": "file",
-        "sha256": "e729384b1e4a1af6230efa9618d0edb126a23bcd1317f1244148dc1cd248ad0b"
+        "sha256": "bc3b414764d85313d28c9e439bf28e7f3780ad3dae184e1502a7e9e3e124db95"
       },
       "InducedPlanarGirth.lean": {
         "kind": "file",
@@ -1840,7 +1968,7 @@
       },
       "README.md": {
         "kind": "file",
-        "sha256": "9eabcd391c2c1c6ace92ace2bcc5387485bb134a62faa68f8d8f8cda6202b2ed"
+        "sha256": "a423ba20ec6089f72a5987f857c2b9804ca37ea622c09ecdbb726d791c084c0e"
       },
       "StarConfiguration.lean": {
         "kind": "file",
@@ -1918,7 +2046,7 @@
       }
     }
   },
-  "acceptance_context_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/private/trellis_worker_63_result.acceptance.json",
+  "acceptance_context_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/private/trellis_worker_65_result.acceptance.json",
   "authoritative_repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/supervisor/repo",
   "errors": [],
   "validation_errors": [],

@@ -1,12 +1,12 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "PacketRealization closed by a direct proof with no new obligations or statement changes. Advance the coarse anchor to Discharging, which has no open proof dependencies and supplies the four configuration cases used by MainTheorem.",
-    "comments": "Close Discharging in the Lean proof body. Use ChargeConservation and the strict degree-sum inequality (cast once to integers) to choose a vertex of negative final charge. After excluding degrees at most one, split its neighbor finset by degree two versus effective neighbors: if d is its degree and r the degree-two count, the effective count is d-r. Expand FinalCharge once, then use local inequalities for nonnegative incoming charge, outgoing charge at most 4d or 4r+(d-r), and outgoing charge exactly 4r when light. These bounds give d <= 9 and handle degrees 4, 5, and 6 through 9 by arithmetic. For degree two, the incoming sum is exactly eight; for degree three with no degree-two neighbor, the vertex is light and its incoming sum counts heavy neighbors. Use complementary filter cardinalities and Finset.one_lt_card for two distinct light neighbors in the latter case. Preserve the existing statements and support graph; no new proof obligations are needed.",
+    "reason": "Discharging is closed by a direct proof with unchanged statements and imports. StarGluing has no open prerequisites and is the compatibility step needed by StarLists and the star reduction, which also supports PathReduction.",
+    "comments": "Close StarGluing locally. Map a hypothetical cycle from the induced graph to G using the induced embedding. If its support contains no leaf, re-induce on W or insert c W as appropriate, as in the map/induce argument in PacketMinDegree (a proof pattern, not a new import). If it contains a leaf u, Walk.IsCycle.ncard_neighborSet_toSubgraph_eq_two gives exactly two neighbors in the cycle subgraph. Its cycle neighbor set is contained in {c, far u}, so the sets are equal; far u lies in W and u is marked. At c the cycle has a second neighbor distinct from u. If it is in W, then c is marked and the edge cu contradicts OffshootMask. Otherwise it is another leaf in A, marked by the same two-neighbor argument; the path through c contradicts OffshootMask. Keep these adjacency and reachability steps inside the proof body and preserve the existing statements and imports.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "next_active": "Discharging",
-    "next_active_coarse": "Discharging",
+    "next_active": "StarGluing",
+    "next_active_coarse": "StarGluing",
     "next_mode": "local",
     "reset": "none",
     "reset_node": "",
@@ -17,14 +17,14 @@
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "start_line": 486,
-        "end_line": 506,
-        "reason": "Charge transfers, the negative vertex, and the degree cases that produce the four outcomes."
+        "start_line": 305,
+        "end_line": 311,
+        "reason": "The star's availability and offshoot marks, and the compatibility step they are meant to justify."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The manuscript conserves total charge and then analyzes a negative vertex by degree. The Tablet uses six times those charges: initial charge 6d-20 and transfers 4 and 1. The same degree cases apply with integer sums."
+      "basis_summary": "The paper excludes colors that already cause a cycle with the center alone and marks colors shared with exterior neighbors. StarGluing proves the resulting compatibility packet by packet: a cycle through a leaf would give an offshoot path between distinct marked local vertices."
     }
   },
   "response": {
@@ -36,10 +36,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Close Discharging in the Lean proof body. Use ChargeConservation and the strict degree-sum inequality (cast once to integers) to choose a vertex of negative final charge. After excluding degrees at most one, split its neighbor finset by degree two versus effective neighbors: if d is its degree and r the degree-two count, the effective count is d-r. Expand FinalCharge once, then use local inequalities for nonnegative incoming charge, outgoing charge at most 4d or 4r+(d-r), and outgoing charge exactly 4r when light. These bounds give d <= 9 and handle degrees 4, 5, and 6 through 9 by arithmetic. For degree two, the incoming sum is exactly eight; for degree three with no degree-two neighbor, the vertex is light and its incoming sum counts heavy neighbors. Use complementary filter cardinalities and Finset.one_lt_card for two distinct light neighbors in the latter case. Preserve the existing statements and support graph; no new proof obligations are needed.",
+    "comments": "Close StarGluing locally. Map a hypothetical cycle from the induced graph to G using the induced embedding. If its support contains no leaf, re-induce on W or insert c W as appropriate, as in the map/induce argument in PacketMinDegree (a proof pattern, not a new import). If it contains a leaf u, Walk.IsCycle.ncard_neighborSet_toSubgraph_eq_two gives exactly two neighbors in the cycle subgraph. Its cycle neighbor set is contained in {c, far u}, so the sets are equal; far u lies in W and u is marked. At c the cycle has a second neighbor distinct from u. If it is in W, then c is marked and the edge cu contradicts OffshootMask. Otherwise it is another leaf in A, marked by the same two-neighbor argument; the path through c contradicts OffshootMask. Keep these adjacency and reachability steps inside the proof body and preserve the existing statements and imports.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 23,
+    "cycle": 24,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -47,24 +47,24 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": true,
-    "next_active": "Discharging",
-    "next_active_coarse": "Discharging",
+    "next_active": "StarGluing",
+    "next_active_coarse": "StarGluing",
     "next_mode": "Local",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 506,
-        "reason": "Charge transfers, the negative vertex, and the degree cases that produce the four outcomes.",
-        "start_line": 486
+        "end_line": 311,
+        "reason": "The star's availability and offshoot marks, and the compatibility step they are meant to justify.",
+        "start_line": 305
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The manuscript conserves total charge and then analyzes a negative vertex by degree. The Tablet uses six times those charges: initial charge 6d-20 and transfers 4 and 1. The same degree cases apply with integer sums.",
+      "basis_summary": "The paper excludes colors that already cause a cycle with the center alone and marks colors shared with exterior neighbors. StarGluing proves the resulting compatibility packet by packet: a cycle through a leaf would give an offshoot path between distinct marked local vertices.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "PacketRealization closed by a direct proof with no new obligations or statement changes. Advance the coarse anchor to Discharging, which has no open proof dependencies and supplies the four configuration cases used by MainTheorem.",
-    "request_id": 64,
+    "reason": "Discharging is closed by a direct proof with unchanged statements and imports. StarGluing has no open prerequisites and is the compatibility step needed by StarLists and the star reduction, which also supports PathReduction.",
+    "request_id": 66,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
@@ -74,5 +74,5 @@
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_64_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_66_decision.context.json"
 }

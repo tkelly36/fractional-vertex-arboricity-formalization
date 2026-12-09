@@ -6,7 +6,7 @@
 |------|------|-------|--------|
 | ArmNormalization | proof | - | open |
 | ChargeConservation | proof | - | closed |
-| Discharging | proof | - | open |
+| Discharging | proof | - | closed |
 | EffectiveDegree | definition | - | closed |
 | FinalCharge | definition | - | closed |
 | ForestPackets | definition | - | closed |
@@ -42,4 +42,4 @@
 | StarReduction | proof | - | open |
 | StarUnitAllocation | proof | - | open |
 
-**Summary:** 24/37 closed
+**Summary:** 25/37 closed

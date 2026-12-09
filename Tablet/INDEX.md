@@ -4,7 +4,7 @@
 |------|-----|------|--------|--------|-------|---------|
 | ArmNormalization | lemma | proof | open | - | - | ForestPackets |
 | ChargeConservation | lemma | proof | closed | - | - | FinalCharge |
-| Discharging | lemma | proof | open | - | - | ChargeConservation |
+| Discharging | lemma | proof | closed | - | - | ChargeConservation |
 | EffectiveDegree | definition | definition | closed | - | - | Preamble |
 | FinalCharge | definition | definition | closed | - | - | LightVertex |
 | ForestPackets | definition | definition | closed | - | - | PacketMass |
@@ -41,4 +41,4 @@
 | StarReduction | lemma | proof | open | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
 | StarUnitAllocation | lemma | proof | open | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
 
-**Total:** 37 nodes | **Closed:** 24 | **Open:** 13
+**Total:** 37 nodes | **Closed:** 25 | **Open:** 12

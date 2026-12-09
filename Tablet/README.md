@@ -37,9 +37,9 @@
 | StarConfiguration | definition | - | closed |
 | StarCoverage | proof | - | open |
 | StarDemand | definition | - | closed |
-| StarGluing | proof | - | open |
+| StarGluing | proof | - | closed |
 | StarLists | proof | - | open |
 | StarReduction | proof | - | open |
 | StarUnitAllocation | proof | - | open |
 
-**Summary:** 25/37 closed
+**Summary:** 26/37 closed

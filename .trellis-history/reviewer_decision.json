@@ -1,12 +1,12 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "Discharging is closed by a direct proof with unchanged statements and imports. StarGluing has no open prerequisites and is the compatibility step needed by StarLists and the star reduction, which also supports PathReduction.",
-    "comments": "Close StarGluing locally. Map a hypothetical cycle from the induced graph to G using the induced embedding. If its support contains no leaf, re-induce on W or insert c W as appropriate, as in the map/induce argument in PacketMinDegree (a proof pattern, not a new import). If it contains a leaf u, Walk.IsCycle.ncard_neighborSet_toSubgraph_eq_two gives exactly two neighbors in the cycle subgraph. Its cycle neighbor set is contained in {c, far u}, so the sets are equal; far u lies in W and u is marked. At c the cycle has a second neighbor distinct from u. If it is in W, then c is marked and the edge cu contradicts OffshootMask. Otherwise it is another leaf in A, marked by the same two-neighbor argument; the path through c contradicts OffshootMask. Keep these adjacency and reachability steps inside the proof body and preserve the existing statements and imports.",
+    "reason": "StarGluing closed directly without new dependencies or obligations. StarLists now has all its prerequisites closed and supplies the packet lists and mass estimates required by StarReduction.",
+    "comments": "Close StarLists in the Lean proof body. Define W_i as the old mask minus c, B by failure of acyclicity after inserting c, and the lists and marks exactly as in the TeX. Use the induced-subgraph inclusion for the forest on W_i and invoke StarGluing for compatibility. The old center-active packets are disjoint from B and have mass one, so an indicator bound summed with nonnegative weights gives beta <= 1-epsilon. For the marked-center estimate, one way to avoid splitting the exterior-neighbor set into zero, one, and two cases is to let N be all neighbors of c outside D and count n_i = |N intersect W_i|. A blocked packet has n_i >= 2: its cycle must contain c, so rotate there and use its distinct first and last neighbors. A center-marked packet has n_i >= 1 and is not blocked. Thus 2*1_B(i) + 1_marked(i) <= n_i. Sum against the weights and swap finite sums: each vertex of N lies outside D, is not c, and contributes exactly its unit marginal, giving total |N| <= 2. The leaf mark masses similarly use the unit marginals of far neighbors. Preserve the statement, TeX and imports.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "next_active": "StarGluing",
-    "next_active_coarse": "StarGluing",
+    "next_active": "StarLists",
+    "next_active_coarse": "StarLists",
     "next_mode": "local",
     "reset": "none",
     "reset_node": "",
@@ -17,14 +17,14 @@
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "start_line": 305,
-        "end_line": 311,
-        "reason": "The star's availability and offshoot marks, and the compatibility step they are meant to justify."
+        "start_line": 304,
+        "end_line": 331,
+        "reason": "The exterior restriction, the star's available and marked colors, and the two mass estimates."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The paper excludes colors that already cause a cycle with the center alone and marks colors shared with exterior neighbors. StarGluing proves the resulting compatibility packet by packet: a cycle through a leaf would give an offshoot path between distinct marked local vertices."
+      "basis_summary": "The old center palette avoids the blocked colors, and a blocked color must occur at both exterior neighbors on the witnessing cycle. The packetwise count records the two neighbor incidences of each blocked packet and at least one for each available marked packet; this gives the manuscript's bound, including stars with fewer than two exterior neighbors."
     }
   },
   "response": {
@@ -36,10 +36,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Close StarGluing locally. Map a hypothetical cycle from the induced graph to G using the induced embedding. If its support contains no leaf, re-induce on W or insert c W as appropriate, as in the map/induce argument in PacketMinDegree (a proof pattern, not a new import). If it contains a leaf u, Walk.IsCycle.ncard_neighborSet_toSubgraph_eq_two gives exactly two neighbors in the cycle subgraph. Its cycle neighbor set is contained in {c, far u}, so the sets are equal; far u lies in W and u is marked. At c the cycle has a second neighbor distinct from u. If it is in W, then c is marked and the edge cu contradicts OffshootMask. Otherwise it is another leaf in A, marked by the same two-neighbor argument; the path through c contradicts OffshootMask. Keep these adjacency and reachability steps inside the proof body and preserve the existing statements and imports.",
+    "comments": "Close StarLists in the Lean proof body. Define W_i as the old mask minus c, B by failure of acyclicity after inserting c, and the lists and marks exactly as in the TeX. Use the induced-subgraph inclusion for the forest on W_i and invoke StarGluing for compatibility. The old center-active packets are disjoint from B and have mass one, so an indicator bound summed with nonnegative weights gives beta <= 1-epsilon. For the marked-center estimate, one way to avoid splitting the exterior-neighbor set into zero, one, and two cases is to let N be all neighbors of c outside D and count n_i = |N intersect W_i|. A blocked packet has n_i >= 2: its cycle must contain c, so rotate there and use its distinct first and last neighbors. A center-marked packet has n_i >= 1 and is not blocked. Thus 2*1_B(i) + 1_marked(i) <= n_i. Sum against the weights and swap finite sums: each vertex of N lies outside D, is not c, and contributes exactly its unit marginal, giving total |N| <= 2. The leaf mark masses similarly use the unit marginals of far neighbors. Preserve the statement, TeX and imports.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 24,
+    "cycle": 25,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -47,24 +47,24 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": true,
-    "next_active": "StarGluing",
-    "next_active_coarse": "StarGluing",
+    "next_active": "StarLists",
+    "next_active_coarse": "StarLists",
     "next_mode": "Local",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 311,
-        "reason": "The star's availability and offshoot marks, and the compatibility step they are meant to justify.",
-        "start_line": 305
+        "end_line": 331,
+        "reason": "The exterior restriction, the star's available and marked colors, and the two mass estimates.",
+        "start_line": 304
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The paper excludes colors that already cause a cycle with the center alone and marks colors shared with exterior neighbors. StarGluing proves the resulting compatibility packet by packet: a cycle through a leaf would give an offshoot path between distinct marked local vertices.",
+      "basis_summary": "The old center palette avoids the blocked colors, and a blocked color must occur at both exterior neighbors on the witnessing cycle. The packetwise count records the two neighbor incidences of each blocked packet and at least one for each available marked packet; this gives the manuscript's bound, including stars with fewer than two exterior neighbors.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "Discharging is closed by a direct proof with unchanged statements and imports. StarGluing has no open prerequisites and is the compatibility step needed by StarLists and the star reduction, which also supports PathReduction.",
-    "request_id": 66,
+    "reason": "StarGluing closed directly without new dependencies or obligations. StarLists now has all its prerequisites closed and supplies the packet lists and mass estimates required by StarReduction.",
+    "request_id": 68,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
@@ -74,5 +74,5 @@
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_66_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_68_decision.context.json"
 }

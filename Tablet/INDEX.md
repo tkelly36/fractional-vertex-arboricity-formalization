@@ -36,9 +36,9 @@
 | StarConfiguration | definition | definition | closed | - | - | Preamble |
 | StarCoverage | lemma | proof | open | - | - | PacketMass, StarDemand |
 | StarDemand | definition | definition | closed | - | - | Preamble |
-| StarGluing | lemma | proof | open | - | - | OffshootMask, StarConfiguration |
+| StarGluing | lemma | proof | closed | - | - | OffshootMask, StarConfiguration |
 | StarLists | lemma | proof | open | - | - | ForestPackets, StarGluing |
 | StarReduction | lemma | proof | open | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
 | StarUnitAllocation | lemma | proof | open | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
 
-**Total:** 37 nodes | **Closed:** 25 | **Open:** 12
+**Total:** 37 nodes | **Closed:** 26 | **Open:** 11

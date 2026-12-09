@@ -2,14 +2,23 @@
 Let $\varepsilon\le5/49$, let the packet weights be nonnegative of total $2-\varepsilon$, and let the local vertices be a center $c$ and a disjoint set $D$ of leaves. On each packet the marks are available, every leaf is available, and each leaf is marked on mass one. Suppose the center is unavailable on mass $\beta\le1-\varepsilon$, and marked on mass $m\le2-2\beta$. Use the exceptional regime exactly when $\beta>1-7\varepsilon/5$. Then the packet-weighted sum of the small-star unit demands is at least one for each local vertex.
 \end{lemma}
 \begin{proof}
-By \noderef{StarDemand}, in the ordinary regime the center's coverage is $2-\varepsilon-\beta-m/7$, at least
+Write $I$ for the packet index set, $w_i$ for the weights, $d_i(v)$ for the demand of $v$ on packet $i$, and $C(v)=\sum_{i\in I}w_i d_i(v)$ for its coverage. By \noderef{PacketMass}, a packet class $S$ has mass $\mu_w(S)=\sum_{i\in S} w_i$. In any partition of $I$ into disjoint classes on which $d_i(v)$ is constant, each packet occurs in exactly one class. A class $S$ with constant demand $a$ contributes $\sum_{i\in S}w_i a=a\mu_w(S)$ to $C(v)$. In particular, masses add over disjoint classes; for $T\subseteq S$, we have $\mu_w(S\setminus T)=\mu_w(S)-\mu_w(T)$ and $\mu_w(T)\leq\mu_w(S)$, since $\mu_w(S\setminus T)$ is a sum of nonnegative weights. Use \noderef{StarDemand} for the demand values in the following partitions.
+
+Let $A$ be the class on which $c$ is available and $M$ the class on which $c$ is marked. The complement of $A$ has mass $\beta$, so $\mu_w(A)=2-\varepsilon-\beta$. Every mark is available, hence $M\subseteq A$ and $\mu_w(M)=m$. The disjoint classes $I\setminus A$, $A\setminus M$, and $M$ are respectively the unavailable, free, and marked packets for $c$. In the ordinary regime the demands on these classes are $0$, $1$, and $6/7$. Thus
 \[
-2-\varepsilon-\beta-(2-2\beta)/7
-=1+(5/7)(1-7\varepsilon/5-\beta)\ge1.
+C(c)=(2-\varepsilon-\beta-m)+6m/7
+\geq 2-\varepsilon-\beta-(2-2\beta)/7
+=1+(5/7)(1-7\varepsilon/5-\beta)\geq1,
 \]
-In the exceptional regime its coverage is the full available mass $2-\varepsilon-\beta\ge1$. Each leaf is free on mass $(2-\varepsilon)-1=1-\varepsilon$, contributing that mass. In the ordinary regime it gains another $1/7$ on its marked packets, and $1-\varepsilon+1/7\ge1$. In the exceptional regime it gains $1/7$ on the marked packets except those where the center is marked. Those exceptions have mass at most $m\le 2-2\beta<14\varepsilon/5$. Hence the leaf's coverage is at least
+using $m\leq2-2\beta$ and the ordinary regime condition $\beta\leq1-7\varepsilon/5$. In the exceptional regime the demands on these same classes are $0$, $1$, and $1$, so $C(c)=\mu_w(A)=2-\varepsilon-\beta\geq1$ by $\beta\leq1-\varepsilon$.
+
+Fix any $u\in D$ and let $N$ be the class on which $u$ is marked, of mass one by hypothesis. The leaf is always available, so its free class is $I\setminus N$, of mass $(2-\varepsilon)-1=1-\varepsilon$. Its free demand is one in both regimes. In the ordinary regime the marked demand is $1/7$ on all of $N$, yielding $C(u)=1-\varepsilon+1/7\geq1$ since $\varepsilon\leq5/49\leq1/7$.
+
+In the exceptional regime partition $N$ into $N\setminus M$ and $N\cap M$. The former still has demand $1/7$ and only the latter has demand zero. Since $N\cap M\subseteq M$, nonnegativity gives $\mu_w(N\cap M)\leq m$. Here $m\leq2-2\beta<14\varepsilon/5$ by $\beta>1-7\varepsilon/5$. Consequently
 \[
-1-\varepsilon+(1-14\varepsilon/5)/7
-=1+(5-49\varepsilon)/35\ge1.
+C(u)=1-\varepsilon+\frac{1-\mu_w(N\cap M)}7
+\geq1-\varepsilon+\frac{1-14\varepsilon/5}7
+=1+(5-49\varepsilon)/35\geq1,
 \]
+where the last inequality uses $\varepsilon\leq5/49$. This proves the bound for the center and every leaf.
 \end{proof}

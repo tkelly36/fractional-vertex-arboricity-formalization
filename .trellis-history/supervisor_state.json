@@ -1,6 +1,6 @@
 {
 "$format": "trellis-shared-state/1",
-"event_count": 27,
+"event_count": 31,
 "metadata": {
 "repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity",
 "config_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/trellis.config.json",
@@ -82,7 +82,6 @@
 "1784231d69e6b68a": "aef2032b739a0ef3fb88fe4535889f022238671ff4b6ee6b0742db745659176c",
 "1842a29f09400b4d": "b217b78953307c75875a677787b18ea66bf90fc895f915bf3f2d27f319ae4648",
 "18caef1f82165fde": "cdc89b7529469134fbb16ebd83cb7534f4bd400da89f9fb71c2a84d18cdc930b",
-"197928bef49b7376": "d183b147734a39223836a1cc06e310201d3fcb5b8d6ae40b5781122fc3a4e899",
 "1c5fa55ec1ae12d3": "cbd55bd5441d67c718c47cf8e9520f3eceec228a6884f59be9134ece7635d80d",
 "1e047829928f2fcf": "{\"own_tex\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
 "1fdd005b374f58ee": "sound-v2:aeecaf511c5e0b9c9a5d0ddffefd9ddd3338195e250fed350db307a684a28d6f",
@@ -100,6 +99,7 @@
 "2962f461bd8515c8": "e4d080175c2f0693f4cb8b2ae29d3dfd0606b6babe6f92cb4e7decdb927b925c",
 "2b233bce01e9b131": "477ed4c058b89226b95ee6d849ef88fc3a2d55accf60b336366d30049a227204",
 "2be9f504d20c2c07": "{\"own_tex\":\"beedd9cdb60c897841615c7404f94b3b1d9c3a6d4fcac12c792fd5838890cd3c\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+"2c406c77c26cecd8": "worker-result-local-closure-issuance-cycle-6",
 "2c6a1f1be8f77e79": "5d492ad331fdde0ffb75a6ae41d80a2b4c4ca9f31a24223242dd8d623d90f115",
 "2d2cdf5c49919161": "{\"own_tex\":\"2b9b1fd231e8bae10396a98f03aadb27dc05dbf08d597f73161a1b1edbbbfa61\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\",\"offshoot-allocation-errata\":\"2a477832d3c9b8fc1ef85c0e55a1a1671542c9f241b3ccac5c764469860f3978\"}}",
 "2d811f5f673a7de3": "dceebbc98862a2434c58fb61f8d5ad4775eba48f5d4f9d2d579ff77a9cb7c973",
@@ -136,6 +136,7 @@
 "42d32b346ca92809": "f4117b5b6b89ef677aa04ea09fb7cda401a568d7729b1dc79a2b6d4ccb887ecb",
 "43d9fbf37e6497b8": "7fa13a2508379f883810368955cde36323466b81c480aca7839f34b2780ac79a",
 "443859c3eb02cfb5": "98f5a554fc84b91a6dde4bba9fa2c8d3648a4ef7c89e7bb8004669d1ebd37c6a",
+"44e3e018f3d265cf": "2c7a03f0468590a6a769745401a9d598ab78e7ce2417fd7d55e5a6ddde2ed50b",
 "44edfda31469cf82": "517e15ca92ac8291c434cbd91943c44243fa8f97294423b0888133c362b6eebd",
 "46064ebe2e68d0f5": "a5d5b453bbffbbbcff7ce542449a0481163f7ad4b4f74c4034230c91dededda2",
 "466c06e56d91a17e": "sound-v2:1c094d171f741418ffccef8d399a3a1741ea4655d786607c3e6b39f155e96669",
@@ -190,6 +191,7 @@
 "691303bdccc77c37": "sound-v2:010c91b2632c3e79d62c09574e563ef0b66bf947ead04ec2d706a9c6ea2054c7",
 "69b140f5d8c4cb6a": "ForestPackets.noConfusionType",
 "6a952aeabf709220": "sound-v2:598faf697f2790e64c4f16ba2c54f9f8274889ec4da5483044c4a5560ed1c519",
+"6b96627a2204af26": "sound-v2:91e0dc567536a27cbdea6d3a415fc4471074fe6568ad16a977005b619fc10e87",
 "6bccb72f8ca165c4": "ffed2e5c6e9ac25d03b1b56398a5e0d01e059fea5d2012201834b7c4a5ab1e48",
 "6bfe0fea51cf156f": "95df316b55cada18e2a44bc46fa1e208602eecd0d589e860d6567a3b447a93b9",
 "6d3c74a017bd32c2": "93fae932fb6d8a0542321025c4f16e593ad4644d83b4c1d7a74e184d16df1cdf",
@@ -342,6 +344,7 @@
 "df639288331f6428": "7658d74d2ac221f149e2f9488ecd278952c44060c9f3d63e7cfb9eba3f6dadd0",
 "df9b01b81603ca55": "029d679ffee40f2bf00e480de37b092be28e6479cff01c44216cf740543d6929",
 "e08d24659a235191": "{\"own_tex\":\"f684a5a41fa1f51821e7ffc57cfeb51c229859af62ecf4e542e963575b5831c1\",\"lean_semantic_closure\":\"9390e6fa2ddf0ba994de6218317bc12bf031665139b0d79a5a2ca0cc3b93bb69\",\"lean_relevant_definition_descendants\":{\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\"},\"lean_relevant_dependencies\":[\"PlaneDrawable\"],\"preamble_tex\":\"\"}",
+"e149abd9a97e9eea": "a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6",
 "e16f80ffb0e2502d": "{\"own_tex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\",\"lean_semantic_closure\":\"b23a6cdb978ef8b6cc47cbf58e26bdff64bbff3442839a00e1dbce7dd2ea8a19\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\"],\"preamble_tex\":\"\"}",
 "e26c1f7049b23ac7": "12dabd2cd296ca39ba201fbdf3f24075aa657c0175786d9a7c1b3d92bf20d57c",
 "e4089ccd6a4f1090": "05e7768a8bb9782f05322e55451ec367b4a8d872bb752c2f019770b513612797",
@@ -601,17 +604,6 @@
 "semantics": "principal_assumption",
 "visibility": "exported"
 },
-"04bdd85bcb9e166c": {
-"combined_sound_fp": {
-"$s": "b68689a7911c3fa5"
-},
-"dep_statement_hashes": {
-"$r": "f9c9bd372f3ff141"
-},
-"own_tex_hash": {
-"$s": "197928bef49b7376"
-}
-},
 "0574a80f4b54e7e1": {
 "declaration_kind": "theorem",
 "owner": "PacketTrim",
@@ -665,122 +657,6 @@
 "PacketMass": "54ce609366e91214",
 "StarConfiguration": "cc306be1dd260992"
 },
-"07c63b601772d58e": {
-"ArmNormalization": {
-"$r": "a07e052dd74efe80"
-},
-"ChargeConservation": {
-"$r": "b14bee46b7b14cbe"
-},
-"Discharging": {
-"$r": "1d07f008fe609a5a"
-},
-"EffectiveDegree": {
-"$r": "b530e174cb747e02"
-},
-"FinalCharge": {
-"$r": "39df22c3b89097cd"
-},
-"ForestPackets": {
-"$r": "faaa79a55dd85345"
-},
-"FractionalArborization": {
-"$r": "03fc6133657c0b4d"
-},
-"FractionalVertexArboricity": {
-"$r": "e96e3ff27f78d96e"
-},
-"InducedPlanarGirth": {
-"$r": "a3528ca26e2751e5"
-},
-"LightPathConfiguration": {
-"$r": "7ea1e587695854f0"
-},
-"LightVertex": {
-"$r": "b0a7bcde56964f18"
-},
-"MainTheorem": {
-"$r": "ff5f769340f198ee"
-},
-"MinimalPacketObstruction": {
-"$r": "02cc718641516bac"
-},
-"OffshootAllocate": {
-"$r": "9c13fb25e7afdbb7"
-},
-"OffshootMask": {
-"$r": "fd31f42e85df780b"
-},
-"PacketCritical": {
-"$r": "4d26bf1517a78556"
-},
-"PacketMass": {
-"$r": "7bcdb0f2fd3390eb"
-},
-"PacketMinDegree": {
-"$r": "6a0e071fc0217045"
-},
-"PacketRealization": {
-"$r": "41a33b18c0e842ed"
-},
-"PacketRestriction": {
-"$r": "64f9de2048f9e4a3"
-},
-"PacketTrim": {
-"$r": "74034f0692709c10"
-},
-"PathCoverage": {
-"$r": "1377874d65780c88"
-},
-"PathDemand": {
-"$r": "6e76a6df5cbc59ac"
-},
-"PathGluing": {
-"$r": "a7c80caf2231b7dd"
-},
-"PathJointLists": {
-"$r": "efd8d0fbcfab190c"
-},
-"PathReduction": {
-"$r": "e8d1a733fca4ad79"
-},
-"PathUnitAllocation": {
-"$r": "c96bc988ae78f837"
-},
-"PlanarFaceBound": {
-"$r": "8d707ce81fe30da9"
-},
-"PlanarSparse": {
-"$r": "9bcf8d0c89986ce8"
-},
-"PlaneDrawable": {
-"$r": "cd5321aca7fa34c7"
-},
-"Preamble": {
-"$r": "290c2aab5637a9f3"
-},
-"StarConfiguration": {
-"$r": "f940ae80779348b2"
-},
-"StarCoverage": {
-"$r": "5e46b3b8b49046ec"
-},
-"StarDemand": {
-"$r": "a493a55627bd82a4"
-},
-"StarGluing": {
-"$r": "7f101c1d9eae9df3"
-},
-"StarLists": {
-"$r": "5cc149e1c27546d6"
-},
-"StarReduction": {
-"$r": "dcfbea207e24f227"
-},
-"StarUnitAllocation": {
-"$r": "73a51e087e031003"
-}
-},
 "0898213e43478b2f": [
 {
 "$r": "664f5918cd0ae343"
@@ -821,6 +697,45 @@
 "dep_statement_hashes": {},
 "own_tex_hash": {
 "$s": "e57ee158839b2c07"
+}
+},
+"09e4a9a6ee4b4772": {
+"corr_current_fingerprints": {
+"$r": "2cc1a11d367317ba"
+},
+"coverage": {
+"main-thm": [
+"MainTheorem"
+]
+},
+"deviation_current_fingerprints": {
+"$r": "503b1ea86ff003e4"
+},
+"open_nodes": {
+"$r": "d17f3a4d95729e1e"
+},
+"paper_current_fingerprints": {
+"$r": "f81feeb0842aa761"
+},
+"placeholder_definition_nodes": [],
+"present_nodes": {
+"$r": "da4a90ff10d13b65"
+},
+"protected_closure_nodes_per_target": {
+"$r": "fa809a5a187fd01b"
+},
+"sketch_proof_nodes": [],
+"sound_current_fingerprint_parts": {
+"$r": "da72c3b041b589a6"
+},
+"sound_current_fingerprints": {
+"$r": "957a1baacde6103c"
+},
+"substantiveness_current_fingerprints": {
+"$r": "1a063b5b4ac236e7"
+},
+"target_fingerprints": {
+"$r": "2cc1a11d367317ba"
 }
 },
 "09e5d48aeee9a949": {
@@ -4558,60 +4473,6 @@
 "semantics": "certified_module_use",
 "visibility": "exported"
 },
-"5e46b3b8b49046ec": {
-"accepted_at_snapshot_id": {
-"$s": "e7e39c4b00da03ca"
-},
-"active_decl_hash": {
-"$s": "6bccb72f8ca165c4"
-},
-"active_statement_hash": "b8329fbe0d50811d8c4f6059858adbcf658a4c487a2b46cf190fb8a895d03183",
-"approved_axioms_hash": {
-"$s": "dcbabda85544c6d2"
-},
-"axcheck_status": "Agreed",
-"boundary_theorems": {},
-"checker_script_hash": {
-"$s": "4a9695e602e92476"
-},
-"closure_version": "patch_c_v1",
-"kernel_axioms": {
-"$r": "1980968932da883d"
-},
-"kernel_semantic_hashes": {
-"$r": "a8877cfd6129a4a4"
-},
-"lake_executable_hash": {
-"$s": "6eb9202e934e0861"
-},
-"lake_manifest_hash": {
-"$s": "bf3ed8814aacccc4"
-},
-"lean_executable_hash": {
-"$s": "5a2778d0a0ed328c"
-},
-"node": "StarCoverage",
-"node_certificate": {
-"$r": "0ae0b4bf8829fc48"
-},
-"node_certificate_evidence": {
-"$r": "45849c4f36fd367e"
-},
-"preamble_hash": {
-"$s": "65d9bc3c0ab72cf8"
-},
-"seed_support_definition_deps": {},
-"seed_support_evidence_root": null,
-"seed_support_file_hashes": {},
-"strict_definition_deps": {
-"PacketMass": "54ce609366e91214",
-"StarDemand": "4b44918b05916938"
-},
-"strict_theorem_deps": {},
-"toolchain_hash": {
-"$s": "da4fc0388adf0949"
-}
-},
 "5eea11e129cdbe76": {
 "artifact_bundle": {
 "$r": "e62bef8fbd44697c"
@@ -6008,6 +5869,14 @@
 "kind": "theorem",
 "name": "InducedPlanarGirth"
 },
+"82c46d9ad1403741": {
+"PacketMass": {
+"$s": "e149abd9a97e9eea"
+},
+"StarDemand": {
+"$s": "d56055ecc2528139"
+}
+},
 "82e0ab004604a4f5": {
 "kind": "theorem",
 "name": "StarCoverage"
@@ -6763,6 +6632,119 @@
 "955763b164863dae": {
 "exported": "88d8d0cd7a3d7d96571c7d8cd7c389a3d7930e2eea6432c5102e06ca369d1ac5"
 },
+"957a1baacde6103c": {
+"ArmNormalization": {
+"$s": "80c1be1105e8186f"
+},
+"ChargeConservation": {
+"$s": "dbde6075f4dde414"
+},
+"Discharging": {
+"$s": "8203808c38e47be6"
+},
+"EffectiveDegree": {
+"$s": "466c06e56d91a17e"
+},
+"FinalCharge": {
+"$s": "0253cd8fa5185cea"
+},
+"ForestPackets": {
+"$s": "aca288fcbbce73ef"
+},
+"FractionalArborization": {
+"$s": "362763033bf6628f"
+},
+"FractionalVertexArboricity": {
+"$s": "80dd618300d1446c"
+},
+"InducedPlanarGirth": {
+"$s": "4d7527ceb746487e"
+},
+"LightPathConfiguration": {
+"$s": "113d9908ec30adc4"
+},
+"LightVertex": {
+"$s": "d9287111fc33143f"
+},
+"MainTheorem": {
+"$s": "520e2e5a7a0cc31a"
+},
+"MinimalPacketObstruction": {
+"$s": "eca88ef931b0ec72"
+},
+"OffshootAllocate": {
+"$s": "c6adee280a76ab22"
+},
+"OffshootMask": {
+"$s": "3dd8b04f93f6f92b"
+},
+"PacketCritical": {
+"$s": "2f7fe59daf0a8a6f"
+},
+"PacketMass": {
+"$s": "d7476bed412968d3"
+},
+"PacketMinDegree": {
+"$s": "ec6d1da5aa1b2325"
+},
+"PacketRealization": {
+"$s": "30da9c7b000ae18b"
+},
+"PacketRestriction": {
+"$s": "85501ae0304911a1"
+},
+"PacketTrim": {
+"$s": "dc88c34dadaefcc0"
+},
+"PathCoverage": {
+"$s": "1fdd005b374f58ee"
+},
+"PathDemand": {
+"$s": "ea67aef99f1a2ae7"
+},
+"PathGluing": {
+"$s": "691303bdccc77c37"
+},
+"PathJointLists": {
+"$s": "5f9a54229f293db1"
+},
+"PathReduction": {
+"$s": "6e593ee213e620fd"
+},
+"PathUnitAllocation": {
+"$s": "72531c59253ee179"
+},
+"PlanarFaceBound": {
+"$s": "6a952aeabf709220"
+},
+"PlanarSparse": {
+"$s": "0285befda1d584a5"
+},
+"PlaneDrawable": {
+"$s": "9287240f598b4a7a"
+},
+"StarConfiguration": {
+"$s": "53b719293549b9f8"
+},
+"StarCoverage": {
+"$s": "6b96627a2204af26"
+},
+"StarDemand": {
+"$s": "c836466039918b61"
+},
+"StarGluing": {
+"$s": "893ef3d5251fbde8"
+},
+"StarLists": {
+"$s": "9b421c477149efdc"
+},
+"StarReduction": {
+"$s": "ccf71c63fd7df5ba"
+},
+"StarUnitAllocation": {
+"$s": "ba9bbb111c060fd9"
+}
+},
 "95915886f30b089f": {
 "declarations": {
 "$r": "496ec595fad61c72"
@@ -6901,119 +6883,6 @@
 "$r": "1fbd808391178734"
 },
 "level": "exported"
-},
-"98f64eeef2533daa": {
-"ArmNormalization": {
-"$s": "80c1be1105e8186f"
-},
-"ChargeConservation": {
-"$s": "dbde6075f4dde414"
-},
-"Discharging": {
-"$s": "8203808c38e47be6"
-},
-"EffectiveDegree": {
-"$s": "466c06e56d91a17e"
-},
-"FinalCharge": {
-"$s": "0253cd8fa5185cea"
-},
-"ForestPackets": {
-"$s": "aca288fcbbce73ef"
-},
-"FractionalArborization": {
-"$s": "362763033bf6628f"
-},
-"FractionalVertexArboricity": {
-"$s": "80dd618300d1446c"
-},
-"InducedPlanarGirth": {
-"$s": "4d7527ceb746487e"
-},
-"LightPathConfiguration": {
-"$s": "113d9908ec30adc4"
-},
-"LightVertex": {
-"$s": "d9287111fc33143f"
-},
-"MainTheorem": {
-"$s": "520e2e5a7a0cc31a"
-},
-"MinimalPacketObstruction": {
-"$s": "eca88ef931b0ec72"
-},
-"OffshootAllocate": {
-"$s": "c6adee280a76ab22"
-},
-"OffshootMask": {
-"$s": "3dd8b04f93f6f92b"
-},
-"PacketCritical": {
-"$s": "2f7fe59daf0a8a6f"
-},
-"PacketMass": {
-"$s": "d7476bed412968d3"
-},
-"PacketMinDegree": {
-"$s": "ec6d1da5aa1b2325"
-},
-"PacketRealization": {
-"$s": "30da9c7b000ae18b"
-},
-"PacketRestriction": {
-"$s": "85501ae0304911a1"
-},
-"PacketTrim": {
-"$s": "dc88c34dadaefcc0"
-},
-"PathCoverage": {
-"$s": "1fdd005b374f58ee"
-},
-"PathDemand": {
-"$s": "ea67aef99f1a2ae7"
-},
-"PathGluing": {
-"$s": "691303bdccc77c37"
-},
-"PathJointLists": {
-"$s": "5f9a54229f293db1"
-},
-"PathReduction": {
-"$s": "6e593ee213e620fd"
-},
-"PathUnitAllocation": {
-"$s": "72531c59253ee179"
-},
-"PlanarFaceBound": {
-"$s": "6a952aeabf709220"
-},
-"PlanarSparse": {
-"$s": "0285befda1d584a5"
-},
-"PlaneDrawable": {
-"$s": "9287240f598b4a7a"
-},
-"StarConfiguration": {
-"$s": "53b719293549b9f8"
-},
-"StarCoverage": {
-"$s": "b68689a7911c3fa5"
-},
-"StarDemand": {
-"$s": "c836466039918b61"
-},
-"StarGluing": {
-"$s": "893ef3d5251fbde8"
-},
-"StarLists": {
-"$s": "9b421c477149efdc"
-},
-"StarReduction": {
-"$s": "ccf71c63fd7df5ba"
-},
-"StarUnitAllocation": {
-"$s": "ba9bbb111c060fd9"
-}
 },
 "993f6888a15a4293": {
 "consumer": "StarCoverage",
@@ -8264,6 +8133,122 @@
 "$s": "2b233bce01e9b131"
 }
 },
+"b3b93c3651e39a53": {
+"ArmNormalization": {
+"$r": "a07e052dd74efe80"
+},
+"ChargeConservation": {
+"$r": "b14bee46b7b14cbe"
+},
+"Discharging": {
+"$r": "1d07f008fe609a5a"
+},
+"EffectiveDegree": {
+"$r": "b530e174cb747e02"
+},
+"FinalCharge": {
+"$r": "39df22c3b89097cd"
+},
+"ForestPackets": {
+"$r": "faaa79a55dd85345"
+},
+"FractionalArborization": {
+"$r": "03fc6133657c0b4d"
+},
+"FractionalVertexArboricity": {
+"$r": "e96e3ff27f78d96e"
+},
+"InducedPlanarGirth": {
+"$r": "a3528ca26e2751e5"
+},
+"LightPathConfiguration": {
+"$r": "7ea1e587695854f0"
+},
+"LightVertex": {
+"$r": "b0a7bcde56964f18"
+},
+"MainTheorem": {
+"$r": "ff5f769340f198ee"
+},
+"MinimalPacketObstruction": {
+"$r": "02cc718641516bac"
+},
+"OffshootAllocate": {
+"$r": "9c13fb25e7afdbb7"
+},
+"OffshootMask": {
+"$r": "fd31f42e85df780b"
+},
+"PacketCritical": {
+"$r": "4d26bf1517a78556"
+},
+"PacketMass": {
+"$r": "7bcdb0f2fd3390eb"
+},
+"PacketMinDegree": {
+"$r": "6a0e071fc0217045"
+},
+"PacketRealization": {
+"$r": "41a33b18c0e842ed"
+},
+"PacketRestriction": {
+"$r": "64f9de2048f9e4a3"
+},
+"PacketTrim": {
+"$r": "74034f0692709c10"
+},
+"PathCoverage": {
+"$r": "1377874d65780c88"
+},
+"PathDemand": {
+"$r": "6e76a6df5cbc59ac"
+},
+"PathGluing": {
+"$r": "a7c80caf2231b7dd"
+},
+"PathJointLists": {
+"$r": "efd8d0fbcfab190c"
+},
+"PathReduction": {
+"$r": "e8d1a733fca4ad79"
+},
+"PathUnitAllocation": {
+"$r": "c96bc988ae78f837"
+},
+"PlanarFaceBound": {
+"$r": "8d707ce81fe30da9"
+},
+"PlanarSparse": {
+"$r": "9bcf8d0c89986ce8"
+},
+"PlaneDrawable": {
+"$r": "cd5321aca7fa34c7"
+},
+"Preamble": {
+"$r": "290c2aab5637a9f3"
+},
+"StarConfiguration": {
+"$r": "f940ae80779348b2"
+},
+"StarCoverage": {
+"$r": "cbc52ccc41d9cf92"
+},
+"StarDemand": {
+"$r": "a493a55627bd82a4"
+},
+"StarGluing": {
+"$r": "7f101c1d9eae9df3"
+},
+"StarLists": {
+"$r": "5cc149e1c27546d6"
+},
+"StarReduction": {
+"$r": "e498c062e9b34305"
+},
+"StarUnitAllocation": {
+"$r": "73a51e087e031003"
+}
+},
 "b3bca6494052de68": {
 "OffshootMask": {
 "$s": "c485d6692611062d"
@@ -9220,6 +9205,60 @@
 "$r": "ddac3180c2acd3fd"
 }
 ],
+"cbc52ccc41d9cf92": {
+"accepted_at_snapshot_id": {
+"$s": "2c406c77c26cecd8"
+},
+"active_decl_hash": {
+"$s": "6bccb72f8ca165c4"
+},
+"active_statement_hash": "b8329fbe0d50811d8c4f6059858adbcf658a4c487a2b46cf190fb8a895d03183",
+"approved_axioms_hash": {
+"$s": "dcbabda85544c6d2"
+},
+"axcheck_status": "Agreed",
+"boundary_theorems": {},
+"checker_script_hash": {
+"$s": "4a9695e602e92476"
+},
+"closure_version": "patch_c_v1",
+"kernel_axioms": {
+"$r": "1980968932da883d"
+},
+"kernel_semantic_hashes": {
+"$r": "a8877cfd6129a4a4"
+},
+"lake_executable_hash": {
+"$s": "6eb9202e934e0861"
+},
+"lake_manifest_hash": {
+"$s": "bf3ed8814aacccc4"
+},
+"lean_executable_hash": {
+"$s": "5a2778d0a0ed328c"
+},
+"node": "StarCoverage",
+"node_certificate": {
+"$r": "0ae0b4bf8829fc48"
+},
+"node_certificate_evidence": {
+"$r": "45849c4f36fd367e"
+},
+"preamble_hash": {
+"$s": "65d9bc3c0ab72cf8"
+},
+"seed_support_definition_deps": {},
+"seed_support_evidence_root": null,
+"seed_support_file_hashes": {},
+"strict_definition_deps": {
+"PacketMass": "54ce609366e91214",
+"StarDemand": "4b44918b05916938"
+},
+"strict_theorem_deps": {},
+"toolchain_hash": {
+"$s": "da4fc0388adf0949"
+}
+},
 "cc19c8d801121745": {
 "declarations": {
 "$r": "54c12b4ae5753ba7"
@@ -9315,119 +9354,6 @@
 "$r": "331574d1d25c947d"
 }
 ],
-"ce7e70648910f40d": {
-"ArmNormalization": {
-"$r": "41ca707eef1703dd"
-},
-"ChargeConservation": {
-"$r": "ee7a7623dc20b433"
-},
-"Discharging": {
-"$r": "754d504186d5f134"
-},
-"EffectiveDegree": {
-"$r": "67468784462b40c4"
-},
-"FinalCharge": {
-"$r": "916e0368d2922018"
-},
-"ForestPackets": {
-"$r": "288850063bd52ec8"
-},
-"FractionalArborization": {
-"$r": "548e9908719f0a5e"
-},
-"FractionalVertexArboricity": {
-"$r": "31b2f776c7612b03"
-},
-"InducedPlanarGirth": {
-"$r": "d2bfe68c3c47b1f3"
-},
-"LightPathConfiguration": {
-"$r": "cb294c2754856b6e"
-},
-"LightVertex": {
-"$r": "b6ba660a4c6fc531"
-},
-"MainTheorem": {
-"$r": "e6a1fe6f059bd024"
-},
-"MinimalPacketObstruction": {
-"$r": "e3dcb2e688fc7b2f"
-},
-"OffshootAllocate": {
-"$r": "f4784696a326f9f6"
-},
-"OffshootMask": {
-"$r": "f1fd2df10b07e176"
-},
-"PacketCritical": {
-"$r": "59ed432a3bfa2555"
-},
-"PacketMass": {
-"$r": "5743b9bbd9ed1b68"
-},
-"PacketMinDegree": {
-"$r": "97e88d1973ae4d2a"
-},
-"PacketRealization": {
-"$r": "8658672fd54e5b61"
-},
-"PacketRestriction": {
-"$r": "5652bd9292c63ed6"
-},
-"PacketTrim": {
-"$r": "f204590bcc8d3224"
-},
-"PathCoverage": {
-"$r": "969d40a6d3977c74"
-},
-"PathDemand": {
-"$r": "204b6528ff307be2"
-},
-"PathGluing": {
-"$r": "b3eca002521891b1"
-},
-"PathJointLists": {
-"$r": "f4cd89cc41531b12"
-},
-"PathReduction": {
-"$r": "06f8992a946e05ee"
-},
-"PathUnitAllocation": {
-"$r": "35f83aa63564f9e0"
-},
-"PlanarFaceBound": {
-"$r": "d64d8d1d73242b05"
-},
-"PlanarSparse": {
-"$r": "8c7b763657da98dd"
-},
-"PlaneDrawable": {
-"$r": "3532cf495977eb0e"
-},
-"StarConfiguration": {
-"$r": "09cdf74503a0b904"
-},
-"StarCoverage": {
-"$r": "04bdd85bcb9e166c"
-},
-"StarDemand": {
-"$r": "8706c50356705f3f"
-},
-"StarGluing": {
-"$r": "912a17011e4818ce"
-},
-"StarLists": {
-"$r": "4608a88becd501c8"
-},
-"StarReduction": {
-"$r": "601cef75da6ce4df"
-},
-"StarUnitAllocation": {
-"$r": "f16fedf650c7e31d"
-}
-},
 "ced101fa46b97c38": {
 "PacketMass": {
 "$s": "285f8549f18d897f"
@@ -9463,45 +9389,6 @@
 "StarReduction",
 "StarUnitAllocation"
 ],
-"d1e285fd88be3665": {
-"corr_current_fingerprints": {
-"$r": "2cc1a11d367317ba"
-},
-"coverage": {
-"main-thm": [
-"MainTheorem"
-]
-},
-"deviation_current_fingerprints": {
-"$r": "503b1ea86ff003e4"
-},
-"open_nodes": {
-"$r": "d17f3a4d95729e1e"
-},
-"paper_current_fingerprints": {
-"$r": "f81feeb0842aa761"
-},
-"placeholder_definition_nodes": [],
-"present_nodes": {
-"$r": "da4a90ff10d13b65"
-},
-"protected_closure_nodes_per_target": {
-"$r": "fa809a5a187fd01b"
-},
-"sketch_proof_nodes": [],
-"sound_current_fingerprint_parts": {
-"$r": "ce7e70648910f40d"
-},
-"sound_current_fingerprints": {
-"$r": "98f64eeef2533daa"
-},
-"substantiveness_current_fingerprints": {
-"$r": "1a063b5b4ac236e7"
-},
-"target_fingerprints": {
-"$r": "2cc1a11d367317ba"
-}
-},
 "d1edfd29b187e36b": {
 "kind": "definition",
 "name": "ForestPackets._sizeOf_inst"
@@ -9921,6 +9808,119 @@
 "StarReduction",
 "StarUnitAllocation"
 ],
+"da72c3b041b589a6": {
+"ArmNormalization": {
+"$r": "41ca707eef1703dd"
+},
+"ChargeConservation": {
+"$r": "ee7a7623dc20b433"
+},
+"Discharging": {
+"$r": "754d504186d5f134"
+},
+"EffectiveDegree": {
+"$r": "67468784462b40c4"
+},
+"FinalCharge": {
+"$r": "916e0368d2922018"
+},
+"ForestPackets": {
+"$r": "288850063bd52ec8"
+},
+"FractionalArborization": {
+"$r": "548e9908719f0a5e"
+},
+"FractionalVertexArboricity": {
+"$r": "31b2f776c7612b03"
+},
+"InducedPlanarGirth": {
+"$r": "d2bfe68c3c47b1f3"
+},
+"LightPathConfiguration": {
+"$r": "cb294c2754856b6e"
+},
+"LightVertex": {
+"$r": "b6ba660a4c6fc531"
+},
+"MainTheorem": {
+"$r": "e6a1fe6f059bd024"
+},
+"MinimalPacketObstruction": {
+"$r": "e3dcb2e688fc7b2f"
+},
+"OffshootAllocate": {
+"$r": "f4784696a326f9f6"
+},
+"OffshootMask": {
+"$r": "f1fd2df10b07e176"
+},
+"PacketCritical": {
+"$r": "59ed432a3bfa2555"
+},
+"PacketMass": {
+"$r": "5743b9bbd9ed1b68"
+},
+"PacketMinDegree": {
+"$r": "97e88d1973ae4d2a"
+},
+"PacketRealization": {
+"$r": "8658672fd54e5b61"
+},
+"PacketRestriction": {
+"$r": "5652bd9292c63ed6"
+},
+"PacketTrim": {
+"$r": "f204590bcc8d3224"
+},
+"PathCoverage": {
+"$r": "969d40a6d3977c74"
+},
+"PathDemand": {
+"$r": "204b6528ff307be2"
+},
+"PathGluing": {
+"$r": "b3eca002521891b1"
+},
+"PathJointLists": {
+"$r": "f4cd89cc41531b12"
+},
+"PathReduction": {
+"$r": "06f8992a946e05ee"
+},
+"PathUnitAllocation": {
+"$r": "35f83aa63564f9e0"
+},
+"PlanarFaceBound": {
+"$r": "d64d8d1d73242b05"
+},
+"PlanarSparse": {
+"$r": "8c7b763657da98dd"
+},
+"PlaneDrawable": {
+"$r": "3532cf495977eb0e"
+},
+"StarConfiguration": {
+"$r": "09cdf74503a0b904"
+},
+"StarCoverage": {
+"$r": "dd93257ae2982251"
+},
+"StarDemand": {
+"$r": "8706c50356705f3f"
+},
+"StarGluing": {
+"$r": "912a17011e4818ce"
+},
+"StarLists": {
+"$r": "4608a88becd501c8"
+},
+"StarReduction": {
+"$r": "601cef75da6ce4df"
+},
+"StarUnitAllocation": {
+"$r": "f16fedf650c7e31d"
+}
+},
 "da8f304218ebf1ae": {
 "declarations": {
 "$r": "763bf92ec54b823e"
@@ -9947,57 +9947,15 @@
 "$r": "c6c656983a38e74a"
 }
 ],
-"dcfbea207e24f227": {
-"accepted_at_snapshot_id": {
-"$s": "8fbb7617de7ecfc1"
+"dd93257ae2982251": {
+"combined_sound_fp": {
+"$s": "6b96627a2204af26"
 },
-"active_decl_hash": {
-"$s": "a817e0fc4e02ffb9"
+"dep_statement_hashes": {
+"$r": "82c46d9ad1403741"
 },
-"active_statement_hash": "e14c35fd69b89844108dee4d37cd5a9bf7bba791b733a461a993878c8f3acc22",
-"approved_axioms_hash": {
-"$s": "dcbabda85544c6d2"
-},
-"axcheck_status": "Agreed",
-"boundary_theorems": {},
-"checker_script_hash": {
-"$s": "4a9695e602e92476"
-},
-"closure_version": "patch_c_v1",
-"kernel_axioms": {
-"$r": "1980968932da883d"
-},
-"kernel_semantic_hashes": {
-"$r": "abb99e79d68cc142"
-},
-"lake_executable_hash": {
-"$s": "6eb9202e934e0861"
-},
-"lake_manifest_hash": {
-"$s": "bf3ed8814aacccc4"
-},
-"lean_executable_hash": {
-"$s": "5a2778d0a0ed328c"
-},
-"node": "StarReduction",
-"node_certificate": {
-"$r": "773fa9a8245476c6"
-},
-"node_certificate_evidence": {
-"$r": "37b61047aa87b0bc"
-},
-"preamble_hash": {
-"$s": "65d9bc3c0ab72cf8"
-},
-"seed_support_definition_deps": {},
-"seed_support_evidence_root": null,
-"seed_support_file_hashes": {},
-"strict_definition_deps": {
-"$r": "f764ffc4f535ccd6"
-},
-"strict_theorem_deps": {},
-"toolchain_hash": {
-"$s": "da4fc0388adf0949"
+"own_tex_hash": {
+"$s": "44e3e018f3d265cf"
 }
 },
 "ddac3180c2acd3fd": {
@@ -10293,6 +10251,59 @@
 },
 "StarReduction": {
 "$s": "2b233bce01e9b131"
+}
+},
+"e498c062e9b34305": {
+"accepted_at_snapshot_id": {
+"$s": "2c406c77c26cecd8"
+},
+"active_decl_hash": {
+"$s": "a817e0fc4e02ffb9"
+},
+"active_statement_hash": "e14c35fd69b89844108dee4d37cd5a9bf7bba791b733a461a993878c8f3acc22",
+"approved_axioms_hash": {
+"$s": "dcbabda85544c6d2"
+},
+"axcheck_status": "Agreed",
+"boundary_theorems": {},
+"checker_script_hash": {
+"$s": "4a9695e602e92476"
+},
+"closure_version": "patch_c_v1",
+"kernel_axioms": {
+"$r": "1980968932da883d"
+},
+"kernel_semantic_hashes": {
+"$r": "abb99e79d68cc142"
+},
+"lake_executable_hash": {
+"$s": "6eb9202e934e0861"
+},
+"lake_manifest_hash": {
+"$s": "bf3ed8814aacccc4"
+},
+"lean_executable_hash": {
+"$s": "5a2778d0a0ed328c"
+},
+"node": "StarReduction",
+"node_certificate": {
+"$r": "773fa9a8245476c6"
+},
+"node_certificate_evidence": {
+"$r": "37b61047aa87b0bc"
+},
+"preamble_hash": {
+"$s": "65d9bc3c0ab72cf8"
+},
+"seed_support_definition_deps": {},
+"seed_support_evidence_root": null,
+"seed_support_file_hashes": {},
+"strict_definition_deps": {
+"$r": "f764ffc4f535ccd6"
+},
+"strict_theorem_deps": {},
+"toolchain_hash": {
+"$s": "da4fc0388adf0949"
 }
 },
 "e5286c3f22bed1be": {
@@ -11166,11 +11177,6 @@
 "$s": "977a744aa40759b0"
 }
 },
-"f9c9bd372f3ff141": {
-"StarDemand": {
-"$s": "d56055ecc2528139"
-}
-},
 "fa0b570b30459d48": {
 "consumer": "OffshootAllocate",
 "declaration_kind": "theorem",
@@ -11577,17 +11583,17 @@
 }
 },
 "checkpoint": {
-"active_node": "StarCoverage",
+"active_node": "StarLists",
 "committed": {
-"$r": "d1e285fd88be3665"
+"$r": "09e4a9a6ee4b4772"
 },
-"cycle": 5,
+"cycle": 6,
 "gate_kind": "None",
 "phase": "TheoremStating"
 },
 "state": {
 "active_coarse_node": null,
-"active_node": "StarCoverage",
+"active_node": "StarLists",
 "approved_targets": {
 "configured_targets": [],
 "coverage": {},
@@ -11713,7 +11719,7 @@
 "coarse_dag_nodes": [],
 "coarse_task_retention_enabled": true,
 "committed": {
-"$r": "d1e285fd88be3665"
+"$r": "09e4a9a6ee4b4772"
 },
 "committed_deps": {
 "$r": "d4964184b9c2a3c8"
@@ -11723,7 +11729,7 @@
 },
 "committed_local_closure_failures": {},
 "committed_local_closure_records": {
-"$r": "07c63b601772d58e"
+"$r": "b3b93c3651e39a53"
 },
 "committed_local_closure_unverified_nodes": [],
 "committed_node_deviation_claims": {
@@ -11794,9 +11800,9 @@
 "kind": "paper_manuscript",
 "paper_tex_path": "paper/paper.tex"
 },
-"cycle": 5,
+"cycle": 6,
 "cycles_in_coarse_repair_mode": 0,
-"cycles_since_clean": 5,
+"cycles_since_clean": 6,
 "cycles_since_shallow_coarse_closed_count_increase": 0,
 "deps": {
 "$r": "d4964184b9c2a3c8"
@@ -11908,7 +11914,7 @@
 "last_clean_target_claims": {},
 "last_clean_verifier_mirror_ready": false,
 "last_reviewer_global_repair_request_cycle": null,
-"last_sound_response_cycle": 5,
+"last_sound_response_cycle": 6,
 "last_stuck_math_audit_dispatched_cycle": 1,
 "latest_assumptions_lane_evidence": [],
 "latest_audit_rejection_reason": "",
@@ -11926,19 +11932,19 @@
 "latest_stuck_math_audit_rejection_reason": "",
 "latest_substantiveness_review_nodes": [],
 "latest_substantiveness_reviewer_evidence": {},
-"latest_worker_comments": "PacketTrim conserves each parent fiber's weight, only deletes vertices from masks, and preserves pointwise membership at vertices with initially exact marginals. The quota construction is independent of its consumers; OffshootAllocate and PacketMinDegree extract the assignment with their original statements unchanged. MinimalPacketObstruction retains its original Lean statement and proof. The dependency and substantiveness audit is in .trellis/scratch/packet-refinement-audit.md. The targeted Lake build passed.",
+"latest_worker_comments": "Soundness audit of the outside facts:\n\n| Fact used | Cited node | Exact statement clause |\n| --- | --- | --- |\n| Packet mass is a finite sum; factoring a constant demand and disjoint additivity follow from this definition. | \\noderef{PacketMass} | For a finite palette of packets indexed by $I$, with rational weight $w_i$ for packet $i$, the mass of a set of packets $S\\subseteq I$ is $\\mu_w(S)=\\sum_{i\\in S}w_i$. |\n| Unavailable and free demands. | \\noderef{StarDemand} | For the small-star unit allocation, unavailable vertices have demand zero and free vertices have demand one. |\n| Marked center demands. | \\noderef{StarDemand} | A marked center has demand $6/7$ in the ordinary regime and one in the exceptional regime. |\n| Marked leaf demands, including the joint mark exception. | \\noderef{StarDemand} | A marked leaf has demand $1/7$ except when the regime is exceptional and the center itself is marked, in which case the leaf's demand is zero. |\n\nThe mass comparisons use the stated nonnegative weights, and the final bounds use the stated thresholds. Both statements, Lean imports, authorized deviations, and the StarReduction parent are unchanged. Other obligations remain live.",
 "latest_worker_needs_restructure_suggested_nodes": [],
-"latest_worker_summary": "Make the nonnegative rational palette parameter explicit in MinimalPacketObstruction and replace PacketTrim's untracked existential with a weight-preserving parent refinement in Lean and TeX. Close PacketTrim and its two consumers in Lean.",
+"latest_worker_summary": "Repaired only the StarCoverage proof block: disjoint packet contributions, center availability, and the exceptional leaf loss are explicit.",
 "latest_worker_under_model_disproof": "",
 "latest_worker_under_model_reasoning": "",
 "latest_worker_under_model_route_opinion": "",
 "lean_statement_transforms_enabled": true,
 "live": {
-"$r": "d1e285fd88be3665"
+"$r": "09e4a9a6ee4b4772"
 },
 "local_closure_failures": {},
 "local_closure_records": {
-"$r": "07c63b601772d58e"
+"$r": "b3b93c3651e39a53"
 },
 "local_closure_unverified_nodes": [],
 "max_theorem_invalid_attempt": 2,
@@ -12011,13 +12017,18 @@
 "mode": "Targeted",
 "must_close_active": false,
 "next_worker_context_mode": "resume",
-"node": "StarCoverage",
+"node": "StarLists",
 "orphan_cleanup_nodes": [],
 "paper_focus_ranges": [
 {
-"end_line": 354,
-"reason": "The center coverage and the leaf coverage with the exceptional marked-class loss.",
-"start_line": 346
+"end_line": 311,
+"reason": "Deletion palette and offshoot-list construction for the star.",
+"start_line": 304
+},
+{
+"end_line": 331,
+"reason": "The disjointness and inclusion-exclusion bounds to justify using PacketMass.",
+"start_line": 313
 }
 ],
 "protected_semantic_change_nodes": [],
@@ -12025,11 +12036,11 @@
 {
 "deferred": false,
 "fingerprint": {
-"$s": "b68689a7911c3fa5"
+"$s": "9b421c477149efdc"
 },
 "kind": "Soundness",
 "object": {
-"node": "StarCoverage",
+"node": "StarLists",
 "otype": "node"
 }
 }
@@ -12102,6 +12113,18 @@
 "summary": "The proof exhausts the cycle cases using the stated availability and marking hypotheses and the two cited definitions. It supplies the cycle argument behind the paper's gluing assertion."
 }
 },
+"StarLists": {
+"v1": {
+"comments": "1. In StarLists.tex, cite \\noderef{PacketMass} when introducing the mass of a packet set. Its nonnegative finite sum gives the disjoint-mass bound in the first paragraph and the inclusion-exclusion, subtraction, and monotonicity steps in the second. No independent blocking gap was found.",
+"node": "StarLists",
+"overall": "REJECT",
+"soundness": {
+"decision": "STRUCTURAL",
+"explanation": "The proof uses finite additivity and monotonicity of packet mass to bound the unavailable and marked masses, but never cites \\noderef{PacketMass} in its proof block. The reference in the ForestPackets definition does not satisfy the explicit proof-block citation rule."
+},
+"summary": "The list construction, gluing, and mass estimates are mathematically valid; the direct citation for the mass calculation is missing."
+}
+},
 "StarUnitAllocation": {
 "v1": {
 "comments": "Unavailable vertices receive zero slices and free vertices receive all seven. A marked center receives six slices in the ordinary regime and seven in the exceptional regime. Marked leaves receive at least one slice except with an exceptional marked center, when their demand is zero. The proof gives the paper's case split with the corrected full allocation to free leaves.",
@@ -12119,7 +12142,7 @@
 "process_memory_seq": 4,
 "progress_history": {
 "last_dispatched_index": null,
-"next_index": 5,
+"next_index": 6,
 "snapshots": [
 {
 "present": [
@@ -12217,6 +12240,15 @@
 "$r": "b66c7bb78978a566"
 },
 "snapshot_index": 4
+},
+{
+"present": {
+"$r": "da4a90ff10d13b65"
+},
+"progressed": {
+"$r": "b66c7bb78978a566"
+},
+"snapshot_index": 5
 }
 ]
 },
@@ -12225,11 +12257,11 @@
 "proof_nodes": {
 "$r": "52696bbea36ee3a9"
 },
-"request_seq": 23,
+"request_seq": 26,
 "retry_outcome_kind": "None",
-"reviewer_comments": "Repair the proof block of Tablet/StarCoverage.tex. Cite \\noderef{PacketMass} at the finite-sum decomposition and keep \\noderef{StarDemand} for the per-class demand values. Make explicit that disjoint packet classes contribute their constant demand times their mass. For the center, availability has mass 2-epsilon-beta and the marked class is contained in it. For a leaf, the free class is the complement of its unit marked class; in the exceptional regime only the intersection of that leaf's marked class with the center's marked class loses its one-seventh contribution. Nonnegative packet weights bound the intersection mass by m. Keep both statements, the Lean imports, and the authorized deviation unchanged. No new support node is needed. Leave the remaining unverified obligations live and let Sound check the edited support proof without resubmitting its unchanged parent as a repair.",
+"reviewer_comments": "In Tablet/StarLists.tex cite \\noderef{PacketMass} when defining the mass of a packet set as the sum of its weights. Use the disjoint union of B and the old unit of the center for their combined mass bound. In the two-neighbor case apply inclusion-exclusion to P and Q, subtract B from the union, and use nonnegative weights and B contained in P intersect Q to obtain the stated bound. PacketMass is already reachable through ForestPackets; no DAG rewrite is needed. Preserve the statements and the list/gluing construction, and keep this a local proof repair. StarCoverage already cites PacketMass and supplies the missing partition argument, so route it to Sound, not back to the worker. Do not add a parent verification request while the support proofs are still being checked.",
 "reviewer_requested_sound_verifier_nodes": [
-"StarLists",
+"StarCoverage",
 "StarReduction"
 ],
 "revision_context": null,
@@ -12241,6 +12273,9 @@
 "StarGluing": {
 "$s": "893ef3d5251fbde8"
 },
+"StarLists": {
+"$s": "9b421c477149efdc"
+},
 "StarUnitAllocation": {
 "$s": "ba9bbb111c060fd9"
 }
@@ -12249,7 +12284,15 @@
 "sound_assessments": {
 "StarCoverage": {
 "fingerprints": {
-"$r": "04bdd85bcb9e166c"
+"combined_sound_fp": {
+"$s": "b68689a7911c3fa5"
+},
+"dep_statement_hashes": {
+"StarDemand": {
+"$s": "d56055ecc2528139"
+}
+},
+"own_tex_hash": "d183b147734a39223836a1cc06e310201d3fcb5b8d6ae40b5781122fc3a4e899"
 },
 "lane_votes": {},
 "origin": "ReviewerAction",
@@ -12266,6 +12309,15 @@
 "origin": "VerifierPanel",
 "reviewer_action_id": null,
 "status": "VerifierPass"
+},
+"StarLists": {
+"fingerprints": {
+"$r": "4608a88becd501c8"
+},
+"lane_votes": {},
+"origin": "ReviewerAction",
+"reviewer_action_id": null,
+"status": "ReviewerPinnedFail"
 },
 "StarUnitAllocation": {
 "fingerprints": {
@@ -12468,9 +12520,9 @@
 },
 "StarCoverage": {
 "own_tex_fingerprint": {
-"$s": "197928bef49b7376"
+"$s": "44e3e018f3d265cf"
 },
-"stable_since_snapshot_index": 1
+"stable_since_snapshot_index": 5
 },
 "StarDemand": {
 "own_tex_fingerprint": {
@@ -12506,6 +12558,7 @@
 "sound_status": {
 "StarCoverage": "Fail",
 "StarGluing": "Pass",
+"StarLists": "Fail",
 "StarUnitAllocation": "Pass"
 },
 "stage": "Start",

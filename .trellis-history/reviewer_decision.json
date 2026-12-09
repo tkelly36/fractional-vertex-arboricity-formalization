@@ -1,14 +1,16 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "Assign the confirmed StarCoverage proof citation gap in Targeted mode. PacketMass is already a direct Lean dependency, but the TeX proof does not cite it when translating packet-class masses into weighted contributions. No statement change or broader restructure is warranted.",
-    "comments": "Repair the proof block of Tablet/StarCoverage.tex. Cite \\noderef{PacketMass} at the finite-sum decomposition and keep \\noderef{StarDemand} for the per-class demand values. Make explicit that disjoint packet classes contribute their constant demand times their mass. For the center, availability has mass 2-epsilon-beta and the marked class is contained in it. For a leaf, the free class is the complement of its unit marked class; in the exceptional regime only the intersection of that leaf's marked class with the center's marked class loses its one-seventh contribution. Nonnegative packet weights bound the intersection mass by m. Keep both statements, the Lean imports, and the authorized deviation unchanged. No new support node is needed. Leave the remaining unverified obligations live and let Sound check the edited support proof without resubmitting its unchanged parent as a repair.",
+    "reason": "Assign the confirmed missing PacketMass citation in StarLists. The prior StarCoverage citation repair is present and is awaiting its Sound recheck, so request that recheck rather than reassigning its old finding.",
+    "comments": "In Tablet/StarLists.tex cite \\noderef{PacketMass} when defining the mass of a packet set as the sum of its weights. Use the disjoint union of B and the old unit of the center for their combined mass bound. In the two-neighbor case apply inclusion-exclusion to P and Q, subtract B from the union, and use nonnegative weights and B contained in P intersect Q to obtain the stated bound. PacketMass is already reachable through ForestPackets; no DAG rewrite is needed. Preserve the statements and the list/gluing construction, and keep this a local proof repair. StarCoverage already cites PacketMass and supplies the missing partition argument, so route it to Sound, not back to the worker. Do not add a parent verification request while the support proofs are still being checked.",
     "task_blocker_ids": [
-      "soundness:node:StarCoverage:sound-v2:f5b3f7aafb03221182ee950238d9aa43a343afac6b6c3fdbf3cc391c647296d8"
+      "soundness:node:StarLists:sound-v2:433349321187b04a39971f1ceb573ea5e48b8ccf8590fc432903ab1bde10c4d6"
     ],
     "reset_blocker_ids": [],
-    "request_sound_verifier_node_ids": [],
-    "next_active": "StarCoverage",
+    "request_sound_verifier_node_ids": [
+      "StarCoverage"
+    ],
+    "next_active": "StarLists",
     "next_mode": "targeted",
     "reset": "none",
     "reset_node": "",
@@ -18,19 +20,24 @@
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "start_line": 346,
-        "end_line": 354,
-        "reason": "The center coverage and the leaf coverage with the exceptional marked-class loss."
+        "start_line": 304,
+        "end_line": 311,
+        "reason": "Deletion palette and offshoot-list construction for the star."
+      },
+      {
+        "start_line": 313,
+        "end_line": 331,
+        "reason": "The disjointness and inclusion-exclusion bounds to justify using PacketMass."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The paper computes coverage by weighting disjoint color classes with their local demands. In the authorized packet model, PacketMass supplies the corresponding sum identities; this is the dependency the proof must cite. The two numerical estimates and their thresholds are unchanged."
+      "basis_summary": "The printed argument derives the blocked-mass bound from disjointness with the center's old unit, and the marked-mass bound by subtracting the blocked colors from the union of the two residual neighbors' colors. In the authorized finite packet presentation these are exactly finite-additive and monotone mass calculations from PacketMass."
     },
     "stuck_math_audit": {
-      "notes": "A scratch proof using the actual PacketMass and StarDemand definitions checked the ordinary-center and exceptional-leaf weighted-sum identities. The verifier's stated issue is a missing citation, not a false inequality or a broken statement. The remaining fixed-palette, planar-sparsity and assembly tasks are still live.",
+      "notes": "A scratch proof confirmed inclusion-exclusion, set subtraction and monotonicity for the actual PacketMass definition, then checked the two-neighbor marked-mass bound. This supports the verifier's citation-only diagnosis. The repaired StarCoverage proof is SelfEditUnknown, not a second known failure. The three remaining audit tasks are unchanged.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-5-request-23/probe.lean",
+        "path": ".trellis/stuck-math-audit/cycle-6-request-26/probe.lean",
         "status": "scratch checker exit 0"
       }
     }
@@ -44,10 +51,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Repair the proof block of Tablet/StarCoverage.tex. Cite \\noderef{PacketMass} at the finite-sum decomposition and keep \\noderef{StarDemand} for the per-class demand values. Make explicit that disjoint packet classes contribute their constant demand times their mass. For the center, availability has mass 2-epsilon-beta and the marked class is contained in it. For a leaf, the free class is the complement of its unit marked class; in the exceptional regime only the intersection of that leaf's marked class with the center's marked class loses its one-seventh contribution. Nonnegative packet weights bound the intersection mass by m. Keep both statements, the Lean imports, and the authorized deviation unchanged. No new support node is needed. Leave the remaining unverified obligations live and let Sound check the edited support proof without resubmitting its unchanged parent as a repair.",
+    "comments": "In Tablet/StarLists.tex cite \\noderef{PacketMass} when defining the mass of a packet set as the sum of its weights. Use the disjoint union of B and the old unit of the center for their combined mass bound. In the two-neighbor case apply inclusion-exclusion to P and Q, subtract B from the union, and use nonnegative weights and B contained in P intersect Q to obtain the stated bound. PacketMass is already reachable through ForestPackets; no DAG rewrite is needed. Preserve the statements and the list/gluing construction, and keep this a local proof repair. StarCoverage already cites PacketMass and supplies the missing partition argument, so route it to Sound, not back to the worker. Do not add a parent verification request while the support proofs are still being checked.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 5,
+    "cycle": 6,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -55,48 +62,55 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": false,
-    "next_active": "StarCoverage",
+    "next_active": "StarLists",
     "next_active_coarse": null,
     "next_mode": "Targeted",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 354,
-        "reason": "The center coverage and the leaf coverage with the exceptional marked-class loss.",
-        "start_line": 346
+        "end_line": 311,
+        "reason": "Deletion palette and offshoot-list construction for the star.",
+        "start_line": 304
+      },
+      {
+        "end_line": 331,
+        "reason": "The disjointness and inclusion-exclusion bounds to justify using PacketMass.",
+        "start_line": 313
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The paper computes coverage by weighting disjoint color classes with their local demands. In the authorized packet model, PacketMass supplies the corresponding sum identities; this is the dependency the proof must cite. The two numerical estimates and their thresholds are unchanged.",
+      "basis_summary": "The printed argument derives the blocked-mass bound from disjointness with the center's old unit, and the marked-mass bound by subtracting the blocked colors from the union of the two residual neighbors' colors. In the authorized finite packet presentation these are exactly finite-additive and monotone mass calculations from PacketMass.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "Assign the confirmed StarCoverage proof citation gap in Targeted mode. PacketMass is already a direct Lean dependency, but the TeX proof does not cite it when translating packet-class masses into weighted contributions. No statement change or broader restructure is warranted.",
-    "request_id": 23,
-    "request_sound_verifier_nodes": [],
+    "reason": "Assign the confirmed missing PacketMass citation in StarLists. The prior StarCoverage citation repair is present and is awaiting its Sound recheck, so request that recheck rather than reassigning its old finding.",
+    "request_id": 26,
+    "request_sound_verifier_nodes": [
+      "StarCoverage"
+    ],
     "reset": "None",
     "reset_blockers": [],
     "reset_node": null,
     "status": "Ok",
     "stuck_math_audit": {
-      "notes": "A scratch proof using the actual PacketMass and StarDemand definitions checked the ordinary-center and exceptional-leaf weighted-sum identities. The verifier's stated issue is a missing citation, not a false inequality or a broken statement. The remaining fixed-palette, planar-sparsity and assembly tasks are still live.",
+      "notes": "A scratch proof confirmed inclusion-exclusion, set subtraction and monotonicity for the actual PacketMass definition, then checked the two-neighbor marked-mass bound. This supports the verifier's citation-only diagnosis. The repaired StarCoverage proof is SelfEditUnknown, not a second known failure. The three remaining audit tasks are unchanged.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-5-request-23/probe.lean",
+        "path": ".trellis/stuck-math-audit/cycle-6-request-26/probe.lean",
         "status": "scratch checker exit 0"
       }
     },
     "task_blockers": [
       {
         "deferred": false,
-        "fingerprint": "sound-v2:f5b3f7aafb03221182ee950238d9aa43a343afac6b6c3fdbf3cc391c647296d8",
+        "fingerprint": "sound-v2:433349321187b04a39971f1ceb573ea5e48b8ccf8590fc432903ab1bde10c4d6",
         "kind": "Soundness",
         "object": {
-          "node": "StarCoverage",
+          "node": "StarLists",
           "otype": "node"
         }
       }
     ],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_23_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_26_decision.context.json"
 }

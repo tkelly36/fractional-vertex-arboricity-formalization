@@ -1,46 +1,35 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "PathUnitAllocation passed. The remaining Sound obligations are unverified, but direct inspection found concrete citation omissions in four related path proofs. Route those proof-only fixes together and request the independent PathGluing verification.",
-    "comments": "Use this Global burst only for proof-block edits in the following four files; no statements, imports, deviations or new nodes are needed. Tablet/PathCoverage.tex:5-11 converts availability and marking classes to weighted demand sums and bounds their exceptional union without citing PacketMass. Cite it and spell out the disjoint classes and the at-most-4/5 loss per unit of exceptional mass. Tablet/PathJointLists.tex:7-13 uses disjoint additivity, subadditivity and inclusion-exclusion without citing PacketMass; justify those steps as finite sums with nonnegative weights, retaining the maximal jointly compatible endpoint construction and its rejection-cycle argument. Tablet/ArmNormalization.tex:5 uses union, intersection, and complement masses without citing PacketMass; cite it, unpack the current palette via ForestPackets before using its marginals, and justify the rational quota split and preserved overlaps. Tablet/PathReduction.tex:9 uses the normalized palette's common indices, weights, total and weighted class statistics without citing ForestPackets or PacketMass. Unpack the normalized witness and use its same weights in restriction, coverage and allocation. These are observed proof defects under the explicit-citation rubric, not Sound verdicts on the unreviewed nodes. Leave the passing PathUnitAllocation and the joint gluing proof unchanged. Request Sound on PathGluing now, and verify the edited path supports before reviewing the edited parent.",
+    "reason": "The revision audit ran before the queued PathGluing verification and before the planned worker edits. Follow the revised plan by explicitly requesting the first Sound review of the unchanged, dispatchable PathGluing now, without a worker assignment or reset.",
+    "comments": "Review the corrected joint-availability interface: W together with all permitted ends must induce a forest, ruling out cycles that avoid the center. A cycle through the center must yield either two marked ends linked through the center or a marked center adjacent to a marked end. Do not revert to independent endpoint tests. The four path proof edits planned in the previous review have not occurred; keep them live in the revised audit plan, along with the independent PacketRealization and Discharging reviews. No parent verification is requested yet.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
     "request_sound_verifier_node_ids": [
       "PathGluing"
     ],
-    "next_active": "PathCoverage",
+    "next_active": "",
     "next_mode": "global",
     "reset": "none",
     "reset_node": "",
     "difficulty_updates": {},
     "allow_new_obligations": true,
     "must_close_active": false,
-    "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
         "start_line": 397,
         "end_line": 404,
-        "reason": "The old deletion witness, arm normalization, and the role of gluing; retain the authorized joint-endpoint correction."
-      },
-      {
-        "start_line": 407,
-        "end_line": 426,
-        "reason": "The rejected mass and marking bounds via the arm overlap sets and ordinary neighbor colors."
-      },
-      {
-        "start_line": 449,
-        "end_line": 458,
-        "reason": "The two endpoint coverage regimes and the exceptional mass loss at the center."
+        "reason": "The paper's gluing implication, with the authorized joint-endpoint correction in the Tablet."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The paper normalizes arm overlaps in the deletion palette, obtains the blocked and marked mass estimates, and then uses those estimates to reach unit coverage. The authorized packet proof uses finite weight sums for these operations, and the corrected joint availability preserves the bounds. The requested edits identify the supporting definitions at the points where their content is used."
+      "basis_summary": "The paper combines an exterior palette with an offshoot allocation on the triple. The authorized correction checks the permitted endpoint set jointly before adding the center, then excludes center cycles using the offshoot marks. PathGluing is precisely this conditional compatibility step."
     },
     "stuck_math_audit": {
-      "notes": "The scratch checker validated the low-blocking endpoint inequality, the 40-epsilon bound per exceptional end, the center lower bound at epsilon at most 1/324, and the conversion from the thin-arm bound to the 6-epsilon term. The checked arithmetic does not settle any of the unknown Sound obligations. The two remaining audit tasks are unchanged.",
+      "notes": "The scratch checker established that the proposed union with the center deleted is a subforest of W together with the jointly permitted ends, and checked both distinct-mark reachability contradictions using the actual OffshootMask definition. It did not use the open PathGluing theorem or prove the cycle-to-marks extraction. None of the revised tasks is stale; no statement or deviation change is needed for this turn.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-12-request-40/probe.lean",
+        "path": ".trellis/stuck-math-audit/cycle-13-request-42/probe.lean",
         "status": "scratch checker exit 0"
       }
     }
@@ -54,10 +43,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Use this Global burst only for proof-block edits in the following four files; no statements, imports, deviations or new nodes are needed. Tablet/PathCoverage.tex:5-11 converts availability and marking classes to weighted demand sums and bounds their exceptional union without citing PacketMass. Cite it and spell out the disjoint classes and the at-most-4/5 loss per unit of exceptional mass. Tablet/PathJointLists.tex:7-13 uses disjoint additivity, subadditivity and inclusion-exclusion without citing PacketMass; justify those steps as finite sums with nonnegative weights, retaining the maximal jointly compatible endpoint construction and its rejection-cycle argument. Tablet/ArmNormalization.tex:5 uses union, intersection, and complement masses without citing PacketMass; cite it, unpack the current palette via ForestPackets before using its marginals, and justify the rational quota split and preserved overlaps. Tablet/PathReduction.tex:9 uses the normalized palette's common indices, weights, total and weighted class statistics without citing ForestPackets or PacketMass. Unpack the normalized witness and use its same weights in restriction, coverage and allocation. These are observed proof defects under the explicit-citation rubric, not Sound verdicts on the unreviewed nodes. Leave the passing PathUnitAllocation and the joint gluing proof unchanged. Request Sound on PathGluing now, and verify the edited path supports before reviewing the edited parent.",
+    "comments": "Review the corrected joint-availability interface: W together with all permitted ends must induce a forest, ruling out cycles that avoid the center. A cycle through the center must yield either two marked ends linked through the center or a marked center adjacent to a marked end. Do not revert to independent endpoint tests. The four path proof edits planned in the previous review have not occurred; keep them live in the revised audit plan, along with the independent PacketRealization and Discharging reviews. No parent verification is requested yet.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 12,
+    "cycle": 13,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -65,34 +54,24 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": false,
-    "next_active": "PathCoverage",
+    "next_active": null,
     "next_active_coarse": null,
     "next_mode": "Global",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
         "end_line": 404,
-        "reason": "The old deletion witness, arm normalization, and the role of gluing; retain the authorized joint-endpoint correction.",
+        "reason": "The paper's gluing implication, with the authorized joint-endpoint correction in the Tablet.",
         "start_line": 397
-      },
-      {
-        "end_line": 426,
-        "reason": "The rejected mass and marking bounds via the arm overlap sets and ordinary neighbor colors.",
-        "start_line": 407
-      },
-      {
-        "end_line": 458,
-        "reason": "The two endpoint coverage regimes and the exceptional mass loss at the center.",
-        "start_line": 449
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The paper normalizes arm overlaps in the deletion palette, obtains the blocked and marked mass estimates, and then uses those estimates to reach unit coverage. The authorized packet proof uses finite weight sums for these operations, and the corrected joint availability preserves the bounds. The requested edits identify the supporting definitions at the points where their content is used.",
+      "basis_summary": "The paper combines an exterior palette with an offshoot allocation on the triple. The authorized correction checks the permitted endpoint set jointly before adding the center, then excludes center cycles using the offshoot marks. PathGluing is precisely this conditional compatibility step.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "PathUnitAllocation passed. The remaining Sound obligations are unverified, but direct inspection found concrete citation omissions in four related path proofs. Route those proof-only fixes together and request the independent PathGluing verification.",
-    "request_id": 40,
+    "reason": "The revision audit ran before the queued PathGluing verification and before the planned worker edits. Follow the revised plan by explicitly requesting the first Sound review of the unchanged, dispatchable PathGluing now, without a worker assignment or reset.",
+    "request_id": 42,
     "request_sound_verifier_nodes": [
       "PathGluing"
     ],
@@ -101,14 +80,14 @@
     "reset_node": null,
     "status": "Ok",
     "stuck_math_audit": {
-      "notes": "The scratch checker validated the low-blocking endpoint inequality, the 40-epsilon bound per exceptional end, the center lower bound at epsilon at most 1/324, and the conversion from the thin-arm bound to the 6-epsilon term. The checked arithmetic does not settle any of the unknown Sound obligations. The two remaining audit tasks are unchanged.",
+      "notes": "The scratch checker established that the proposed union with the center deleted is a subforest of W together with the jointly permitted ends, and checked both distinct-mark reachability contradictions using the actual OffshootMask definition. It did not use the open PathGluing theorem or prove the cycle-to-marks extraction. None of the revised tasks is stale; no statement or deviation change is needed for this turn.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-12-request-40/probe.lean",
+        "path": ".trellis/stuck-math-audit/cycle-13-request-42/probe.lean",
         "status": "scratch checker exit 0"
       }
     },
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_40_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_42_decision.context.json"
 }

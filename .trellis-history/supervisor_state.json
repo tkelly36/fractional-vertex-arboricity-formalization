@@ -1,6 +1,6 @@
 {
 "$format": "trellis-shared-state/1",
-"event_count": 61,
+"event_count": 64,
 "metadata": {
 "repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity",
 "config_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/trellis.config.json",
@@ -11683,7 +11683,7 @@
 "committed": {
 "$r": "21d54c92b7251647"
 },
-"cycle": 15,
+"cycle": 16,
 "gate_kind": "None",
 "phase": "TheoremStating"
 },
@@ -11862,9 +11862,9 @@
 "kind": "paper_manuscript",
 "paper_tex_path": "paper/paper.tex"
 },
-"cycle": 15,
+"cycle": 16,
 "cycles_in_coarse_repair_mode": 0,
-"cycles_since_clean": 15,
+"cycles_since_clean": 16,
 "cycles_since_shallow_coarse_closed_count_increase": 0,
 "deps": {
 "$r": "d4964184b9c2a3c8"
@@ -11976,7 +11976,7 @@
 "last_clean_target_claims": {},
 "last_clean_verifier_mirror_ready": false,
 "last_reviewer_global_repair_request_cycle": null,
-"last_sound_response_cycle": 15,
+"last_sound_response_cycle": 16,
 "last_stuck_math_audit_dispatched_cycle": 13,
 "latest_assumptions_lane_evidence": [],
 "latest_audit_rejection_reason": "",
@@ -12116,6 +12116,18 @@
 },
 "previous_paper_lane_findings": {},
 "previous_sound_lane_findings": {
+"ArmNormalization": {
+"v1": {
+"comments": "Both packet definitions are explicitly cited. The finite splitting and simultaneous preservation argument give more detail than the corresponding recoloring step in the paper.",
+"node": "ArmNormalization",
+"overall": "APPROVE",
+"soundness": {
+"decision": "SOUND",
+"explanation": "The two unit marginals force overlap of mass at least epsilon, and the finite quota construction selects exactly epsilon by rational packet splitting. Reassigning the arm to the selected pieces and the complement of its far neighbor's active set gives marginal one. Any addition has at most one active neighbor and cannot create a cycle. Splitting preserves event masses, and editing the current arm leaves every earlier arm and its far neighbor unchanged."
+},
+"summary": "The proof rigorously normalizes all arm overlaps while preserving total mass, forest masks, and vertex marginals."
+}
+},
 "Discharging": {
 "v1": {
 "comments": "",
@@ -12229,7 +12241,7 @@
 "process_memory_seq": 4,
 "progress_history": {
 "last_dispatched_index": 11,
-"next_index": 15,
+"next_index": 16,
 "snapshots": [
 {
 "present": [
@@ -12583,6 +12595,52 @@
 "StarUnitAllocation"
 ],
 "snapshot_index": 14
+},
+{
+"present": {
+"$r": "da4a90ff10d13b65"
+},
+"progressed": [
+"ArmNormalization",
+"ChargeConservation",
+"Discharging",
+"EffectiveDegree",
+"FinalCharge",
+"ForestPackets",
+"FractionalArborization",
+{
+"$s": "7739c0bbc1984de2"
+},
+"InducedPlanarGirth",
+"LightPathConfiguration",
+"LightVertex",
+"MainTheorem",
+{
+"$s": "65938e2f6fdc3fd7"
+},
+"OffshootAllocate",
+"OffshootMask",
+"PacketCritical",
+"PacketMass",
+"PacketMinDegree",
+"PacketRestriction",
+"PacketTrim",
+"PathDemand",
+"PathGluing",
+"PathUnitAllocation",
+"PlanarFaceBound",
+"PlanarSparse",
+"PlaneDrawable",
+"Preamble",
+"StarConfiguration",
+"StarCoverage",
+"StarDemand",
+"StarGluing",
+"StarLists",
+"StarReduction",
+"StarUnitAllocation"
+],
+"snapshot_index": 15
 }
 ]
 },
@@ -12591,11 +12649,10 @@
 "proof_nodes": {
 "$r": "52696bbea36ee3a9"
 },
-"request_seq": 47,
+"request_seq": 49,
 "retry_outcome_kind": "None",
-"reviewer_comments": "Request first Sound checks of ArmNormalization, PathCoverage and PathJointLists on the edited proofs, and of the unchanged PacketRealization interval construction. PathReduction remains live but is not requested yet; check its edited supports first. The four requested edits are now in the Tablet, but neither the worker's self-audit nor this decision is a Sound verdict for them. No worker task or reset is warranted.",
+"reviewer_comments": "Preserve the current proofs. PathCoverage justifies the end coverage and bounded loss from the exceptional packets at the center; PathJointLists derives both mass bounds from joint endpoint availability and the normalized overlaps. PacketRealization is independent and returns exact packet witnesses to the measurable definition. No worker task or reset is assigned, and no Sound review of the parent is requested before the supports are checked.",
 "reviewer_requested_sound_verifier_nodes": [
-"ArmNormalization",
 "PacketRealization",
 "PathCoverage",
 "PathJointLists"
@@ -12603,6 +12660,9 @@
 "revision_context": null,
 "shallow_coarse_closed_count": 0,
 "sound_approved_fingerprints": {
+"ArmNormalization": {
+"$s": "72bc0184b24309dc"
+},
 "Discharging": {
 "$s": "8203808c38e47be6"
 },
@@ -12633,6 +12693,17 @@
 },
 "sound_assessment_schema_version": 1,
 "sound_assessments": {
+"ArmNormalization": {
+"fingerprints": {
+"$r": "7dd547bfdf91b34a"
+},
+"lane_votes": {
+"v1": "Pass"
+},
+"origin": "VerifierPanel",
+"reviewer_action_id": null,
+"status": "VerifierPass"
+},
 "Discharging": {
 "fingerprints": {
 "$r": "754d504186d5f134"
@@ -12958,6 +13029,7 @@
 }
 },
 "sound_status": {
+"ArmNormalization": "Pass",
 "Discharging": "Pass",
 "PathGluing": "Pass",
 "PathUnitAllocation": "Pass",

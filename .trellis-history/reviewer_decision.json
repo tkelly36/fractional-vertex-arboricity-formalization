@@ -1,12 +1,11 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "Discharging passed. The four requested path proof edits are present, so continue with verification only: request the three edited supports and the independent PacketRealization review before sending the held PathReduction to Sound.",
-    "comments": "Request first Sound checks of ArmNormalization, PathCoverage and PathJointLists on the edited proofs, and of the unchanged PacketRealization interval construction. PathReduction remains live but is not requested yet; check its edited supports first. The four requested edits are now in the Tablet, but neither the worker's self-audit nor this decision is a Sound verdict for them. No worker task or reset is warranted.",
+    "reason": "ArmNormalization passed. Continue with verification only for dispatchable PathCoverage, PathJointLists and PacketRealization. The held PathReduction is still unverified and should follow its two remaining path supports.",
+    "comments": "Preserve the current proofs. PathCoverage justifies the end coverage and bounded loss from the exceptional packets at the center; PathJointLists derives both mass bounds from joint endpoint availability and the normalized overlaps. PacketRealization is independent and returns exact packet witnesses to the measurable definition. No worker task or reset is assigned, and no Sound review of the parent is requested before the supports are checked.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
     "request_sound_verifier_node_ids": [
-      "ArmNormalization",
       "PathCoverage",
       "PathJointLists",
       "PacketRealization"
@@ -22,53 +21,30 @@
       {
         "start_line": 96,
         "end_line": 96,
-        "reason": "Literal measurable unit sets and a forest fiber at every real color."
-      },
-      {
-        "start_line": 397,
-        "end_line": 404,
-        "reason": "The deletion witness, arm normalization and the role of the corrected joint lists."
+        "reason": "The measurable definition used by the packet realization bridge."
       },
       {
         "start_line": 407,
         "end_line": 426,
-        "reason": "The two list mass estimates."
+        "reason": "List mass bounds using the ordinary neighbors and the arm overlap sets."
       },
       {
         "start_line": 449,
         "end_line": 458,
-        "reason": "The two endpoint cases and the exceptional center loss."
+        "reason": "Coverage of the ends and center, including the exceptional mass loss."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The current path proofs expose the steps of the paper separately: normalize overlaps on the deletion palette, bound the lists with joint endpoint availability, and prove unit weighted demand. PacketRealization is independent and translates an exact finite witness back into the paper's measurable, pointwise definition."
+      "basis_summary": "The paper uses the list bounds to meet unit coverage at both ends and the center. The authorized joint-endpoint construction preserves those bounds and is kept intact. Separately the exact finite palette must realize the paper's measurable sets and pointwise forest fibers."
     },
     "stuck_math_audit": {
-      "notes": "All four proof-edit tasks are now implemented. The scratch checker confirmed the volume formula for a packet interval, disjointness of ordered intervals, and exclusion of all prefix values even if some weights are zero. These checks do not verify the full realization theorem. Keep the fixed-palette audit task live for its outstanding Sound review.",
+      "notes": "A scratch proof over the actual PacketMass definition checked that zeroing the center demand on an arbitrary exceptional set loses at most four fifths of its mass, without assuming that the exceptional set avoids either of the center's two classes. This isolates the finite weighted estimate and is not a Sound verdict. The sole live audit task, verifying PacketRealization, is not stale.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-15-request-47/probe.lean",
+        "path": ".trellis/stuck-math-audit/cycle-16-request-49/probe.lean",
         "status": "scratch checker exit 0"
       }
-    },
-    "dismissed_tasks": [
-      {
-        "id": "path-coverage-weights",
-        "reason": "PathCoverage now cites PacketMass and PathDemand, partitions the endpoint classes, and accounts for exceptional loss on both center classes. The edit is present; Sound remains to be checked."
-      },
-      {
-        "id": "normalize-arm-weights",
-        "reason": "ArmNormalization now states the quota invariant and tracks prior overlaps and all unchanged memberships through each split, citing both palette definitions."
-      },
-      {
-        "id": "joint-list-weights",
-        "reason": "PathJointLists now derives the finite mass bounds from PacketMass while keeping maximal joint availability and the verified gluing support."
-      },
-      {
-        "id": "path-reduction-palette",
-        "reason": "PathReduction now explicitly keeps the normalized palette's exact indices and weights through restriction, local allocation, coverage and the final extension. Its Sound review still follows the support reviews."
-      }
-    ]
+    }
   },
   "response": {
     "allow_new_obligations": true,
@@ -79,31 +55,14 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Request first Sound checks of ArmNormalization, PathCoverage and PathJointLists on the edited proofs, and of the unchanged PacketRealization interval construction. PathReduction remains live but is not requested yet; check its edited supports first. The four requested edits are now in the Tablet, but neither the worker's self-audit nor this decision is a Sound verdict for them. No worker task or reset is warranted.",
+    "comments": "Preserve the current proofs. PathCoverage justifies the end coverage and bounded loss from the exceptional packets at the center; PathJointLists derives both mass bounds from joint endpoint availability and the normalized overlaps. PacketRealization is independent and returns exact packet witnesses to the measurable definition. No worker task or reset is assigned, and no Sound review of the parent is requested before the supports are checked.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 15,
+    "cycle": 16,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
-    "dismissed_tasks": [
-      {
-        "id": "path-coverage-weights",
-        "reason": "PathCoverage now cites PacketMass and PathDemand, partitions the endpoint classes, and accounts for exceptional loss on both center classes. The edit is present; Sound remains to be checked."
-      },
-      {
-        "id": "normalize-arm-weights",
-        "reason": "ArmNormalization now states the quota invariant and tracks prior overlaps and all unchanged memberships through each split, citing both palette definitions."
-      },
-      {
-        "id": "joint-list-weights",
-        "reason": "PathJointLists now derives the finite mass bounds from PacketMass while keeping maximal joint availability and the verified gluing support."
-      },
-      {
-        "id": "path-reduction-palette",
-        "reason": "PathReduction now explicitly keeps the normalized palette's exact indices and weights through restriction, local allocation, coverage and the final extension. Its Sound review still follows the support reviews."
-      }
-    ],
+    "dismissed_tasks": [],
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": false,
@@ -114,34 +73,28 @@
     "paper_focus_ranges": [
       {
         "end_line": 96,
-        "reason": "Literal measurable unit sets and a forest fiber at every real color.",
+        "reason": "The measurable definition used by the packet realization bridge.",
         "start_line": 96
       },
       {
-        "end_line": 404,
-        "reason": "The deletion witness, arm normalization and the role of the corrected joint lists.",
-        "start_line": 397
-      },
-      {
         "end_line": 426,
-        "reason": "The two list mass estimates.",
+        "reason": "List mass bounds using the ordinary neighbors and the arm overlap sets.",
         "start_line": 407
       },
       {
         "end_line": 458,
-        "reason": "The two endpoint cases and the exceptional center loss.",
+        "reason": "Coverage of the ends and center, including the exceptional mass loss.",
         "start_line": 449
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The current path proofs expose the steps of the paper separately: normalize overlaps on the deletion palette, bound the lists with joint endpoint availability, and prove unit weighted demand. PacketRealization is independent and translates an exact finite witness back into the paper's measurable, pointwise definition.",
+      "basis_summary": "The paper uses the list bounds to meet unit coverage at both ends and the center. The authorized joint-endpoint construction preserves those bounds and is kept intact. Separately the exact finite palette must realize the paper's measurable sets and pointwise forest fibers.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "Discharging passed. The four requested path proof edits are present, so continue with verification only: request the three edited supports and the independent PacketRealization review before sending the held PathReduction to Sound.",
-    "request_id": 47,
+    "reason": "ArmNormalization passed. Continue with verification only for dispatchable PathCoverage, PathJointLists and PacketRealization. The held PathReduction is still unverified and should follow its two remaining path supports.",
+    "request_id": 49,
     "request_sound_verifier_nodes": [
-      "ArmNormalization",
       "PacketRealization",
       "PathCoverage",
       "PathJointLists"
@@ -151,14 +104,14 @@
     "reset_node": null,
     "status": "Ok",
     "stuck_math_audit": {
-      "notes": "All four proof-edit tasks are now implemented. The scratch checker confirmed the volume formula for a packet interval, disjointness of ordered intervals, and exclusion of all prefix values even if some weights are zero. These checks do not verify the full realization theorem. Keep the fixed-palette audit task live for its outstanding Sound review.",
+      "notes": "A scratch proof over the actual PacketMass definition checked that zeroing the center demand on an arbitrary exceptional set loses at most four fifths of its mass, without assuming that the exceptional set avoids either of the center's two classes. This isolates the finite weighted estimate and is not a Sound verdict. The sole live audit task, verifying PacketRealization, is not stale.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-15-request-47/probe.lean",
+        "path": ".trellis/stuck-math-audit/cycle-16-request-49/probe.lean",
         "status": "scratch checker exit 0"
       }
     },
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_47_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_49_decision.context.json"
 }

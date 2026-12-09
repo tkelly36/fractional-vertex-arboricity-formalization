@@ -1,41 +1,35 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "Assign the confirmed and local StarReduction citation gap. The deletion witness is already available and supports the proof; its finite indexing and weight hypotheses must be unpacked with an explicit ForestPackets citation.",
-    "comments": "Edit only the StarReduction TeX proof. After choosing the nonempty leaf set D, use \\noderef{PacketCritical} to obtain a palette p on the proper vertex subset V(G) minus D. Cite \\noderef{ForestPackets} when identifying the common finite indices, nonnegative rational weights w_i of total 2-epsilon, and old masks. Make explicit that \\noderef{PacketRestriction} gives unit marginals on the exterior using those same w_i; removing c from an old mask agrees with restricting to the exterior because the old mask already omits D. Use that same indexing and those same weights in the calls to StarCoverage and OffshootAllocate. ForestPackets is already a transitive dependency through PacketCritical and PacketRestriction. Preserve both statements, the DAG, and the passing support proofs; no new nodes or Lean closure are required. Leave the other unverified obligations live.",
-    "task_blocker_ids": [
-      "soundness:node:StarReduction:sound-v2:c0ee438c9ccf90aedb28aca12445de80de213ad59a391148c9e914d05354284b"
-    ],
+    "reason": "StarReduction passed its scheduled Sound recheck. The new held target, PlanarFaceBound, is unverified and dispatchable. Request its first Sound review without assigning a repair or resetting evidence.",
+    "comments": "For PlanarFaceBound, review the passage from the actual drawing to Euler's count and the facial boundary walks, including bridge repetitions and the use of minimum degree two to rule out immediate reversal. The componentwise deduction in PlanarSparse already uses the two stated face-count relations. Leave the remaining independent obligations live.",
+    "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "request_sound_verifier_node_ids": [],
-    "next_active": "StarReduction",
-    "next_mode": "targeted",
+    "request_sound_verifier_node_ids": [
+      "PlanarFaceBound"
+    ],
+    "next_active": "",
+    "next_mode": "global",
     "reset": "none",
     "reset_node": "",
     "difficulty_updates": {},
     "allow_new_obligations": true,
     "must_close_active": false,
-    "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "start_line": 304,
-        "end_line": 311,
-        "reason": "The old assignment from deleting leaves and its restriction to the exterior."
-      },
-      {
-        "start_line": 346,
-        "end_line": 354,
-        "reason": "The use of the same palette in the coverage calculation and final extension."
+        "start_line": 508,
+        "end_line": 512,
+        "reason": "The final proof uses Euler's formula to supply the sparse-graph hypothesis on the minimum-degree-two obstruction."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The proof first gets a palette on the graph with the chosen leaves deleted and uses the restriction of that very palette on the exterior. It then verifies coverage to extend it. In the authorized packet model the indices and nonnegative weights of total 2-epsilon come directly from the deletion witness and remain fixed for those steps."
+      "basis_summary": "The final paper proof uses Euler sparsity on the same minimum-degree-two planar graph of girth at least five to which discharging applies. PlanarFaceBound exposes the face-count step needed for that inference, while PlanarSparse handles the componentwise and degree-sum deductions."
     },
     "stuck_math_audit": {
-      "notes": "The scratch checker confirmed with the actual PacketCritical, ForestPackets and PacketRestriction interfaces that a nonempty deletion gives a finite indexed palette with the original weight total and unit exterior marginals using exactly those weights. The known failure is a citation gap, not a missing theorem or statement hypothesis. The three remaining audit tasks are unchanged.",
+      "notes": "The scratch checker confirmed the numerical inference from the Euler and face-length relations to 6m < 10n, that the two relations are incompatible on the counts of a two-vertex tree, and that Mathlib Connected supplies nonemptiness. This does not check the drawing-to-faces argument, which is the next Sound question. No remaining audit task is newly stale.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-9-request-33/probe.lean",
+        "path": ".trellis/stuck-math-audit/cycle-10-request-36/probe.lean",
         "status": "scratch checker exit 0"
       }
     }
@@ -49,10 +43,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Edit only the StarReduction TeX proof. After choosing the nonempty leaf set D, use \\noderef{PacketCritical} to obtain a palette p on the proper vertex subset V(G) minus D. Cite \\noderef{ForestPackets} when identifying the common finite indices, nonnegative rational weights w_i of total 2-epsilon, and old masks. Make explicit that \\noderef{PacketRestriction} gives unit marginals on the exterior using those same w_i; removing c from an old mask agrees with restricting to the exterior because the old mask already omits D. Use that same indexing and those same weights in the calls to StarCoverage and OffshootAllocate. ForestPackets is already a transitive dependency through PacketCritical and PacketRestriction. Preserve both statements, the DAG, and the passing support proofs; no new nodes or Lean closure are required. Leave the other unverified obligations live.",
+    "comments": "For PlanarFaceBound, review the passage from the actual drawing to Euler's count and the facial boundary walks, including bridge repetitions and the use of minimum degree two to rule out immediate reversal. The componentwise deduction in PlanarSparse already uses the two stated face-count relations. Leave the remaining independent obligations live.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 9,
+    "cycle": 10,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -60,53 +54,40 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": false,
-    "next_active": "StarReduction",
+    "next_active": null,
     "next_active_coarse": null,
-    "next_mode": "Targeted",
+    "next_mode": "Global",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 311,
-        "reason": "The old assignment from deleting leaves and its restriction to the exterior.",
-        "start_line": 304
-      },
-      {
-        "end_line": 354,
-        "reason": "The use of the same palette in the coverage calculation and final extension.",
-        "start_line": 346
+        "end_line": 512,
+        "reason": "The final proof uses Euler's formula to supply the sparse-graph hypothesis on the minimum-degree-two obstruction.",
+        "start_line": 508
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The proof first gets a palette on the graph with the chosen leaves deleted and uses the restriction of that very palette on the exterior. It then verifies coverage to extend it. In the authorized packet model the indices and nonnegative weights of total 2-epsilon come directly from the deletion witness and remain fixed for those steps.",
+      "basis_summary": "The final paper proof uses Euler sparsity on the same minimum-degree-two planar graph of girth at least five to which discharging applies. PlanarFaceBound exposes the face-count step needed for that inference, while PlanarSparse handles the componentwise and degree-sum deductions.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "Assign the confirmed and local StarReduction citation gap. The deletion witness is already available and supports the proof; its finite indexing and weight hypotheses must be unpacked with an explicit ForestPackets citation.",
-    "request_id": 33,
-    "request_sound_verifier_nodes": [],
+    "reason": "StarReduction passed its scheduled Sound recheck. The new held target, PlanarFaceBound, is unverified and dispatchable. Request its first Sound review without assigning a repair or resetting evidence.",
+    "request_id": 36,
+    "request_sound_verifier_nodes": [
+      "PlanarFaceBound"
+    ],
     "reset": "None",
     "reset_blockers": [],
     "reset_node": null,
     "status": "Ok",
     "stuck_math_audit": {
-      "notes": "The scratch checker confirmed with the actual PacketCritical, ForestPackets and PacketRestriction interfaces that a nonempty deletion gives a finite indexed palette with the original weight total and unit exterior marginals using exactly those weights. The known failure is a citation gap, not a missing theorem or statement hypothesis. The three remaining audit tasks are unchanged.",
+      "notes": "The scratch checker confirmed the numerical inference from the Euler and face-length relations to 6m < 10n, that the two relations are incompatible on the counts of a two-vertex tree, and that Mathlib Connected supplies nonemptiness. This does not check the drawing-to-faces argument, which is the next Sound question. No remaining audit task is newly stale.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-9-request-33/probe.lean",
+        "path": ".trellis/stuck-math-audit/cycle-10-request-36/probe.lean",
         "status": "scratch checker exit 0"
       }
     },
-    "task_blockers": [
-      {
-        "deferred": false,
-        "fingerprint": "sound-v2:c0ee438c9ccf90aedb28aca12445de80de213ad59a391148c9e914d05354284b",
-        "kind": "Soundness",
-        "object": {
-          "node": "StarReduction",
-          "otype": "node"
-        }
-      }
-    ],
+    "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_33_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_36_decision.context.json"
 }

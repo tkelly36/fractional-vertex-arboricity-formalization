@@ -1,6 +1,6 @@
 {
 "$format": "trellis-shared-state/1",
-"event_count": 35,
+"event_count": 38,
 "metadata": {
 "repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity",
 "config_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/trellis.config.json",
@@ -254,7 +254,6 @@
 "990d3244305cc288": "{\"own_tex\":\"55a0605ec8553b71869312dc9ef0e5f2650fdca94443669f67301a0becc6b87e\",\"lean_semantic_closure\":\"41aac6f46e08a49c0ba82d40504820e9c446871bc031515952bf3aa6b30c8151\",\"lean_relevant_definition_descendants\":{\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"StarConfiguration\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\",\"StarDemand\":\"fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93\"},\"lean_relevant_dependencies\":[\"OffshootMask\",\"PacketMass\",\"StarConfiguration\",\"StarDemand\"],\"preamble_tex\":\"\"}",
 "9a300d0bc9ca41cc": "{\"own_tex\":\"477ed4c058b89226b95ee6d849ef88fc3a2d55accf60b336366d30049a227204\",\"lean_semantic_closure\":\"75245bf7a4e4899de9b007b2b6abb88e9783771539a1f8a267492ba5300eeace\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"ForestPackets\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}",
 "9a340e4628396845": "8f7e50f892b81f2485ad9f2a2c7d00c82db4af48eaf56055ebd37cb4fd855d62",
-"9b421c477149efdc": "sound-v2:433349321187b04a39971f1ceb573ea5e48b8ccf8590fc432903ab1bde10c4d6",
 "9bd4ac5cb6ce987f": "{\"own_tex\":\"aef2032b739a0ef3fb88fe4535889f022238671ff4b6ee6b0742db745659176c\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\",\"offshoot-allocation-errata\":\"2a477832d3c9b8fc1ef85c0e55a1a1671542c9f241b3ccac5c764469860f3978\"}}",
 "9ce6675b949acd94": "{\"own_tex\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"lean_semantic_closure\":\"440e85361ed9337fece8d4dabce7420c187a2499f5a96067c346c226318028ea\",\"preamble_tex\":\"\"}",
 "9d9ee5b0e11b7d93": "{\"own_tex\":\"937dc2700384b61d3eb954e78b8274d70b2b28a7dca5fc42c22bc8a58c93d74e\",\"lean_semantic_closure\":\"e7438efba101eb77caa19a9b38d6c659caadf806292ec6d2103c0d7998e94685\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"StarConfiguration\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"OffshootMask\",\"PacketMass\",\"StarConfiguration\"],\"preamble_tex\":\"\"}",
@@ -11588,7 +11587,7 @@
 "committed": {
 "$r": "cae83fc1697e6eef"
 },
-"cycle": 7,
+"cycle": 8,
 "gate_kind": "None",
 "phase": "TheoremStating"
 },
@@ -11801,9 +11800,9 @@
 "kind": "paper_manuscript",
 "paper_tex_path": "paper/paper.tex"
 },
-"cycle": 7,
+"cycle": 8,
 "cycles_in_coarse_repair_mode": 0,
-"cycles_since_clean": 7,
+"cycles_since_clean": 8,
 "cycles_since_shallow_coarse_closed_count_increase": 0,
 "deps": {
 "$r": "d4964184b9c2a3c8"
@@ -11915,7 +11914,7 @@
 "last_clean_target_claims": {},
 "last_clean_verifier_mirror_ready": false,
 "last_reviewer_global_repair_request_cycle": null,
-"last_sound_response_cycle": 7,
+"last_sound_response_cycle": 8,
 "last_stuck_math_audit_dispatched_cycle": 1,
 "latest_assumptions_lane_evidence": [],
 "latest_audit_rejection_reason": "",
@@ -12081,14 +12080,14 @@
 },
 "StarLists": {
 "v1": {
-"comments": "1. In StarLists.tex, cite \\noderef{PacketMass} when introducing the mass of a packet set. Its nonnegative finite sum gives the disjoint-mass bound in the first paragraph and the inclusion-exclusion, subtraction, and monotonicity steps in the second. No independent blocking gap was found.",
+"comments": "",
 "node": "StarLists",
-"overall": "REJECT",
+"overall": "APPROVE",
 "soundness": {
-"decision": "STRUCTURAL",
-"explanation": "The proof uses finite additivity and monotonicity of packet mass to bound the unavailable and marked masses, but never cites \\noderef{PacketMass} in its proof block. The reference in the ForestPackets definition does not satisfy the explicit proof-block citation rule."
+"decision": "SOUND",
+"explanation": "The proof now cites \\noderef{PacketMass} directly and derives the needed additivity, subtraction, and monotonicity from its finite sum with nonnegative weights. The marking rules meet the stated hypotheses of \\noderef{StarGluing}, and each leaf's marked mass is its far neighbor's unit marginal. The unavailable packets are disjoint from the center's old unit marginal; in the two-neighbor case they lie in the intersection of both neighbors' packet sets, giving the claimed marked-mass bound by inclusion-exclusion. The zero- and one-neighbor cases are also covered."
 },
-"summary": "The list construction, gluing, and mass estimates are mathematically valid; the direct citation for the mass calculation is missing."
+"summary": "The missing dependency citation is fixed. The proof establishes all list, mass, and gluing claims at or above the paper's level of detail."
 }
 },
 "StarUnitAllocation": {
@@ -12108,7 +12107,7 @@
 "process_memory_seq": 4,
 "progress_history": {
 "last_dispatched_index": null,
-"next_index": 7,
+"next_index": 8,
 "snapshots": [
 {
 "present": [
@@ -12254,6 +12253,46 @@
 "StarUnitAllocation"
 ],
 "snapshot_index": 6
+},
+{
+"present": {
+"$r": "da4a90ff10d13b65"
+},
+"progressed": [
+"ChargeConservation",
+"EffectiveDegree",
+"FinalCharge",
+"ForestPackets",
+"FractionalArborization",
+{
+"$s": "7739c0bbc1984de2"
+},
+"InducedPlanarGirth",
+"LightPathConfiguration",
+"LightVertex",
+"MainTheorem",
+{
+"$s": "65938e2f6fdc3fd7"
+},
+"OffshootAllocate",
+"OffshootMask",
+"PacketCritical",
+"PacketMass",
+"PacketMinDegree",
+"PacketRestriction",
+"PacketTrim",
+"PathDemand",
+"PlanarSparse",
+"PlaneDrawable",
+"Preamble",
+"StarConfiguration",
+"StarCoverage",
+"StarDemand",
+"StarGluing",
+"StarLists",
+"StarUnitAllocation"
+],
+"snapshot_index": 7
 }
 ]
 },
@@ -12262,11 +12301,10 @@
 "proof_nodes": {
 "$r": "52696bbea36ee3a9"
 },
-"request_seq": 29,
+"request_seq": 31,
 "retry_outcome_kind": "None",
-"reviewer_comments": "The live StarLists proof cites PacketMass and now derives disjoint additivity, subtraction and the two-neighbor inclusion-exclusion bound. The old finding is not a failure on the edited proof. No worker action or reset is needed; preserve the statements and leave the other unverified obligations live.",
+"reviewer_comments": "Review the composition of the star argument: choose the degree-two leaves, obtain the deletion palette, and combine the verified lists, allocation and coverage with OffshootAllocate to contradict packet-criticality. No proof edit or reset is assigned. Leave the unrelated unverified obligations live.",
 "reviewer_requested_sound_verifier_nodes": [
-"StarLists",
 "StarReduction"
 ],
 "revision_context": null,
@@ -12279,7 +12317,7 @@
 "$s": "893ef3d5251fbde8"
 },
 "StarLists": {
-"$s": "9b421c477149efdc"
+"$s": "0bb4b05c57f1b8b6"
 },
 "StarUnitAllocation": {
 "$s": "ba9bbb111c060fd9"
@@ -12311,26 +12349,14 @@
 },
 "StarLists": {
 "fingerprints": {
-"combined_sound_fp": {
-"$s": "9b421c477149efdc"
+"$r": "3604afd8c270348a"
 },
-"dep_statement_hashes": {
-"ForestPackets": {
-"$s": "d21921b5d5887580"
+"lane_votes": {
+"v1": "Pass"
 },
-"StarConfiguration": {
-"$s": "f791bb45a5d9f3e3"
-},
-"StarGluing": {
-"$s": "0b62d19dcc92531a"
-}
-},
-"own_tex_hash": "dceebbc98862a2434c58fb61f8d5ad4775eba48f5d4f9d2d579ff77a9cb7c973"
-},
-"lane_votes": {},
-"origin": "ReviewerAction",
+"origin": "VerifierPanel",
 "reviewer_action_id": null,
-"status": "ReviewerPinnedFail"
+"status": "VerifierPass"
 },
 "StarUnitAllocation": {
 "fingerprints": {
@@ -12571,7 +12597,7 @@
 "sound_status": {
 "StarCoverage": "Pass",
 "StarGluing": "Pass",
-"StarLists": "Fail",
+"StarLists": "Pass",
 "StarUnitAllocation": "Pass"
 },
 "stage": "Start",

@@ -30,7 +30,7 @@
 | PathGluing | proof | - | closed |
 | PathJointLists | proof | - | closed |
 | PathReduction | proof | - | open |
-| PathUnitAllocation | proof | - | open |
+| PathUnitAllocation | proof | - | closed |
 | PlanarFaceBound | proof | - | open |
 | PlanarSparse | proof | - | closed |
 | PlaneDrawable | definition | - | closed |
@@ -42,4 +42,4 @@
 | StarReduction | proof | - | closed |
 | StarUnitAllocation | proof | - | closed |
 
-**Summary:** 33/37 closed
+**Summary:** 34/37 closed

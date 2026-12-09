@@ -28,7 +28,7 @@
 | PathGluing | lemma | proof | closed | - | - | LightPathConfiguration, OffshootMask |
 | PathJointLists | lemma | proof | closed | - | - | ForestPackets, PathGluing |
 | PathReduction | lemma | proof | open | - | - | ArmNormalization, LightVertex, PacketRestriction, PathCoverage, PathJointLists, PathUnitAllocation, StarReduction |
-| PathUnitAllocation | lemma | proof | open | - | - | LightPathConfiguration, OffshootMask, PacketMass, PathDemand |
+| PathUnitAllocation | lemma | proof | closed | - | - | LightPathConfiguration, OffshootMask, PacketMass, PathDemand |
 | PlanarFaceBound | lemma | proof | open | - | - | PlaneDrawable |
 | PlanarSparse | lemma | proof | closed | - | - | InducedPlanarGirth, PlanarFaceBound |
 | PlaneDrawable | definition | definition | closed | - | - | Preamble |
@@ -41,4 +41,4 @@
 | StarReduction | lemma | proof | closed | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
 | StarUnitAllocation | lemma | proof | closed | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
 
-**Total:** 37 nodes | **Closed:** 33 | **Open:** 4
+**Total:** 37 nodes | **Closed:** 34 | **Open:** 3

@@ -1,6 +1,6 @@
 {
 "$format": "trellis-shared-state/1",
-"event_count": 38,
+"event_count": 41,
 "metadata": {
 "repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity",
 "config_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/trellis.config.json",
@@ -1855,6 +1855,40 @@
 {
 "$r": "b71fcf1c790bb4fe"
 }
+],
+"1eca57d89407e9af": [
+"ChargeConservation",
+"EffectiveDegree",
+"FinalCharge",
+"ForestPackets",
+"FractionalArborization",
+{
+"$s": "7739c0bbc1984de2"
+},
+"InducedPlanarGirth",
+"LightPathConfiguration",
+"LightVertex",
+"MainTheorem",
+{
+"$s": "65938e2f6fdc3fd7"
+},
+"OffshootAllocate",
+"OffshootMask",
+"PacketCritical",
+"PacketMass",
+"PacketMinDegree",
+"PacketRestriction",
+"PacketTrim",
+"PathDemand",
+"PlanarSparse",
+"PlaneDrawable",
+"Preamble",
+"StarConfiguration",
+"StarCoverage",
+"StarDemand",
+"StarGluing",
+"StarLists",
+"StarUnitAllocation"
 ],
 "1edd789efc20efb8": {
 "InducedPlanarGirth": "a15c33b7d8de0609",
@@ -11583,17 +11617,17 @@
 }
 },
 "checkpoint": {
-"active_node": null,
+"active_node": "StarReduction",
 "committed": {
 "$r": "cae83fc1697e6eef"
 },
-"cycle": 8,
+"cycle": 9,
 "gate_kind": "None",
 "phase": "TheoremStating"
 },
 "state": {
 "active_coarse_node": null,
-"active_node": null,
+"active_node": "StarReduction",
 "approved_targets": {
 "configured_targets": [],
 "coverage": {},
@@ -11800,9 +11834,9 @@
 "kind": "paper_manuscript",
 "paper_tex_path": "paper/paper.tex"
 },
-"cycle": 8,
+"cycle": 9,
 "cycles_in_coarse_repair_mode": 0,
-"cycles_since_clean": 8,
+"cycles_since_clean": 9,
 "cycles_since_shallow_coarse_closed_count_increase": 0,
 "deps": {
 "$r": "d4964184b9c2a3c8"
@@ -11914,7 +11948,7 @@
 "last_clean_target_claims": {},
 "last_clean_verifier_mirror_ready": false,
 "last_reviewer_global_repair_request_cycle": null,
-"last_sound_response_cycle": 8,
+"last_sound_response_cycle": 9,
 "last_stuck_math_audit_dispatched_cycle": 1,
 "latest_assumptions_lane_evidence": [],
 "latest_audit_rejection_reason": "",
@@ -12010,8 +12044,43 @@
 "pending_global_repair_request": null,
 "pending_protected_reapproval_nodes": [],
 "pending_protected_semantic_scope_confirmation": null,
-"pending_task": null,
-"pending_verifier_only_continuation": true,
+"pending_task": {
+"allow_new_obligations": true,
+"authorized_nodes": [],
+"consumed_global_repair_grant": false,
+"mode": "Targeted",
+"must_close_active": false,
+"next_worker_context_mode": "resume",
+"node": "StarReduction",
+"orphan_cleanup_nodes": [],
+"paper_focus_ranges": [
+{
+"end_line": 311,
+"reason": "The old assignment from deleting leaves and its restriction to the exterior.",
+"start_line": 304
+},
+{
+"end_line": 354,
+"reason": "The use of the same palette in the coverage calculation and final extension.",
+"start_line": 346
+}
+],
+"protected_semantic_change_nodes": [],
+"task_blockers": [
+{
+"deferred": false,
+"fingerprint": {
+"$s": "ccf71c63fd7df5ba"
+},
+"kind": "Soundness",
+"object": {
+"node": "StarReduction",
+"otype": "node"
+}
+}
+],
+"work_style_hint": "none"
+},
 "pending_worker_audit_request": null,
 "phase": "TheoremStating",
 "plan_review_cadence_enabled": true,
@@ -12090,6 +12159,18 @@
 "summary": "The missing dependency citation is fixed. The proof establishes all list, mass, and gluing claims at or above the paper's level of detail."
 }
 },
+"StarReduction": {
+"v1": {
+"comments": "1. When obtaining p on the complement of D, cite \\noderef{ForestPackets} to identify its finite packet indices and nonnegative rational weights of total 2 minus epsilon. Use those same weights for the exterior restriction, the coverage estimate, and OffshootAllocate. No other independent blocking gap was found.",
+"node": "StarReduction",
+"overall": "REJECT",
+"soundness": {
+"decision": "STRUCTURAL",
+"explanation": "The proof applies StarCoverage and OffshootAllocate using the deletion palette's finite index set and nonnegative rational weights summing to 2 minus epsilon. These properties come from ForestPackets, which is not cited in the proof block. PacketCritical supplies the existence of the assignment, and PacketRestriction supplies the exterior marginals, but neither citation replaces directly citing the definition when unpacking the weights."
+},
+"summary": "The star construction and gluing argument are mathematically valid, but the proof omits a required citation for the palette hypotheses."
+}
+},
 "StarUnitAllocation": {
 "v1": {
 "comments": "Unavailable vertices receive zero slices and free vertices receive all seven. A marked center receives six slices in the ordinary regime and seven in the exceptional regime. Marked leaves receive at least one slice except with an exceptional marked center, when their demand is zero. The proof gives the paper's case split with the corrected full allocation to free leaves.",
@@ -12107,7 +12188,7 @@
 "process_memory_seq": 4,
 "progress_history": {
 "last_dispatched_index": null,
-"next_index": 8,
+"next_index": 9,
 "snapshots": [
 {
 "present": [
@@ -12258,41 +12339,19 @@
 "present": {
 "$r": "da4a90ff10d13b65"
 },
-"progressed": [
-"ChargeConservation",
-"EffectiveDegree",
-"FinalCharge",
-"ForestPackets",
-"FractionalArborization",
-{
-"$s": "7739c0bbc1984de2"
+"progressed": {
+"$r": "1eca57d89407e9af"
 },
-"InducedPlanarGirth",
-"LightPathConfiguration",
-"LightVertex",
-"MainTheorem",
-{
-"$s": "65938e2f6fdc3fd7"
-},
-"OffshootAllocate",
-"OffshootMask",
-"PacketCritical",
-"PacketMass",
-"PacketMinDegree",
-"PacketRestriction",
-"PacketTrim",
-"PathDemand",
-"PlanarSparse",
-"PlaneDrawable",
-"Preamble",
-"StarConfiguration",
-"StarCoverage",
-"StarDemand",
-"StarGluing",
-"StarLists",
-"StarUnitAllocation"
-],
 "snapshot_index": 7
+},
+{
+"present": {
+"$r": "da4a90ff10d13b65"
+},
+"progressed": {
+"$r": "1eca57d89407e9af"
+},
+"snapshot_index": 8
 }
 ]
 },
@@ -12301,12 +12360,10 @@
 "proof_nodes": {
 "$r": "52696bbea36ee3a9"
 },
-"request_seq": 31,
+"request_seq": 33,
 "retry_outcome_kind": "None",
-"reviewer_comments": "Review the composition of the star argument: choose the degree-two leaves, obtain the deletion palette, and combine the verified lists, allocation and coverage with OffshootAllocate to contradict packet-criticality. No proof edit or reset is assigned. Leave the unrelated unverified obligations live.",
-"reviewer_requested_sound_verifier_nodes": [
-"StarReduction"
-],
+"reviewer_comments": "Edit only the StarReduction TeX proof. After choosing the nonempty leaf set D, use \\noderef{PacketCritical} to obtain a palette p on the proper vertex subset V(G) minus D. Cite \\noderef{ForestPackets} when identifying the common finite indices, nonnegative rational weights w_i of total 2-epsilon, and old masks. Make explicit that \\noderef{PacketRestriction} gives unit marginals on the exterior using those same w_i; removing c from an old mask agrees with restricting to the exterior because the old mask already omits D. Use that same indexing and those same weights in the calls to StarCoverage and OffshootAllocate. ForestPackets is already a transitive dependency through PacketCritical and PacketRestriction. Preserve both statements, the DAG, and the passing support proofs; no new nodes or Lean closure are required. Leave the other unverified obligations live.",
+"reviewer_requested_sound_verifier_nodes": [],
 "revision_context": null,
 "shallow_coarse_closed_count": 0,
 "sound_approved_fingerprints": {
@@ -12318,6 +12375,9 @@
 },
 "StarLists": {
 "$s": "0bb4b05c57f1b8b6"
+},
+"StarReduction": {
+"$s": "ccf71c63fd7df5ba"
 },
 "StarUnitAllocation": {
 "$s": "ba9bbb111c060fd9"
@@ -12357,6 +12417,15 @@
 "origin": "VerifierPanel",
 "reviewer_action_id": null,
 "status": "VerifierPass"
+},
+"StarReduction": {
+"fingerprints": {
+"$r": "601cef75da6ce4df"
+},
+"lane_votes": {},
+"origin": "ReviewerAction",
+"reviewer_action_id": null,
+"status": "ReviewerPinnedFail"
 },
 "StarUnitAllocation": {
 "fingerprints": {
@@ -12598,6 +12667,7 @@
 "StarCoverage": "Pass",
 "StarGluing": "Pass",
 "StarLists": "Pass",
+"StarReduction": "Fail",
 "StarUnitAllocation": "Pass"
 },
 "stage": "Start",
@@ -12775,7 +12845,7 @@
 "target_claims": {
 "$r": "29336ad40504922b"
 },
-"target_edit_mode": "Global",
+"target_edit_mode": "Targeted",
 "theorem_verifier_only_continuation_enabled": true,
 "transport_attempt": 0,
 "transport_invalid_review_threshold": 5,

@@ -1,40 +1,41 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "Request verification only for the held StarReduction. StarLists now passes, as do StarCoverage, StarUnitAllocation and StarGluing; the parent is independently dispatchable and has no Sound failure on record.",
-    "comments": "Review the composition of the star argument: choose the degree-two leaves, obtain the deletion palette, and combine the verified lists, allocation and coverage with OffshootAllocate to contradict packet-criticality. No proof edit or reset is assigned. Leave the unrelated unverified obligations live.",
-    "task_blocker_ids": [],
-    "reset_blocker_ids": [],
-    "request_sound_verifier_node_ids": [
-      "StarReduction"
+    "reason": "Assign the confirmed and local StarReduction citation gap. The deletion witness is already available and supports the proof; its finite indexing and weight hypotheses must be unpacked with an explicit ForestPackets citation.",
+    "comments": "Edit only the StarReduction TeX proof. After choosing the nonempty leaf set D, use \\noderef{PacketCritical} to obtain a palette p on the proper vertex subset V(G) minus D. Cite \\noderef{ForestPackets} when identifying the common finite indices, nonnegative rational weights w_i of total 2-epsilon, and old masks. Make explicit that \\noderef{PacketRestriction} gives unit marginals on the exterior using those same w_i; removing c from an old mask agrees with restricting to the exterior because the old mask already omits D. Use that same indexing and those same weights in the calls to StarCoverage and OffshootAllocate. ForestPackets is already a transitive dependency through PacketCritical and PacketRestriction. Preserve both statements, the DAG, and the passing support proofs; no new nodes or Lean closure are required. Leave the other unverified obligations live.",
+    "task_blocker_ids": [
+      "soundness:node:StarReduction:sound-v2:c0ee438c9ccf90aedb28aca12445de80de213ad59a391148c9e914d05354284b"
     ],
-    "next_active": "",
-    "next_mode": "global",
+    "reset_blocker_ids": [],
+    "request_sound_verifier_node_ids": [],
+    "next_active": "StarReduction",
+    "next_mode": "targeted",
     "reset": "none",
     "reset_node": "",
     "difficulty_updates": {},
     "allow_new_obligations": true,
     "must_close_active": false,
+    "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "start_line": 258,
-        "end_line": 264,
-        "reason": "Effective degree and choice of the small degree-two star."
+        "start_line": 304,
+        "end_line": 311,
+        "reason": "The old assignment from deleting leaves and its restriction to the exterior."
       },
       {
         "start_line": 346,
         "end_line": 354,
-        "reason": "The coverage-to-extension contradiction assembled by the parent proof."
+        "reason": "The use of the same palette in the coverage calculation and final extension."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The paper uses low effective degree to choose the leaves, then applies the offshoot extension once local demand meets unit coverage. The Tablet handles all degrees at most nine by choosing between one and seven leaves and composes separate, now-verified star steps rather than reopening them."
+      "basis_summary": "The proof first gets a palette on the graph with the chosen leaves deleted and uses the restriction of that very palette on the exterior. It then verifies coverage to extend it. In the authorized packet model the indices and nonnegative weights of total 2-epsilon come directly from the deletion witness and remain fixed for those steps."
     },
     "stuck_math_audit": {
-      "notes": "A scratch proof using the actual EffectiveDegree definition checked that the degree and minimum-degree assumptions allow a choice of between one and seven degree-two leaves leaving at most two residual neighbors. This checks the finite selection step, not the full parent proof. No remaining audit task is newly stale.",
+      "notes": "The scratch checker confirmed with the actual PacketCritical, ForestPackets and PacketRestriction interfaces that a nonempty deletion gives a finite indexed palette with the original weight total and unit exterior marginals using exactly those weights. The known failure is a citation gap, not a missing theorem or statement hypothesis. The three remaining audit tasks are unchanged.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-8-request-31/probe.lean",
+        "path": ".trellis/stuck-math-audit/cycle-9-request-33/probe.lean",
         "status": "scratch checker exit 0"
       }
     }
@@ -48,10 +49,10 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Review the composition of the star argument: choose the degree-two leaves, obtain the deletion palette, and combine the verified lists, allocation and coverage with OffshootAllocate to contradict packet-criticality. No proof edit or reset is assigned. Leave the unrelated unverified obligations live.",
+    "comments": "Edit only the StarReduction TeX proof. After choosing the nonempty leaf set D, use \\noderef{PacketCritical} to obtain a palette p on the proper vertex subset V(G) minus D. Cite \\noderef{ForestPackets} when identifying the common finite indices, nonnegative rational weights w_i of total 2-epsilon, and old masks. Make explicit that \\noderef{PacketRestriction} gives unit marginals on the exterior using those same w_i; removing c from an old mask agrees with restricting to the exterior because the old mask already omits D. Use that same indexing and those same weights in the calls to StarCoverage and OffshootAllocate. ForestPackets is already a transitive dependency through PacketCritical and PacketRestriction. Preserve both statements, the DAG, and the passing support proofs; no new nodes or Lean closure are required. Leave the other unverified obligations live.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 8,
+    "cycle": 9,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -59,45 +60,53 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": false,
-    "next_active": null,
+    "next_active": "StarReduction",
     "next_active_coarse": null,
-    "next_mode": "Global",
+    "next_mode": "Targeted",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 264,
-        "reason": "Effective degree and choice of the small degree-two star.",
-        "start_line": 258
+        "end_line": 311,
+        "reason": "The old assignment from deleting leaves and its restriction to the exterior.",
+        "start_line": 304
       },
       {
         "end_line": 354,
-        "reason": "The coverage-to-extension contradiction assembled by the parent proof.",
+        "reason": "The use of the same palette in the coverage calculation and final extension.",
         "start_line": 346
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The paper uses low effective degree to choose the leaves, then applies the offshoot extension once local demand meets unit coverage. The Tablet handles all degrees at most nine by choosing between one and seven leaves and composes separate, now-verified star steps rather than reopening them.",
+      "basis_summary": "The proof first gets a palette on the graph with the chosen leaves deleted and uses the restriction of that very palette on the exterior. It then verifies coverage to extend it. In the authorized packet model the indices and nonnegative weights of total 2-epsilon come directly from the deletion witness and remain fixed for those steps.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "Request verification only for the held StarReduction. StarLists now passes, as do StarCoverage, StarUnitAllocation and StarGluing; the parent is independently dispatchable and has no Sound failure on record.",
-    "request_id": 31,
-    "request_sound_verifier_nodes": [
-      "StarReduction"
-    ],
+    "reason": "Assign the confirmed and local StarReduction citation gap. The deletion witness is already available and supports the proof; its finite indexing and weight hypotheses must be unpacked with an explicit ForestPackets citation.",
+    "request_id": 33,
+    "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
     "reset_node": null,
     "status": "Ok",
     "stuck_math_audit": {
-      "notes": "A scratch proof using the actual EffectiveDegree definition checked that the degree and minimum-degree assumptions allow a choice of between one and seven degree-two leaves leaving at most two residual neighbors. This checks the finite selection step, not the full parent proof. No remaining audit task is newly stale.",
+      "notes": "The scratch checker confirmed with the actual PacketCritical, ForestPackets and PacketRestriction interfaces that a nonempty deletion gives a finite indexed palette with the original weight total and unit exterior marginals using exactly those weights. The known failure is a citation gap, not a missing theorem or statement hypothesis. The three remaining audit tasks are unchanged.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-8-request-31/probe.lean",
+        "path": ".trellis/stuck-math-audit/cycle-9-request-33/probe.lean",
         "status": "scratch checker exit 0"
       }
     },
-    "task_blockers": [],
+    "task_blockers": [
+      {
+        "deferred": false,
+        "fingerprint": "sound-v2:c0ee438c9ccf90aedb28aca12445de80de213ad59a391148c9e914d05354284b",
+        "kind": "Soundness",
+        "object": {
+          "node": "StarReduction",
+          "otype": "node"
+        }
+      }
+    ],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_31_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_33_decision.context.json"
 }

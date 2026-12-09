@@ -1,0 +1,45 @@
+\section{Discharging}
+
+The main result of this section is the following lemma which we prove using discharging.  It implies that a planar graph of girth at least five has a vertex of degree one or a configuration from Lemma~\ref{effective-min-degree-two-lemma} or~\ref{degree-three-adj-to-two-degree-threes-lemma}.  Recall that a vertex is \textit{light} if it has effective degree at most three and degree at most five, and otherwise it is \textit{heavy}.
+
+\begin{lemma}\label{discharging-lemma}
+  If $G$ is a graph with average degree less than $10/3$, then $G$ contains either
+  \begin{enumerate}[(i)]
+  \item\label{discharging:degree-one} a vertex of degree at most one,
+  \item\label{discharging:adj-degree-twos} a pair of adjacent vertices of degree two,
+  \item\label{discharging:effective-degree-two} a vertex $v$ with effective degree at most two and degree between three and nine, or
+  \item\label{discharging:degree-three-adj-to-two-light} a vertex of degree three adjacent to at least two light neighbors.
+  \end{enumerate}
+\end{lemma}
+
+\begin{proof}
+  For each $v\in V(G)$, we let the charge of $v$ be $ch(v) = d(v) - 10/3$.  Since $G$ has average degree less than $10/3$, we have $\sum_{v\in V(G)}ch(v) < 0$.  Now we redistribute the charges according to the following rules, and we let $ch_*$ denote the final charge:
+  \begin{enumerate}[(R1), topsep = 6pt]
+  \item\label{rules:degree-twos} Every vertex sends $2/3$ charge to each of its degree-two neighbors.
+  \item\label{rules:degree-threes} If $v$ is a heavy vertex, then $v$ sends $1/6$ charge to every neighbor of degree three.  
+  \end{enumerate}
+
+  Since $\sum_{v\in V(G)}ch_*(v) = \sum_{v\in V(G)}ch(v) < 0$, there is a vertex $v$ with $ch_*(v) < 0$.
+
+  We may assume $d(v) > 1$, or else~\ref{discharging:degree-one} holds, as desired.  We now claim that $d(v) < 10$.  Since $v$ sends at most $2d(v) / 3$ charge, we have $ch_*(v) \geq ch(v) - 2d(v) / 3 = d(v)/3 - 10/3$, and since $ch_*(v) < 0$, we have $d(v) < 10$, as claimed.
+
+  Suppose $d(v) = 2$, so $v$ receives $2/3$ charge from both of its neighbors by \ref{rules:degree-twos}.  If $v$ does not have a degree-two neighbor, then $v$ sends no charge, so $ch_*(v) = ch(v) + 4/3 = 0$, contradicting that $ch_*(v) < 0$.  Thus, $v$ has a degree-two neighbor, so~\ref{discharging:adj-degree-twos} holds, as desired.
+
+  Therefore we may assume $d(v) > 2$.  Suppose $d(v) = 3$.  We may assume $v$ has at least two heavy neighbors, or else~\ref{discharging:degree-three-adj-to-two-light} holds.  Thus, by~\ref{rules:degree-threes}, $v$ receives $1/6$ charge from each.  If $v$ does not have a degree-two neighbor, then $v$ sends no charge, so $ch_*(v) = ch(v) + 2/6 = 0$, contradicting that $ch_*(v) <  0$.  Thus, $v$ has a degree-two neighbor and thus effective degree at most two, so~\ref{discharging:effective-degree-two} holds, as desired.
+
+  Therefore we may assume $d(v) > 3$.  Suppose $d(v) = 4$.  If $v$ has no degree-two neighbors, then $v$ sends no charge under~\ref{rules:degree-twos} and at most $4/6$ charge under~\ref{rules:degree-threes}, so $ch_*(v) \geq ch(v) - 2/3 \geq 0$, contradicting that $ch_*(v) < 0$.  Thus, $v$ has at least one degree-two neighbor, so $v$ is light and sends no charge under~\ref{rules:degree-threes}.  If $v$ has only one degree-two neighbor, then $v$ sends at most $2/3$ charge under~\ref{rules:degree-threes}, so $ch_*(v) \geq ch(v) - 2/3 \geq 0$, contradicting that $ch_*(v) < 0$.  Therefore $v$ has at least two degree-two neighbors, so~\ref{discharging:effective-degree-two} holds.
+
+  Therefore we may assume $d(v) > 4$.  Suppose $d(v) = 5$.  If $v$ has at most one degree-two neighbor, then $v$ sends at most $2/3 + 4/6 = 4/3$ combined charge under~\ref{rules:degree-twos} and~\ref{rules:degree-threes}, so $ch_*(v) \geq ch(v) - 4/3 = 5 - 10/3 - 4/3 = 1/3$, contradicting that $ch_*(v) < 0$.  Thus, $v$ has at least two degree-two neighbors, so $v$ is light and sends no charge under~\ref{rules:degree-threes}.  If $v$ has only two degree-two neighbors, then $v$ sends at most $4/3$ charge under~\ref{rules:degree-twos}, again contradicting that $ch_*(v) < 0$.  Therefore $v$ has at least three degree-two neighbors, so~\ref{discharging:effective-degree-two} holds.
+
+  Therefore we may assume $d(v) > 5$.  If $v$ has at most $d(v) - 3$ degree-two neighbors, then $v$ sends at most $2(d(v) - 3)/3 + 3/6$ combined charge under~\ref{rules:degree-twos} and~\ref{rules:degree-threes}, so $ch_*(v) \geq ch(v) - 2d(v) / 3 + 3/2 = d(v) / 3 - 11/6 \geq 1/6$, contradicting that $ch_*(v) < 0$.  Thus, $v$ has at least $d(v) - 2$ degree-two neighbors, so $v$ has effective degree at most two.  Since $d(v) \leq 9$,~\ref{discharging:effective-degree-two} holds.
+\end{proof}
+
+Finally, we combine Lemmas~\ref{effective-min-degree-two-lemma},~\ref{degree-three-adj-to-two-degree-threes-lemma}, and~\ref{discharging-lemma} to prove Theorem~\ref{main-thm}.
+
+\begin{proof}[Proof of Theorem~\ref{main-thm}]
+  Suppose to the contrary that there exists a planar graph of girth at least five with fractional vertex arboricity greater than $2 - 1/324$.  This graph contains a $(2 - 1/324)$-arborically critical subgraph, say $G$.  Since $G$ is $(2 - 1/324)$-arborically critical, it has minimum degree at least two, so $G$ does not satisfy outcome~\ref{discharging:degree-one} of Lemma~\ref{discharging-lemma}.  By Lemma~\ref{effective-min-degree-two-lemma}, $G$ does not satisfy outcomes~\ref{discharging:adj-degree-twos} or~\ref{discharging:effective-degree-two} of Lemma~\ref{discharging-lemma}, and by Lemma~\ref{degree-three-adj-to-two-degree-threes-lemma}, $G$ does not satisfy outcome~\ref{discharging:degree-three-adj-to-two-light}.  Since $G$ is planar and has girth at least five, Euler's formula implies that $G$ has average degree less than $10/3$, contradicting Lemma~\ref{discharging-lemma}. 
+\end{proof}
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../main"
+%%% End:

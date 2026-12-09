@@ -1,0 +1,35 @@
+\ProvidesPackage{mystyle}
+
+\usepackage{amsthm}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{hyperref}
+
+\usepackage{verbatim}
+\usepackage{geometry}
+
+\usepackage{tikz}
+\usetikzlibrary{calc}
+
+
+\usepackage[shortlabels]{enumitem}
+\setlist{nolistsep, noitemsep}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{claim}{Claim}[theorem]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{noname}[theorem]{}
+\newtheorem{remark}[]{Remark}
+
+%%% commands
+\newcommand{\meas}[1]{\ensuremath{\mu\left(#1\right)}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\va}{\ensuremath{va}}
+\newcommand{\fva}{\ensuremath{\va_f}}
+

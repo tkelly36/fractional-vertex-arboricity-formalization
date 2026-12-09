@@ -1,0 +1,74 @@
+\section{Introduction}
+
+For $k \in \mathbb N$, a \textit{$k$-arborization} of a graph $G$ is a map $\phi : V(G) \rightarrow [k]$ such that for each $i \in [k]$, the set of vertices $\{v \in V(G) : \phi(v) = i\}$ induces a forest in $G$, and the \textit{vertex-arboricity} of $G$, denoted $\va(G)$, is the smallest $k$ such that $G$ has a $k$-arborization.  The concept of a $k$-arborization is analagous to that of a proper $k$-coloring, where color classes induce forests rather than independent sets.  In this paper, we investigate the following natural ``fractional'' variant of vertex-arboricity (first studied in~\cite{YZ05}), which has comparatively received much less attention than the fractional chromatic number.  
+
+
+A \textit{fractional arborization} of a graph $G$ is a map $\phi$ with domain $V(G)$ such that for each $v\in V(G)$, the image $\phi(v)$ of $v$ is a measurable subset of $\mathbb R$ of Lebesgue measure one such that for each $\alpha \in \mathbb R$, the set of vertices $\{v \in V(G) : \alpha \in \phi(v)\}$ induces a forest in $G$.  For $k\in\mathbb R$, a \textit{fractional $k$-arborization} of $G$ is a fractional arborization such that each vertex $v\in V(G)$ satisfies $\phi(v) \subseteq (0, k)$, and the \textit{fractional vertex-arboricity} of $G$, denoted $\fva(G)$, is the infimum over all positive real numbers $k$ such that $G$ has a fractional $k$-arborization.
+%If $\phi$ is a $k$-arborization of a graph $G$, then $G$ has a fractional $k$-arborization, obtained by assigning the interval $(\phi(v) - 1, \phi(v))$ to each vertex $v\in V(G)$.  Thus, $\fva(G) \leq \va(G)$.
+
+The fractional vertex-arboricity is also related to another well-studied graph invariant, the size of a largest subset of vertices of a graph $G$ that induces a forest, which we denote $a(G)$.  By standard arguments from the study of the fractional chromatic number, the fractional vertex-arboricity of every graph $G$ satisfies the following pair of inequalities:
+\begin{equation}
+  \label{inequality-chain}
+  |V(G)| / a(G) \leq \fva(G) \leq \va(G).
+\end{equation}
+
+% Prove it?
+The analogue of~\eqref{inequality-chain} for the fractional chromatic number is the fact that every graph $G$ satisfies $|V(G)| / \alpha(G) \leq \chi_f(G) \leq \chi(G)$, where $\alpha(G)$, $\chi_f(G)$, and $\chi(G)$ are the independence number, the fractional chromatic number, and the chromatic number of $G$, respectively.  Research on the fractional chromatic number often fits at least one of the following two themes.  On the one hand, better upper bounds for $\chi_f$ have been proved when the same bound is impossible or out of reach for $\chi$ -- in fact, in the first paper on fractional coloring,  before the Four Color Theorem was proved~\cite{AH76}, Hilton, Rado, and Scott~\cite{HRS73} proved that planar graphs have fractional chromatic number strictly less than five.  On the other hand, considerable attention has been given to generalizing bounds on the independence number to the fractional chromatic number.  We can see these two themes, even just for planar graphs, in~\cite{CR18, DH18, DH20, DM17, DSV15, HT06, PU02}.  
+
+In this paper we extend this paradigm from fractional coloring to fractional vertex-arboricity in the context of planar graphs.  Perhaps most importantly, though, as we discuss in Section~\ref{methods-subsection}, investigating the fractional vertex-arboricity offers a new strategy to possibly improve the best known lower bound on the size of the largest induced forest in a planar graph, a longstanding open problem.  Also, it is straightforward to show that every graph $G$ satisfies $\chi_f(G) \leq 2\cdot \fva(G)$, so substantial enough progress in this area could provide generalized forms of some bounds on the fractional chromatic number.
+
+\subsection{Planar graphs}
+
+The vertex-arboricity of planar graphs is fairly well understood.  It is straightforward to show that planar graphs have vertex-arboricity at most three, and there exist planar graphs with vertex-arboricity three.  Hakimi and Schmeichel~\cite{HS89} proved a topological characterization of planar graphs with vertex-arboricity two (generalizing a result of Stein~\cite{S71}) and showed that it is NP-complete to determine if a planar graph has vertex-arboricity at most two.  Raspaud and Wang~\cite{RW08} proved that for $k\in\{3, 4, 5, 6\}$, a planar graph without $k$-cycles has vertex-arboricity at most two.
+
+On the other hand, for the size of the largest induced forest in planar graphs, the following three interesting conjectures have remained open for decades.
+\begin{enumerate}[(1)]
+\item In 1979, Albertson and Berman~\cite{AB79} conjectured that every planar graph has an induced forest on at least half of its vertices.
+\item In 1987, Akiyama and Watanabe~\cite{AW87} conjectured that every bipartite planar graph has an induced forest on at least five-eighths of its vertices.
+\item In 2010, Kowalik, Lu\v{z}ar, and \v{S}krekovski~\cite{KLS10} conjectured that every planar graph of girth at least five has an induced forest on at least seven-tenths of its vertices.
+\end{enumerate}
+That is, these conjectures state that if $G$ is planar, then $a(G) \geq |V(G)| / 2$, and moreover $a(G) \geq 5|V(G)| / 8$ if $G$ is bipartite and $a(G) \geq 7|V(G)| / 10$ if $G$ has girth at least five.  If true, these conjectures would be tight for $K_4$, the cube, and the dodecahedron, respectively.  The best kown result toward the Albertson-Berman Conjecture is Borodin's~\cite{B79} Acyclic 5-Color Theorem, which implies that $a(G) \geq 2|V(G)| / 5$ for every planar graph $G$.  The best known result toward the Akiyama-Watanabe Conjecture is due to Wang, Xie, and Yu~\cite{WXY18}, with a bound of $a(G) \geq (4|V(G)| + 3)/7$ if $G$ is bipartite and planar.  Akiyama and Watanabe's conjecture may hold more generally for triangle-free planar graphs -- the best known result toward this stronger form is a bound of $a(G) \geq 5|V(G)| / 9$ if $G$ is triangle-free and planar, proved by Le~\cite{Le18}.  For the Kowalik-Lu\v{z}ar-\v{S}krekovski Conjecture, the best known result is a bound of $a(G) \geq 2n/3$ if $G$ is planar and has girth at least five, proved independently by Kelly and Liu~\cite{KL17} and Shi and Xu~\cite{SX17}.
+
+We conjecture that all three of these conjectures can be generalized (via the first inequality in~\eqref{inequality-chain}) to the fractional setting, as follows.  The first such conjecture generalizes the Albertson-Berman Conjecture.
+
+\begin{conjecture}\label{planar-fva-conj}
+  Every planar graph has fractional vertex-arboricity at most two.
+\end{conjecture}
+
+Although the best possible upper bound on the vertex-arboricity of planar graphs in general is three, Borodin's~\cite{B79} Acyclic 5-Color Theorem actually implies that every planar graph has fractional vertex-arboricity at most $5/2$, as follows.  Any acyclic 5-coloring of a graph (which is a proper 5-coloring with no 2-colored cycle) can be used to construct a fractional $5/2$-arborization -- assign vertices colored the first color the interval $(0, 1)$, assign vertices colored the second color the interval $(1, 2)$, assign vertices colored the third color $(2, 5/2) \cup (0, 1/2)$, assign vertices colored the fourth color the interval $(1/2, 3/2)$, and assign vertices colored the fifth color the interval $(3/2, 5/2)$.  Since every $\alpha \in (0, 5/2)$ is assigned to vertices colored one of at most two colors, this assignment is indeed a fractional arborization.  Any improvement on this upper bound of $5/2$ would be significant, since it would be the first improvement over the bound $a(G) \geq 2|V(G)|/5$ for planar graphs in over forty years.  Also, if true, Conjecture~\ref{planar-fva-conj} implies that every planar graph has fractional chromatic number at most four.  Although this result follows from the Four Color Theorem, no other proof is known (see~\cite{CR18}).
+
+Our second conjecture generalizes the Akiyama-Watanabe Conjecture, not only to the fractional setting but also by replacing the hypothesis that the graph is bipartite with the weaker assumption that it is triangle-free.
+
+\begin{conjecture}\label{tri-free-fva-conj}
+  Every triangle-free planar graph has fractional vertex-arboricity at most $8/5$.
+\end{conjecture}
+
+Finally, we conjecture that the Kowalik-Lu\v{z}ar-\v{S}krekovski Conjecture can be generalized to the fractional setting as well.
+
+\begin{conjecture}\label{girth-five-fva-conj}
+  Every planar graph of girth at least five has fractional vertex-arboricity at most $10/7$.
+\end{conjecture}
+
+Previously, the best known bound for the fractional vertex-arboricity of triangle-free and girth at least five planar graphs was two, the same as for the vertex-arboricity~\cite{RW08}.  Our main result is to ``break the integer barrier'' for planar graphs of girth at least five and make the first significant progress toward Conjecture~\ref{girth-five-fva-conj}, as follows.
+
+\begin{theorem}\label{main-thm}
+  The fractional vertex-arboricity of every planar graph of girth at least five is at most $2 - 1/324$.
+\end{theorem}
+
+As is the case for fractional coloring, the first inequality in~\eqref{inequality-chain} holds with equality if $G$ is vertex-transitive.  The aforementioned tight examples for conjectures concerning the size of the largest induced forest are all vertex-transitive, so they all satisfy Conjectures~\ref{planar-fva-conj}--\ref{girth-five-fva-conj}.  Nevertheless, if any one of Conjectures~\ref{planar-fva-conj}--\ref{girth-five-fva-conj} turns out to be false, it would still be interesting to determine the best possible upper bound on the fractional vertex-arboricity of the graphs under consideration.  It would already be interesting to prove that planar graphs have fractional vertex-arboricity at most $5/2 - \eps$ for some $\eps > 0$ and that triangle-free planar graphs have fractional vertex-arboricity at most $2 - \eps$ for some $\eps > 0$.  It would also be interesting to obtain a significant improvement to our upper bound in Theorem~\ref{main-thm}.  There are some places in our argument where a more careful analysis would yield minor improvements to our upper bound -- we opted for the simplest proof of a bound of $2 - \eps$ for any $\eps > 0$ -- but a bound of $3/2 - \eps$ for example would imply the conjecture of Dvo\v{r}\'{a}k and Mnich~\cite{DM17} that for some $\eps > 0$, planar graphs of girth at least five have fractional chromatic number at most $3 - \eps$.  Conjecture~\ref{girth-five-fva-conj}, if true, would thus confirm this conjecture in a strong sense (in addition to confirming the Kowalik-Lu\v{z}ar-\v{S}krekovski Conjecture).  %Pirnazar and Ullman~\cite{PU02} proved that there exists a girth five planar graph with fractional chromatic number $11/4$.
+
+
+\subsection{Methods}\label{methods-subsection}
+
+Now we discuss our strategy for proving Theorem~\ref{main-thm} as well as its implications for Conjectures~\ref{planar-fva-conj} and~\ref{tri-free-fva-conj}.  Our proof consists of using discharging (Lemma~\ref{discharging-lemma}) to show that every planar graph of girth at least five has a configuration of vertices that is ``reducible'' (Lemmas~\ref{effective-min-degree-two-lemma} and~\ref{degree-three-adj-to-two-degree-threes-lemma}, pictured in Figures~\ref{degree-two-reducible-config-labelling} and~\ref{reducible-config-labelling}), which in this context essentially means that any fractional $(2 - 1/324)$-arborization of the graph obtained by removing these vertices can be extended to one of the whole graph.
+
+Proofs of related results, such as~\cite{B79, Le18, WXY18}, use a similar strategy, but the notion of ``reducibility'' depends on the context.  It is notable that, compared with Borodin's Acyclic 5-Color Theorem~\cite{B79} and the Albertson-Berman Conjecture, partial progress (as in~\cite{DMP19, KL17, Le18, WXY18}) has been made toward the Akiyama-Watanabe Conjecture and the Kowalik-Lu\v{z}ar-\v{S}krekovski Conjecture by an approach that is more direct in some sense, wherein proving reducibility of a configuration involves extending an induced forest to a larger one, versus extending a vertex-coloring.  
+Suppose $G$ is a graph, $X\subseteq V(G)$, and we aim to show that any induced forest of $G - X$ can be extended to one of $X$ in a nontrivial way.  If there is a vertex $v\in X$ with two neighbors not in $X$, and if these two neighbors are in the same component of the induced forest that we want to extend, then we cannot extend it to include $v$.  However, if we are extending an acyclic 5-coloring instead, then we still have a choice of at least three different colors to assign to $v$, and if we are extending a fractional $(5/2 - \eps)$-arborization, then we still have the freedom to choose from a subset of measure at least $(3/2 - \eps)$ to assign to $v$.  In this way, especially in the context of the Albertson-Berman Conjecture and Conjecture~\ref{planar-fva-conj}, proving a stronger statement may be useful for demonstrating reducibility of the configurations.
+
+If we instead aim to extend a fractional $(2 - \eps)$-arborization of $G - X$ to one of $X$, as in Theorem~\ref{main-thm} and possibly in a proof of Conjecture~\ref{tri-free-fva-conj}, then a vertex $v\in X$ with at least two neighbors not in $X$ requires special care, because those two neighbors may be the ends of a path $P$ in which all vertices are assigned the same measurable set in the fractional arborization, in which case any subset of $(0, 2 - \eps)$ of measure one that we assign to $v$ contains a point assigned to all vertices of the path.  A standard trick would be to add an edge between these two neighbors, ensuring this situation does not happen, but then we would need to ensure that the resulting graph still satisfies the girth hypothesis.  In our proof of Theorem~\ref{main-thm} we use a different approach.  We obtain the fractional $(2 - \eps)$-arborization of $G - X$ by first finding a fractional $(2 - \eps)$-arborization of $G - u$ for some $u \in X\setminus\{v\}$ that has at most one neighbor not in $X$, and then we take its restriction to $G - X$.  In effect, we are ``recoloring'' the vertices in $X\setminus\{u\}$ in order to extend the fractional arborization to $u$.
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../main"
+%%% End:

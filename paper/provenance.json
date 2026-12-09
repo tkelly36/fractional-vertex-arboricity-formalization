@@ -1,0 +1,15 @@
+{
+  "title": "Fractional vertex-arboricity of planar graphs",
+  "authors": [
+    "Marthe Bonamy",
+    "František Kardoš",
+    "Tom Kelly",
+    "Luke Postle"
+  ],
+  "arxiv": "2009.12189v1",
+  "source_url": "https://arxiv.org/src/2009.12189v1",
+  "abstract_url": "https://arxiv.org/abs/2009.12189",
+  "archive_sha256": "ccf843b26aef33b6344eb6cb353e140ce5b467e384409e00a6695e90b90797a4",
+  "flattened_sha256": "ba24800281cc1d079f4ac446c400d10614def6f924feb416ce65ade5ab7c24db",
+  "preparation": "Recursively expanded input directives, embedded mystyle.sty and main.bbl; mathematical text unchanged."
+}

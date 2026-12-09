@@ -1,0 +1,73 @@
+\subsection{Preliminaries}\label{prelim-subsection}
+
+In this subsection we prove Proposition~\ref{offshoot-coloring-proposition}, which is an important tool in our proofs of Lemmas~\ref{effective-min-degree-two-lemma} and~\ref{degree-three-adj-to-two-degree-threes-lemma}.  If we have a graph $G$ and a fractional $k$-arborization of an induced subgraph $H$ of $G$, then this proposition provides sufficient conditions for finding a fractional $k$-arborization of $G - V(H)$ that is ``compatible'' with the one of $H$, meaning we can combine the two to obtain a fractional $k$-arborization of $G$.  In order to be able to state Proposition~\ref{offshoot-coloring-proposition}, we first introduce several concepts in the next few definitions.
+
+The first such concept is the following fractional analogue of list coloring in the context of vertex arboricity.  Let $\mu$ be the Lebesgue measure on the real numbers.
+\begin{definition}
+  Let $G$ be a graph.
+  \begin{itemize}
+  \item If $L$ is a function with domain $V(G)$ such that $L(v)$ is a measurable subset of $\mathbb R$ for each $v\in V(G)$,
+    then $L$ is a \textit{fractional list-assignment} for $G$.
+  \item A \textit{fractional $L$-arborization} is a fractional arborization $\phi$ of $G$ such that every vertex $v\in V(G)$ satisfies $\phi(v)\subseteq L(v)$ and $\meas{\phi(v)} \geq 1$.
+  \end{itemize}
+\end{definition}
+
+In the setting described above, we have a graph $G$ and a fractional $k$-arborization, say $\phi$, of an induced subgraph $H$ of $G$ that we are aiming to extend to a fractional $k$-arborization of $G$.  For every $v \in V(G)\setminus V(H)$, we need to avoid assigning to $v$ any $\alpha \in (0, k)$ for which there is a path $P$ in $H$ where the ends of $P$ are both adjacent to $v$ and $\alpha \in \cap_{u\in V(P)}\phi(u)$.  To that end, if we let $b(v)$ be the union taken over all such paths $P$ of $\cap_{u\in V(P)}\phi(u)$ and let $L(v) = (0, k) \setminus b(v)$ for each $v \in V(G)\setminus V(H)$, then a fractional $L$-arborization of $G - V(H)$ satisfies this requirement.
+
+However, for every path $P'$ in $G - V(H)$, we also need to avoid assigning some $\alpha \in (0, k)$ to all vertices of $P'$ if there is a path $P$ in $H$ where $P\cup P'$ is a cycle and $\alpha \in \cap_{u\in V(P)}\phi(u)$.  The next concept provides us a way to ensure a fractional $L$-arborization of $G - V(H)$ satisfies this second requirement as well.
+
+\begin{definition}\label{offshoot-assignment-definition}
+  Let $G$ be a graph.
+  \begin{itemize}
+  \item A \textit{fractional offshoot-assignment} for $G$ is a pair $(L, o)$ where $L$ and $o$ are fractional list-assignments such that $o(v)\subseteq L(v)$ for every $v\in V(G)$.
+  \item If $(L, o)$ is a fractional offshoot-assignment for $G$, a \textit{fractional $(L, o)$-arborization of $G$} is a fractional $L$-arborization $\phi$ of $G$ such that for each path $P$ in $G$, we have $(o(x)\cap o(y))\bigcap(\cap_{v\in V(P)}\phi(v)) = \varnothing$, where $x$ and $y$ are the ends of $P$.
+  \end{itemize}
+\end{definition}
+
+Now if $G$ is a graph, $\phi$ is a fractional $k$-arborization of an induced subgraph $H$ of $G$, $L$ is a fractional list-assignment for $G - V(H)$ defined as before, and for each $v\in V(G)\setminus V(H)$, we let $o(v) = \cup_{u \in N(v)\cap V(H)}\phi(u)$, then a fractional $(L, o)$-arborization of $G - V(H)$ can be combined with $\phi$ to obtain a fractional $k$-arborization of $G$.  This fact is crucial in applying Proposition~\ref{offshoot-coloring-proposition} -- although we remark that in our application of it in Lemmas~\ref{effective-min-degree-two-lemma} and~\ref{degree-three-adj-to-two-degree-threes-lemma} we use a slightly more complicated fractional offshoot-assignment with respect to degree-two vertices.  Note that a fractional $k$-arborization of $G - V(H)$ that is ``compatible'' with $\phi$ is not necessarily an $(L, o)$-arborization, although it is necessarily an $L$-arborization.
+
+Proposition~\ref{offshoot-coloring-proposition} thus provides sufficient conditions for a graph to have a fractional $(L, o)$-arborization.  These conditions involve the following ``local'' form of a fractional $k$-arborization.
+
+\begin{definition}
+  Let $G$ be a graph.
+  \begin{itemize}
+  \item A \textit{demand function} for $G$ is a function $f : V(G) \rightarrow [0, 1]\cap\mathbb Q$.
+  \item If $f$ is a demand function for a graph $G$, an \textit{$f$-arborization} is a fractional arborization $\phi$ such that for every $v\in V(G)$, we have $\phi(v) \subseteq [0, 1]$ and $\meas{\phi(v)} \geq f(v)$.
+  \end{itemize}
+\end{definition}
+
+Note that the fractional vertex-arboricity of $G$ is the infimum over all positive real numbers $k$ such that $G$ admits an $f$-arborization where $f(v) = 1/k$ for each $v\in V(G)$.
+
+Our strategy for finding a fractional $(L, o)$-arborization is to partition the real line so that for each part and each vertex $v$, the part is contained entirely in one of $o(v)$, $L(v)\setminus o(v)$, and $\mathbb R\setminus L(v)$, treat each part like the $[0, 1]$-interval by ``scaling'' and find an $f$-arborization for some appropriately chosen demand function $f$, so that these $f$-arborizations, after ``scaling'', can be combined to obtain an $(L, o)$-arborization.  For each part of the real line, we need the corresponding $f$-arborization to have the following property with respect to the set of vertices $v$ such that $o(v)$ is contained in the part, like in Definition~\ref{offshoot-assignment-definition}.
+
+\begin{definition}
+  Let $O\subseteq V(G)$.  A fractional arborization $\phi$ of $G$ \textit{respects $O$} if for each path $P$ in $G$ with ends in $O$, we have $\cap_{v\in V(P)}\phi(v) = \varnothing$.  
+\end{definition}
+
+Finally, we state and prove Proposition~\ref{offshoot-coloring-proposition}.
+
+\begin{proposition}\label{offshoot-coloring-proposition}
+  Let $(L, o)$ be a fractional offshoot-assignment for $G$, and for every pair of disjoint subsets $O, X\subseteq V(G)$, let $f_{X,O}$ be a demand function for $G - X$.  If 
+  \begin{itemize}
+  \item $G - X$ has a fractional $f_{X,O}$-arborization respecting $O$ for every $O, X$, and
+  \item every vertex $v\in V(G)$ satisfies
+  \begin{equation}\label{covering-equation}
+    \sum_{X\subseteq V(G)}\sum_{O\subseteq V(G)\setminus X} f_{X,O}(v)\cdot \meas{\left(\left(\cap_{u \in V(G)\setminus X} L(u)\setminus o(u)\right) \bigcap \left(\cap_{u\in O}o(u)\right)\right)\setminus \left(\cup_{u\in X}L(u)\right)} \geq 1,
+  \end{equation}
+  \end{itemize}
+  then $G$ has a fractional $(L, o)$-arborization.
+\end{proposition}
+\begin{proof}
+  For each $X\subseteq V(G)$ and $O\subseteq V(G)\setminus X$, let
+  \begin{equation*}
+    C_{X, O} = \left(\left(\cap_{u \in V(G)\setminus X} L(u)\setminus o(u)\right) \bigcap \left(\cap_{u\in O}o(u)\right)\right)\setminus \left(\cup_{u\in X}L(u)\right).
+  \end{equation*}
+  Since $G - X$ has a fractional $f_{X, O}$-arborization respecting $O$, there is a fractional arborization $\phi_{X, O}$ respecting $O$ such that every $v\in V(G)$ satisfies $\phi_{X, O}(v)\subseteq C_{X, O}$ and $\meas{\phi_{X, O}(v)} \geq f_{X, O}(v)\cdot \meas{C_{X, O}}$.  For each $v\in V(G)$, let $\phi(v) = \cup_{X\not\ni v}\cup_{O\subseteq V(G)\setminus X}\phi_{X, O}(v)$.  We claim that $\phi$ is a fractional $(L, o)$-arborization.
+
+  Note that if $(X, O) \neq (X', O')$, then $C_{X, O} \cap C_{X', O'} = \varnothing$, so $\phi_{X, O}(v) \cap \phi_{X', O'}(v) = \varnothing$ for each $v\in V(G)$.   Thus, $\meas{\phi(v)}$ is at least the left side of~\eqref{covering-equation}, and $\phi$ is a fractional $L$-arborization.  Moreover, for any $X\subseteq V(G)$ and path $P$ in $G - X$, if $x$ and $y$ are the ends of $P$ and $x, y \in O$, then since $\phi_{X, O}$ respects $O$, we have $\cap_{v \in V(P)} \phi_{X, O}(v) = \varnothing$.  If one of $x$ or $y$, say $x$, is not in $O$, then $\phi_{X, O}(x) \cap o(x) = \varnothing$ by the definition of $C_{X, O}$.  In either case, we have $(o(x) \cap o(y))\bigcap (\cap_{v\in V(P)}\phi_{X, O}(v)) = \varnothing$, so $\phi$ is a fractional $(L, o)$-arborization, as required.
+\end{proof}
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../main"
+%%% End:

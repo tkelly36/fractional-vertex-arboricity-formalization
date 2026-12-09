@@ -1,0 +1,117 @@
+\begin{thebibliography}{10}
+
+\bibitem{AW87}
+J.~Akiyama and M.~Watanabe.
+\newblock Maximum induced forests of planar graphs.
+\newblock {\em Graphs Combin.}, 3(1):201--202, 1987.
+
+\bibitem{AB79}
+M.~O. Albertson and D.~M. Berman.
+\newblock A conjecture on planar graphs.
+\newblock {\em Graph theory and related topics}, 357, 1979.
+
+\bibitem{AH76}
+K.~Appel and W.~Haken.
+\newblock Every planar map is four colorable.
+\newblock {\em Bull. Amer. Math. Soc.}, 82(5):711--712, 1976.
+
+\bibitem{B79}
+O.~V. Borodin.
+\newblock On acyclic colorings of planar graphs.
+\newblock {\em Discrete Math.}, 25(3):211--236, 1979.
+
+\bibitem{CR18}
+D.~W. Cranston and L.~Rabern.
+\newblock Planar graphs are 9/2-colorable.
+\newblock {\em J. Combin. Theory Ser. B}, 133:32--45, 2018.
+
+\bibitem{DMP19}
+F.~Dross, M.~Montassier, and A.~Pinlou.
+\newblock Large induced forests in planar graphs with girth 4.
+\newblock {\em Discrete Appl. Math.}, 254:96--106, 2019.
+
+\bibitem{DH18}
+Z.~Dvo{\v{r}}{\'a}k and X.~Hu.
+\newblock Planar graphs without cycles of length 4 or 5 are (11: 3)-colorable.
+\newblock {\em European J. Combin.}, 82:102996, 2019.
+
+\bibitem{DH20}
+Z.~Dvo\v{r}\'{a}k and X.~Hu.
+\newblock Fractional coloring of planar graphs of girth five.
+\newblock {\em SIAM J. Discrete Math.}, 34(1):538--555, 2020.
+
+\bibitem{DM17}
+Z.~Dvo\v{r}\'{a}k and M.~Mnich.
+\newblock Large independent sets in triangle-free planar graphs.
+\newblock {\em SIAM J. Discrete Math.}, 31(2):1355--1373, 2017.
+
+\bibitem{DSV15}
+Z.~Dvo\v{r}\'{a}k, J.-S. Sereni, and J.~Volec.
+\newblock Fractional coloring of triangle-free planar graphs.
+\newblock {\em Electron. J. Combin.}, 22(4):Paper 4.11, 7, 2015.
+
+\bibitem{HS89}
+S.~L. Hakimi and E.~F. Schmeichel.
+\newblock A note on the vertex arboricity of a graph.
+\newblock {\em SIAM J. Discrete Math.}, 2(1):64--67, 1989.
+
+\bibitem{HT06}
+C.~C. Heckman and R.~Thomas.
+\newblock Independent sets in triangle-free cubic planar graphs.
+\newblock {\em J. Combin. Theory Ser. B}, 96(2):253--275, 2006.
+
+\bibitem{HRS73}
+A.~J.~W. Hilton, R.~Rado, and S.~H. Scott.
+\newblock A ({$<5$})-colour theorem for planar graphs.
+\newblock {\em Bull. London Math. Soc.}, 5:302--306, 1973.
+
+\bibitem{KL17}
+T.~Kelly and C.-H. Liu.
+\newblock Minimum size of feedback vertex sets of planar graphs of girth at
+  least five.
+\newblock {\em European J. Combin.}, 61:138--150, 2017.
+
+\bibitem{KLS10}
+L.~Kowalik, B.~Lu\v{z}ar, and R.~\v{S}krekovski.
+\newblock An improved bound on the largest induced forests for triangle-free
+  planar graphs.
+\newblock {\em Discrete Math. Theor. Comput. Sci.}, 12, 2010.
+
+\bibitem{Le18}
+H.~Le.
+\newblock A better bound on the largest induced forests in triangle-free planar
+  graph.
+\newblock {\em Graphs Combin.}, 34(6):1217--1246, 2018.
+
+\bibitem{PU02}
+A.~Pirnazar and D.~H. Ullman.
+\newblock Girth and fractional chromatic number of planar graphs.
+\newblock {\em J. Graph Theory}, 39(3):201--217, 2002.
+
+\bibitem{RW08}
+A.~Raspaud and W.~Wang.
+\newblock On the vertex-arboricity of planar graphs.
+\newblock {\em European J. Combin.}, 29(4):1064--1075, 2008.
+
+\bibitem{SX17}
+L.~Shi and H.~Xu.
+\newblock Large induced forests in graphs.
+\newblock {\em J. Graph Theory}, 85(4):759--779, 2017.
+
+\bibitem{S71}
+S.~Stein.
+\newblock B-sets and planar maps.
+\newblock {\em Pacific J. Math.}, 37(1):217--224, 1971.
+
+\bibitem{WXY18}
+Y.~Wang, Q.~Xie, and X.~Yu.
+\newblock Induced forests in bipartite planar graphs.
+\newblock {\em J. Comb.}, 8(1):93--166, 2018.
+
+\bibitem{YZ05}
+Q.~Yu and L.~Zuo.
+\newblock Fractional vertex arboricity of graphs.
+\newblock In {\em China-Japan Conference on Discrete Geometry, Combinatorics
+  and Graph Theory}, pages 245--252. Springer, 2005.
+
+\end{thebibliography}

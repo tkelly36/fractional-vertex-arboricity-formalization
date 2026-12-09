@@ -1,0 +1,218 @@
+\section{Reducibility}
+
+The main results of this section are Lemmas~\ref{effective-min-degree-two-lemma} and~\ref{degree-three-adj-to-two-degree-threes-lemma}.  Each lemma implies that a certain configuration is reducible, that is, it does not appear in a minimum counterexample to Theorem~\ref{main-thm}.  First, in Section~\ref{prelim-subsection} we develop some machinery which we use to prove these lemmas.  We expect this machinery to also be useful for making further progress toward Conjectures~\ref{planar-fva-conj}--\ref{girth-five-fva-conj}.
+
+\input{tex/preliminaries.tex}
+
+\subsection{Reducible configurations}
+
+In this subsection we prove Lemmas~\ref{effective-min-degree-two-lemma} and~\ref{degree-three-adj-to-two-degree-threes-lemma}.  For $k \in \mathbb Q$, we say a graph $G$ is \textit{$k$-arborically critical} if it has fractional vertex arboricity greater than $k$ but all proper subgraphs of $G$ have fractional vertex arboricity at most $k$.  A hypothetical counterexample to Theorem~\ref{main-thm} contains a $(2 - \eps)$-arborically critical subgraph for $\eps = 1/324$, and Lemmas~\ref{effective-min-degree-two-lemma} and~\ref{degree-three-adj-to-two-degree-threes-lemma} specify configurations that do not appear in such a subgraph.
+
+For small $\eps > 0$, there is quite a bit of flexibility when it comes to assigning ``color'' to vertices of degree at most two in a fractional $(2 - \eps)$-arborization.  For that reason, a perhaps more important notion than the degree of a vertex is the number of neighbors of degree at least three that it has, which we refer to as its \textit{effective degree}.  Our first reducible configuration involves a vertex of effective degree at most two with small total degree.
+
+\begin{lemma}\label{effective-min-degree-two-lemma}
+  Let $\eps \leq 5/49$.  If $G$ is a $(2 - \eps)$-arborically critical graph and $v\in V(G)$ has effective degree at most two and a neighbor of degree two, then $d(v) \geq 10$.
+\end{lemma}
+\begin{proof}
+  Suppose to the contrary that $v$ has effective degree at most two, a neighbor of degree two, and degree at most nine.  We assume that $d(v) = 9$, because the proof in the case $d(v) \leq 8$ is strictly easier.  Thus, since $v$ has effective degree two, $v$ has at least seven degree-two neighbors, say $u_1, \dots, u_7$.  Let $x$ and $y$ denote the other two neighbors of $v$ distinct from $u_1, \dots, u_7$.  See Figure~\ref{degree-two-reducible-config-labelling} for an illustration.
+
+  \begin{figure}
+    \centering
+    \begin{tikzpicture}[scale = 2]
+      \tikzstyle{internal} = [circle, fill];
+      \tikzstyle{external} = [circle, draw];
+      \node[internal, label=90:$v$] (v) at (0, 0) {};
+
+      \node[external, label=90:$u'_1$] (u'1) at ($(v) + (180:1)$) {};
+      \node[internal, label=90:$u_1$] (u1) at ($(v)!.5!(u'1)$) {};
+      \node[external] (u'2) at ($(v) + (-150:1)$) {};
+      \node[internal] (u2) at ($(v)!.5!(u'2)$) {};
+      \node[external] (u'3) at ($(v) + (-120:1)$) {};
+      \node[internal] (u3) at ($(v)!.5!(u'3)$) {};
+      \node[external] (u'4) at ($(v) + (-90:1)$) {};
+      \node[internal] (u4) at ($(v)!.5!(u'4)$) {};
+      \node[external] (u'5) at ($(v) + (-60:1)$) {};
+      \node[internal] (u5) at ($(v)!.5!(u'5)$) {};
+      \node[external] (u'6) at ($(v) + (-30:1)$) {};
+      \node[internal] (u6) at ($(v)!.5!(u'6)$) {};
+      \node[external, label=90:$u'_7$] (u'7) at ($(v) + (0:1)$) {};
+      \node[internal, label=90:$u_7$] (u7) at ($(v)!.5!(u'7)$) {};
+      \draw (v) -- (u'1);
+      \draw (v) -- (u'2);
+      \draw (v) -- (u'3);
+      \draw (v) -- (u'4);
+      \draw (v) -- (u'5);
+      \draw (v) -- (u'6);
+      \draw (v) -- (u'7);
+      
+
+      \node[external, label=-30:$y$] (y) at ($(v) + (60:1)$) {};
+      \node[external, label=-150:$x$] (x) at ($(v) + (120:1)$) {};
+      \draw (v) -- (x); \draw (v) -- (y);
+    \end{tikzpicture}
+    \caption{Reducible configuration in Lemma~\ref{effective-min-degree-two-lemma}}
+    \label{degree-two-reducible-config-labelling}
+  \end{figure}
+
+      Since $G$ is $(2 - \eps)$-arborically critical, there is a fractional $(2 - \eps)$-arborization $\phi$ of $G - \{u_1, \dots, u_7\}$ (we note that here is where we need $v$ to have at least one neighbor of degree two).  Let $H = G[\{v, u_1, \dots, u_7\}]$, let $\phi'$ be the restriction of $\phi$ to $G - V(H)$, and define the following fractional offshoot-assignment $(L, o)$ for $H$:
+    \begin{itemize}
+    \item let $L(v) = (0, 2 - \eps) \setminus B$, where $B$ is the union taken over all cycles $C$ in $G - \{u_1, \dots, u_7\}$ containing $v$ of $\cap_{u\in V(C - v)}\phi(u)$,
+    \item let $o(v) = L(v) \cap (\phi(x) \cup \phi(y))$,
+    \item for $i\in[7]$, let $L(u_i) = (0, 2 - \eps)$, and
+    \item for $i\in[7]$, let $o(u_i) = \phi(u'_i)$.
+    \end{itemize}
+    Crucially, if $H$ has a fractional $(L, o)$-arborization, then $\phi'$ can be extended to a fractional $(2 - \eps)$-arborization of $G$, contradicting the criticality of $G$.  The remainder of the proof is thus devoted to showing that $H$ has a fractional $(L, o)$-arborization, using Proposition~\ref{offshoot-coloring-proposition}.
+
+    First, observe that $B \cap \phi(v) = \varnothing$, so $\meas{B} + \meas{\phi(v)} \leq 2 - \eps$, and therefore
+    \begin{equation}
+      \label{v-has-enough-color}
+      \meas{B} \leq 1 - \eps.
+    \end{equation}
+    Now we claim that
+    \begin{equation}
+      \label{v-offshoot-bound}
+      \meas{o(v)} \leq 2 - 2\meas{B}.
+    \end{equation}
+    Since, $B \cap o(v) = \varnothing$, we have
+    \begin{equation*}
+      \meas{o(v)} \leq \meas{\phi(x) \cup \phi(y)} - \meas{B},
+    \end{equation*}
+    and since $B\subseteq \phi(x) \cap \phi(y)$, we have
+    \begin{equation*}
+      \meas{\phi(x) \cup \phi(y)} \leq \meas{\phi(x)} + \meas{\phi(y)} - \meas{\phi(x) \cap \phi(y)} \leq 2 - \meas{B}.
+    \end{equation*}
+    Combining the two inequalities above, we have $\meas{o(v)} \leq 2 - 2\meas{B}$, as claimed.
+
+    We now define demand functions $f_{X, O}$ for every pair of disjoint subsets $X, O\subseteq V(H)$ in order to apply Proposition~\ref{offshoot-coloring-proposition}.  When $v\in O$, we define these functions differently depending on whether $\meas{B} > 1 - 7\eps/5$.  We claim there exist demand functions $f_{X,O}$ for every pair of disjoint subsets $X, O\subseteq V(H)$ such that $G - X$ has a fractional $f_{X,O}$-arborization and moreover these functions satisfy the following:
+    \begin{enumerate}[(i)]
+    \item\label{v-demands-all-free-color} for $i\in[7]$, if $u_i \notin X\cup O$, then $f_{X, O}(u_i) = 1$, and likewise for $v$,
+    \item\label{v-demands-at-least-2/3} if $v\notin X$, then $f_{X, O}(v) \geq 6/7$.
+    \item\label{v-demands-all-if-much-blocked} if $v \in O$ and $\meas{B} > 1 - 7\eps/5$, then $f_{X, O}(v) = 1$, and
+    \item\label{u_i-demands-at-least-1/3} for $i\in[7]$, if $u_i\notin X$, then $f_{X, O}(u_i) \geq 1/7$, unless $v \in O$ and $\meas{B} > 1- 7\eps/5$.
+    \end{enumerate}
+    Now we specify these functions.  First, in all cases, if $u_i \notin X\cup O$ for $i\in[7]$, then we let $f_{X, O}(u_i) = 1$, and similarly we let $f_{X, O}(v) = 1$ if $v\notin X\cup O$.
+
+    We first suppose that either $\meas{B} \leq 1 - 7\eps/5$ or $v \notin O$.  For $i\in[7]$, if $u_i \in O$, let $f_{X, O}(u_i) = 1/7$, and if $u_i\notin X\cup O$, let $f_{X, O}(u_i) = 1$.  If $v \in O$, let $f_{X, O}(v) = 6/7$.  To certify that $H - X$ has a fractional $f_{X, O}$-arborization, we assign $(0, 6/7)$ to $v$, we assign $(6/7, 1)$ to every $u_i \in O$ for $i\in[7]$, and we assign $(0, 1)$ to $u_i \notin X\cup O$ for $i\in[7]$.  Since $f_{X, O}$ satisfies~\ref{v-demands-all-free-color}-\ref{u_i-demands-at-least-1/3}, we may now assume $v\notin O$.  If $v\notin X$, we let $f_{X, O}(v) = 1$ as already stated, and to certify that $H - X$ has a fractional $f_{X, O}$-arborization, we assign $((i - 1)/7, i/7)$ to $u_i$ for each $i\in[7]$ (if $u_i\notin X$). Since $f_{X, O}$ satisfies~\ref{v-demands-all-free-color}-\ref{u_i-demands-at-least-1/3}, we now assume $v\in X$.  In this case, we let $f_{X, O}(u) = 1$ for all $u \in V(H - X)$, and assigning $(0, 1)$ to each vertex in $V(H - X)$ certifies there is a fractional $f_{X, O}$-arborization.  Since $f_{X, O}$ satisfies~\ref{v-demands-all-free-color}-\ref{u_i-demands-at-least-1/3}, this case is complete.
+
+    Now suppose $v\in O$ and $\meas{B} > 1 - 7\eps/5$.  In this case, we let $f_{X, O}(v) = 1$ and $f_{X, O}(u_i) = 0$ (if $u_i\notin X$) for all $i\in[7]$.  Assigning $(0, 1)$ to $v$ certifies there is a fractional $f_{X, O}$-arborization, and $f_{X, O}$ satisfies~\ref{v-demands-all-free-color}-\ref{u_i-demands-at-least-1/3}, so the claim holds.
+
+    Now we combine~\eqref{v-has-enough-color} and~\eqref{v-offshoot-bound} with~\ref{v-demands-all-free-color}-\ref{u_i-demands-at-least-1/3} and apply Proposition~\ref{offshoot-coloring-proposition} to show that $H$ has a fractional $(L, o)$-arborization.  It suffices to show that $v$, $u_1, \dots, u_7$ satisfy~\eqref{covering-equation}.
+
+    We first show that $v$ satisfies~\eqref{covering-equation}.  By~\ref{v-demands-all-free-color} and~\ref{v-demands-at-least-2/3}, the left side of~\eqref{covering-equation} for $v$ is at least $\meas{L(v)\setminus o(v)} + 6\meas{o(v)}/7 = \meas{L(v)} - \meas{o(v)}/7$, and by~\eqref{v-offshoot-bound}, this quantity is at least
+    \begin{equation*}
+      (2 - \eps - \meas{B}) - \frac{1}{7}(2 - 2\meas{B}) = \frac{5}{7}(1 - 7\eps/5 - \meas{B}) + 1.
+    \end{equation*}
+    Thus, if $\meas{B} \leq 1 - 7\eps/5$, then the above quantity is at least 1, and~\eqref{covering-equation} holds, as desired.  Therefore we may assume that $\meas{B} > 1 - 7\eps/5$.  Now by~\ref{v-demands-all-free-color} and~\ref{v-demands-all-if-much-blocked}, the left side of~\eqref{covering-equation} is equal to $\meas{L(v)}$, and by~\eqref{v-has-enough-color}, $\meas{L(v)} \geq 1$, so~\eqref{covering-equation} holds, as required.
+
+    Now we show that $u_1$ satisfies~\eqref{covering-equation}; the proof for $u_2, \dots, u_7$ is the same by symmetry.  First note that if $\meas{B} > 1 - 7\eps/5$, then by~\eqref{v-offshoot-bound}, $\meas{o(v)} \leq 14\eps/5$.  Thus, by~\ref{v-demands-all-free-color} and~\ref{u_i-demands-at-least-1/3}, the left side of~\eqref{covering-equation} is at least $(1 - \eps) + (1/7)(1 - 14\eps/5)$, the worst case being when $o(v) \subseteq o(u_1)$ and $\meas{o(v)} = 14\eps/5$.  Since $\eps \leq 5/49$, this quantity is at least 1, so~\eqref{covering-equation} holds, as required.  Therefore by Proposition~\ref{offshoot-coloring-proposition}, $H$ has a fractional $(L, o)$-arborization, so $\phi'$ can be extended to a fractional $(2 - \eps)$-arborization of $G$, contradicting the criticality of $G$.
+\end{proof}
+
+For the second reducible configuration, we introduce a distinction between \textit{light} and \textit{heavy} vertices.  A vertex is \textit{light} if it has effective degree at most three and degree at most five, and otherwise it is \textit{heavy}.
+
+\begin{lemma}\label{degree-three-adj-to-two-degree-threes-lemma}
+  Let $\eps \leq 1/324$.  If $G$ is a $(2 - \eps)$-arborically critical graph of girth at least five and $v\in V(G)$ has degree three, then $v$ has at least two heavy neighbors.
+\end{lemma}
+\begin{proof}
+  Suppose to the contrary that $v$ has at most one heavy neighbor, so $v$ has at least two light neighbors, say $v_1$ and $v_2$.  By Lemma~\ref{effective-min-degree-two-lemma}, $v_1$ and $v_2$ have degree at least three.  Moreover, $v_1$ and $v_2$ each have at most two neighbors of degree two, and if one of them does, then it has degree five.  Henceforth we assume that $v_1$ and $v_2$ have degree five, because the proof in the case that at least one has degree three or four is strictly easier.  For $i\in\{1, 2\}$, since $v_i$ is light, it has two degree-two neighbors, which we denote $u_i$ and $w_i$, and we let $u'_i$ and $w'_i$ denote the neighbors of $u_i$ and $w_i$, respectively, that are distinct from $v_i$.  We also let $x_i$ and $y_i$ denote the two neighbors of $v_i$ distinct from $u_i$ and $v$, and we let $z$ denote the neighbor of $v$ distinct from $v_1$ and $v_2$.  See Figure~\ref{reducible-config-labelling} for an illustration.  Since $G$ has girth at least five, $\{u_1, w_1\} \cap \{u_2, w_2\} = \varnothing$ and $v_1$ and $v_2$ are not adjacent.
+
+  \begin{figure}
+    \centering
+    \begin{tikzpicture}[scale = 2]
+      \tikzstyle{internal} = [circle, fill];
+      \tikzstyle{external} = [circle, draw];
+      \node[internal, label=90:$v$] (v) at (0, 0) {};
+
+      \node[internal, label=45:$v_1$] (v1) at (-1, 0) {};
+      \node[internal, label=135:$v_2$] (v2) at (1, 0) {};
+      \draw (v1) -- (v) -- (v2);
+      \node[external, label = 0:$x_1$] (x1) at ($(v1) + (90:1)$) {};
+      \node[external, label = 60:$y_1$] (y1) at ($(v1) + (150:1)$) {};
+      \node[external, label = 120:$u'_1$] (u'1) at ($(v1) + (-150:1)$) {};
+      \node[internal, label = 120:$u_1$] (u1) at ($(v1)!.5!(u'1)$) {};
+      \node[external, label = 0:$w'_1$] (w'1) at ($(v1) + (-90:1)$) {};
+      \node[internal, label = 0:$w_1$] (w1) at ($(v1)!.5!(w'1)$) {};
+      \draw (v1) -- (u'1); \draw (v1) -- (y1); \draw (v1) -- (x1); \draw (v1) -- (w'1);
+      \node[external, label = 180:$x_2$] (x2) at ($(v2) + (90:1)$) {};
+      \node[external, label = 120:$y_2$] (y2) at ($(v2) + (30:1)$) {};
+      \node[external, label = 60:$u'_2$] (u'2) at ($(v2) + (-30:1)$) {};
+      \node[internal, label = 60:$u_2$] (u2) at ($(v2)!.5!(u'2)$) {};
+      \node[external, label = 180:$w'_2$] (w'2) at ($(v2) + (-90:1)$) {};
+      \node[internal, label = 180:$w_2$] (w2) at ($(v2)!.5!(w'2)$) {};
+      \draw (v2) -- (u'2); \draw (v2) -- (y2); \draw (v2) -- (x2); \draw (v2) -- (w'2);
+
+      \node[external, label=0:$z$] (w) at (0, -.5) {};
+      \draw (v) -- (w);
+    \end{tikzpicture}
+    \caption{Reducible configuration in Lemma~\ref{degree-three-adj-to-two-degree-threes-lemma}.}
+    \label{reducible-config-labelling}
+  \end{figure}
+
+  Since $G$ is $(2 - \eps)$-arborically critical, there is a fractional $(2 - \eps)$-arborization $\phi$ of $G - v$.  First, note that for each $i\in\{1, 2\}$, we have $\meas{\phi(u_i)\cap \phi(u'_i)} \geq \eps$ and likewise for $w_i$ and $w'_i$; by letting $C$ be a measurable subset of $\phi(u_i)\cap \phi(u'_i)$ of measure at least $\eps$ and possibly reassigning $\phi(u_i)$ so that $\phi(u_i) = \left((0, 2 - \eps)\setminus \phi(u'_i)\right) \cup C$, we may assume without loss of generality that $\meas{\phi(u_i) \cap \phi(u'_i)} = \eps$, and we similarly may assume without loss of generality that $\meas{\phi(w_i) \cap \phi(w'_i)} = \eps$.  Now, let $\phi'$ be the restriction of $\phi$ to $G - \{v, v_1, v_2\}$, and define the following fractional offshoot-assignment $(L, o)$ for $G[\{v, v_1, v_2\}]$:
+  \begin{itemize}
+  \item for $i\in\{1, 2\}$, let $L(v_i) = (0, 2 - \eps)\setminus b(v_i)$, where $b(v_i)$ is the union taken over all cycles $C$ in $G - \{v, v_{3 - i}\}$ containing $v_i$ of $\cap_{u\in V(C - v_i)}\phi(u)$,
+  \item for $i\in\{1, 2\}$, let $o(v_i) = L(v_i) \cap (\phi(x_i) \cup \phi(y_i) \cup (\phi(u_i) \cap \phi(u'_i)) \cup (\phi(w_i) \cap \phi(w'_i)))$,
+  \item let $L(v) = (0, 2 - \eps)$, and
+  \item let $o(v) = \phi(z)$.
+  \end{itemize}
+  Crucially, if $G[\{v, v_1, v_2\}]$ has a fractional $(L, o)$-arborization, then $\phi'$ can be extended to a fractional $(2 - \eps)$-arborization of $G$, contradicting the criticality of $G$.  The remainder of the proof is thus devoted to showing $G[\{v, v_1, v_2\}]$ has a fractional $(L, o)$-arborization, using Proposition~\ref{offshoot-coloring-proposition}.  
+
+  
+  For $i\in\{1, 2\}$, let $b'(v_i) = b(v_i) \setminus ((\phi(u_i) \cap \phi(u'_i)) \cup (\phi(w_i) \cap \phi(w'_i)))$, and note that $b'(v_i) \subseteq \phi(x_i) \cap \phi(y_i)$. % The reader may find it beneficial to ignore the vertices $u_1$ and $u_2$ at first and think of $b(v_i) = b'(v_i) = \phi(x_i)\cap \phi(y_i)$ in what remains, since $u_1$ and $u_2$ are not very consequential in the proof as $\meas{\phi(u_i) \cap \phi(u'_i)} \leq \eps$.
+  First observe that $\phi(v_i) \cap b(v_i) = \varnothing$ for each $i\in\{1, 2\}$, so $\meas{b(v_i)} + \meas{\phi(v_i)} \leq 2 - \eps$, and therefore
+  \begin{equation}
+    \label{v_i-has-enough-color}
+    \meas{b(v_i)} \leq 1 - \eps.
+  \end{equation}
+
+  Now we claim that for each $i\in\{1, 2\}$,
+  \begin{equation}\label{v_i-offshoot-bound}
+    \meas{o(v_i)} \leq 2 + 6\eps - 2 \meas{b(v_i)}.
+  \end{equation}
+  To deduce~\eqref{v_i-offshoot-bound}, it suffices to show that $\meas{(\phi(x_i) \cup \phi(y_i)) \cap o(v_i)} \leq 2  - 2\cdot b'(v_i)$, since $b'(v_i) \geq b(v_i) - 2\eps$ and $\meas{o(v_i)\setminus (\phi(x_i)\cup\phi(y_i))} \leq \meas{(\phi(u_i) \cap \phi(u'_i)) \cup (\phi(w_i) \cap \phi(w'_i))} \leq 2\eps$.  Now, since $b'(v_i) \cap o(v_i) = \varnothing$, we have
+  \begin{equation*}
+    \meas{(\phi(x_i) \cup \phi(y_i)) \cap o(v_i)} \leq \meas{\phi(x_i) \cup \phi(y_i)} - \meas{b'(v_i)},
+  \end{equation*}
+  and since $b'(v_i) \subseteq \phi(x_i) \cap \phi(y_i)$, we have
+  \begin{equation*}
+    \meas{\phi(x_i) \cup \phi(y_i)} \leq \meas{\phi(x_i)} + \meas{\phi(y_i)} - \meas{\phi(x_i) \cap \phi(y_i)} \leq 2 - \meas{b'(v_i)}.
+  \end{equation*}
+  Combining the two inequalities above, we obtain that $\meas{(\phi(x_i) \cup \phi(y_i)) \cap o(v_i)} \leq 2 - 2 \meas{b'(v_i)}$, as desired, so~\eqref{v_i-offshoot-bound} follows.  %Finally,~\eqref{v_i-offshoot-bound} follows from~\eqref{v_i-offshoot-bound}, since $\meas{L(v_i)\setminus o(v_i)} = \meas{L(v_i)} - \meas{o(v_i)}$ and $\meas{L(v_i)} = 2 - \eps - \meas{b(v_i)}$.
+
+  Having proved~\eqref{v_i-has-enough-color} and \eqref{v_i-offshoot-bound}, we now define demand functions $f_{X,O}$ for every pair of disjoint subsets $O, X \subseteq \{v, v_1, v_2\}$ in order to apply Proposition~\ref{offshoot-coloring-proposition}.  
+  When $v_i \in O$ for some $i\in\{1, 2\}$, we define these functions differently depending on if $\meas{b(v_i)} > 1 - 17\eps$.
+  We claim there exist demand functions $f_{X, O}$ for every pair of disjoint subsets $X, O\subseteq \{v, v_1, v_2\}$ such that $G - X$ has a fractional $f_{X,O}$-arborization and moreover these functions satisfy the following:
+  \begin{enumerate}[(i)]
+  \item\label{v_i-demands-all-of-free-color} if $v_1 \notin X\cup O$, then $f_{X, O}(v_1) = 1$, and likewise for $v_2$,
+  \item\label{v_i-demands-at-least-3/5} if $v_1 \notin X$, then $f_{X, O}(v_1) \geq 3/5$, and likewise for $v_2$,
+  \item\label{v_i-demands-all-if-much-blocked} if $v_1 \in O$ and $\meas{b(v_1)} > 1 - 17\eps$, then $f_{X, O}(v_1) = 1$, and likewise for $v_2$,
+
+  \item\label{v-demands-4/5-of-free} if $v \notin X\cup O$, then $f_{X, O}(v) \geq 4/5$, unless $v_i \in O$ and $\meas{b(v_i)} > 1 - 17\eps$ for some $i\in\{1, 2\}$, and
+  \item\label{v-demands-2/5-of-offshoot} if $v \in O$, then $f_{X, O}(v) \geq 2/5$, unless $v_i \in O$ and $\meas{b(v_i)} > 1 - 17\eps$ for some $i\in\{1, 2\}$.
+  \end{enumerate}
+  Now we specify these functions.  First, in all cases, if $v_i \notin X\cup O$ for $i\in\{1, 2\}$, then we let $f_{X, O}(v_i) = 1$.
+  
+  We first suppose there is no $v_i \in O$ with $\meas{b(v_i)} > 1 - 17\eps$.  If $v_1 \in O$, we let $f_{X, O}(v_1) = 3/5$.  If $v\in O$ as well, we let $f_{X, O}(v) = 2/5$.  In this case, we let $f_{X, O}(v_2) = 3/5$ if $v_2\in O$, and as already stated, $f_{X, O}(v_2) = 1$ if $v_2 \notin X\cup O$.  To certify that $G[\{v, v_1, v_2\}] - X$ has a fractional $f_{X, O}$-arborization, we assign $(0, 3/5)$ to $v_1$ and $(3/5, 1)$ to $v$.  If $v_2 \in O$, we assign $(0, 3/5)$ to $v_2$ and otherwise we assign $(0, 1)$ to $v_2$.  In either case, we have a fractional $f_{X, O}$-arborization and $f_{X, O}$ satisfies~\ref{v_i-demands-all-of-free-color}-\ref{v-demands-2/5-of-offshoot}.
+
+  If $v_1 \in O$ and $v \notin X\cup O$, we let $f_{X, O}(v) = 4/5$.  In this case, we let $f_{X, O}(v_2) = 3/5$ if $v_2 \in O$, and as already stated, $f_{X, O}(v_2) = 1$ if $v_2\notin X\cup O$.  To certify that $G[\{v, v_1, v_2\}] - X$ has a fractional $f_{X, O}$-arborization, we assign $(0, 3/5)$ to $v_1$ and $(3/5, 1)\cup (0, 2/5)$ to $v_2$.  If $v_2 \in O$, we assign $(2/5, 1)$ to $v_2$ and otherwise we assign $(0, 1)$ to $v_2$.  In either case, we have a fractional $f_{X, O}$-arborization and $f_{X, O}$ satisfies~\ref{v_i-demands-all-of-free-color}-\ref{v-demands-2/5-of-offshoot}.
+
+  The case $v_2 \in O$ is symmetrical, so we may assume $v_1, v_2 \notin O$.  In this case, we let $f_{X, O}(u) = 1$ for each vertex $u\in\{v, v_1, v_2\}\setminus X$, and assigning $(0, 1)$ to each vertex in $\{v, v_1, v_2\}\setminus X$ certifies there is a fractional $f_{X, O}$-arborization.  Since $f_{X, O}$ satisfies~\ref{v_i-demands-all-of-free-color}-\ref{v-demands-2/5-of-offshoot}, this case is complete.
+
+  Now suppose a vertex $v_i \in O$ satisfies $\meas{b(v_i)} > 1 - 17\eps$.  In this case, we let $f_{X, O}(v_i) = 1$, we let $f_{X, O}(v_{3-i}) = 1$ (if $v_{3-i}\notin X$), and we let $f_{X, O}(v) = 0$ (if $v\notin X$).  Assigning $(0, 1)$ to $v_1$ and $v_2$ and assigning $\varnothing$ to $v$ certifies there is a fractional $f_{X, O}$-arborization, and $f_{X, O}$ satisfies~\ref{v_i-demands-all-of-free-color}-\ref{v-demands-2/5-of-offshoot}, as required, so the claim holds.
+
+  Now we combine~\eqref{v_i-has-enough-color} and \eqref{v_i-offshoot-bound} with~\ref{v_i-demands-all-of-free-color}-\ref{v-demands-2/5-of-offshoot} and apply Proposition~\ref{offshoot-coloring-proposition} to show that $G[\{v, v_1, v_2\}]$ has a fractional $(L, o)$-arborization.  It suffices to show that $v$, $v_1$, and $v_2$ satisfy~\eqref{covering-equation}.
+
+  We first show that $v_1$ satisfies~\eqref{covering-equation}; the proof is the same for $v_2$ by symmetry.
+  By~\ref{v_i-demands-all-of-free-color} and~\ref{v_i-demands-at-least-3/5}, the left side of~\eqref{covering-equation} for $v_1$ is at least $\meas{L(v_1)\setminus o(v_1)} + 3\meas{o(v_1)}/5 = \meas{L(v_1)} - 2\meas{o(v_1)}/5$, and by~\eqref{v_i-offshoot-bound}, this quantity is at least
+  \begin{equation*}
+    (2 - \eps - \meas{b(v_1)}) - \frac{2}{5}\left(2 + 6\eps - 2\meas{b(v_1)}\right) = \frac{1}{5}\left(1 - 17\eps - \meas{b(v_1)}\right) + 1.
+  \end{equation*}
+  Thus, if $\meas{b(v_1)} \leq 1 - 17\eps$, then the above quantity is at least 1, and~\eqref{covering-equation} holds, as desired.  Therefore we may assume that $\meas{b(v_1)} > 1 - 17\eps$.  Now by~\ref{v_i-demands-all-of-free-color} and~\ref{v_i-demands-all-if-much-blocked}, the left side of~\eqref{covering-equation} is equal to $\meas{L(v_1)}$, and by~\eqref{v_i-has-enough-color}, $\meas{L(v_i)} \geq 1$, so~\eqref{covering-equation} holds, as required.
+
+  Now we show that $v$ satisfies~\eqref{covering-equation}.  First note that for $i\in\{1, 2\}$, if $\meas{b(v_i)} > 1 - 17\eps$, then by~\eqref{v_i-offshoot-bound}, $\meas{o(v_i)} \leq 40\eps$.  Thus, by~\ref{v-demands-4/5-of-free} and~\ref{v-demands-2/5-of-offshoot}, the left side of~\eqref{covering-equation} for $v$ is at least $2/5 + (4/5)(1 - 81\eps)$, the worst case being when $o(v_1), o(v_2) \subseteq L(v)\setminus o(v)$ and $\meas{o(v_1)} = \meas{o(v_2)} = 40\eps$.  Since $\eps \leq 1 / 324$, this quantity is at least 1, so \eqref{covering-equation} holds, as required.  Therefore by Proposition~\ref{offshoot-coloring-proposition}, $G[\{v, v_1, v_2\}]$ has a fractional $(L, o)$-arborization, so $\phi'$ can be extended to a fractional $(2 - \eps)$-arborization of $G$, contradicting the criticality of $G$.  
+\end{proof}
+
+
+%%% Local Variables:
+%%% mode: latex
+%%% TeX-master: "../main"
+%%% End:

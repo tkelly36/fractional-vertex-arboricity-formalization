@@ -2,11 +2,23 @@
 Let $0\le\varepsilon\le1/324$ and let the packet weights be nonnegative with total $2-\varepsilon$. The center $c$, distinct from the ends $a,b$, is always available and marked on mass one; marks are always available. Suppose that for each end $e$ its unavailable mass $\beta_e$ is at most $1-\varepsilon$ and its marked mass $m_e$ is at most $2+6\varepsilon-2\beta_e$. Declare a packet exceptional if it marks an end with $\beta_e>1-17\varepsilon$. Then the weighted sums of the path unit demands at $c,a,b$ are all at least one.
 \end{lemma}
 \begin{proof}
-By \noderef{PathDemand}, an end with $\beta_e>1-17\varepsilon$ gets demand one whenever available: if marked there, the packet is exceptional. Thus its coverage is $2-\varepsilon-\beta_e\ge1$. For $\beta_e\le1-17\varepsilon$, the end gets one when free and at least $3/5$ when marked. Its coverage is at least
-\[
-2-\varepsilon-\beta_e-\tfrac25m_e
-\ge 1+\tfrac15(1-17\varepsilon-\beta_e)\ge1 .
-\]
+Write $I$ for the finite palette, $w_i$ for its weights, $k=2-\varepsilon$ for their total and $\mu(D)=\sum_{i\in D}w_i$ for the mass of $D\subseteq I$ by \noderef{PacketMass}. Masses of disjoint classes add by splitting the sum. A constant demand $d$ on a class $D$ contributes $d\mu(D)$ to the weighted sum; a pointwise lower bound of $d$ gives at least that contribution because $w_i\ge0$.
 
-For an end with $\beta_e>1-17\varepsilon$ the assumed bound gives $m_e\le40\varepsilon$. Thus the union of exceptional packet sets has mass at most $80\varepsilon$: it is the union over the at most two ends satisfying the strict inequality. Before accounting for exceptions the center receives $2/5$ on mass one and $4/5$ on the remaining mass $1-\varepsilon$. On exceptions it loses at most $4/5$ per unit of mass. Its coverage is therefore at least $2/5+(4/5)(1-81\varepsilon)\ge1$.
+Fix an end $e$. Its unavailable, marked and free packet classes partition $I$, since marks are available and the free class consists of the available packets that do not mark $e$. Their masses are $\beta_e$, $m_e$, and $k-\beta_e-m_e$, respectively. By \noderef{PathDemand}, the demand is zero when unavailable, one when free, and at least $3/5$ when marked (it can be one on exceptional packets). If $\beta_e>1-17\varepsilon$, every packet marking $e$ is exceptional, so every available packet gives demand one and its coverage is $k-\beta_e\ge1$. Otherwise its coverage is at least
+\[
+(k-\beta_e-m_e)+\tfrac35m_e
+= k-\beta_e-\tfrac25m_e
+\ge 1+\tfrac15(1-17\varepsilon-\beta_e)\ge1,
+\]
+where the penultimate inequality substitutes $m_e\le 2+6\varepsilon-2\beta_e$.
+
+For each end with $\beta_e>1-17\varepsilon$, the bound gives $m_e\le 2+6\varepsilon-2(1-17\varepsilon)=40\varepsilon$. The exceptional set $E$ is the union of the marked packet classes of those at most two ends. Each index of the union is counted at least once in the sum of their masses, so $\mu(E)\le80\varepsilon$ by nonnegativity, even if the classes overlap.
+
+For $c$, let $M$ and $F$ be its marked and free packet classes. Since $c$ is always available, these partition $I$, with $\mu(M)=1$ and $\mu(F)=k-1=1-\varepsilon$. The ordinary center demands on these classes are $2/5$ and $4/5$ by \noderef{PathDemand}; the exceptional demand is zero. Hence its coverage is the ordinary baseline $\tfrac25+\tfrac45(1-\varepsilon)$ minus the loss
+\[
+\tfrac25\mu(E\cap M)+\tfrac45\mu(E\cap F)
+\le\tfrac45\bigl(\mu(E\cap M)+\mu(E\cap F)\bigr)
+=\tfrac45\mu(E).
+\]
+This holds whether or not $E$ meets both classes. Thus the coverage is at least $\tfrac25+\tfrac45(1-81\varepsilon)=1+(1-324\varepsilon)/5\ge1$.
 \end{proof}

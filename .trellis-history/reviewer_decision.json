@@ -1,44 +1,49 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "PlanarFaceBound passed Sound. The new held target PathUnitAllocation is unverified and dispatchable, with no known failure to repair. Request its first Sound review.",
-    "comments": "Review the five-slice path allocation in both regimes, including the center's omitted middle slice when both ends can be marked. This is a local-mask proof, separate from exterior gluing and the weighted coverage estimates. No worker edit or reset is assigned, and the other unverified obligations remain live.",
+    "reason": "PathUnitAllocation passed. The remaining Sound obligations are unverified, but direct inspection found concrete citation omissions in four related path proofs. Route those proof-only fixes together and request the independent PathGluing verification.",
+    "comments": "Use this Global burst only for proof-block edits in the following four files; no statements, imports, deviations or new nodes are needed. Tablet/PathCoverage.tex:5-11 converts availability and marking classes to weighted demand sums and bounds their exceptional union without citing PacketMass. Cite it and spell out the disjoint classes and the at-most-4/5 loss per unit of exceptional mass. Tablet/PathJointLists.tex:7-13 uses disjoint additivity, subadditivity and inclusion-exclusion without citing PacketMass; justify those steps as finite sums with nonnegative weights, retaining the maximal jointly compatible endpoint construction and its rejection-cycle argument. Tablet/ArmNormalization.tex:5 uses union, intersection, and complement masses without citing PacketMass; cite it, unpack the current palette via ForestPackets before using its marginals, and justify the rational quota split and preserved overlaps. Tablet/PathReduction.tex:9 uses the normalized palette's common indices, weights, total and weighted class statistics without citing ForestPackets or PacketMass. Unpack the normalized witness and use its same weights in restriction, coverage and allocation. These are observed proof defects under the explicit-citation rubric, not Sound verdicts on the unreviewed nodes. Leave the passing PathUnitAllocation and the joint gluing proof unchanged. Request Sound on PathGluing now, and verify the edited path supports before reviewing the edited parent.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
     "request_sound_verifier_node_ids": [
-      "PathUnitAllocation"
+      "PathGluing"
     ],
-    "next_active": "",
+    "next_active": "PathCoverage",
     "next_mode": "global",
     "reset": "none",
     "reset_node": "",
     "difficulty_updates": {},
     "allow_new_obligations": true,
     "must_close_active": false,
+    "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "start_line": 428,
-        "end_line": 447,
-        "reason": "Path demand thresholds and the ordinary and exceptional local constructions."
+        "start_line": 397,
+        "end_line": 404,
+        "reason": "The old deletion witness, arm normalization, and the role of gluing; retain the authorized joint-endpoint correction."
+      },
+      {
+        "start_line": 407,
+        "end_line": 426,
+        "reason": "The rejected mass and marking bounds via the arm overlap sets and ordinary neighbor colors."
+      },
+      {
+        "start_line": 449,
+        "end_line": 458,
+        "reason": "The two endpoint coverage regimes and the exceptional mass loss at the center."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The paper allocates three fifths to ordinary marked ends and either two or four fifths to the center depending on its mark. In the exceptional case it omits the center and fills the available ends. The Tablet uses five equal slices and the authorized correction places the free center on the four outer slices."
+      "basis_summary": "The paper normalizes arm overlaps in the deletion palette, obtains the blocked and marked mass estimates, and then uses those estimates to reach unit coverage. The authorized packet proof uses finite weight sums for these operations, and the corrected joint availability preserves the bounds. The requested edits identify the supporting definitions at the points where their content is used."
     },
     "stuck_math_audit": {
-      "notes": "A kernel-checked scratch table checked all three roles for each vertex, both regimes, and the five slices. The slice counts meet the quotas, unavailable vertices stay absent, and no active center connects distinct marks. This is a finite diagnostic, not the node's Sound verdict. The planar density task is complete for theorem-stating; the fixed-palette realization and target assembly tasks remain live.",
+      "notes": "The scratch checker validated the low-blocking endpoint inequality, the 40-epsilon bound per exceptional end, the center lower bound at epsilon at most 1/324, and the conversion from the thin-arm bound to the 6-epsilon term. The checked arithmetic does not settle any of the unknown Sound obligations. The two remaining audit tasks are unchanged.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-11-request-38/probe.lean",
-        "status": "scratch checker exit 0; three checks using decide +kernel"
+        "path": ".trellis/stuck-math-audit/cycle-12-request-40/probe.lean",
+        "status": "scratch checker exit 0"
       }
-    },
-    "dismissed_tasks": [
-      {
-        "id": "planar-sparsity",
-        "reason": "InducedPlanarGirth and PlanarSparse encode the componentwise density argument and PlanarFaceBound now has a Sound pass for the Euler and facial-walk step. The substantive theorem-stating task is complete; Lean closure of PlanarFaceBound remains ordinary proof-formalization work."
-      }
-    ]
+    }
   },
   "response": {
     "allow_new_obligations": true,
@@ -49,56 +54,61 @@
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Review the five-slice path allocation in both regimes, including the center's omitted middle slice when both ends can be marked. This is a local-mask proof, separate from exterior gluing and the weighted coverage estimates. No worker edit or reset is assigned, and the other unverified obligations remain live.",
+    "comments": "Use this Global burst only for proof-block edits in the following four files; no statements, imports, deviations or new nodes are needed. Tablet/PathCoverage.tex:5-11 converts availability and marking classes to weighted demand sums and bounds their exceptional union without citing PacketMass. Cite it and spell out the disjoint classes and the at-most-4/5 loss per unit of exceptional mass. Tablet/PathJointLists.tex:7-13 uses disjoint additivity, subadditivity and inclusion-exclusion without citing PacketMass; justify those steps as finite sums with nonnegative weights, retaining the maximal jointly compatible endpoint construction and its rejection-cycle argument. Tablet/ArmNormalization.tex:5 uses union, intersection, and complement masses without citing PacketMass; cite it, unpack the current palette via ForestPackets before using its marginals, and justify the rational quota split and preserved overlaps. Tablet/PathReduction.tex:9 uses the normalized palette's common indices, weights, total and weighted class statistics without citing ForestPackets or PacketMass. Unpack the normalized witness and use its same weights in restriction, coverage and allocation. These are observed proof defects under the explicit-citation rubric, not Sound verdicts on the unreviewed nodes. Leave the passing PathUnitAllocation and the joint gluing proof unchanged. Request Sound on PathGluing now, and verify the edited path supports before reviewing the edited parent.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 11,
+    "cycle": 12,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
-    "dismissed_tasks": [
-      {
-        "id": "planar-sparsity",
-        "reason": "InducedPlanarGirth and PlanarSparse encode the componentwise density argument and PlanarFaceBound now has a Sound pass for the Euler and facial-walk step. The substantive theorem-stating task is complete; Lean closure of PlanarFaceBound remains ordinary proof-formalization work."
-      }
-    ],
+    "dismissed_tasks": [],
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": false,
-    "next_active": null,
+    "next_active": "PathCoverage",
     "next_active_coarse": null,
     "next_mode": "Global",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 447,
-        "reason": "Path demand thresholds and the ordinary and exceptional local constructions.",
-        "start_line": 428
+        "end_line": 404,
+        "reason": "The old deletion witness, arm normalization, and the role of gluing; retain the authorized joint-endpoint correction.",
+        "start_line": 397
+      },
+      {
+        "end_line": 426,
+        "reason": "The rejected mass and marking bounds via the arm overlap sets and ordinary neighbor colors.",
+        "start_line": 407
+      },
+      {
+        "end_line": 458,
+        "reason": "The two endpoint coverage regimes and the exceptional mass loss at the center.",
+        "start_line": 449
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The paper allocates three fifths to ordinary marked ends and either two or four fifths to the center depending on its mark. In the exceptional case it omits the center and fills the available ends. The Tablet uses five equal slices and the authorized correction places the free center on the four outer slices.",
+      "basis_summary": "The paper normalizes arm overlaps in the deletion palette, obtains the blocked and marked mass estimates, and then uses those estimates to reach unit coverage. The authorized packet proof uses finite weight sums for these operations, and the corrected joint availability preserves the bounds. The requested edits identify the supporting definitions at the points where their content is used.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "PlanarFaceBound passed Sound. The new held target PathUnitAllocation is unverified and dispatchable, with no known failure to repair. Request its first Sound review.",
-    "request_id": 38,
+    "reason": "PathUnitAllocation passed. The remaining Sound obligations are unverified, but direct inspection found concrete citation omissions in four related path proofs. Route those proof-only fixes together and request the independent PathGluing verification.",
+    "request_id": 40,
     "request_sound_verifier_nodes": [
-      "PathUnitAllocation"
+      "PathGluing"
     ],
     "reset": "None",
     "reset_blockers": [],
     "reset_node": null,
     "status": "Ok",
     "stuck_math_audit": {
-      "notes": "A kernel-checked scratch table checked all three roles for each vertex, both regimes, and the five slices. The slice counts meet the quotas, unavailable vertices stay absent, and no active center connects distinct marks. This is a finite diagnostic, not the node's Sound verdict. The planar density task is complete for theorem-stating; the fixed-palette realization and target assembly tasks remain live.",
+      "notes": "The scratch checker validated the low-blocking endpoint inequality, the 40-epsilon bound per exceptional end, the center lower bound at epsilon at most 1/324, and the conversion from the thin-arm bound to the 6-epsilon term. The checked arithmetic does not settle any of the unknown Sound obligations. The two remaining audit tasks are unchanged.",
       "reviewer_lean_product": {
-        "path": ".trellis/stuck-math-audit/cycle-11-request-38/probe.lean",
-        "status": "scratch checker exit 0; three checks using decide +kernel"
+        "path": ".trellis/stuck-math-audit/cycle-12-request-40/probe.lean",
+        "status": "scratch checker exit 0"
       }
     },
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_38_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_40_decision.context.json"
 }

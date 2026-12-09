@@ -1,6 +1,6 @@
 {
 "$format": "trellis-shared-state/1",
-"event_count": 54,
+"event_count": 57,
 "metadata": {
 "repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity",
 "config_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/trellis.config.json",
@@ -11658,17 +11658,17 @@
 }
 },
 "checkpoint": {
-"active_node": null,
+"active_node": "PathCoverage",
 "committed": {
 "$r": "8009c436b8db0609"
 },
-"cycle": 13,
+"cycle": 14,
 "gate_kind": "None",
 "phase": "TheoremStating"
 },
 "state": {
 "active_coarse_node": null,
-"active_node": null,
+"active_node": "PathCoverage",
 "approved_targets": {
 "configured_targets": [],
 "coverage": {},
@@ -11841,9 +11841,9 @@
 "kind": "paper_manuscript",
 "paper_tex_path": "paper/paper.tex"
 },
-"cycle": 13,
+"cycle": 14,
 "cycles_in_coarse_repair_mode": 0,
-"cycles_since_clean": 13,
+"cycles_since_clean": 14,
 "cycles_since_shallow_coarse_closed_count_increase": 0,
 "deps": {
 "$r": "d4964184b9c2a3c8"
@@ -11955,7 +11955,7 @@
 "last_clean_target_claims": {},
 "last_clean_verifier_mirror_ready": false,
 "last_reviewer_global_repair_request_cycle": null,
-"last_sound_response_cycle": 12,
+"last_sound_response_cycle": 14,
 "last_stuck_math_audit_dispatched_cycle": 13,
 "latest_assumptions_lane_evidence": [],
 "latest_audit_rejection_reason": "",
@@ -12051,8 +12051,36 @@
 "pending_global_repair_request": null,
 "pending_protected_reapproval_nodes": [],
 "pending_protected_semantic_scope_confirmation": null,
-"pending_task": null,
-"pending_verifier_only_continuation": true,
+"pending_task": {
+"allow_new_obligations": true,
+"authorized_nodes": [],
+"consumed_global_repair_grant": false,
+"mode": "Global",
+"must_close_active": false,
+"next_worker_context_mode": "resume",
+"node": "PathCoverage",
+"orphan_cleanup_nodes": [],
+"paper_focus_ranges": [
+{
+"end_line": 397,
+"reason": "The old palette and arm-overlap normalization.",
+"start_line": 397
+},
+{
+"end_line": 426,
+"reason": "The unavailable and marked mass bounds preserved by joint endpoint availability.",
+"start_line": 407
+},
+{
+"end_line": 458,
+"reason": "Weighted coverage and the final extension of the normalized palette.",
+"start_line": 449
+}
+],
+"protected_semantic_change_nodes": [],
+"task_blockers": [],
+"work_style_hint": "none"
+},
 "pending_worker_audit_request": null,
 "phase": "TheoremStating",
 "plan_review_cadence_enabled": true,
@@ -12095,6 +12123,18 @@
 },
 "previous_paper_lane_findings": {},
 "previous_sound_lane_findings": {
+"PathGluing": {
+"v1": {
+"comments": "The joint hypothesis covers center-avoiding cycles using both ends; no separate endpoint-blocking inference is needed.",
+"node": "PathGluing",
+"overall": "APPROVE",
+"soundness": {
+"decision": "SOUND",
+"explanation": "Because A is contained in L, any cycle avoiding c lies in the induced forest on W union R. On a cycle through c, each incident end of the path is active and is marked: the cycle continues to an ordinary neighbor in W or through an arm to its far neighbor, both in W. The two cycle neighbors of c are either both ends, giving two marks joined by a-c-b in A, or one end and z, in which case c is marked and adjacent in A to the marked end. Both violate the cited offshoot-mask definition, including when extra marks are present."
+},
+"summary": "The NL proof establishes forest compatibility by exhausting the cycle cases from the two cited definitions and the joint forest hypothesis."
+}
+},
 "PathUnitAllocation": {
 "v1": {
 "comments": "The proof matches the paper's case split, implements the corrected outer-four-slices assignment to the free center, and explicitly covers an unavailable center.",
@@ -12184,7 +12224,7 @@
 "process_memory_seq": 4,
 "progress_history": {
 "last_dispatched_index": 11,
-"next_index": 13,
+"next_index": 14,
 "snapshots": [
 {
 "present": [
@@ -12449,6 +12489,50 @@
 "$r": "23ebbd99852181d6"
 },
 "snapshot_index": 12
+},
+{
+"present": {
+"$r": "da4a90ff10d13b65"
+},
+"progressed": [
+"ChargeConservation",
+"EffectiveDegree",
+"FinalCharge",
+"ForestPackets",
+"FractionalArborization",
+{
+"$s": "7739c0bbc1984de2"
+},
+"InducedPlanarGirth",
+"LightPathConfiguration",
+"LightVertex",
+"MainTheorem",
+{
+"$s": "65938e2f6fdc3fd7"
+},
+"OffshootAllocate",
+"OffshootMask",
+"PacketCritical",
+"PacketMass",
+"PacketMinDegree",
+"PacketRestriction",
+"PacketTrim",
+"PathDemand",
+"PathGluing",
+"PathUnitAllocation",
+"PlanarFaceBound",
+"PlanarSparse",
+"PlaneDrawable",
+"Preamble",
+"StarConfiguration",
+"StarCoverage",
+"StarDemand",
+"StarGluing",
+"StarLists",
+"StarReduction",
+"StarUnitAllocation"
+],
+"snapshot_index": 13
 }
 ]
 },
@@ -12457,15 +12541,19 @@
 "proof_nodes": {
 "$r": "52696bbea36ee3a9"
 },
-"request_seq": 42,
+"request_seq": 44,
 "retry_outcome_kind": "None",
-"reviewer_comments": "Review the corrected joint-availability interface: W together with all permitted ends must induce a forest, ruling out cycles that avoid the center. A cycle through the center must yield either two marked ends linked through the center or a marked center adjacent to a marked end. Do not revert to independent endpoint tests. The four path proof edits planned in the previous review have not occurred; keep them live in the revised audit plan, along with the independent PacketRealization and Discharging reviews. No parent verification is requested yet.",
+"reviewer_comments": "Limit the Global worker burst to the proof blocks in these four files, following the revised audit tasks. Tablet/ArmNormalization.tex:5 uses finite overlap and complement masses without citing PacketMass. Unpack ForestPackets before using its marginals, cite PacketMass, and state the greedy quota and prior-overlap invariants under splits. Tablet/PathCoverage.tex:5-11 uses packet-class masses and an exceptional-union bound without PacketMass; cite it and justify the end partitions and the center's bounded loss even when the exceptional union meets both center classes. Tablet/PathJointLists.tex:7-13 uses additive and monotone mass bounds without PacketMass; cite it and derive the bounds while keeping the maximal jointly compatible endpoint set, its rejection cycles, and the now-verified PathGluing proof. Tablet/PathReduction.tex:9 uses the normalized palette's weights and mass statistics without ForestPackets or PacketMass; name the refined indices and weights explicitly and use them throughout exterior restriction, coverage and OffshootAllocate, not the pre-normalization indices. Keep statements, imports, deviations, and MainTheorem unchanged. These are concrete text findings, rather than failed Sound verdicts. The independent Sound requests do not authorize edits to Discharging or PacketRealization. Verify the edited path supports before requesting Sound on PathReduction.",
 "reviewer_requested_sound_verifier_nodes": [
-"PathGluing"
+"Discharging",
+"PacketRealization"
 ],
 "revision_context": null,
 "shallow_coarse_closed_count": 0,
 "sound_approved_fingerprints": {
+"PathGluing": {
+"$s": "691303bdccc77c37"
+},
 "PathUnitAllocation": {
 "$s": "72531c59253ee179"
 },
@@ -12490,6 +12578,17 @@
 },
 "sound_assessment_schema_version": 1,
 "sound_assessments": {
+"PathGluing": {
+"fingerprints": {
+"$r": "b3eca002521891b1"
+},
+"lane_votes": {
+"v1": "Pass"
+},
+"origin": "VerifierPanel",
+"reviewer_action_id": null,
+"status": "VerifierPass"
+},
 "PathUnitAllocation": {
 "fingerprints": {
 "$r": "35f83aa63564f9e0"
@@ -12793,6 +12892,7 @@
 }
 },
 "sound_status": {
+"PathGluing": "Pass",
 "PathUnitAllocation": "Pass",
 "PlanarFaceBound": "Pass",
 "StarCoverage": "Pass",

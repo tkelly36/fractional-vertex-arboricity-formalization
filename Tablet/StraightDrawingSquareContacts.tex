@@ -27,10 +27,19 @@ nonincidence constraints, by adjoining $1$ before taking the minimum
 and then halving it. The stated radius inequalities and avoidance for
 the closed squares follow.
 \par
-Apply \noderef{SquareSideExit} at each dart. This gives the displayed
-point on the edge segment and the boundary, and a coordinate unit vector
-and strictly positive initial interval half-length. Exits on distinct
-starting squares are distinct by the strict center separation. Distinct
+For a dart $d=vw$, put $D=d(p_w,p_v)$ and $t=r/D$. Since $0<2r<D$,
+we have $0<t<1$, so $x_d=(1-t)p_v+t p_w$ lies on the edge segment.
+The two coordinate displacements of $x_d-p_v=t(p_w-p_v)$ have
+unequal magnitudes, since those of $p_w-p_v$ do and $t>0$. Their
+maximum is $tD=r$, so $x_d$ lies on the square boundary. Write $b$
+for the smaller magnitude, take $u_d$ to be the positive unit vector
+along that coordinate, and set $\eta_d=(r-b)/2>0$. For $|a|\le\eta_d$
+the displacement in the other coordinate is unchanged and still has
+magnitude $r$, while the translated displacement in the chosen
+coordinate has magnitude at most $b+|a|\le (r+b)/2<r$. Hence
+$x_d+a u_d$ remains on the same side of the square.
+\par
+Exits on distinct starting squares are distinct by the strict center separation. Distinct
 darts from the same vertex represent distinct unoriented edges. A common
 exit would have to be an endpoint of both segments; on the first segment
 its distance from the starting point is $r$, strictly between zero and

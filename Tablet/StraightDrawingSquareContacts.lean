@@ -1,4 +1,5 @@
-import Tablet.SquareSideExit
+import Tablet.Preamble
+import Mathlib.Analysis.Convex.Segment
 import Mathlib.Analysis.Normed.Module.Convex
 
 open Set Metric
@@ -79,10 +80,16 @@ theorem StraightDrawingSquareContacts {W : Type u} [Finite W] [Nontrivial W]
     have := sep _ _ d.adj.ne.symm
     change 0 < r at hr
     linarith
-  have localExit (d : H.Dart) := SquareSideExit (p d.fst) (p d.snd) hr (len d)
-    (generic _ _ d.adj.ne.symm)
-  have seg (d) : x d ∈ segment ℝ (p d.fst) (p d.snd) := (localExit d).1
-  have sphereMem (d) : x d ∈ sphere (p d.fst) r := (localExit d).2.1
+  let t (d : H.Dart) := r / dist (p d.snd) (p d.fst)
+  have coeff (d) : t d ∈ Ioo (0 : ℝ) 1 :=
+    ⟨div_pos hr (hr.trans (len d)), (div_lt_one₀ (hr.trans (len d))).mpr (len d)⟩
+  have seg (d) : x d ∈ segment ℝ (p d.fst) (p d.snd) := by
+    rw [segment_eq_image']
+    exact ⟨t d, ⟨(coeff d).1.le, (coeff d).2.le⟩, rfl⟩
+  have sphereMem (d) : x d ∈ sphere (p d.fst) r := by
+    change dist (p d.fst + t d • (p d.snd - p d.fst)) (p d.fst) = r
+    rw [dist_eq_norm, add_sub_cancel_left, norm_smul, Real.norm_eq_abs, abs_of_pos (coeff d).1,
+      ← dist_eq_norm, div_mul_cancel₀ _ (hr.trans (len d)).ne']
   have inj : Function.Injective x := by
     intro d e eq
     by_cases hf : d.fst = e.fst
@@ -101,7 +108,34 @@ theorem StraightDrawingSquareContacts {W : Type u} [Finite W] [Nontrivial W]
         exact (len d).ne hs'.symm
     · exact (disjoint_left.mp (closedBall_disjoint_closedBall (sep _ _ hf))
         (sphere_subset_closedBall (sphereMem d)) (eq ▸ sphere_subset_closedBall (sphereMem e))).elim
-  choose u η axis pos side using fun d => (localExit d).2.2
+  have interval (d : H.Dart) : ∃ (u : ℝ × ℝ) (η : ℝ),
+      (u = (1,0) ∨ u = (0,1)) ∧ 0 < η ∧
+      ∀ a : ℝ, |a| ≤ η → x d + a • u ∈ sphere (p d.fst) r := by
+    let c := p d.fst
+    let q := p d.snd
+    have hmax : max |(x d).1 - c.1| |(x d).2 - c.2| = r := sphereMem d
+    have diff : |(x d).1 - c.1| ≠ |(x d).2 - c.2| := by
+      change |c.1 + t d * (q.1-c.1) - c.1| ≠ |c.2 + t d * (q.2-c.2) - c.2|
+      rw [add_sub_cancel_left, add_sub_cancel_left, abs_mul, abs_mul]
+      exact fun eq => generic _ _ d.adj.ne.symm (mul_left_cancel₀ (abs_ne_zero.mpr (coeff d).1.ne') eq)
+    have room {z b a : ℝ} (h : |z-b| < r) (ha : |a| ≤ (r-|z-b|)/2) : |z+a-b| ≤ r := by
+      have bound := abs_add_le (z-b) a
+      rw [show z - b + a = z + a - b by ring] at bound
+      linarith only [h, ha, bound]
+    rcases lt_or_gt_of_ne diff with h | h
+    · rw [max_eq_right h.le] at hmax
+      have gap := h.trans_eq hmax
+      refine ⟨(1,0), (r-|(x d).1-c.1|)/2, Or.inl rfl, half_pos (sub_pos.mpr gap), ?_⟩
+      intro a ha
+      change max |(x d).1 + a*1 - c.1| |(x d).2 + a*0 - c.2| = r
+      simpa [hmax] using max_eq_right (b := r) (room gap ha)
+    · rw [max_eq_left h.le] at hmax
+      have gap := h.trans_eq hmax
+      refine ⟨(0,1), (r-|(x d).2-c.2|)/2, Or.inr rfl, half_pos (sub_pos.mpr gap), ?_⟩
+      intro a ha
+      change max |(x d).1 + a*0 - c.1| |(x d).2 + a*1 - c.2| = r
+      simpa [hmax] using max_eq_left (a := r) (room gap ha)
+  choose u η axis pos side using interval
   obtain ⟨δ₀, hδ₀, short⟩ := small η pos
   obtain ⟨σ, hσ, apart⟩ := spacing (⟨x,inj⟩ : H.Dart ↪ ℝ × ℝ)
   let δ := min σ δ₀

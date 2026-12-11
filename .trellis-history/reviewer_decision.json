@@ -1,13 +1,11 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "SquareSideExit fails substantiveness clause 2: the one-edge case of its sole importer gives the same boundary interval after positive dilation from the common radius to the prescribed radius. Merge the local argument into StraightDrawingSquareContacts without changing its statement.",
-    "comments": "In StraightDrawingSquareContacts, replace the SquareSideExit call with a local Lean proof: the exit coefficient is in (0,1), the maximum-coordinate displacement equals r, and the smaller displacement leaves room for a positive interval in the other coordinate direction. Fold the same details into the TeX proof in place of the citation. Keep the importer Lean-closed, replace the removed import with the needed direct imports, and delete both SquareSideExit files and declare the deletion in the worker result. Preserve the common-radius, injectivity, and disjoint-interval conclusions and leave the completed subdivision and strip proofs intact. Defer PolygonalEulerRotation soundness to the next review after this repair.",
-    "task_blocker_ids": [
-      "substantiveness:node:SquareSideExit:{\"own_tex\":\"77b532758f88a4d72e93be039764b38a07b804766cfe23c809432c998b00f40b\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}"
-    ],
+    "reason": "The square-contact repair preserved the closed proof and removed the redundant node. PolygonalEulerRotation passed soundness and is the remaining Lean closure candidate under PlanarFaceBound. The residual proof is the marked boundary construction and count, not the subdivision or strip geometry already proved.",
+    "comments": "Resume PolygonalEulerRotation and keep its signature and the existing closed supports unchanged. First build the counterclockwise order of the contact intervals on each square of H (sort by side and position along the side), and use H.Dart as the fixed mark set. Give each interval a start and end in this order. The square-boundary arcs between successive intervals stay fixed. Prove the single-strip update from the affine chart: for the two darts d and d.symm, the boundary links change from start-to-end on the same interval to start-to-end on the opposite interval, with all other links unchanged. Thus the induced mark successor is the square successor composed on the right with the swaps of the installed dart pairs, and OrientedBoundarySplice counts the change, including singleton orbits. Aim to close and use this construction in Lean this burst. If needed, factor a narrow closed helper for the boundary links or their successor, not a theorem asserting the remaining contour count. The tree-first count, parity test on realized contours, and suppression of degree-two vertices should build on this representation.",
+    "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "next_active": "StraightDrawingSquareContacts",
+    "next_active": "PolygonalEulerRotation",
     "next_active_coarse": "",
     "next_mode": "restructure",
     "reset": "none",
@@ -16,38 +14,25 @@
     "allow_new_obligations": false,
     "must_close_active": false,
     "authorized_node_ids": [
-      "SquareSideExit",
-      "StraightDrawingSquareContacts"
+      "PolygonalEulerRotation"
     ],
-    "next_worker_context_mode": "resume",
-    "paper_focus_ranges": [
-      {
-        "start_line": 510,
-        "end_line": 512,
-        "reason": "Euler's formula supplies the strict average-degree bound in the proof of the main theorem."
-      }
-    ],
-    "paper_grounding": {
-      "consulted_cited_ranges": true,
-      "basis_summary": "The main proof invokes Euler's formula to bound the average degree strictly below 10/3 for the planar critical graph of girth at least five. The square contacts serve the geometric derivation of that Euler count; the prescribed-radius single-edge argument has no separate use and belongs inside the common-radius construction."
-    }
+    "next_worker_context_mode": "resume"
   },
   "response": {
     "allow_new_obligations": false,
     "assumption_authoring_request": false,
     "audit_request": null,
     "authorized_nodes": [
-      "SquareSideExit",
-      "StraightDrawingSquareContacts"
+      "PolygonalEulerRotation"
     ],
     "cleanup_dismiss_tasks": [],
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "In StraightDrawingSquareContacts, replace the SquareSideExit call with a local Lean proof: the exit coefficient is in (0,1), the maximum-coordinate displacement equals r, and the smaller displacement leaves room for a positive interval in the other coordinate direction. Fold the same details into the TeX proof in place of the citation. Keep the importer Lean-closed, replace the removed import with the needed direct imports, and delete both SquareSideExit files and declare the deletion in the worker result. Preserve the common-radius, injectivity, and disjoint-interval conclusions and leave the completed subdivision and strip proofs intact. Defer PolygonalEulerRotation soundness to the next review after this repair.",
+    "comments": "Resume PolygonalEulerRotation and keep its signature and the existing closed supports unchanged. First build the counterclockwise order of the contact intervals on each square of H (sort by side and position along the side), and use H.Dart as the fixed mark set. Give each interval a start and end in this order. The square-boundary arcs between successive intervals stay fixed. Prove the single-strip update from the affine chart: for the two darts d and d.symm, the boundary links change from start-to-end on the same interval to start-to-end on the opposite interval, with all other links unchanged. Thus the induced mark successor is the square successor composed on the right with the swaps of the installed dart pairs, and OrientedBoundarySplice counts the change, including singleton orbits. Aim to close and use this construction in Lean this burst. If needed, factor a narrow closed helper for the boundary links or their successor, not a theorem asserting the remaining contour count. The tree-first count, parity test on realized contours, and suppression of degree-two vertices should build on this representation.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 38,
+    "cycle": 39,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -55,42 +40,26 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": false,
-    "next_active": "StraightDrawingSquareContacts",
+    "next_active": "PolygonalEulerRotation",
     "next_active_coarse": null,
     "next_mode": "Restructure",
     "next_worker_context_mode": "resume",
-    "paper_focus_ranges": [
-      {
-        "end_line": 512,
-        "reason": "Euler's formula supplies the strict average-degree bound in the proof of the main theorem.",
-        "start_line": 510
-      }
-    ],
+    "paper_focus_ranges": [],
     "paper_grounding": {
-      "basis_summary": "The main proof invokes Euler's formula to bound the average degree strictly below 10/3 for the planar critical graph of girth at least five. The square contacts serve the geometric derivation of that Euler count; the prescribed-radius single-edge argument has no separate use and belongs inside the common-radius construction.",
-      "consulted_cited_ranges": true
+      "basis_summary": "",
+      "consulted_cited_ranges": false
     },
     "protected_semantic_change_nodes": [],
-    "reason": "SquareSideExit fails substantiveness clause 2: the one-edge case of its sole importer gives the same boundary interval after positive dilation from the common radius to the prescribed radius. Merge the local argument into StraightDrawingSquareContacts without changing its statement.",
-    "request_id": 110,
+    "reason": "The square-contact repair preserved the closed proof and removed the redundant node. PolygonalEulerRotation passed soundness and is the remaining Lean closure candidate under PlanarFaceBound. The residual proof is the marked boundary construction and count, not the subdivision or strip geometry already proved.",
+    "request_id": 113,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
     "reset_node": null,
     "status": "Ok",
     "stuck_math_audit": null,
-    "task_blockers": [
-      {
-        "deferred": false,
-        "fingerprint": "{\"own_tex\":\"77b532758f88a4d72e93be039764b38a07b804766cfe23c809432c998b00f40b\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
-        "kind": "Substantiveness",
-        "object": {
-          "node": "SquareSideExit",
-          "otype": "node"
-        }
-      }
-    ],
+    "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_110_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_113_decision.context.json"
 }

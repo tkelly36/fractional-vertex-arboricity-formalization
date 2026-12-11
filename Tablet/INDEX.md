@@ -53,7 +53,6 @@
 | SegmentArrangementSubdivision | lemma | proof | closed | - | - | MarkedIntervalCoversPiece, SegmentArrangementMarks |
 | SegmentChainFirstContact | lemma | proof | closed | - | - | Preamble |
 | SimplePolygonalChainExtraction | lemma | proof | closed | - | - | SegmentArrangementSubdivision |
-| SquareSideExit | lemma | proof | closed | - | - | Preamble |
 | SquareStripChart | lemma | proof | closed | - | - | Preamble |
 | StarConfiguration | definition | definition | closed | - | - | Preamble |
 | StarCoverage | lemma | proof | closed | - | - | PacketMass, StarDemand |
@@ -63,7 +62,7 @@
 | StarReduction | lemma | proof | closed | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
 | StarUnitAllocation | lemma | proof | closed | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
 | StraightDrawingDisjointStrips | lemma | proof | closed | - | - | SquareStripChart |
-| StraightDrawingSquareContacts | lemma | proof | closed | - | - | SquareSideExit |
+| StraightDrawingSquareContacts | lemma | proof | closed | - | - | Preamble |
 | SubdivisionPiece | definition | definition | closed | - | - | PolygonalEdgeRouting |
 
-**Total:** 62 nodes | **Closed:** 61 | **Open:** 1
+**Total:** 61 nodes | **Closed:** 60 | **Open:** 1

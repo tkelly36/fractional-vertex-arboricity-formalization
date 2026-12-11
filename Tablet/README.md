@@ -54,7 +54,6 @@
 | SegmentArrangementSubdivision | proof | - | closed |
 | SegmentChainFirstContact | proof | - | closed |
 | SimplePolygonalChainExtraction | proof | - | closed |
-| SquareSideExit | proof | - | closed |
 | SquareStripChart | proof | - | closed |
 | StarConfiguration | definition | - | closed |
 | StarCoverage | proof | - | closed |
@@ -67,4 +66,4 @@
 | StraightDrawingSquareContacts | proof | - | closed |
 | SubdivisionPiece | definition | - | closed |
 
-**Summary:** 61/62 closed
+**Summary:** 60/61 closed

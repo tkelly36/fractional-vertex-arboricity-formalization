@@ -1,8 +1,8 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "The lint batch landed without statement changes. Dispatch the straight-embedding Euler extraction: it isolates the orbit-count argument from the separate subdivision and contour-transfer argument and materially reduces the largest node's elaboration cost in the audit trial.",
-    "comments": "Extract the existing argument from StraightDrawingSquareContacts through the final spanning-tree and non-tree splice count. Work over H with the existing connectedness, q, generic direction, and proper intersection assumptions and compatible Fintype, DecidableEq, Nontrivial, and DecidableRel instances. Return the two dart permutations, cyclicity on each outgoing fiber, the full-installation successor law, and the Euler count including fixed darts. State and prove that same count in the helper manuscript, preserving the geometric parity argument for non-tree insertions. In PolygonalEulerRotation keep the routing, subdivision, frame, SubdivisionContourTrace, OrientedContourDartCycles, and vertex-edge balance; the parent's final count of nontrivial cycles is not the helper's count on H. Preserve the parent statement and have the parent proof actually use the new closed helper. Leave PlanarSparse pending.",
+    "reason": "The accepted Euler extraction passed correspondence and left a 90-line parent that still performs the subdivision transfer. The sole pending task is a local PlanarSparse shortening: the handwritten equivalence duplicates Mathlib's sigma-fiber equivalence.",
+    "comments": "In PlanarSparse.lean, replace only the implementation of the typed local equivalence e with (Equiv.sigmaFiberEquiv G.connectedComponentMk).symm. Each C.supp is definitionally the fiber over C; the library inverse sends v to its component paired with v, so keep the downstream card_congr and sum_equiv arguments. Leave the theorem declaration, manuscript, and Euler nodes untouched.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
     "next_active": "",
@@ -12,9 +12,9 @@
     "difficulty_updates": {},
     "allow_new_obligations": true,
     "must_close_active": false,
-    "cleanup_next_task": 0,
+    "cleanup_next_task": 1,
     "authorized_nodes": [
-      "PolygonalEulerRotation"
+      "PlanarSparse"
     ]
   },
   "response": {
@@ -22,16 +22,16 @@
     "assumption_authoring_request": false,
     "audit_request": null,
     "authorized_nodes": [
-      "PolygonalEulerRotation"
+      "PlanarSparse"
     ],
     "cleanup_dismiss_tasks": [],
-    "cleanup_next_task": 0,
+    "cleanup_next_task": 1,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Extract the existing argument from StraightDrawingSquareContacts through the final spanning-tree and non-tree splice count. Work over H with the existing connectedness, q, generic direction, and proper intersection assumptions and compatible Fintype, DecidableEq, Nontrivial, and DecidableRel instances. Return the two dart permutations, cyclicity on each outgoing fiber, the full-installation successor law, and the Euler count including fixed darts. State and prove that same count in the helper manuscript, preserving the geometric parity argument for non-tree insertions. In PolygonalEulerRotation keep the routing, subdivision, frame, SubdivisionContourTrace, OrientedContourDartCycles, and vertex-edge balance; the parent's final count of nontrivial cycles is not the helper's count on H. Preserve the parent statement and have the parent proof actually use the new closed helper. Leave PlanarSparse pending.",
+    "comments": "In PlanarSparse.lean, replace only the implementation of the typed local equivalence e with (Equiv.sigmaFiberEquiv G.connectedComponentMk).symm. Each C.supp is definitionally the fiber over C; the library inverse sends v to its component paired with v, so keep the downstream card_congr and sum_equiv arguments. Leave the theorem declaration, manuscript, and Euler nodes untouched.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 45,
+    "cycle": 46,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -49,8 +49,8 @@
       "consulted_cited_ranges": false
     },
     "protected_semantic_change_nodes": [],
-    "reason": "The lint batch landed without statement changes. Dispatch the straight-embedding Euler extraction: it isolates the orbit-count argument from the separate subdivision and contour-transfer argument and materially reduces the largest node's elaboration cost in the audit trial.",
-    "request_id": 135,
+    "reason": "The accepted Euler extraction passed correspondence and left a 90-line parent that still performs the subdivision transfer. The sole pending task is a local PlanarSparse shortening: the handwritten equivalence duplicates Mathlib's sigma-fiber equivalence.",
+    "request_id": 138,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
@@ -60,5 +60,5 @@
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_135_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_138_decision.context.json"
 }

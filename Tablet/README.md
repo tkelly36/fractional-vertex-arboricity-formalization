@@ -71,6 +71,7 @@
 | StarReduction | proof | - | closed |
 | StarUnitAllocation | proof | - | closed |
 | StraightDrawingDisjointStrips | proof | - | closed |
+| StraightDrawingEulerRotation | proof | - | closed |
 | StraightDrawingSquareContacts | proof | - | closed |
 | StraightStripSkeletonClearance | proof | - | closed |
 | StripInsertionParity | proof | - | closed |
@@ -78,4 +79,4 @@
 | SubdivisionContourTrace | proof | - | closed |
 | SubdivisionPiece | definition | - | closed |
 
-**Summary:** 73/73 closed
+**Summary:** 74/74 closed

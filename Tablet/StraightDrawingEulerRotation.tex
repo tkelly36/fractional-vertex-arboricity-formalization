@@ -1,0 +1,133 @@
+\begin{lemma}
+Let $H$ be a finite connected simple graph on a vertex set $W$ with at
+least two vertices. Let $q:W\hookrightarrow\mathbb R^2$ place the
+vertices so that, for $v\ne w$, the two coordinate differences of
+$q_v-q_w$ have unequal absolute values. Suppose that the segments of
+distinct edges meet only at points that are endpoints of both.
+There are permutations $\rho_H,\pi$ of the darts of $H$ such that
+$\rho_H$ restricts to a single cycle on the outgoing darts of each
+vertex, $\pi(d)=\rho_H(\bar d)$ for every dart $d$ with reverse $\bar d$,
+and
+\[
+ |W|+\bigl(c_{\ge 2}(\pi)+|\{d:\pi(d)=d\}|\bigr)=|E(H)|+2,
+\]
+where $c_{\ge 2}$ counts cycles of length at least two.
+\end{lemma}
+\begin{proof}
+Use the maximum norm on the plane, so its closed balls are squares.
+Apply \noderef{StraightDrawingSquareContacts} to $H$ and $q$.
+The resulting closed squares are pairwise disjoint and miss all nonincident
+segments. On each incident segment the exit is the point at distance $r$
+from its starting center: at fraction $s$ along that segment the distance
+is $s$ times its length. Each exit is the center of a positive-length
+contact interval. A horizontal or vertical interval contained in the
+square boundary lies along a single side; all these intervals are disjoint.
+They remain so if their positive half-length is reduced.
+Use \noderef{StraightDrawingDisjointStrips} with this radius and these
+exit intervals. Its single positive half-width $\varepsilon$ gives, on each edge, the
+image of a nondegenerate rectangle under an injective affine map.
+This is a closed parallelogram: opposite short parameter sides map to
+the two attaching intervals, with the reversed dart parametrizing the
+same strip in the opposite longitudinal direction. The two ends are
+exactly the intersections with the endpoint squares; the strip misses
+all other squares, and distinct strips are disjoint.
+
+Write $d^-,d^+$ for the tail and head of $d$. In the strip chart
+$F_d(s,a)=q_{d^-}+s(q_{d^+}-q_{d^-})+a u_d$, the exit time is
+$t_d=r/\|q_{d^+}-q_{d^-}\|$ and $u_d$ runs along the attaching side.
+Square separation gives $0<t_d<1-t_d$.
+Keep $H$'s darts as marks throughout. Narrow the strips to half-width
+$w=\varepsilon/2$, retaining all clearance properties above. Relative
+to its square center, the exit for $d$ is $z_d=t_d(q_{d^+}-q_{d^-})$,
+where $t_{\bar d}=t_d$ by distance symmetry. Thus $z_{\bar d}=-z_d$.
+The identity $F_{\bar d}(1-s,a)=F_d(s,a)$ at $(s,a)=(0,1)$ gives
+$u_{\bar d}=u_d$ after cancellation of the common center.
+By \noderef{OrientedSquareContacts} the contact points are
+$C_d(a)=q_{d^-}+B_r(k_d+a)=F_d(t_d,b_da)$ for $|a|\le w$, where
+$k_d$ is the counterclockwise perimeter coordinate and the signs satisfy
+$b_{\bar d}=-b_d$. Call $C_d(-w)$ the start and $C_d(w)$ the end.
+By \noderef{SimpleSquarePerimeter} the half-open parameter interval
+$[0,8r)$ traverses the square boundary bijectively and the boundary
+point varies continuously across the wrap since $B_r(8r)=B_r(0)$.
+The closed parameter intervals
+$[k_d-w,k_d+w]$ lie in $(0,8r)$ and are disjoint on each square:
+a common parameter would give a common contact point.
+
+Every square has a mark since $H$ is connected with at least two vertices.
+Apply \noderef{SquareMarkRotation} to sort the marks by perimeter
+coordinate at each vertex: the resulting permutation $\rho_H$ advances
+cyclically in each row and has $|V(H)|$ orbits, including singletons.
+Leave fixed the boundary arc from the end of each interval $e$ to the start
+of $\rho_H e$. In increasing coordinates it runs from $k_e+w$ to
+$k_{\rho_H e}-w$, adding $8r$ to the upper limit if $e$ is last.
+By \noderef{SquarePerimeterGaps} these open gaps avoid all closed contact
+intervals and together with the intervals exhaust every square perimeter.
+Their interiors are disjoint: before wrapping each is between consecutive
+intervals, and the two portions of the last gap are respectively above
+the last and below the first.
+
+For an installed edge set $S$, a link out of the start of $d$ follows
+the short attaching side to its own end if the edge is absent; if present
+it follows the long side at transverse coordinate $-b_dw$. The chart
+identifies its far endpoint with
+$F_{\bar d}(t_{\bar d},b_{\bar d}w)=C_{\bar d}(w)$.
+By \noderef{StripMarkSuccessor}, following the link and then the fixed
+arc after its end gives a permutation $\pi_S$ of the marks. It takes
+$d$ to $\rho_H d$ or $\rho_H\bar d$, respectively. Installing a missing
+strip composes $\pi_S$ on the right with the transposition of its two darts.
+
+Count all orbits of $\pi_S$, including fixed darts, and denote this
+number by $c_S$. By \noderef{OrientedBoundarySplice}, a splice between
+different orbits decreases this count by one; a splice in one orbit
+increases it by one. Choose a spanning tree with edge set $B$.
+While installing its edges, \noderef{ForestStripSeparateMarks} puts
+the two darts of each missing tree edge in different orbits, since
+the installed edges and this edge belong to the same forest and
+$\rho_H$ preserves tails. Thus $c_S+|S|=|V(H)|$ by induction on
+$S\subseteq B$, starting with the sorted square rows at $S=\emptyset$.
+Since $|B|=|V(H)|-1$, this gives $c_B=1$.
+
+For a later insertion suppose $B\subseteq S$ and $d$ represents a
+missing edge $e$. Work first with the successor for $S'=S\cup\{e\}$.
+We check the geometric hypotheses for a label on these new orbits.
+The full half-width-$\varepsilon$ rectangle misses the open vertex squares:
+it misses nonincident closed squares, and in an endpoint square only
+its attaching face can be present. That entire face lies on the sphere
+by the contact-interval formula, including at the far end by reversal.
+The edge's central segment from $t_d$ to $1-t_d$ is in its rectangle.
+Consequently \noderef{StraightStripSkeletonClearance} puts every
+foreign edge segment outside this rectangle and hence outside its
+narrowing to half-width $w$. It also says that any intersection of a straight
+edge segment with a square perimeter must be a central exit of a dart
+at that square.
+
+The fixed gap following a link is the image of its closed parameter
+interval under the wrapped square parametrization described above.
+This map is continuous there: on the two sides of the wrap the formulas
+are continuous and at the wrap they agree by
+\noderef{SimpleSquarePerimeter}. The endpoint formulas of
+\noderef{StripMarkSuccessor} and the sorted rows give the finish of
+the link and the next start. Each point at a strictly intermediate
+time is on the sphere, and by \noderef{SquarePerimeterGaps} its wrapped
+coordinate misses all the marked intervals. Injectivity of the
+half-open perimeter parametrization implies that the point is not
+a central exit. By the preceding clearance result the open gap
+therefore misses every straight edge segment.
+
+Apply \noderef{StripInsertionParity} to the spanning tree, $d$, and
+the installed set $S'$. Its parity label is invariant under
+$\pi_{S'}$ and differs at $d,\bar d$: it tests the straight polygon
+consisting of $d$ and its simple tree path, with the two starts in the
+opposite half strips. Thus the darts are in different new orbits.
+Splicing at them now undoes the insertion, since the transposition
+is its own inverse, so \noderef{OrientedBoundarySplice} gives
+$c_{S'}=c_S+1$. If the darts had been in different old orbits, the
+forward splice would instead give $c_S=c_{S'}+1$, a contradiction.
+They were in the same old orbit, as needed at every nontree insertion.
+Induction over the complement of $B$ now gives
+$c_{E(H)}=1+|E(H)|-|B|$, or $|V(H)|+c_{E(H)}=|E(H)|+2$.
+Take $\pi=\pi_{E(H)}$. Since every edge is installed, the successor
+law above gives $\pi(d)=\rho_H(\bar d)$ for every $d$. Each orbit of
+$\pi$ is either a nontrivial cycle or a single fixed dart, so the two
+terms in parentheses in the statement sum to $c_{E(H)}$.
+\end{proof}

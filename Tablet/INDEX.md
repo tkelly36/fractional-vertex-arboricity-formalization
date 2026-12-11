@@ -47,7 +47,7 @@
 | PlaneDrawingRouting | lemma | proof | closed | - | - | DrawingEdgePorts, DrawingVertexClearance, PlaneDrawable, PolygonalCoreCorridors, PolygonalEdgeRouting |
 | PolygonalCoreCorridors | lemma | proof | closed | - | - | Preamble |
 | PolygonalEdgeRouting | definition | definition | closed | - | - | Preamble |
-| PolygonalEulerRotation | lemma | proof | closed | - | - | CornerAvoidingFrame, ForestStripSeparateMarks, OrientedBoundarySplice, OrientedContourDartCycles, OrientedSquareContacts, PolygonalEdgeRouting, PolygonalRayCrossingParity, RoutedChainClipping, RoutedSubdivisionGeometry, RoutedSubdivisionGraph, SimplePolygonalChainExtraction, SimpleSquarePerimeter, SquareMarkRotation, SquarePerimeterGaps, StraightDrawingDisjointStrips, StraightDrawingSquareContacts, StraightStripSkeletonClearance, StripInsertionParity, StripMarkSuccessor, SubdivisionContourTrace |
+| PolygonalEulerRotation | lemma | proof | closed | - | - | CornerAvoidingFrame, OrientedContourDartCycles, PolygonalEdgeRouting, RoutedChainClipping, RoutedSubdivisionGeometry, RoutedSubdivisionGraph, SimplePolygonalChainExtraction, StraightDrawingEulerRotation, SubdivisionContourTrace |
 | PolygonalRayCrossingParity | lemma | proof | closed | - | - | Preamble |
 | Preamble | preamble | preamble | closed | - | - | - |
 | RoutedChainClipping | lemma | proof | closed | - | - | PolygonalEdgeRouting, SegmentChainFirstContact |
@@ -70,6 +70,7 @@
 | StarReduction | lemma | proof | closed | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
 | StarUnitAllocation | lemma | proof | closed | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
 | StraightDrawingDisjointStrips | lemma | proof | closed | - | - | SquareStripChart |
+| StraightDrawingEulerRotation | lemma | proof | closed | - | - | ForestStripSeparateMarks, OrientedBoundarySplice, OrientedSquareContacts, SimpleSquarePerimeter, SquareMarkRotation, SquarePerimeterGaps, StraightDrawingDisjointStrips, StraightDrawingSquareContacts, StraightStripSkeletonClearance, StripInsertionParity, StripMarkSuccessor |
 | StraightDrawingSquareContacts | lemma | proof | closed | - | - | Preamble |
 | StraightStripSkeletonClearance | lemma | proof | closed | - | - | Preamble |
 | StripInsertionParity | lemma | proof | closed | - | - | FundamentalPolygonParity |
@@ -77,4 +78,4 @@
 | SubdivisionContourTrace | lemma | proof | closed | - | - | FirstReturnContourLists, SubdivisionPiece |
 | SubdivisionPiece | definition | definition | closed | - | - | PolygonalEdgeRouting |
 
-**Total:** 73 nodes | **Closed:** 73 | **Open:** 0
+**Total:** 74 nodes | **Closed:** 74 | **Open:** 0

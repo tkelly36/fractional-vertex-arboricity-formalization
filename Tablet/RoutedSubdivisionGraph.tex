@@ -1,0 +1,29 @@
+\begin{lemma}
+Let a finite connected simple graph have a polygonal edge routing.
+Given any nonnegative integers $n_e$, there exists a connected simple
+graph $H$ on the old vertices and the labels $(e,k)$, $0\le k\le n_e$,
+whose edges are in bijection with the indices of \noderef{SubdivisionPiece},
+each index representing the unordered pair of its specified ends.
+It satisfies $|V(H)|+|E|=|V|+|E(H)|$. For every oriented edge $e=uv$
+the sequence $u,(e,0),\ldots,(e,n_e),v$ is a path in $H$:
+all its vertices are distinct and consecutive ones are adjacent.
+\end{lemma}
+\begin{proof}
+Use exactly the unordered pairs in \noderef{SubdivisionPiece} as edges.
+A spoke has one old and one new endpoint; a core piece has two different
+consecutive indices on one edge. Thus none is a loop and a spoke cannot
+duplicate a core piece. Every pair has a new endpoint and the edge label
+on every new endpoint is the index of the original edge, so different
+original edges cannot give the same pair. On one edge the spokes have
+distinct old endpoints, even when $n_e=0$, and an unordered consecutive
+pair determines its smaller index. This proves the bijection.
+The displayed sequence has no repetition by its labels and the inequality
+$u\ne v$. The initial and final steps are the two spokes and the other
+steps are exactly the consecutive core pieces. By the orientation and
+representation clauses of \noderef{PolygonalEdgeRouting}, every old
+adjacency can be traversed by one of these paths or its reverse.
+Every old walk therefore lifts to a walk between its ends; every new vertex
+can be reached along a prefix of its path. This proves connectivity.
+There are $n_e+1$ new vertices and $n_e+2$ pieces for each $e$,
+so subtracting the two totals gives the stated identity.
+\end{proof}

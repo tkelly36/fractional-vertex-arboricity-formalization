@@ -19,32 +19,44 @@ their respective contacts. The resulting segments meet this same
 constraint. They form a simple arc: all its vertices are distinct,
 and the only possible intersections of different segments are at
 common endpoints, which occur only for consecutive segments.
-Contacts from different paths at any one square are distinct, by corridor
-disjointness. Join each contact to the square's center by a radial segment.
-Their interiors lie in the open square; two different boundary points
-cannot lie on the same ray from the center, so these segments meet only
-at the center. We have disjoint simple polygonal edge arcs except at their
-prescribed common ends.
+Use \noderef{RoutedSubdivisionGraph} on these segment counts. It gives a
+connected graph $H$ in which each original edge runs along its two spokes
+and the intervening core. A core of $n$ segments contributes $n+1$ new
+vertices and $n+2$ edges, so $|E(H)|-|V(H)|=|E|-|V|$.
+By \noderef{RoutedSubdivisionGeometry}, placing each labeled vertex at
+its specified position gives an injective placement. Distinct pieces meet
+only at endpoints of both. Indeed, the only possible contacts of a core
+with a closed square are boundary ports, and spokes to distinct ports
+of one square follow distinct rays. Since the piece indices correspond
+bijectively to the edges of $H$, and reversing the order of two endpoints
+does not change their segment, this intersection rule holds for every
+pair of distinct edges of $H$. Position injectivity makes any shared
+endpoint the same graph vertex.
 
-Subdivide at bends to form a connected straight-segment graph $H$. Every
-subdivision adds one vertex and one edge. Around each vertex of $H$ take
-a small closed square. Choose its orientation so no incident segment points
-toward a corner. Choose sizes small enough that the squares are disjoint
-and miss all nonincident segments: each vertex has positive distance from
-the finite union of such closed segments when it is nonempty. Each incident
-segment now leaves its square at the interior of a side, at a point distinct
-from the exit points of the other incident segments. For each straight edge
-thicken the portion between its two exit points to a narrow quadrilateral
-strip. More explicitly, take short intervals on the two square sides centered
-at the exits and join their ends on corresponding sides of the edge line.
-Each exit is strictly beyond the supporting line of the other exit side
-on its exterior side (the edge crosses that line transversely there).
-Hence for sufficiently short intervals their convex hull has these intervals
-as opposite sides and lies outside both squares except along the intervals.
-Take the intervals short enough for their hulls to miss all other squares
-and each other: the truncated straight edges are disjoint compact segments,
-separated from each other and all nonincident squares, and the hulls are
-within the maximum interval half-length of their truncated segments.
+Work in the common frame of \noderef{CornerAvoidingFrame}. Its coordinate
+map $(x,y)\mapsto(x+ty,y-tx)$ is a rotation and uniform rescaling (its
+columns are perpendicular with the same positive length), so squares in
+these coordinates are squares in the original drawing. The map is
+injective and linear, and hence carries each segment onto the segment
+between its images without introducing intersections. No direction
+between vertices points toward a square corner in this frame.
+Apply \noderef{StraightDrawingSquareContacts} to these positions. The
+graph has at least two vertices since the original graph has an edge.
+The resulting closed squares are pairwise disjoint and miss all nonincident
+segments. On each incident segment the exit is the point at distance $r$
+from its starting center: at fraction $s$ along that segment the distance
+is $s$ times its length. Each exit is the center of a positive-length
+contact interval. A horizontal or vertical interval contained in the
+square boundary lies along a single side; all these intervals are disjoint.
+They remain so if their positive half-length is reduced.
+Use \noderef{StraightDrawingDisjointStrips} with this radius and these
+exit intervals. Its single positive half-width gives, on each edge, the
+image of a nondegenerate rectangle under an injective affine map.
+This is a closed parallelogram: opposite short parameter sides map to
+the two attaching intervals, with the reversed dart parametrizing the
+same strip in the opposite longitudinal direction. The two ends are
+exactly the intersections with the endpoint squares; the strip misses
+all other squares, and distinct strips are disjoint.
 
 Count the boundary polygons of the union of the squares and strips, building
 it one strip at a time. Initially there is one oriented simple boundary per

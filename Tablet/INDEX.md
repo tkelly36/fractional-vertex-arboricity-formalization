@@ -4,6 +4,7 @@
 |------|-----|------|--------|--------|-------|---------|
 | ArmNormalization | lemma | proof | closed | - | - | ForestPackets |
 | ChargeConservation | lemma | proof | closed | - | - | FinalCharge |
+| CornerAvoidingFrame | lemma | proof | closed | - | - | Preamble |
 | Discharging | lemma | proof | closed | - | - | ChargeConservation |
 | DrawingEdgePorts | lemma | proof | closed | - | - | Preamble |
 | DrawingVertexClearance | lemma | proof | closed | - | - | Preamble |
@@ -42,14 +43,18 @@
 | PlaneDrawingRouting | lemma | proof | closed | - | - | DrawingEdgePorts, DrawingVertexClearance, PlaneDrawable, PolygonalCoreCorridors, PolygonalEdgeRouting |
 | PolygonalCoreCorridors | lemma | proof | closed | - | - | Preamble |
 | PolygonalEdgeRouting | definition | definition | closed | - | - | Preamble |
-| PolygonalEulerRotation | lemma | proof | open | - | - | OrientedBoundarySplice, OrientedContourDartCycles, PolygonalEdgeRouting, PolygonalRayCrossingParity, RoutedChainClipping, SimplePolygonalChainExtraction |
+| PolygonalEulerRotation | lemma | proof | open | - | - | CornerAvoidingFrame, OrientedBoundarySplice, OrientedContourDartCycles, PolygonalEdgeRouting, PolygonalRayCrossingParity, RoutedChainClipping, RoutedSubdivisionGeometry, RoutedSubdivisionGraph, SimplePolygonalChainExtraction, StraightDrawingDisjointStrips, StraightDrawingSquareContacts |
 | PolygonalRayCrossingParity | lemma | proof | closed | - | - | Preamble |
 | Preamble | preamble | preamble | closed | - | - | - |
 | RoutedChainClipping | lemma | proof | closed | - | - | PolygonalEdgeRouting, SegmentChainFirstContact |
+| RoutedSubdivisionGeometry | lemma | proof | closed | - | - | SubdivisionPiece |
+| RoutedSubdivisionGraph | lemma | proof | closed | - | - | SubdivisionPiece |
 | SegmentArrangementMarks | lemma | proof | closed | - | - | Preamble |
 | SegmentArrangementSubdivision | lemma | proof | closed | - | - | MarkedIntervalCoversPiece, SegmentArrangementMarks |
 | SegmentChainFirstContact | lemma | proof | closed | - | - | Preamble |
 | SimplePolygonalChainExtraction | lemma | proof | closed | - | - | SegmentArrangementSubdivision |
+| SquareSideExit | lemma | proof | closed | - | - | Preamble |
+| SquareStripChart | lemma | proof | closed | - | - | Preamble |
 | StarConfiguration | definition | definition | closed | - | - | Preamble |
 | StarCoverage | lemma | proof | closed | - | - | PacketMass, StarDemand |
 | StarDemand | definition | definition | closed | - | - | Preamble |
@@ -57,5 +62,8 @@
 | StarLists | lemma | proof | closed | - | - | ForestPackets, StarGluing |
 | StarReduction | lemma | proof | closed | - | - | EffectiveDegree, OffshootAllocate, PacketCritical, PacketRestriction, StarCoverage, StarLists, StarUnitAllocation |
 | StarUnitAllocation | lemma | proof | closed | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
+| StraightDrawingDisjointStrips | lemma | proof | closed | - | - | SquareStripChart |
+| StraightDrawingSquareContacts | lemma | proof | closed | - | - | SquareSideExit |
+| SubdivisionPiece | definition | definition | closed | - | - | PolygonalEdgeRouting |
 
-**Total:** 54 nodes | **Closed:** 53 | **Open:** 1
+**Total:** 62 nodes | **Closed:** 61 | **Open:** 1

@@ -1,0 +1,30 @@
+\begin{lemma}
+Use the maximum-coordinate metric in the plane, and let $r,\delta>0$,
+$D=d(p,c)>2r$, $t=r/D$. Suppose $u,v$ are positive coordinate unit
+vectors such that for every $|a|\le\delta$ the points
+$c+t(p-c)+au$ and $p+t(c-p)+av$ lie on the radius-$r$ square
+boundaries about $c$ and $p$, respectively.
+Then $u=v$, $t<1-t$, and the affine map
+$F(s,a)=c+s(p-c)+au$ is injective on the plane.
+For $t\le s\le1-t$ and $|a|\le\delta$, the point $F(s,a)$
+lies in the closed square at $c$ exactly when $s=t$,
+and in the closed square at $p$ exactly when $s=1-t$.
+\end{lemma}
+\begin{proof}
+Take a coordinate in which $p-c$ has absolute value $D$, and let $L$
+be that coordinate projection with sign chosen so that $L(p-c)=D$.
+Then $|L(z)|\le\|z\|_\infty$. At the first exit the displacement from
+$c$ has projection $r$. The points obtained by adding $\delta u$ and
+$-\delta u$ are still in the square. Therefore both $r+\delta L(u)$
+and $r-\delta L(u)$ are at most $r$, giving $L(u)=0$.
+At the second exit the projection relative to $p$ is $-r$. Its two
+translated values cannot be less than $-r$, giving $L(v)=0$.
+The only positive coordinate unit vector killed by $L$ is the other
+coordinate vector, hence $u=v$. The inequality $D>2r$ gives $t<1-t$.
+The projection $L(F(s,a)-c)=sD$ recovers $s$ uniquely, after which
+the nonzero vector $u$ makes $a$ unique. For $s>t$ this projection
+exceeds $r$, so $F(s,a)$ misses the closed square at $c$. For $s<1-t$
+the projection relative to $p$ is $(s-1)D<-r$, excluding the square
+at $p$. At equality in either case the corresponding point is on the
+prescribed boundary interval by hypothesis, using $u=v$ at the second end.
+\end{proof}

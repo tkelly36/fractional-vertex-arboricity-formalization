@@ -1,0 +1,45 @@
+\begin{lemma}
+Suppose each edge $e$ of a polygonal routing is given a core with
+$n_e>0$ straight segments and distinct vertices $f_e(0),\ldots,f_e(n_e)$.
+Its first and last vertices lie on the boundary of its tail and head
+squares respectively. Every core segment lies in its corridor, touches
+the closed tail square only at the first vertex if at all, and touches
+the closed head square only at the last vertex if at all. Distinct
+segments of one core intersect only at endpoints of both.
+Place each old vertex at its center and each label $(e,i)$ at $f_e(i)$.
+These positions are injective. For distinct indexed pieces of
+\noderef{SubdivisionPiece}, every point common to their straight
+segments is an endpoint of both.
+\end{lemma}
+\begin{proof}
+Use the square separation, positive radii, and corridor conditions of
+\noderef{PolygonalEdgeRouting}. Each core vertex belongs to a core segment:
+take the following one unless the vertex is last, when the preceding one exists.
+In particular it lies in its corridor. If any core segment meets a vertex
+square, that square must be incident to its edge, by corridor avoidance;
+the contact clauses then identify the meeting point as the corresponding
+boundary port. Thus no center lies on a core: it is strictly inside its
+own square. Centers are distinct by square separation, vertices on each
+core are distinct by hypothesis, and vertices on different cores are
+distinct by disjointness of their corridors. This proves injectivity.
+\par
+If a core vertex belongs to a segment of its core, it is an endpoint of
+that segment: compare the segment to the incident segment chosen above,
+using the common-endpoint hypothesis if they are different.
+Pieces in \noderef{SubdivisionPiece} are core segments or radial spokes.
+Two different core segments obey the desired intersection rule by
+hypothesis on one core and by corridor disjointness on different cores.
+\par
+On a spoke from $c$ to $p$ write $z=c+t(p-c)$, $0\le t\le1$. In the
+maximum norm, $d(z,c)=t d(p,c)=tr$ for the positive radius $r$.
+Thus the spoke stays in the closed square, meeting its boundary only at $p$.
+If it meets a core segment, the meeting point is a boundary port of
+that core by the contact argument. Hence it is the spoke endpoint and,
+by the core-vertex observation, an endpoint of the core segment as well.
+Spokes in different squares are disjoint. If two spokes at $c$ share
+$z\ne c$, their parameters both equal $d(z,c)/r>0$; cancelling gives
+identical ports. This is impossible for different edges by disjoint
+corridors. The two spokes of a single edge belong to distinct squares
+because a simple edge has distinct ends. Thus the only possible contact
+between distinct spokes is their common center.
+\end{proof}

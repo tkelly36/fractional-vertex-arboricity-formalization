@@ -1,0 +1,43 @@
+\begin{lemma}
+Let $H$ be a finite simple graph with injective positions $p_v$ in the
+plane, with the maximum-coordinate metric. Let $r,\delta>0$. Suppose
+distinct centers are at distance greater than $2r$, each closed radius-$r$
+square $Q_v$ misses the segments of all edges not incident with $v$,
+and any intersection between distinct edge segments is at endpoints of both.
+For each dart $d=vw$ let $t_d=r/d(p_w,p_v)$, give it a positive coordinate
+unit vector $u_d$, and put $F_d(s,a)=p_v+s(p_w-p_v)+au_d$. Assume that
+$F_d(t_d,a)\in\partial Q_v$ for every $|a|\le\delta$.
+
+There is a common $0<\varepsilon\le\delta$ with the following properties.
+For every $d$ we have $t_d<1-t_d$, $F_d$ is injective on the plane, and
+$F_{\bar d}(1-s,a)=F_d(s,a)$ for all $s,a$. For $(s,a)$ in the rectangle
+$[t_d,1-t_d]\times[-\varepsilon,\varepsilon]$, the image point lies in
+$Q_v$ precisely at $s=t_d$ and in $Q_w$ precisely at $s=1-t_d$.
+The image $P_d$ of this rectangle misses all nonincident squares, and
+$P_d$ and $P_e$ are disjoint whenever $d,e$ represent different edges.
+\end{lemma}
+\begin{proof}
+Apply \noderef{SquareStripChart} to the exits for $d$ and $\bar d$, using
+the equality of the two edge lengths. This gives the strict inequality,
+injectivity, the two incidences with the endpoint squares for all
+$|a|\le\delta$, and $u_d=u_{\bar d}$. Substitution in the formula for
+$F_d$ now gives the displayed reversal identity.
+
+Let $K_d$ be the image of $[t_d,1-t_d]$ under $s\mapsto F_d(s,0)$.
+It is compact by continuity, and is a subsegment of the original edge.
+Since $0<t_d<1-t_d<1$, its points are different from both endpoints:
+the parameters $0,1$ give the two endpoints and $F_d$ is injective.
+Thus $K_d$ and $K_e$ cannot meet for different edges; such a meeting
+would have to be at an endpoint by the intersection hypothesis.
+Also $K_d$ misses every nonincident square. Each of these pairs of
+disjoint compact sets has a positive separating distance, since the
+distance function attains its minimum on their product and a zero
+minimum would give a common point. There are finitely many pairs.
+Choose $\varepsilon>0$ no larger than $\delta$ and less than a third
+of each of these distances (with no further restriction if there are
+no such pairs). Each $F_d(s,a)$ in the rectangle is at distance
+$|a|\le\varepsilon$ from $F_d(s,0)\in K_d$. Consequently it cannot
+belong to a nonincident square. A common point of two different edges'
+rectangles would yield points of their two $K$'s at distance at most
+$2\varepsilon$, again impossible.
+\end{proof}

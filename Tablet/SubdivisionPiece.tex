@@ -1,0 +1,10 @@
+\begin{definition}
+For a polygonal routing and a number $n_e$ of core segments per edge,
+use the disjoint union of the old vertices and all labels $(e,i)$,
+$0\le i\le n_e$, as subdivision vertices. The pieces indexed by $e$
+are ordered pairs of these vertices: a tail spoke from the tail of $e$
+to $(e,0)$, a head spoke from its head to $(e,n_e)$, and for each
+$0\le i<n_e$ a piece from $(e,i)$ to $(e,i+1)$. The two spokes
+carry Boolean indices (false at the tail, true at the head), distinct
+from the indices of the core segments.
+\end{definition}

@@ -6,6 +6,7 @@
 |------|------|-------|--------|
 | ArmNormalization | proof | - | closed |
 | ChargeConservation | proof | - | closed |
+| CornerAvoidingFrame | proof | - | closed |
 | Discharging | proof | - | closed |
 | DrawingEdgePorts | proof | - | closed |
 | DrawingVertexClearance | proof | - | closed |
@@ -47,10 +48,14 @@
 | PolygonalEulerRotation | proof | - | open |
 | PolygonalRayCrossingParity | proof | - | closed |
 | RoutedChainClipping | proof | - | closed |
+| RoutedSubdivisionGeometry | proof | - | closed |
+| RoutedSubdivisionGraph | proof | - | closed |
 | SegmentArrangementMarks | proof | - | closed |
 | SegmentArrangementSubdivision | proof | - | closed |
 | SegmentChainFirstContact | proof | - | closed |
 | SimplePolygonalChainExtraction | proof | - | closed |
+| SquareSideExit | proof | - | closed |
+| SquareStripChart | proof | - | closed |
 | StarConfiguration | definition | - | closed |
 | StarCoverage | proof | - | closed |
 | StarDemand | definition | - | closed |
@@ -58,5 +63,8 @@
 | StarLists | proof | - | closed |
 | StarReduction | proof | - | closed |
 | StarUnitAllocation | proof | - | closed |
+| StraightDrawingDisjointStrips | proof | - | closed |
+| StraightDrawingSquareContacts | proof | - | closed |
+| SubdivisionPiece | definition | - | closed |
 
-**Summary:** 53/54 closed
+**Summary:** 61/62 closed

@@ -1,0 +1,44 @@
+\begin{lemma}
+Let $H$ be a finite connected simple graph with at least two vertices
+and injective plane positions $p_v$. Suppose the coordinate differences
+of each pair of distinct positions have unequal magnitudes, and the
+straight segments of distinct edges intersect only at endpoints of both.
+There is a common square radius $r>0$ such that $2r<d(p_v,p_w)$ for
+distinct vertices, and every closed vertex square misses every
+nonincident edge segment (distances are in the maximum norm).
+For a dart $d=vw$ let $x_d=p_v+(r/d(p_w,p_v))(p_w-p_v)$.
+These exits are all distinct and belong to their respective edge segments.
+There exist a common $\delta>0$ and vectors $u_d\in\{(1,0),(0,1)\}$
+such that the closed intervals $\{x_d+a u_d:|a|\le\delta\}$ are
+pairwise disjoint and each lies on the boundary of its starting square.
+\end{lemma}
+\begin{proof}
+Each vertex $v$ has an incident edge: take the first step of a walk to
+a different vertex. If $p_v$ were on a nonincident edge segment,
+that segment and the chosen incident edge would meet at $p_v$. The
+intersection hypothesis forces $p_v$ to be an endpoint of the
+nonincident edge, contrary to injectivity. A closed segment is compact,
+being the continuous image of $[0,1]$. Its complement therefore contains
+an open ball of positive radius around each nonincident $p_v$.
+Choose $r$ strictly smaller than all these finitely many positive
+radii and than half of every distance between different vertex positions.
+Such a positive choice is possible, including when there are no
+nonincidence constraints, by adjoining $1$ before taking the minimum
+and then halving it. The stated radius inequalities and avoidance for
+the closed squares follow.
+\par
+Apply \noderef{SquareSideExit} at each dart. This gives the displayed
+point on the edge segment and the boundary, and a coordinate unit vector
+and strictly positive initial interval half-length. Exits on distinct
+starting squares are distinct by the strict center separation. Distinct
+darts from the same vertex represent distinct unoriented edges. A common
+exit would have to be an endpoint of both segments; on the first segment
+its distance from the starting point is $r$, strictly between zero and
+the distance to the other endpoint. This rules out equality.
+Choose a common positive $\delta$ smaller than all the initial half-lengths
+and half of all pairwise exit distances, using the same finite-minimum
+argument. Each shortened interval remains on its side. It is contained
+in the closed ball of radius $\delta$ about its exit, since its direction
+vector has norm one. These balls are pairwise disjoint by the triangle
+inequality.
+\end{proof}

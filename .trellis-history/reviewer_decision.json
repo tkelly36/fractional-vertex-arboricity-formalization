@@ -1,11 +1,13 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "The nine new helpers are Lean-closed and isolate real steps of the accepted Euler argument. The remaining gap is the geometric realization of the contours. The already-proved clipped edge cores make the straight-segment subdivision a concrete next closure target without opening further obligations.",
-    "comments": "Continue under PlanarFaceBound with only PolygonalEulerRotation authorized among existing nodes. Preserve its signature and the verified route, parity, splice, and dart-count supports. Close and wire in the straight-segment subdivision step from the existing cores witness: use original vertices plus edge-indexed copies of the finite core vertices, join each port radially to its endpoint center, and use the consecutive core segments as the other subdivision edges. Prove injectivity of the positions and that segments meet only at a shared endpoint, using corridor disjointness across edges, core simplicity, the closed-square contact clauses, and distinct boundary ports on distinct rays within each square. Retain the original-edge-to-subdivision-path data, connectivity, and the vertex/edge count relation: a core with n segments contributes n+1 new vertices and n+2 subdivision edges. This is the input for the small squares and narrow strips in the accepted TeX proof. If there is time to begin the thickening, keep its geometric separation and positive-length contact intervals explicit. Do not redo the closed permutation or parity work, or replace the remaining contour construction with an equivalent open helper. Incorporate proved support in the active Lean proof and cite it in the NL proof where used.",
-    "task_blocker_ids": [],
+    "reason": "SquareSideExit fails substantiveness clause 2: the one-edge case of its sole importer gives the same boundary interval after positive dilation from the common radius to the prescribed radius. Merge the local argument into StraightDrawingSquareContacts without changing its statement.",
+    "comments": "In StraightDrawingSquareContacts, replace the SquareSideExit call with a local Lean proof: the exit coefficient is in (0,1), the maximum-coordinate displacement equals r, and the smaller displacement leaves room for a positive interval in the other coordinate direction. Fold the same details into the TeX proof in place of the citation. Keep the importer Lean-closed, replace the removed import with the needed direct imports, and delete both SquareSideExit files and declare the deletion in the worker result. Preserve the common-radius, injectivity, and disjoint-interval conclusions and leave the completed subdivision and strip proofs intact. Defer PolygonalEulerRotation soundness to the next review after this repair.",
+    "task_blocker_ids": [
+      "substantiveness:node:SquareSideExit:{\"own_tex\":\"77b532758f88a4d72e93be039764b38a07b804766cfe23c809432c998b00f40b\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}"
+    ],
     "reset_blocker_ids": [],
-    "next_active": "PolygonalEulerRotation",
+    "next_active": "StraightDrawingSquareContacts",
     "next_active_coarse": "",
     "next_mode": "restructure",
     "reset": "none",
@@ -14,20 +16,20 @@
     "allow_new_obligations": false,
     "must_close_active": false,
     "authorized_node_ids": [
-      "PolygonalEulerRotation"
+      "SquareSideExit",
+      "StraightDrawingSquareContacts"
     ],
     "next_worker_context_mode": "resume",
-    "work_style_hint": "restructure",
     "paper_focus_ranges": [
       {
-        "start_line": 511,
-        "end_line": 511,
-        "reason": "The Euler-formula use behind the remaining contour construction."
+        "start_line": 510,
+        "end_line": 512,
+        "reason": "Euler's formula supplies the strict average-degree bound in the proof of the main theorem."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The manuscript invokes Euler's formula to bound the average degree. The straight-segment subdivision prepares the boundary construction for that count and preserves the edge-minus-vertex difference, so the eventual count is for the original graph."
+      "basis_summary": "The main proof invokes Euler's formula to bound the average degree strictly below 10/3 for the planar critical graph of girth at least five. The square contacts serve the geometric derivation of that Euler count; the prescribed-radius single-edge argument has no separate use and belongs inside the common-radius construction."
     }
   },
   "response": {
@@ -35,16 +37,17 @@
     "assumption_authoring_request": false,
     "audit_request": null,
     "authorized_nodes": [
-      "PolygonalEulerRotation"
+      "SquareSideExit",
+      "StraightDrawingSquareContacts"
     ],
     "cleanup_dismiss_tasks": [],
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Continue under PlanarFaceBound with only PolygonalEulerRotation authorized among existing nodes. Preserve its signature and the verified route, parity, splice, and dart-count supports. Close and wire in the straight-segment subdivision step from the existing cores witness: use original vertices plus edge-indexed copies of the finite core vertices, join each port radially to its endpoint center, and use the consecutive core segments as the other subdivision edges. Prove injectivity of the positions and that segments meet only at a shared endpoint, using corridor disjointness across edges, core simplicity, the closed-square contact clauses, and distinct boundary ports on distinct rays within each square. Retain the original-edge-to-subdivision-path data, connectivity, and the vertex/edge count relation: a core with n segments contributes n+1 new vertices and n+2 subdivision edges. This is the input for the small squares and narrow strips in the accepted TeX proof. If there is time to begin the thickening, keep its geometric separation and positive-length contact intervals explicit. Do not redo the closed permutation or parity work, or replace the remaining contour construction with an equivalent open helper. Incorporate proved support in the active Lean proof and cite it in the NL proof where used.",
+    "comments": "In StraightDrawingSquareContacts, replace the SquareSideExit call with a local Lean proof: the exit coefficient is in (0,1), the maximum-coordinate displacement equals r, and the smaller displacement leaves room for a positive interval in the other coordinate direction. Fold the same details into the TeX proof in place of the citation. Keep the importer Lean-closed, replace the removed import with the needed direct imports, and delete both SquareSideExit files and declare the deletion in the worker result. Preserve the common-radius, injectivity, and disjoint-interval conclusions and leave the completed subdivision and strip proofs intact. Defer PolygonalEulerRotation soundness to the next review after this repair.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 37,
+    "cycle": 38,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -52,32 +55,42 @@
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": false,
-    "next_active": "PolygonalEulerRotation",
+    "next_active": "StraightDrawingSquareContacts",
     "next_active_coarse": null,
     "next_mode": "Restructure",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
-        "end_line": 511,
-        "reason": "The Euler-formula use behind the remaining contour construction.",
-        "start_line": 511
+        "end_line": 512,
+        "reason": "Euler's formula supplies the strict average-degree bound in the proof of the main theorem.",
+        "start_line": 510
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The manuscript invokes Euler's formula to bound the average degree. The straight-segment subdivision prepares the boundary construction for that count and preserves the edge-minus-vertex difference, so the eventual count is for the original graph.",
+      "basis_summary": "The main proof invokes Euler's formula to bound the average degree strictly below 10/3 for the planar critical graph of girth at least five. The square contacts serve the geometric derivation of that Euler count; the prescribed-radius single-edge argument has no separate use and belongs inside the common-radius construction.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "The nine new helpers are Lean-closed and isolate real steps of the accepted Euler argument. The remaining gap is the geometric realization of the contours. The already-proved clipped edge cores make the straight-segment subdivision a concrete next closure target without opening further obligations.",
-    "request_id": 99,
+    "reason": "SquareSideExit fails substantiveness clause 2: the one-edge case of its sole importer gives the same boundary interval after positive dilation from the common radius to the prescribed radius. Merge the local argument into StraightDrawingSquareContacts without changing its statement.",
+    "request_id": 110,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
     "reset_node": null,
     "status": "Ok",
     "stuck_math_audit": null,
-    "task_blockers": [],
-    "work_style_hint": "restructure"
+    "task_blockers": [
+      {
+        "deferred": false,
+        "fingerprint": "{\"own_tex\":\"77b532758f88a4d72e93be039764b38a07b804766cfe23c809432c998b00f40b\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+        "kind": "Substantiveness",
+        "object": {
+          "node": "SquareSideExit",
+          "otype": "node"
+        }
+      }
+    ],
+    "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_99_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_110_decision.context.json"
 }

@@ -42,7 +42,7 @@ theorem FundamentalPolygonParity {W : Type*} (H T : SimpleGraph W) (sub : T ≤ 
     simpa only [v,val] using p.adj_getVert_succ lt
   have adj (i) : H.Adj (v i) (v (r i)) := by
     by_cases hi : i = k
-    · simpa [hi,last,first] using d.adj
+    · simp [hi,last,first]
     · exact sub (next i hi)
   have sides {i j : Fin n} (ne : i ≠ j) : s(v i,v (r i)) ≠ s(v j,v (r j)) := by
     intro h

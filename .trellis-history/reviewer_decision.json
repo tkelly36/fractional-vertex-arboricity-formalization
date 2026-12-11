@@ -1,8 +1,8 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "Dispatch the three independent LintFix tasks in one burst. Lean reproduced every audited warning on the live files, and none of the targets is protected or depends on another batch target.",
-    "comments": "Keep the existing hypotheses and proofs intact apart from the local warning fixes. Prefix the two unused OffshootAllocate binder names with underscores without dropping their hypotheses; both callers pass them positionally. In FundamentalPolygonParity and SubdivisionContourTrace, simplify only the flagged simpa calls. Leave the just-approved SubdivisionContourTrace manuscript untouched. Keep the PlanarSparse shortening and PolygonalEulerRotation extraction pending for separate bursts.",
+    "reason": "The lint batch landed without statement changes. Dispatch the straight-embedding Euler extraction: it isolates the orbit-count argument from the separate subdivision and contour-transfer argument and materially reduces the largest node's elaboration cost in the audit trial.",
+    "comments": "Extract the existing argument from StraightDrawingSquareContacts through the final spanning-tree and non-tree splice count. Work over H with the existing connectedness, q, generic direction, and proper intersection assumptions and compatible Fintype, DecidableEq, Nontrivial, and DecidableRel instances. Return the two dart permutations, cyclicity on each outgoing fiber, the full-installation successor law, and the Euler count including fixed darts. State and prove that same count in the helper manuscript, preserving the geometric parity argument for non-tree insertions. In PolygonalEulerRotation keep the routing, subdivision, frame, SubdivisionContourTrace, OrientedContourDartCycles, and vertex-edge balance; the parent's final count of nontrivial cycles is not the helper's count on H. Preserve the parent statement and have the parent proof actually use the new closed helper. Leave PlanarSparse pending.",
     "task_blocker_ids": [],
     "reset_blocker_ids": [],
     "next_active": "",
@@ -12,30 +12,26 @@
     "difficulty_updates": {},
     "allow_new_obligations": true,
     "must_close_active": false,
-    "cleanup_batch_tasks": [
-      2,
-      3,
-      4
+    "cleanup_next_task": 0,
+    "authorized_nodes": [
+      "PolygonalEulerRotation"
     ]
   },
   "response": {
     "allow_new_obligations": true,
     "assumption_authoring_request": false,
     "audit_request": null,
-    "authorized_nodes": [],
-    "cleanup_batch_tasks": [
-      2,
-      3,
-      4
+    "authorized_nodes": [
+      "PolygonalEulerRotation"
     ],
     "cleanup_dismiss_tasks": [],
-    "cleanup_next_task": null,
+    "cleanup_next_task": 0,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Keep the existing hypotheses and proofs intact apart from the local warning fixes. Prefix the two unused OffshootAllocate binder names with underscores without dropping their hypotheses; both callers pass them positionally. In FundamentalPolygonParity and SubdivisionContourTrace, simplify only the flagged simpa calls. Leave the just-approved SubdivisionContourTrace manuscript untouched. Keep the PlanarSparse shortening and PolygonalEulerRotation extraction pending for separate bursts.",
+    "comments": "Extract the existing argument from StraightDrawingSquareContacts through the final spanning-tree and non-tree splice count. Work over H with the existing connectedness, q, generic direction, and proper intersection assumptions and compatible Fintype, DecidableEq, Nontrivial, and DecidableRel instances. Return the two dart permutations, cyclicity on each outgoing fiber, the full-installation successor law, and the Euler count including fixed darts. State and prove that same count in the helper manuscript, preserving the geometric parity argument for non-tree insertions. In PolygonalEulerRotation keep the routing, subdivision, frame, SubdivisionContourTrace, OrientedContourDartCycles, and vertex-edge balance; the parent's final count of nontrivial cycles is not the helper's count on H. Preserve the parent statement and have the parent proof actually use the new closed helper. Leave PlanarSparse pending.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 44,
+    "cycle": 45,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
@@ -53,8 +49,8 @@
       "consulted_cited_ranges": false
     },
     "protected_semantic_change_nodes": [],
-    "reason": "Dispatch the three independent LintFix tasks in one burst. Lean reproduced every audited warning on the live files, and none of the targets is protected or depends on another batch target.",
-    "request_id": 133,
+    "reason": "The lint batch landed without statement changes. Dispatch the straight-embedding Euler extraction: it isolates the orbit-count argument from the separate subdivision and contour-transfer argument and materially reduces the largest node's elaboration cost in the audit trial.",
+    "request_id": 135,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
@@ -64,5 +60,5 @@
     "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_133_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_135_decision.context.json"
 }

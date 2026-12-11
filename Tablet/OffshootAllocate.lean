@@ -20,6 +20,8 @@ theorem OffshootAllocate {V : Type*} [Finite V] {G : SimpleGraph V}
     Nonempty (ForestPackets G k Set.univ) := by
 -- BODY
   classical
+  have _hO := hO
+  have _hd := hd
   choose t htpos A hmask hdem using hlocal
   let I := Σ i : Fin n, Fin (t i)
   let e := Fintype.equivFin I

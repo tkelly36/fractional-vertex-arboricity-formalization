@@ -118,7 +118,7 @@ theorem SubdivisionContourTrace {V : Type*} {G : SimpleGraph V} (R : PolygonalEd
       obtain ⟨i,hi⟩ := sides
       rcases (SimpleGraph.dart_edge_eq_iff _ _).mp hi with eq | eq
       · exact ⟨e,false,i,eq.symm⟩
-      · exact ⟨e,true,i.rev, by simpa [walk,eq]⟩
+      · exact ⟨e,true,i.rev, by simp [walk,eq]⟩
     cases k with
     | inl b =>
       have eq : (walk e b 0).edge = a.edge := by

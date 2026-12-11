@@ -2,7 +2,7 @@
 
 Lean formalization of Theorem 1.4 in *Fractional vertex-arboricity of planar graphs* by Marthe Bonamy, František Kardoš, Tom Kelly, and Luke Postle ([arXiv:2009.12189v1](https://arxiv.org/abs/2009.12189v1)), generated and checked with [Trellis](https://github.com/wpegden/trellis).
 
-[Viewer (deployment pending)](https://tkelly36.github.io/fractional-vertex-arboricity-formalization/) · [Original manuscript source](paper/original-source/main.tex) · [Trellis manuscript input](paper/paper.tex)
+[Formalization viewer](https://tkelly36.github.io/fractional-vertex-arboricity-formalization/) · [Original manuscript source](paper/original-source/main.tex) · [Trellis manuscript input](paper/paper.tex)
 
 Every finite simple planar graph of girth at least five has fractional vertex-arboricity at most **2 − 1/324**. The formalization uses the paper's measurable-set definition: each vertex receives a Lebesgue-measurable subset of the open palette interval of measure one, and every fixed color induces a forest. The public planar hypothesis is `PlaneDrawable`, expressed by distinct points and noncrossing continuous injective edge arcs in the plane. The proof includes the geometric and Euler-count arguments establishing the planar density bound.
 
@@ -42,7 +42,7 @@ Trellis reached `Complete / Complete` at cycle 47 on December 11, 2026, at check
 - `.trellis-history/` and the Git history: checkpoints, verifier results, worker handoffs, and event logs.
 - `verification/`: final runtime state, completion checkpoint, build and axiom reports, and a release manifest with source hashes.
 - `trellis.config.json`, `trellis.policy.json`, and the review rubrics: configuration and verification rules. Recorded workstation paths describe the original run; they are not needed to build Lean.
-- `docs/`: the static formalization viewer, ready for GitHub Pages from `master` and `/docs`; deployment awaits approval for public access.
+- `docs/`: the static formalization viewer, served by GitHub Pages from `master` and `/docs`.
 
 Rebuild the viewer with Python 3.11+ and a checkout of Trellis at `b605705ac6f3cb19b45cee2c7a0582e7a4aa80f4`:
 

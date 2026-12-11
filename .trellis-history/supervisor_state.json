@@ -1,6 +1,6 @@
 {
 "$format": "trellis-shared-state/1",
-"event_count": 183,
+"event_count": 186,
 "metadata": {
 "repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity",
 "config_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/trellis.config.json",
@@ -66,6 +66,7 @@
 "030f366fc593c9cf": "{\"own_tex\":\"37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926\",\"lean_semantic_closure\":\"80773c5665dbb11e0578a131ff8f9c425a5872a7249f16cf5ab70db029bcdc0c\",\"preamble_tex\":\"\"}",
 "031e19bcf21a059b": "e6af06019f1923e1a1695347f03879baa7081bfe6746ca97d5769700f9cf0ade",
 "0329fee6e89fad0c": "918d16a1f8c9d1dd129431ac275efabf1a1547c7e65fbc57a00a3b752254dbc1",
+"0398676ec1777493": "1df9f9614218296aa30b3441e155313773464221586cbae8e0fdc985dc894a4d",
 "03a755fd0dbc6f1e": "23c2974e7e136febc10513c9679ced310f91ca032c547f4256a951255ca54afa",
 "040c87b06feb97cf": "57854b786c7d04117d435277d7eae41a9d017657e76bae7a34692264cc4a7f64",
 "044221cb21539dc8": "68200c7acb2abd47e46167110fed24993fdaf5ea62782b669fb659527caf076d",
@@ -91,7 +92,6 @@
 "082423b1d9035858": "d1063660e034386d4ca2bca23c3caf00cf1a04ca965f97a91c3c5d8eb882ebbf",
 "0860b6e6096db2b4": "2d5417c78aee90fbf9f50e143b63bd1c8677917526f58c4d2e9edabbfb916604",
 "0868099750781e95": "{\"own_tex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
-"087261a1286f6aee": "4736627fc7b105926ff2f1ad5129ad001c7f33dda0c03e5f32aae02ba6c792b3",
 "089e47c6df344a8e": "39b07cf141143c01c39408f3549e5d100f9d76083cc99c41e0d2c96e744e679c",
 "08ea293d7b7fec90": "a44632969daecd9c9f51bfca9640a5700c34ed6e100d720b387f79869aee6945",
 "08f071f9889b75aa": "{\"own_tex\":\"b3ff9e714f89014ac3a723178dbb576ffc9bb94df88bb1a6cf03bf019822ec76\",\"lean_semantic_closure\":\"cf4e5ecf5ad9036ecfee8507c57e4c387e34d9382dbbbbe4d8845e5a184cb4ad\",\"preamble_tex\":\"\"}",
@@ -367,6 +367,7 @@
 "3822cf092dbfd539": "55a0605ec8553b71869312dc9ef0e5f2650fdca94443669f67301a0becc6b87e",
 "386b4d35ba0a1254": "ee5cd53ae6394903324ad2060ebb78a5ae05732f09442972e679c7a3838baf21",
 "38ccddfc5137797d": "{\"own_tex\":\"2c4f9bb85ae43640cd8f993ed4ea5cea1e849085ffd29f676477572a41e1eeb2\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+"38fd2163d18fd23b": "worker-result-local-closure-issuance-cycle-47",
 "39206d3fe1e85cb3": "c10318ee3dd344373006b6fcfd93dfbda829f587f28c6702059049a145f5363e",
 "393dce3ad2a51252": "3d678c2ee87d9c0c997e851139dd9a90e0ab9c2d3ccfca60e8d213aa93a88c49",
 "3960b0467cbbf878": "76dd142734465538e8efb34b0593e92d5517c7684938b1ec375b4eedd3010e0e",
@@ -500,7 +501,6 @@
 "5029ebe6a65e89d0": "5d807084669fcb63efa9bbe08fd05089e3b154cbcd02a0a0bae99ef31c1e515c",
 "5033aabdebf3c48e": "RoutedSubdivisionGraph._proof_1_6",
 "5051f221df411824": "{\"own_tex\":\"55a0605ec8553b71869312dc9ef0e5f2650fdca94443669f67301a0becc6b87e\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\",\"offshoot-allocation-errata\":\"2a477832d3c9b8fc1ef85c0e55a1a1671542c9f241b3ccac5c764469860f3978\"}}",
-"5052ab55ccf1c299": "71c60fe68c7835e38332d082b475e2466e30e704e05fb9a0f99475bfcd8113ee",
 "506b15d1bae405b9": "f8ab3262eaa0cf7bd020b9fb2a2f2e7e426c1089e028044170cceb8796034db5",
 "508c8a75f87054fc": "50b0a2f7181078032f3db9c5656e479348d3805f792c67cf02c320972469bd5a",
 "50a9ecb3f6c8feac": "34f15cf256f9245a3857bae8f5dc7a9dea6c895e5b0ef2a6595f72007b100038",
@@ -590,6 +590,7 @@
 "60da1fedf064cd93": "{\"own_tex\":\"5d21936b8e2ed4343c9ac88d0738122abded2d91d0954971f19f1d00c4e0583d\",\"lean_semantic_closure\":\"62d9c35d01013888ec652ab412a7e4501db8a23715009359da472c7343269fa2\",\"lean_relevant_definition_descendants\":{\"SquareBoundaryPoint\":\"ff3a2f438e12e64e44ef7bc2774dcb5e6b4506ea75e1ed57bbec55241b97f2da\"},\"lean_relevant_dependencies\":[\"SquareBoundaryPoint\"],\"preamble_tex\":\"\"}",
 "60f12aa67503c17e": "31aecddb3810504ab765d84836cb95459bbffb88c788938af09654948610686a",
 "60fce31d1a811fad": "OrientedBoundarySplice._simp_1_5",
+"616024bf74701f29": "910f30041eb9e1c4e5ea4d27cb9d7459a02809f2c86b012d005638a5dd9c3f52",
 "6197901117beb406": "6ce17dc4d4b012e83c87434dcf0535299e442083a07c4dae7977174f07ef2739",
 "61a13ba21497322d": "66c9972d51796c069a8c0cdbd515dc884f1f82d7a809c2443fae326b68d88c66",
 "621a58018f8ef4b0": "be0665ce5d433a3743044face31f9333b5bb148534bf763ced13287a50ff548e",
@@ -670,7 +671,6 @@
 "6eb9202e934e0861": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
 "6f3381ec9680fb4e": "cbec05b37275a7ab196f00b947a5d559241292073f0f96db8870fdfaa4c91bc4",
 "6f3424208f8bccc5": "StraightDrawingEulerRotation._proof_1_8",
-"6fa2f86d79639412": "36cad9411bd2da47d4ef2d578d3cbc3d2a02bc4fadfb2dad2afd39091b070164",
 "6ffc0a6d903a01d2": "8dfc94a7165903f5294ae5ce871e650be992f7d9f7bfb97555738f8e8d744702",
 "700cd391afeff2d6": "f88c66c597f066aa299e4700629848bf795b2ba1371abb8dd844d97fba85b41d",
 "7010c8b46f3c3014": "{\"own_tex\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
@@ -695,12 +695,13 @@
 "72e7b66c92eb42d0": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
 "72ee8a165ddca416": "080a4bc0d27439e51b94c9abc2418959d88fb56759d2441eaba6e9d1f6efb847",
 "7376d1e8f0d89fdd": "158fa407307089cf859ac94ec5fa26128bfe29c35faf5dd3e096c8a101661712",
+"7392dd41ac1608db": "531d3f961d88b88aeadb846974bc7711c1022db38a0614b79777a42efcde15a3",
 "73b9a1485423c725": "1437d91522dd4b3b71325de4ee0f537c9d2229aabc2c9e241ee8e21e539ead38",
-"74385c0e6348ccf5": "ad85ab0021090de7a79f3a5b2044d7badfa6e16a5d20c8bddc98ade2e53cd31f",
 "748cb8fa17fbf6c7": "56c60ab51febb6e592f47ea11adda80ef735a118a30806a8a8589c86f8e245e0",
 "74b8ec352e36cd73": "0866230028aa7b6d5f740555dc6a46f66929faa1ad97c0bdfdbf3b7cb4a27a6b",
 "74d8d0e972dc09b9": "{\"own_tex\":\"e850700fe14120c0cfc24f026f82cba4c430041087b3277935cdd68253de36c6\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
 "750ea356b48972ed": "60f80731f406f18ce858194ca91551878530d1716be03d2374e8c249550f29fc",
+"7585fe2a95ff6a89": "8035759eaa49fdb914e713b6b3b88eec78a267ba74f5b37722e7d80b9b608f64",
 "759ca2ad6386a405": "9dfc837a68c0cd306659c5c9ec3847e4fa22dd65d6ae15723449c30f625da035",
 "75ae73df6d69f3b3": "de264dabfaa819b1a31fbd7f862f7a7c528b92df690da7b4778b752947e4f086",
 "75b45c3e06017f22": "FundamentalPolygonParity._proof_1_3",
@@ -863,7 +864,6 @@
 "8fc2bf26f3c23ac4": "0a64126dfc1b1994cc3341f76ac38e827a1181f32a35777c2259bfed05b9d30a",
 "8fe455f7a5fed9a3": "{\"own_tex\":\"f4117b5b6b89ef677aa04ea09fb7cda401a568d7729b1dc79a2b6d4ccb887ecb\",\"lean_semantic_closure\":\"81e0d8a77b701443b2deceef4b35525ba601fd9cfc25fbf9524f5028c24c8e67\",\"lean_relevant_definition_descendants\":{\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\"},\"lean_relevant_dependencies\":[\"PlaneDrawable\"],\"preamble_tex\":\"\"}",
 "8fe51a8673d7241b": "699e36691c3c041aed1aae15a5e30bb96eeb558619ff26910aa834fc509e66c4",
-"906633b496e97df2": "9be793336a01150dc3da20c169d9733ea75f10ba5ffd384144790ee93d102d68",
 "9069e4cf34f829de": "36e810149ed208e6c6520aaba57cf2d673f51f65f21a6ef36780db1a0374f5f6",
 "907cab98513e44eb": "aad3554153b503d977be6754f1ed512e268d7a1cc99cc3d823df14f47a4128ae",
 "909a518c91846fd2": "e2e3f5e0c86fe178ddd9d555d11acbe99ecc356dce66aa50590fdac236b635ad",
@@ -978,7 +978,6 @@
 "a4d3c2a59b4af366": "79cfe01516152192efe37e8f2c8b659028f57d11afe7dd990febeedace0298b9",
 "a4e1506a33b91711": "8b42f7d7178e51e13353e7541f925648d2abd88bf7fca14b96e6388f5d3338ce",
 "a50740415d93d138": "ac559664f6056e0ff3141dbc347d88fddfd51ddf1a7f33df5cb3dc4831161753",
-"a50d0ed1d85f59d8": "0ded89ac58af9e26994b3e4e285ba5eb72afbf5e6eb69c1b01755f2ed4ecad03",
 "a51a6d22f338e5b4": "e32541aa89da40d2c06905e620bbe6d9fd8b88db246ad8ad929cbae4d970d22d",
 "a52e60230ef7ac31": "_private.Tablet.RoutedSubdivisionGraph.0.SubdivisionPiece.match_1.splitter",
 "a534a3c08b588cc9": "8d9ab19e81aaef363f8c6def0716c6767d72bde09fc61c3e97380275911ab1c8",
@@ -1132,12 +1131,12 @@
 "bf5c70edbd922a99": "db5c80d6dcf9a7d27f6defb99c3ea66dae807a3c96b08f12cdfbaa48971ee713",
 "bf60fb054f6d530b": "c9c4963e1b3d944ff317b65e1108abbd9016d6bc4549177a3a5c7f8c9f7af311",
 "bfb0998cf0409069": "eb30e9f62f60a008bc514a60aa0ea97233edc19d45555038913bb379c96dbec0",
+"bfe66408c16cca4f": "a28e5bde610aa96953105a5f3c5e1cf845f25cb3a3567e9e4d20328a550432ea",
 "bff0ec5b72739241": "sound-v2:21c647120a0f7471dd402e88791a694c78ea6fa894df7dad2f159215088850d6",
 "c020b4b8123a7a64": "4a3e7271b43d02da7329bd1967ab1ba9e88f525bdf6d704a6b059a04e33999c9",
 "c0264e7cd61a8f69": "DrawingVertexClearance._proof_1_1",
 "c03547686d66dafb": "025b375e5bcef0d0e6ae1ed31303fd84f481a3b9106e925c769f26e02ab6c1f9",
 "c04348726703533e": "6c0b7a88b9107240ffdaa0ed428bd3224b138fc27b38c9b4696192e57ecf9e1a",
-"c0cf170187c079b0": "ba306664d8a8ac64560cda5ede932966bb3b994f374fa50a7428dd0e81dd8889",
 "c1003140d1190578": "78ecbe1dd66050a6d65d5d58b0eb0e2292c900627ff348c5d5e02c4e705a11d5",
 "c1472b998e8f3264": "b179404a59ed919ee58d40b448df5d0df8d256601a0490fc532bd450f928851f",
 "c1520c241fdd5096": "{\"own_tex\":\"37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
@@ -1190,7 +1189,6 @@
 "caefb79952714b28": "5752401fe692d2edb685b522c615a42269e32fbb2dce5a26fcdabe5d78d80c4d",
 "caf2940452ae3fd8": "1dab244ba1042a301c7d349d4aaf595b5475422d5e0d65c08d7b65ff96338d90",
 "cafac82c86e1f2ee": "8e38addc0093a78b15ba035b7bf4433a76be02fe785395883e964dd99382770d",
-"cb859e2bca0d22a0": "8a0045fdc3b05fc60faa8410c451fcfc254d3f402e910f2ee27dce433340d50c",
 "cbd0e6834b5ceee9": "Tablet.SegmentArrangementSubdivision",
 "cbda824182b78047": "sound-v2:db733bcb6febd2fbde684aa7c7b3620110b611ad30fa1fc5055b3bee8dbca828",
 "cbe9e3954c3a2646": "166e3e462a2edf23c228968419de5ec5adcc7f97d09c6f24f045fad2d566ffee",
@@ -1221,6 +1219,7 @@
 "cf727965f93d392d": "dcde7be4c7ee7993b6a4d576215a8dc26b5bd6a13e3d6cf25ac075914b7fae65",
 "cf8e3490dff02f1d": "{\"own_tex\":\"c96aaa39a421278471cad398bd8e0fcf6ccae4bd871fc5ca1610c4ff6282b978\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
 "cf9af02d2d662fed": "sound-v2:594f8a063bc79aedb13fe9635e577edc94a7643cfcefb33cab65fd6faf1806b2",
+"cfa71e6d435e5918": "38cdcdd699c362cf4dc35601618c596cfa9f6c19814d1b931f4e20579a779142",
 "cfb70f7a4298ac8e": "{\"own_tex\":\"07b6c94c440775c81cfe52f4b5489e269df8725ed1a91a98de78e76ee4743524\",\"lean_semantic_closure\":\"4adab5ab343290729e1a9449dab67037c80690eb935bf8eb8a34e055f057efd4\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
 "cfc2e93a8a28bb60": "StraightDrawingEulerRotation._simp_1_12",
 "cfdbb8316cbb3f6f": "62e6600bbbb4a6fb5602ad21ec08961350be4cd74d1acccb21b4296b369345b9",
@@ -1240,6 +1239,7 @@
 "d129b8affecd969e": "9607d6fe3be72b4c79b5cf934eb11cd04b691ff066af0a684a4a22c5b6864b10",
 "d165c5cc36a9b1ab": "NonbacktrackingWalkGirth._proof_1_10",
 "d1660978f28e80da": "40a1a07cbe45ff01db1796cf81feb35ff58ab4a8c46c720ade4cecc24fe4d2b1",
+"d1fb4929de377a74": "8ac807ddd26d53642255e77f246313f11f4b5353191b7b6d6ff743116bcd075a",
 "d216f125e5c5c172": "e3deb4b29fa5f55b1bdecfa37f02c581d98e7510e709c91f354b9a1705fe0c28",
 "d21921b5d5887580": "e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013",
 "d21b10d263f2fcf3": "{\"own_tex\":\"477ed4c058b89226b95ee6d849ef88fc3a2d55accf60b336366d30049a227204\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
@@ -1271,7 +1271,6 @@
 "d63cc492aeb42fd4": "SquareBoundaryPoint._proof_3",
 "d66e74ddca7fe20c": "{\"own_tex\":\"a45d29406fe972bbb9978f21fd25579efa5521ee580d911c6df42ecc864d5dab\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
 "d67e3a511eca6cf1": "e8862d6ff716293e0c37ce7a4a5304a098e2c47ac8f870c3a06701b6b70660ab",
-"d6a0f848a0757d34": "c2abd670155d038ce80360d8ee98a4d54cf020dab3c3b39d6549f903bacca755",
 "d6c6cb68bfd8b73f": "PolygonalEdgeRouting.corridor",
 "d6dca70eb1b67207": "{\"own_tex\":\"49b877f85c060394e0ec327074f8dc36e16c54491930bdce476e4a49d2af2776\",\"lean_semantic_closure\":\"8d4735cda439b68b972b005c328885ea77157e5b872a3e1ca1182bc6bae9b4e8\",\"lean_relevant_definition_descendants\":{\"SquareBoundaryPoint\":\"ff3a2f438e12e64e44ef7bc2774dcb5e6b4506ea75e1ed57bbec55241b97f2da\"},\"lean_relevant_dependencies\":[\"SquareBoundaryPoint\"],\"preamble_tex\":\"\"}",
 "d70339c05d7d5265": "{\"own_tex\":\"f5ddf69675b0b7be5c234911929f66ff9f2d4ffc93e9ad714645292d08ad256c\",\"lean_semantic_closure\":\"f0ebb8c50c134be759ba0a415594418ea12bb74ebb0702144405f2bb00a12486\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"LightPathConfiguration\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"LightPathConfiguration\",\"OffshootMask\",\"PacketMass\"],\"preamble_tex\":\"\"}",
@@ -1323,6 +1322,7 @@
 "dda092068ef3bd59": "1ad82182f91f8a62cf4fdb8d1e9dd27ab5c54852c6ce17e76c9803be0e35f23b",
 "ddb2e2dc9fa7d687": "d59511df776f707443985a001342d02bdb6f2fe5ca0bb81e8d673614c380e550",
 "de2ea60e50ff904a": "a3b6ac381271932d79871e147e8515d8b4ffa7d69e8bbaed287ca03087907ae3",
+"de951fc203055d05": "2c0c093f680c09a32362a46937e3a5e3723becc00e72e4e27a6ef00c49aa8444",
 "debdf0db7091ca31": "1e0ddfea98db7c71009f3867aec28df2136ef7beaa177e3876fb14137cdac5fd",
 "decc4dcdcf36e35e": "26a82968c9465a02b2ecf69836379bc2a9caf1f4ed2dcfb1e5f228b99e96a803",
 "def6549c5617bbe3": "a435e71a8dfae5fb9779f432354c48b84af881180b581c368817282f7add58f1",
@@ -1352,6 +1352,7 @@
 "e311010b9e7c72f7": "56233d2ddd3aed16f34010145259e6a50116f19e03e4a953994b09c4ad431805",
 "e3471e1de8c69fba": "e6361c3a5dc297b2c179c1f728f4e4dee9363fa455192e155f70d79998b1f7d0",
 "e360a87d090d5d6f": "sound-v2:8f7d494cac25724cee52b5a1ab7198bd30a76e02d6d2603b19ad4daa882fc5fc",
+"e36158f21753afa3": "582cfe1cb605649ca18165a9f3ab963cf40459cf86c3ec83e75f5e5ae8d25592",
 "e3e5ddcc0a5505d6": "6c8b4a3f47716476ee9406dc75141cf33797b9a91aa6af59fba9ae2b9d22706b",
 "e4254838773bac55": "SimpleSquarePerimeter._simp_1_3",
 "e446c0c0311fea57": "StraightDrawingEulerRotation._proof_1_15",
@@ -1396,7 +1397,6 @@
 "e8c2e3369af4ffc9": "802f1ab05e7ef6f183a3bfbd626387aa34766b2c29cec93e2b2b772a434e2c6c",
 "e8f0c047d41eb058": "f7c5cb5dc80f4719be57aee8f7716940e134a567c34c1ddee0b28ecaaa52ad08",
 "e91c7af327df5d30": "71ca29c84d6faa880449de9867acd44b03c43e82f57ab834d624d92bb95e2a75",
-"e94742a00a5cd033": "ab984360a733a7a8e974219dfd06a286012302a9546a94c7d8ab52a96f8c2387",
 "e9b8a235f8e55014": "{\"own_tex\":\"fb9d2ce4b8e55ce90e9147a2ff6ebe1f470a7a15dc115924adab2e6c3a130742\",\"lean_semantic_closure\":\"e060aab9d40079c80bf299fa8d7bfc8bff460b0ac2650954489fee3093e1d28b\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"LightVertex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"LightVertex\"],\"preamble_tex\":\"\"}",
 "e9da6bfa3c7b7930": "4c55d1af13dc8949de4cfc421dd7df65b6ae223b52fe4975db64b3c2a01ed562",
 "ea100713cd47ca70": "8ee66c9ba469c435f769aeab5e331fcbda471dbbe8cfcbb1e6c253a04fa20bfd",
@@ -1405,6 +1405,7 @@
 "ea516512a222933c": "8bbcc422440132102dfe55c1b9a5d88be73b1f83ac36dee3b42c7ed3c8497126",
 "ea67aef99f1a2ae7": "sound-v2:9b1c12ce7c31b046e4285ac1c4046978b82c1471227f8babc01c1daf11dc2c16",
 "ea9c35bfdeed4790": "NonbacktrackingWalkGirth._proof_1_3",
+"eac68ce203377c0c": "4c0b3883b4ecc174486cd079c9c632ded22bc0d38b760422d84310301c9308ad",
 "eaffebe04596b70d": "ForestPackets.mk.sizeOf_spec",
 "eb0af12627f4c9ca": "StraightDrawingEulerRotation._simp_1_9",
 "eb18eca6b55dc5bc": "860cf65a73af9f41d404d19a3c3dea269955448344393a06eb12a4edf4e0832a",
@@ -1457,6 +1458,7 @@
 "f275841d6dbb8b10": "38bf34f51e5da718389728419e40fa12d4d559cd21f7c0db2c3e51a69738af89",
 "f278093c07e49959": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
 "f2f80e5ace5a4a28": "{\"own_tex\":\"53ad1ecd0227df8c814722dea4580380d0e651432ea14ad552cd8d112721d989\",\"lean_semantic_closure\":\"8e7110e67fbe8a962707b7d68b83e7a68d7060bac2d8857daf4e16f21c48d1d0\",\"lean_relevant_definition_descendants\":{\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\",\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\"},\"lean_relevant_dependencies\":[\"PlaneDrawable\",\"PolygonalEdgeRouting\"],\"preamble_tex\":\"\"}",
+"f33e0b9ac1ad13a4": "03ef3bcaa3a7c631cc42be8895f86b2edfa3cf212a83d6ec7cbf9595f963fa7c",
 "f3ab9f68a8c501d1": "{\"own_tex\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
 "f3b5611de34c9d46": "7a28e863355948546b1420fad0f7a63bcb17137da4c3d7efb280d047295b57e9",
 "f40cd0ea3f4b92d9": "8cd08b23d332fafc2e5b6afd5d219be6cd22ba1a136fe3be352c5b1c931059cd",
@@ -1515,7 +1517,6 @@
 "fc465fc49a77d288": "d39e58bec5ea0c35c725e68869f66e9c79ac48e84e33d36e330e2e754a70b0c9",
 "fc4fbff116c42b5f": "19c551019917757ab09baee4f2cba944f1c3a1ecf889e39b875eae26c2722136",
 "fc632b648ae1677d": "3b671101ef2db441739c82a2ac3dd40e32a20dbd85914bc1ce6d1e0d2a724ec3",
-"fcaa2094c92ff65d": "0405ca7c0ac170e086ce9b70ac0b89638fe53d6d24b58fc8da0c85402ec171c4",
 "fcafbd3277584c8a": "5e949434ab9af45d6227f8ff5cccdf814c2346fe4ac0c02daefb5c7bb366d81a",
 "fccb82803cbd1772": "2e78fa0efa58cf535f769429eee8ba7d0e68e5990f0099cf16fe2190853402ad",
 "fcf6394ab9bdf311": "f8a85cdb0fcd7186914baeb0085baa6c1efb9b40c7accea1055412ea3653b8e5",
@@ -2016,6 +2017,53 @@
 "$s": "26f5dc7c3677b8ec"
 }
 },
+"03f5b558dca390e0": [
+{
+"$r": "0aac9b9039cc8bfc"
+},
+{
+"$r": "adb23014d4826617"
+},
+{
+"$r": "52ef5ffe2aeacf44"
+},
+{
+"$r": "fc2e7a8ad1c260aa"
+},
+{
+"$r": "a5709e449d480676"
+},
+{
+"$r": "16960694caba7d4e"
+},
+{
+"$r": "551d3c0a56357674"
+},
+{
+"$r": "16d81e4ea0051870"
+},
+{
+"$r": "0ec9636b914db585"
+},
+{
+"$r": "7c42452388a4c41f"
+},
+{
+"$r": "12cb1cf5575c4b69"
+},
+{
+"$r": "c89e93d46d0eaac7"
+},
+{
+"$r": "cb4495f8d2ea455e"
+},
+{
+"$r": "ad615f8834191e4f"
+},
+{
+"$r": "d85667b1b47a45d9"
+}
+],
 "03fc6133657c0b4d": {
 "accepted_at_snapshot_id": {
 "$s": "e7e39c4b00da03ca"
@@ -2685,63 +2733,6 @@
 "09accd98d502364d": {
 "exported": {
 "$s": "081694b3e8db9a64"
-}
-},
-"09c89dd304a4f0b8": {
-"accepted_at_snapshot_id": {
-"$s": "f92f1f9c462b4699"
-},
-"active_decl_hash": {
-"$s": "cb859e2bca0d22a0"
-},
-"active_statement_hash": {
-"$s": "e12975b44b3e822b"
-},
-"approved_axioms_hash": {
-"$s": "dcbabda85544c6d2"
-},
-"axcheck_status": "Agreed",
-"boundary_theorems": {},
-"checker_script_hash": {
-"$s": "4a9695e602e92476"
-},
-"closure_version": "patch_c_v1",
-"kernel_axioms": {
-"$r": "542d9542ea4180a9"
-},
-"kernel_semantic_hashes": {
-"$r": "22d6bef24695e1ef"
-},
-"lake_executable_hash": {
-"$s": "6eb9202e934e0861"
-},
-"lake_manifest_hash": {
-"$s": "bf3ed8814aacccc4"
-},
-"lean_executable_hash": {
-"$s": "5a2778d0a0ed328c"
-},
-"node": "PlanarSparse",
-"node_certificate": {
-"$r": "cd57dd913b2ba386"
-},
-"node_certificate_evidence": {
-"$r": "84f535073ec61c23"
-},
-"preamble_hash": {
-"$s": "65d9bc3c0ab72cf8"
-},
-"seed_support_definition_deps": {},
-"seed_support_evidence_root": null,
-"seed_support_file_hashes": {},
-"strict_definition_deps": {
-"$r": "a274fc0eefbe2c56"
-},
-"strict_theorem_deps": {
-"$r": "1edd789efc20efb8"
-},
-"toolchain_hash": {
-"$s": "da4fc0388adf0949"
 }
 },
 "09cdf74503a0b904": {
@@ -5468,64 +5459,6 @@
 "Mathlib.Logic.Equiv.Fin.Rotate",
 "Tablet.Preamble"
 ],
-"2616e039c7ae0aca": {
-"artifact_bundle": {
-"$r": "77df85415ff98f75"
-},
-"artifact_bundle_root": {
-"$s": "7e12d68d1d23c53b"
-},
-"axiom_policy_root": {
-"$s": "7b67735588a1364f"
-},
-"build_root": {
-"$s": "c0cf170187c079b0"
-},
-"certified_node_root": {
-"$s": "087261a1286f6aee"
-},
-"declaration_manifest": {
-"$r": "84fc9c303af2c8d7"
-},
-"declaration_manifest_root": {
-"$s": "871e25d5012c7ce7"
-},
-"dependency_certificate_roots": {
-"$r": "a05278f3a780f0d7"
-},
-"exact_use_witnesses": {
-"$r": "52777497b9ba69e7"
-},
-"local_module_root": {
-"$s": "1af9bdec24b4861d"
-},
-"logic_root": {
-"$s": "6fa2f86d79639412"
-},
-"module_name": "Tablet.MainTheorem",
-"module_owner": false,
-"node": "MainTheorem",
-"observed_declaration_uses": {
-"$r": "ac62e2f056672cb5"
-},
-"principal_declaration": "MainTheorem",
-"semantic_root": {
-"$s": "936099fd78bff937"
-},
-"source_sha256": {
-"$s": "c5eba7bc2cf68596"
-},
-"toolchain_root": {
-"$s": "15a30781f68b891c"
-},
-"version": "node-certificate-v2",
-"visibility_manifest_roots": {
-"$r": "db0409a98f0eb6dc"
-},
-"visibility_manifests": {
-"$r": "af83871a0a2a6566"
-}
-},
 "261ff805493f7d7d": {
 "consumer": "StarUnitAllocation",
 "declaration_kind": "definition",
@@ -5795,6 +5728,64 @@
 "2869c94e4fe81cbd": {
 "kind": "theorem",
 "name": "StarReduction._proof_1_2"
+},
+"287a49a062ae8c2f": {
+"artifact_bundle": {
+"$r": "5368436526f89993"
+},
+"artifact_bundle_root": {
+"$s": "616024bf74701f29"
+},
+"axiom_policy_root": {
+"$s": "7b67735588a1364f"
+},
+"build_root": {
+"$s": "de951fc203055d05"
+},
+"certified_node_root": {
+"$s": "7392dd41ac1608db"
+},
+"declaration_manifest": {
+"$r": "6f1e4f12d595e954"
+},
+"declaration_manifest_root": {
+"$s": "4f7aacbd0ea28ac6"
+},
+"dependency_certificate_roots": {
+"$r": "e0fa11c1a1af009e"
+},
+"exact_use_witnesses": {
+"$r": "e790b8fa896a98b7"
+},
+"local_module_root": {
+"$s": "7585fe2a95ff6a89"
+},
+"logic_root": {
+"$s": "f33e0b9ac1ad13a4"
+},
+"module_name": "Tablet.PlanarSparse",
+"module_owner": false,
+"node": "PlanarSparse",
+"observed_declaration_uses": {
+"$r": "9040440e00696b76"
+},
+"principal_declaration": "PlanarSparse",
+"semantic_root": {
+"$s": "89b71d38e5ef0f3a"
+},
+"source_sha256": {
+"$s": "d1fb4929de377a74"
+},
+"toolchain_root": {
+"$s": "15a30781f68b891c"
+},
+"version": "node-certificate-v2",
+"visibility_manifest_roots": {
+"$r": "7683f1312ce00257"
+},
+"visibility_manifests": {
+"$r": "068efbed1c60fe0b"
+}
 },
 "287b8480834b4877": {
 "consumer": "PlaneDrawingRouting",
@@ -6233,6 +6224,233 @@
 },
 "SubdivisionPiece": {
 "$s": "7010c8b46f3c3014"
+}
+},
+"29ca1716f34b2686": {
+"ArmNormalization": {
+"$r": "3091358c058588dc"
+},
+"ChargeConservation": {
+"$r": "b14bee46b7b14cbe"
+},
+"CornerAvoidingFrame": {
+"$r": "611571f07d822cd9"
+},
+"Discharging": {
+"$r": "c9f46114a7d2c2e9"
+},
+"DrawingEdgePorts": {
+"$r": "d820ef88d91e60b9"
+},
+"DrawingVertexClearance": {
+"$r": "663255d6a2cdaef3"
+},
+"EffectiveDegree": {
+"$r": "b530e174cb747e02"
+},
+"FaceOrbitGirth": {
+"$r": "de5f762c80260bef"
+},
+"FinalCharge": {
+"$r": "39df22c3b89097cd"
+},
+"FirstReturnContourLists": {
+"$r": "55e85bce42169e3d"
+},
+"ForestPackets": {
+"$r": "faaa79a55dd85345"
+},
+"ForestStripSeparateMarks": {
+"$r": "e0b37481df8a421b"
+},
+"FractionalArborization": {
+"$r": "03fc6133657c0b4d"
+},
+"FractionalVertexArboricity": {
+"$r": "e96e3ff27f78d96e"
+},
+"FundamentalPolygonParity": {
+"$r": "93565ea3ea42a955"
+},
+"InducedPlanarGirth": {
+"$r": "a3528ca26e2751e5"
+},
+"LightPathConfiguration": {
+"$r": "7ea1e587695854f0"
+},
+"LightVertex": {
+"$r": "b0a7bcde56964f18"
+},
+"MainTheorem": {
+"$r": "d80c3787b844bb1a"
+},
+"MarkedIntervalCoversPiece": {
+"$r": "8580072d104d8ad4"
+},
+"MinimalPacketObstruction": {
+"$r": "02cc718641516bac"
+},
+"NonbacktrackingWalkGirth": {
+"$r": "6f5ad1954a90be5c"
+},
+"OffshootAllocate": {
+"$r": "172f571d75916624"
+},
+"OffshootMask": {
+"$r": "fd31f42e85df780b"
+},
+"OrientedBoundarySplice": {
+"$r": "1abc4f67876806ab"
+},
+"OrientedContourDartCycles": {
+"$r": "0252f024be73a1af"
+},
+"OrientedSquareContacts": {
+"$r": "0c1c6ece978e762b"
+},
+"PacketCritical": {
+"$r": "4d26bf1517a78556"
+},
+"PacketMass": {
+"$r": "7bcdb0f2fd3390eb"
+},
+"PacketMinDegree": {
+"$r": "6a0e071fc0217045"
+},
+"PacketRealization": {
+"$r": "6630c48d310bbcda"
+},
+"PacketRestriction": {
+"$r": "64f9de2048f9e4a3"
+},
+"PacketTrim": {
+"$r": "74034f0692709c10"
+},
+"PathCoverage": {
+"$r": "9f28b76d49267b77"
+},
+"PathDemand": {
+"$r": "6e76a6df5cbc59ac"
+},
+"PathGluing": {
+"$r": "c3e3bc140147f4f8"
+},
+"PathJointLists": {
+"$r": "5a7fd814c7f083f2"
+},
+"PathReduction": {
+"$r": "d2df84e0ca7e4d35"
+},
+"PathUnitAllocation": {
+"$r": "1ddf5487fe2df144"
+},
+"PlanarFaceBound": {
+"$r": "2dc5f63cf4e0eb31"
+},
+"PlanarSparse": {
+"$r": "a6dcbd5d00997354"
+},
+"PlaneDrawable": {
+"$r": "cd5321aca7fa34c7"
+},
+"PlaneDrawingRouting": {
+"$r": "8f7703fe552f4585"
+},
+"PolygonalCoreCorridors": {
+"$r": "e48e2f1e50c79ddf"
+},
+"PolygonalEdgeRouting": {
+"$r": "1269e7c63c1e08f6"
+},
+"PolygonalEulerRotation": {
+"$r": "f6e5b53b03535e2e"
+},
+"PolygonalRayCrossingParity": {
+"$r": "248c337ab62db3ad"
+},
+"Preamble": {
+"$r": "290c2aab5637a9f3"
+},
+"RoutedChainClipping": {
+"$r": "94b9448f7b8718de"
+},
+"RoutedSubdivisionGeometry": {
+"$r": "7a390b2a16c6d506"
+},
+"RoutedSubdivisionGraph": {
+"$r": "2e43df2c4e4da53a"
+},
+"SegmentArrangementMarks": {
+"$r": "f653be8f6d6271c7"
+},
+"SegmentArrangementSubdivision": {
+"$r": "485c537a3aaa99da"
+},
+"SegmentChainFirstContact": {
+"$r": "295084174d5a7143"
+},
+"SimplePolygonalChainExtraction": {
+"$r": "6ad6c2ffc267fbcd"
+},
+"SimpleSquarePerimeter": {
+"$r": "8d0949f2f5b40b08"
+},
+"SquareBoundaryPoint": {
+"$r": "3b5f74ac03598946"
+},
+"SquareMarkRotation": {
+"$r": "5743c713097c5e2b"
+},
+"SquarePerimeterGaps": {
+"$r": "8309d1ab5a47d663"
+},
+"SquareStripChart": {
+"$r": "3c6b6975c915feed"
+},
+"StarConfiguration": {
+"$r": "f940ae80779348b2"
+},
+"StarCoverage": {
+"$r": "cc36616b8c409e65"
+},
+"StarDemand": {
+"$r": "a493a55627bd82a4"
+},
+"StarGluing": {
+"$r": "6fa57889f2c262f9"
+},
+"StarLists": {
+"$r": "67f01639d3e6bc2e"
+},
+"StarReduction": {
+"$r": "df31a562df2d0ef8"
+},
+"StarUnitAllocation": {
+"$r": "ec6f1400907b7669"
+},
+"StraightDrawingDisjointStrips": {
+"$r": "f000cb71d55aa1a6"
+},
+"StraightDrawingEulerRotation": {
+"$r": "74141c7621c52cbc"
+},
+"StraightDrawingSquareContacts": {
+"$r": "32378ab0c45e2499"
+},
+"StraightStripSkeletonClearance": {
+"$r": "117af77f3e254978"
+},
+"StripInsertionParity": {
+"$r": "85b07ac61df78885"
+},
+"StripMarkSuccessor": {
+"$r": "b8e1b610b77f1202"
+},
+"SubdivisionContourTrace": {
+"$r": "a011dcb3864fb8fa"
+},
+"SubdivisionPiece": {
+"$r": "4ba8e27fccf952a8"
 }
 },
 "29e58fd675b21ab1": {
@@ -9920,13 +10138,6 @@
 "$s": "8de1243d4c77f75d"
 }
 },
-"4e6dd0199dea24fc": {
-"level": "exported",
-"sha256": {
-"$s": "5052ab55ccf1c299"
-},
-"size_bytes": 145016
-},
 "4e74bb6aa4e1ff30": {
 "level": "exported",
 "sha256": {
@@ -10385,53 +10596,6 @@
 "reached_declaration": "SegmentArrangementMarks",
 "visibility": "exported"
 },
-"52777497b9ba69e7": [
-{
-"$r": "0aac9b9039cc8bfc"
-},
-{
-"$r": "adb23014d4826617"
-},
-{
-"$r": "52ef5ffe2aeacf44"
-},
-{
-"$r": "fc2e7a8ad1c260aa"
-},
-{
-"$r": "a5709e449d480676"
-},
-{
-"$r": "16960694caba7d4e"
-},
-{
-"$r": "551d3c0a56357674"
-},
-{
-"$r": "16d81e4ea0051870"
-},
-{
-"$r": "0ec9636b914db585"
-},
-{
-"$r": "7c42452388a4c41f"
-},
-{
-"$r": "12cb1cf5575c4b69"
-},
-{
-"$r": "c89e93d46d0eaac7"
-},
-{
-"$r": "d81da0295cf09138"
-},
-{
-"$r": "ad615f8834191e4f"
-},
-{
-"$r": "d85667b1b47a45d9"
-}
-],
 "52945dd01481739e": {
 "level": "exported",
 "sha256": {
@@ -10478,6 +10642,11 @@
 "semantics": "certified_module_use",
 "visibility": "exported"
 },
+"5368436526f89993": [
+{
+"$r": "e6ce468217c152d8"
+}
+],
 "53dd7144165ea71e": {
 "consumer": "OrientedSquareContacts",
 "declaration_kind": "theorem",
@@ -15036,233 +15205,6 @@
 "kind": "definition",
 "name": "LightVertex"
 },
-"7dae0807b5183180": {
-"ArmNormalization": {
-"$r": "3091358c058588dc"
-},
-"ChargeConservation": {
-"$r": "b14bee46b7b14cbe"
-},
-"CornerAvoidingFrame": {
-"$r": "611571f07d822cd9"
-},
-"Discharging": {
-"$r": "c9f46114a7d2c2e9"
-},
-"DrawingEdgePorts": {
-"$r": "d820ef88d91e60b9"
-},
-"DrawingVertexClearance": {
-"$r": "663255d6a2cdaef3"
-},
-"EffectiveDegree": {
-"$r": "b530e174cb747e02"
-},
-"FaceOrbitGirth": {
-"$r": "de5f762c80260bef"
-},
-"FinalCharge": {
-"$r": "39df22c3b89097cd"
-},
-"FirstReturnContourLists": {
-"$r": "55e85bce42169e3d"
-},
-"ForestPackets": {
-"$r": "faaa79a55dd85345"
-},
-"ForestStripSeparateMarks": {
-"$r": "e0b37481df8a421b"
-},
-"FractionalArborization": {
-"$r": "03fc6133657c0b4d"
-},
-"FractionalVertexArboricity": {
-"$r": "e96e3ff27f78d96e"
-},
-"FundamentalPolygonParity": {
-"$r": "93565ea3ea42a955"
-},
-"InducedPlanarGirth": {
-"$r": "a3528ca26e2751e5"
-},
-"LightPathConfiguration": {
-"$r": "7ea1e587695854f0"
-},
-"LightVertex": {
-"$r": "b0a7bcde56964f18"
-},
-"MainTheorem": {
-"$r": "c4cea4a3b94a729a"
-},
-"MarkedIntervalCoversPiece": {
-"$r": "8580072d104d8ad4"
-},
-"MinimalPacketObstruction": {
-"$r": "02cc718641516bac"
-},
-"NonbacktrackingWalkGirth": {
-"$r": "6f5ad1954a90be5c"
-},
-"OffshootAllocate": {
-"$r": "172f571d75916624"
-},
-"OffshootMask": {
-"$r": "fd31f42e85df780b"
-},
-"OrientedBoundarySplice": {
-"$r": "1abc4f67876806ab"
-},
-"OrientedContourDartCycles": {
-"$r": "0252f024be73a1af"
-},
-"OrientedSquareContacts": {
-"$r": "0c1c6ece978e762b"
-},
-"PacketCritical": {
-"$r": "4d26bf1517a78556"
-},
-"PacketMass": {
-"$r": "7bcdb0f2fd3390eb"
-},
-"PacketMinDegree": {
-"$r": "6a0e071fc0217045"
-},
-"PacketRealization": {
-"$r": "6630c48d310bbcda"
-},
-"PacketRestriction": {
-"$r": "64f9de2048f9e4a3"
-},
-"PacketTrim": {
-"$r": "74034f0692709c10"
-},
-"PathCoverage": {
-"$r": "9f28b76d49267b77"
-},
-"PathDemand": {
-"$r": "6e76a6df5cbc59ac"
-},
-"PathGluing": {
-"$r": "c3e3bc140147f4f8"
-},
-"PathJointLists": {
-"$r": "5a7fd814c7f083f2"
-},
-"PathReduction": {
-"$r": "d2df84e0ca7e4d35"
-},
-"PathUnitAllocation": {
-"$r": "1ddf5487fe2df144"
-},
-"PlanarFaceBound": {
-"$r": "2dc5f63cf4e0eb31"
-},
-"PlanarSparse": {
-"$r": "09c89dd304a4f0b8"
-},
-"PlaneDrawable": {
-"$r": "cd5321aca7fa34c7"
-},
-"PlaneDrawingRouting": {
-"$r": "8f7703fe552f4585"
-},
-"PolygonalCoreCorridors": {
-"$r": "e48e2f1e50c79ddf"
-},
-"PolygonalEdgeRouting": {
-"$r": "1269e7c63c1e08f6"
-},
-"PolygonalEulerRotation": {
-"$r": "f6e5b53b03535e2e"
-},
-"PolygonalRayCrossingParity": {
-"$r": "248c337ab62db3ad"
-},
-"Preamble": {
-"$r": "290c2aab5637a9f3"
-},
-"RoutedChainClipping": {
-"$r": "94b9448f7b8718de"
-},
-"RoutedSubdivisionGeometry": {
-"$r": "7a390b2a16c6d506"
-},
-"RoutedSubdivisionGraph": {
-"$r": "2e43df2c4e4da53a"
-},
-"SegmentArrangementMarks": {
-"$r": "f653be8f6d6271c7"
-},
-"SegmentArrangementSubdivision": {
-"$r": "485c537a3aaa99da"
-},
-"SegmentChainFirstContact": {
-"$r": "295084174d5a7143"
-},
-"SimplePolygonalChainExtraction": {
-"$r": "6ad6c2ffc267fbcd"
-},
-"SimpleSquarePerimeter": {
-"$r": "8d0949f2f5b40b08"
-},
-"SquareBoundaryPoint": {
-"$r": "3b5f74ac03598946"
-},
-"SquareMarkRotation": {
-"$r": "5743c713097c5e2b"
-},
-"SquarePerimeterGaps": {
-"$r": "8309d1ab5a47d663"
-},
-"SquareStripChart": {
-"$r": "3c6b6975c915feed"
-},
-"StarConfiguration": {
-"$r": "f940ae80779348b2"
-},
-"StarCoverage": {
-"$r": "cc36616b8c409e65"
-},
-"StarDemand": {
-"$r": "a493a55627bd82a4"
-},
-"StarGluing": {
-"$r": "6fa57889f2c262f9"
-},
-"StarLists": {
-"$r": "67f01639d3e6bc2e"
-},
-"StarReduction": {
-"$r": "df31a562df2d0ef8"
-},
-"StarUnitAllocation": {
-"$r": "ec6f1400907b7669"
-},
-"StraightDrawingDisjointStrips": {
-"$r": "f000cb71d55aa1a6"
-},
-"StraightDrawingEulerRotation": {
-"$r": "74141c7621c52cbc"
-},
-"StraightDrawingSquareContacts": {
-"$r": "32378ab0c45e2499"
-},
-"StraightStripSkeletonClearance": {
-"$r": "117af77f3e254978"
-},
-"StripInsertionParity": {
-"$r": "85b07ac61df78885"
-},
-"StripMarkSuccessor": {
-"$r": "b8e1b610b77f1202"
-},
-"SubdivisionContourTrace": {
-"$r": "a011dcb3864fb8fa"
-},
-"SubdivisionPiece": {
-"$r": "4ba8e27fccf952a8"
-}
-},
 "7db3f924d23612ff": [
 {
 "$r": "69632ae793e3a296"
@@ -16030,31 +15972,6 @@
 "kind": "theorem",
 "name": {
 "$s": "5c06f31c22024cfb"
-}
-},
-"84f535073ec61c23": {
-"artifact_bundle": {
-"$r": "b453ec58aff70113"
-},
-"declaration_manifest": {
-"$r": "6f1e4f12d595e954"
-},
-"direct_imports": {
-"$r": "651fc5cd07cdace4"
-},
-"exact_declaration_uses": {
-"$r": "9040440e00696b76"
-},
-"premise_owners": [],
-"principal_declaration": "PlanarSparse",
-"replay_declaration_manifest": {
-"$r": "6f1e4f12d595e954"
-},
-"source_sha256": {
-"$s": "cb859e2bca0d22a0"
-},
-"visibility_manifests": {
-"$r": "068efbed1c60fe0b"
 }
 },
 "84fc9c303af2c8d7": [
@@ -19016,53 +18933,6 @@
 "semantics": "semantic_definition_use",
 "visibility": "exported"
 },
-"a05278f3a780f0d7": {
-"Discharging": {
-"$s": "a22187342998fca2"
-},
-"EffectiveDegree": {
-"$s": "67521a08a5fb8435"
-},
-"ForestPackets": {
-"$s": "f278093c07e49959"
-},
-"FractionalArborization": {
-"$s": "7b1c36922e2df393"
-},
-"FractionalVertexArboricity": {
-"$s": "fa4ec1f719961d58"
-},
-"InducedPlanarGirth": {
-"$s": "466f982d73b5c2ff"
-},
-"LightVertex": {
-"$s": "a2793bd4133c4ebe"
-},
-"MinimalPacketObstruction": {
-"$s": "bda06053c7cc899e"
-},
-"PacketCritical": {
-"$s": "9e9dbb509345c91c"
-},
-"PacketMinDegree": {
-"$s": "4b0c4897e70911a0"
-},
-"PacketRealization": {
-"$s": "949f7c3d0ad6610f"
-},
-"PathReduction": {
-"$s": "d8dc852f3c9865c0"
-},
-"PlanarSparse": {
-"$s": "906633b496e97df2"
-},
-"PlaneDrawable": {
-"$s": "c60401be222d9f47"
-},
-"StarReduction": {
-"$s": "6cc33915b7d7348d"
-}
-},
 "a058553969085ed7": {
 "exported": {
 "$s": "6c6adfe524419402"
@@ -19745,6 +19615,63 @@
 },
 "PathDemand": {
 "$s": "977a744aa40759b0"
+}
+},
+"a6dcbd5d00997354": {
+"accepted_at_snapshot_id": {
+"$s": "38fd2163d18fd23b"
+},
+"active_decl_hash": {
+"$s": "d1fb4929de377a74"
+},
+"active_statement_hash": {
+"$s": "e12975b44b3e822b"
+},
+"approved_axioms_hash": {
+"$s": "dcbabda85544c6d2"
+},
+"axcheck_status": "Agreed",
+"boundary_theorems": {},
+"checker_script_hash": {
+"$s": "4a9695e602e92476"
+},
+"closure_version": "patch_c_v1",
+"kernel_axioms": {
+"$r": "542d9542ea4180a9"
+},
+"kernel_semantic_hashes": {
+"$r": "22d6bef24695e1ef"
+},
+"lake_executable_hash": {
+"$s": "6eb9202e934e0861"
+},
+"lake_manifest_hash": {
+"$s": "bf3ed8814aacccc4"
+},
+"lean_executable_hash": {
+"$s": "5a2778d0a0ed328c"
+},
+"node": "PlanarSparse",
+"node_certificate": {
+"$r": "287a49a062ae8c2f"
+},
+"node_certificate_evidence": {
+"$r": "ce17401fdf1fbd55"
+},
+"preamble_hash": {
+"$s": "65d9bc3c0ab72cf8"
+},
+"seed_support_definition_deps": {},
+"seed_support_evidence_root": null,
+"seed_support_file_hashes": {},
+"strict_definition_deps": {
+"$r": "a274fc0eefbe2c56"
+},
+"strict_theorem_deps": {
+"$r": "1edd789efc20efb8"
+},
+"toolchain_hash": {
+"$s": "da4fc0388adf0949"
 }
 },
 "a6fd913ae7617419": {
@@ -20877,11 +20804,6 @@
 "b419504a00fe1524": [
 {
 "$r": "aa14f085eab39b93"
-}
-],
-"b453ec58aff70113": [
-{
-"$r": "4e6dd0199dea24fc"
 }
 ],
 "b4805a8263338ab8": {
@@ -22500,63 +22422,6 @@
 },
 "level": "exported"
 },
-"c4cea4a3b94a729a": {
-"accepted_at_snapshot_id": {
-"$s": "f92f1f9c462b4699"
-},
-"active_decl_hash": {
-"$s": "c5eba7bc2cf68596"
-},
-"active_statement_hash": {
-"$s": "fd90700a63e56b2e"
-},
-"approved_axioms_hash": {
-"$s": "dcbabda85544c6d2"
-},
-"axcheck_status": "Agreed",
-"boundary_theorems": {},
-"checker_script_hash": {
-"$s": "4a9695e602e92476"
-},
-"closure_version": "patch_c_v1",
-"kernel_axioms": {
-"$r": "542d9542ea4180a9"
-},
-"kernel_semantic_hashes": {
-"$r": "2153646a2ba6e804"
-},
-"lake_executable_hash": {
-"$s": "6eb9202e934e0861"
-},
-"lake_manifest_hash": {
-"$s": "bf3ed8814aacccc4"
-},
-"lean_executable_hash": {
-"$s": "5a2778d0a0ed328c"
-},
-"node": "MainTheorem",
-"node_certificate": {
-"$r": "2616e039c7ae0aca"
-},
-"node_certificate_evidence": {
-"$r": "2750359d2c4ffc55"
-},
-"preamble_hash": {
-"$s": "65d9bc3c0ab72cf8"
-},
-"seed_support_definition_deps": {},
-"seed_support_evidence_root": null,
-"seed_support_file_hashes": {},
-"strict_definition_deps": {
-"$r": "f16fa98d2a874662"
-},
-"strict_theorem_deps": {
-"$r": "c06fc8f11e36007c"
-},
-"toolchain_hash": {
-"$s": "da4fc0388adf0949"
-}
-},
 "c52401a28995a9b7": {
 "kind": "theorem",
 "name": {
@@ -23314,6 +23179,20 @@
 "$s": "8ab9b51e49f278ee"
 }
 },
+"cb4495f8d2ea455e": {
+"consumer": "MainTheorem",
+"declaration_kind": "theorem",
+"membership_witness": {
+"$s": "cfa71e6d435e5918"
+},
+"owner": "PlanarSparse",
+"owner_root": {
+"$s": "7392dd41ac1608db"
+},
+"reached_declaration": "PlanarSparse",
+"semantics": "principal_assumption",
+"visibility": "exported"
+},
 "cb59c99f7c74bae1": {
 "PolygonalRayCrossingParity": {
 "$s": "edf0c2b27c435acd"
@@ -23544,64 +23423,6 @@
 "$s": "da4fc0388adf0949"
 }
 },
-"cd57dd913b2ba386": {
-"artifact_bundle": {
-"$r": "b453ec58aff70113"
-},
-"artifact_bundle_root": {
-"$s": "fcaa2094c92ff65d"
-},
-"axiom_policy_root": {
-"$s": "7b67735588a1364f"
-},
-"build_root": {
-"$s": "a50d0ed1d85f59d8"
-},
-"certified_node_root": {
-"$s": "906633b496e97df2"
-},
-"declaration_manifest": {
-"$r": "6f1e4f12d595e954"
-},
-"declaration_manifest_root": {
-"$s": "4f7aacbd0ea28ac6"
-},
-"dependency_certificate_roots": {
-"$r": "e0fa11c1a1af009e"
-},
-"exact_use_witnesses": {
-"$r": "e790b8fa896a98b7"
-},
-"local_module_root": {
-"$s": "74385c0e6348ccf5"
-},
-"logic_root": {
-"$s": "d6a0f848a0757d34"
-},
-"module_name": "Tablet.PlanarSparse",
-"module_owner": false,
-"node": "PlanarSparse",
-"observed_declaration_uses": {
-"$r": "9040440e00696b76"
-},
-"principal_declaration": "PlanarSparse",
-"semantic_root": {
-"$s": "89b71d38e5ef0f3a"
-},
-"source_sha256": {
-"$s": "cb859e2bca0d22a0"
-},
-"toolchain_root": {
-"$s": "15a30781f68b891c"
-},
-"version": "node-certificate-v2",
-"visibility_manifest_roots": {
-"$r": "7683f1312ce00257"
-},
-"visibility_manifests": {
-"$r": "068efbed1c60fe0b"
-}
-},
 "cd6678549a54ac8d": {
 "consumer": "PolygonalEulerRotation",
 "declaration_kind": "definition",
@@ -23628,6 +23449,31 @@
 "$r": "82e9baed4e136592"
 }
 ],
+"ce17401fdf1fbd55": {
+"artifact_bundle": {
+"$r": "5368436526f89993"
+},
+"declaration_manifest": {
+"$r": "6f1e4f12d595e954"
+},
+"direct_imports": {
+"$r": "651fc5cd07cdace4"
+},
+"exact_declaration_uses": {
+"$r": "9040440e00696b76"
+},
+"premise_owners": [],
+"principal_declaration": "PlanarSparse",
+"replay_declaration_manifest": {
+"$r": "6f1e4f12d595e954"
+},
+"source_sha256": {
+"$s": "d1fb4929de377a74"
+},
+"visibility_manifests": {
+"$r": "068efbed1c60fe0b"
+}
+},
 "ce192e95a6073de6": [
 {
 "$r": "f8eca7643fa8c966"
@@ -24480,19 +24326,62 @@
 "$r": "a7ed4c372f358c16"
 }
 },
-"d81da0295cf09138": {
-"consumer": "MainTheorem",
-"declaration_kind": "theorem",
-"membership_witness": {
-"$s": "e94742a00a5cd033"
+"d80c3787b844bb1a": {
+"accepted_at_snapshot_id": {
+"$s": "38fd2163d18fd23b"
 },
-"owner": "PlanarSparse",
-"owner_root": {
-"$s": "906633b496e97df2"
+"active_decl_hash": {
+"$s": "c5eba7bc2cf68596"
 },
-"reached_declaration": "PlanarSparse",
-"semantics": "principal_assumption",
-"visibility": "exported"
+"active_statement_hash": {
+"$s": "fd90700a63e56b2e"
+},
+"approved_axioms_hash": {
+"$s": "dcbabda85544c6d2"
+},
+"axcheck_status": "Agreed",
+"boundary_theorems": {},
+"checker_script_hash": {
+"$s": "4a9695e602e92476"
+},
+"closure_version": "patch_c_v1",
+"kernel_axioms": {
+"$r": "542d9542ea4180a9"
+},
+"kernel_semantic_hashes": {
+"$r": "2153646a2ba6e804"
+},
+"lake_executable_hash": {
+"$s": "6eb9202e934e0861"
+},
+"lake_manifest_hash": {
+"$s": "bf3ed8814aacccc4"
+},
+"lean_executable_hash": {
+"$s": "5a2778d0a0ed328c"
+},
+"node": "MainTheorem",
+"node_certificate": {
+"$r": "f186e86eab6bf0a5"
+},
+"node_certificate_evidence": {
+"$r": "2750359d2c4ffc55"
+},
+"preamble_hash": {
+"$s": "65d9bc3c0ab72cf8"
+},
+"seed_support_definition_deps": {},
+"seed_support_evidence_root": null,
+"seed_support_file_hashes": {},
+"strict_definition_deps": {
+"$r": "f16fa98d2a874662"
+},
+"strict_theorem_deps": {
+"$r": "c06fc8f11e36007c"
+},
+"toolchain_hash": {
+"$s": "da4fc0388adf0949"
+}
 },
 "d820ef88d91e60b9": {
 "accepted_at_snapshot_id": {
@@ -25700,6 +25589,53 @@
 "$s": "12e9d430425d1951"
 }
 },
+"e51fba62e7c9844c": {
+"Discharging": {
+"$s": "a22187342998fca2"
+},
+"EffectiveDegree": {
+"$s": "67521a08a5fb8435"
+},
+"ForestPackets": {
+"$s": "f278093c07e49959"
+},
+"FractionalArborization": {
+"$s": "7b1c36922e2df393"
+},
+"FractionalVertexArboricity": {
+"$s": "fa4ec1f719961d58"
+},
+"InducedPlanarGirth": {
+"$s": "466f982d73b5c2ff"
+},
+"LightVertex": {
+"$s": "a2793bd4133c4ebe"
+},
+"MinimalPacketObstruction": {
+"$s": "bda06053c7cc899e"
+},
+"PacketCritical": {
+"$s": "9e9dbb509345c91c"
+},
+"PacketMinDegree": {
+"$s": "4b0c4897e70911a0"
+},
+"PacketRealization": {
+"$s": "949f7c3d0ad6610f"
+},
+"PathReduction": {
+"$s": "d8dc852f3c9865c0"
+},
+"PlanarSparse": {
+"$s": "7392dd41ac1608db"
+},
+"PlaneDrawable": {
+"$s": "c60401be222d9f47"
+},
+"StarReduction": {
+"$s": "6cc33915b7d7348d"
+}
+},
 "e5286c3f22bed1be": {
 "ArmNormalization": [
 "exact-packet-palette"
@@ -25828,6 +25764,13 @@
 "PolygonalEdgeRouting": {
 "$s": "a031134873f17e29"
 }
+},
+"e6ce468217c152d8": {
+"level": "exported",
+"sha256": {
+"$s": "bfe66408c16cca4f"
+},
+"size_bytes": 133632
 },
 "e6e87992f260a645": {
 "FaceOrbitGirth": "6968d5848b90a7ee",
@@ -27135,6 +27078,64 @@
 },
 "own_tex_hash": {
 "$s": "6591e7634ccc5d08"
+}
+},
+"f186e86eab6bf0a5": {
+"artifact_bundle": {
+"$r": "77df85415ff98f75"
+},
+"artifact_bundle_root": {
+"$s": "7e12d68d1d23c53b"
+},
+"axiom_policy_root": {
+"$s": "7b67735588a1364f"
+},
+"build_root": {
+"$s": "0398676ec1777493"
+},
+"certified_node_root": {
+"$s": "eac68ce203377c0c"
+},
+"declaration_manifest": {
+"$r": "84fc9c303af2c8d7"
+},
+"declaration_manifest_root": {
+"$s": "871e25d5012c7ce7"
+},
+"dependency_certificate_roots": {
+"$r": "e51fba62e7c9844c"
+},
+"exact_use_witnesses": {
+"$r": "03f5b558dca390e0"
+},
+"local_module_root": {
+"$s": "1af9bdec24b4861d"
+},
+"logic_root": {
+"$s": "e36158f21753afa3"
+},
+"module_name": "Tablet.MainTheorem",
+"module_owner": false,
+"node": "MainTheorem",
+"observed_declaration_uses": {
+"$r": "ac62e2f056672cb5"
+},
+"principal_declaration": "MainTheorem",
+"semantic_root": {
+"$s": "936099fd78bff937"
+},
+"source_sha256": {
+"$s": "c5eba7bc2cf68596"
+},
+"toolchain_root": {
+"$s": "15a30781f68b891c"
+},
+"version": "node-certificate-v2",
+"visibility_manifest_roots": {
+"$r": "db0409a98f0eb6dc"
+},
+"visibility_manifests": {
+"$r": "af83871a0a2a6566"
 }
 },
 "f1b59dbb798e9091": {
@@ -28668,17 +28669,17 @@
 ]
 },
 "checkpoint": {
-"active_node": "PlanarSparse",
+"active_node": null,
 "committed": {
 "$r": "122ac38311634c35"
 },
-"cycle": 46,
+"cycle": 47,
 "gate_kind": "None",
-"phase": "Cleanup"
+"phase": "Complete"
 },
 "state": {
 "active_coarse_node": null,
-"active_node": "PlanarSparse",
+"active_node": null,
 "approved_targets": {
 "configured_targets": [
 "main-thm"
@@ -28699,7 +28700,7 @@
 "audit_plan": null,
 "audit_routing_consistency_enabled": true,
 "audited_polarity_binding_enabled": true,
-"cleanup_active_task": 1,
+"cleanup_active_task": null,
 "cleanup_audit_burst_count": 1,
 "cleanup_audit_round": 1,
 "cleanup_audit_scratchpad": "",
@@ -28728,7 +28729,7 @@
 },
 "rationale": "The hand-written equivalence and its inverse proofs duplicate the standard equivalence with the sigma of a function's fibers. ConnectedComponent.supp is definitionally the fiber of connectedComponentMk, and the unchanged remainder of the proof elaborates with the library equivalence.",
 "status": {
-"kind": "pending"
+"kind": "completed"
 },
 "swept_parents": [],
 "target_node": "PlanarSparse"
@@ -28869,7 +28870,7 @@
 },
 "committed_local_closure_failures": {},
 "committed_local_closure_records": {
-"$r": "7dae0807b5183180"
+"$r": "29ca1716f34b2686"
 },
 "committed_local_closure_unverified_nodes": [],
 "committed_node_deviation_claims": {
@@ -28903,7 +28904,7 @@
 "kind": "paper_manuscript",
 "paper_tex_path": "paper/paper.tex"
 },
-"cycle": 46,
+"cycle": 47,
 "cycles_in_coarse_repair_mode": 0,
 "cycles_since_clean": 0,
 "cycles_since_shallow_coarse_closed_count_increase": 0,
@@ -29011,6 +29012,18 @@
 "peak_rss_process": "lean",
 "source_closure_hash": "80ee011a2175feae4691019cba11b635418a2babfd337525089fb708b4d1a808",
 "walltime_ms": 2242
+},
+"PlanarSparse": {
+"cost_version": "2",
+"heartbeats": null,
+"heartbeats_key": null,
+"measured_at_snapshot_id": "cycle-47",
+"node": "PlanarSparse",
+"olean_size_bytes": 133632,
+"peak_rss_kib": 2994000,
+"peak_rss_process": "lean",
+"source_closure_hash": "3112d8335df6f3b602832ae9a9785a7b26db9177b073a3339d15da1b6c475cbf",
+"walltime_ms": 2143
 }
 },
 "ever_shallow_coarse_closed": {
@@ -29030,7 +29043,7 @@
 "in_flight_request": null,
 "invalid_attempt": false,
 "last_audit_request_cycle": null,
-"last_clean_commit": "6c96059641c1e01fbf92468eef091c6c3f0cdb95",
+"last_clean_commit": "d4dcbf08f0eda39608caea055e28bdc4c867d5a4",
 "last_clean_corr_approved_fingerprints": {
 "$r": "d3aa4fc211324014"
 },
@@ -29055,7 +29068,7 @@
 "last_clean_local_closure_failures": {},
 "last_clean_local_closure_mirror_ready": true,
 "last_clean_local_closure_records": {
-"$r": "7dae0807b5183180"
+"$r": "29ca1716f34b2686"
 },
 "last_clean_local_closure_unverified_nodes": [],
 "last_clean_node_deviation_claims": {
@@ -29111,7 +29124,7 @@
 "latest_substantiveness_reviewer_evidence": {},
 "latest_worker_comments": "",
 "latest_worker_needs_restructure_suggested_nodes": [],
-"latest_worker_summary": "Extracted StraightDrawingEulerRotation, including the geometric parity proof for non-tree insertions and the Euler count with fixed darts. PolygonalEulerRotation now applies it to the routed subdivision and transfers the count back to the original graph.",
+"latest_worker_summary": "Replaced the hand-written component equivalence in PlanarSparse with (Equiv.sigmaFiberEquiv G.connectedComponentMk).symm, removing seven lines. The theorem statement and subsequent proof are unchanged.",
 "latest_worker_under_model_disproof": "",
 "latest_worker_under_model_reasoning": "",
 "latest_worker_under_model_route_opinion": "",
@@ -29121,7 +29134,7 @@
 },
 "local_closure_failures": {},
 "local_closure_records": {
-"$r": "7dae0807b5183180"
+"$r": "29ca1716f34b2686"
 },
 "local_closure_unverified_nodes": [],
 "max_theorem_invalid_attempt": 2,
@@ -29225,24 +29238,9 @@
 "pending_global_repair_request": null,
 "pending_protected_reapproval_nodes": [],
 "pending_protected_semantic_scope_confirmation": null,
-"pending_task": {
-"allow_new_obligations": true,
-"authorized_nodes": [
-"PlanarSparse"
-],
-"consumed_global_repair_grant": false,
-"mode": "Cleanup",
-"must_close_active": false,
-"next_worker_context_mode": "resume",
-"node": "PlanarSparse",
-"orphan_cleanup_nodes": [],
-"paper_focus_ranges": [],
-"protected_semantic_change_nodes": [],
-"task_blockers": [],
-"work_style_hint": "none"
-},
+"pending_task": null,
 "pending_worker_audit_request": null,
-"phase": "Cleanup",
+"phase": "Complete",
 "plan_review_cadence_enabled": true,
 "post_advance_routing_pending": false,
 "previous_corr_lane_findings": {
@@ -29448,7 +29446,7 @@
 "process_memory_seq": 5,
 "progress_history": {
 "last_dispatched_index": 39,
-"next_index": 46,
+"next_index": 47,
 "snapshots": [
 {
 "present": [
@@ -30462,6 +30460,15 @@
 "$r": "8155d95adc55fecc"
 },
 "snapshot_index": 45
+},
+{
+"present": {
+"$r": "8155d95adc55fecc"
+},
+"progressed": {
+"$r": "8155d95adc55fecc"
+},
+"snapshot_index": 46
 }
 ]
 },
@@ -30470,9 +30477,9 @@
 "proof_nodes": {
 "$r": "21691575511a2d44"
 },
-"request_seq": 138,
+"request_seq": 140,
 "retry_outcome_kind": "None",
-"reviewer_comments": "In PlanarSparse.lean, replace only the implementation of the typed local equivalence e with (Equiv.sigmaFiberEquiv G.connectedComponentMk).symm. Each C.supp is definitionally the fiber over C; the library inverse sends v to its component paired with v, so keep the downstream card_congr and sum_equiv arguments. Leave the theorem declaration, manuscript, and Euler nodes untouched.",
+"reviewer_comments": "",
 "reviewer_requested_sound_verifier_nodes": [],
 "revision_context": null,
 "shallow_coarse_closed_count": 38,
@@ -31152,7 +31159,7 @@
 "sound_status": {
 "$r": "e9dc7a66fccf2b35"
 },
-"stage": "Start",
+"stage": "Complete",
 "stuck_math_audit": {
 "active": false,
 "active_since_cycle": 0,

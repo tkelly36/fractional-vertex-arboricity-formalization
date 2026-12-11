@@ -12,14 +12,7 @@ theorem PlanarSparse {V : Type*} [Fintype V] [Nonempty V] {G : SimpleGraph V}
   classical
   let _ : Fintype G.ConnectedComponent := Fintype.ofFinite _
   let e : V ≃ (Σ C : G.ConnectedComponent, C.supp) :=
-    { toFun := fun v => ⟨G.connectedComponentMk v, ⟨v, rfl⟩⟩
-      invFun := fun x => x.2.val
-      left_inv := fun _ => rfl
-      right_inv := by
-        rintro ⟨C, v, hv⟩
-        change G.connectedComponentMk v = C at hv
-        subst C
-        rfl }
+    (Equiv.sigmaFiberEquiv G.connectedComponentMk).symm
   have hcomp (C : G.ConnectedComponent) :
       3 * (∑ v : C.supp, G.degree v.val) < 10 * Fintype.card C.supp := by
     have hdeg (v : C.supp) : (G.induce C.supp).degree v = G.degree v.val :=

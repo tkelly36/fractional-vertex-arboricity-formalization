@@ -1,0 +1,130 @@
+# Trellis public tablet viewer build information
+generated_at = "2026-12-11T21:05:39.200957+00:00"
+
+[source]
+repo_path = "/home/tkelly36/trellis/publication/fractional-vertex-arboricity/repository"
+github_base = "https://github.com/tkelly36/fractional-vertex-arboricity-formalization/blob/master"
+git_remote = "https://github.com/tkelly36/fractional-vertex-arboricity-formalization.git"
+git_branch = "master"
+git_commit = "5b7d1fd273a7577e3a6de391e6b288fb3fde3b13"
+git_dirty = false
+
+[trellis]
+repo_path = "/home/tkelly36/src/trellis"
+git_commit = "b605705ac6f3cb19b45cee2c7a0582e7a4aa80f4"
+git_dirty = false
+exporter_sha256 = "c8090892ac2ac7182bb480c249ae2ac3dd1768d3444bb40569c910c506773975"
+semantic_fingerprint_script_sha256 = "77ec8dccda0f37e458430194505cd55c9b91590d9113e2b292269c1d41a82ff4"
+
+[lean]
+toolchain = "leanprover/lean4:v4.33.0"
+lean_version = "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
+lake_version = "Lake version 5.0.0-src+d8b1897 (Lean version 4.33.0)"
+lake_manifest_sha256 = "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1"
+lakefile_sha256 = "bcd0b340535b7946ac4a8111b2ad9210137383d48ea0040127eedb0b7433817e"
+
+[axioms]
+probe_description = "The public tablet root module `Tablet` was imported, then `#print axioms` was run for each paper target declaration exported by that root tablet."
+default_allowed_axioms = ["propext", "funext", "Classical.choice", "Quot.sound"]
+approved_axioms_path = "APPROVED_AXIOMS.json"
+approved_axioms_file_present = true
+approved_axioms_empty = true
+project_global_approved_axioms = []
+allowed_axioms = ["Classical.choice", "Quot.sound", "funext", "propext"]
+
+[[lean.packages]]
+name = "mathlib"
+scope = ""
+url = "https://github.com/leanprover-community/mathlib4"
+rev = "db584cd6d46c92f209a44c0f1c829460d327499d"
+input_rev = "db584cd6d46c92f209a44c0f1c829460d327499d"
+manifest_file = "lake-manifest.json"
+config_file = "lakefile.lean"
+inherited = false
+
+[[lean.packages]]
+name = "plausible"
+scope = "leanprover-community"
+url = "https://github.com/leanprover-community/plausible"
+rev = "b7eb3304aeae834b12dda98993a37f6a41f6f0bb"
+input_rev = "main"
+manifest_file = "lake-manifest.json"
+config_file = "lakefile.toml"
+inherited = true
+
+[[lean.packages]]
+name = "LeanSearchClient"
+scope = "leanprover-community"
+url = "https://github.com/leanprover-community/LeanSearchClient"
+rev = "5f4d51b81cbd3f6b32b156bfad9056621a040404"
+input_rev = "main"
+manifest_file = "lake-manifest.json"
+config_file = "lakefile.toml"
+inherited = true
+
+[[lean.packages]]
+name = "importGraph"
+scope = "leanprover-community"
+url = "https://github.com/leanprover-community/import-graph"
+rev = "16f02aa7642864af59f1ff0e384a015994db9118"
+input_rev = "main"
+manifest_file = "lake-manifest.json"
+config_file = "lakefile.toml"
+inherited = true
+
+[[lean.packages]]
+name = "proofwidgets"
+scope = "leanprover-community"
+url = "https://github.com/leanprover-community/ProofWidgets4"
+rev = "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957"
+input_rev = "main"
+manifest_file = "lake-manifest.json"
+config_file = "lakefile.lean"
+inherited = true
+
+[[lean.packages]]
+name = "aesop"
+scope = "leanprover-community"
+url = "https://github.com/leanprover-community/aesop"
+rev = "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e"
+input_rev = "master"
+manifest_file = "lake-manifest.json"
+config_file = "lakefile.toml"
+inherited = true
+
+[[lean.packages]]
+name = "Qq"
+scope = "leanprover-community"
+url = "https://github.com/leanprover-community/quote4"
+rev = "92c15be17b7caf78c2ad767ec40f89052d908d81"
+input_rev = "master"
+manifest_file = "lake-manifest.json"
+config_file = "lakefile.toml"
+inherited = true
+
+[[lean.packages]]
+name = "batteries"
+scope = "leanprover-community"
+url = "https://github.com/leanprover-community/batteries"
+rev = "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d"
+input_rev = "main"
+manifest_file = "lake-manifest.json"
+config_file = "lakefile.toml"
+inherited = true
+
+[[lean.packages]]
+name = "Cli"
+scope = "leanprover"
+url = "https://github.com/leanprover/lean4-cli"
+rev = "6130a47896ce867c6a4a55373441e59e565bad0f"
+input_rev = "v4.33.0"
+manifest_file = "lake-manifest.json"
+config_file = "lakefile.toml"
+inherited = true
+
+[[axioms.print_axioms]]
+declaration = "MainTheorem"
+returncode = 0
+timed_out = false
+stdout = "'MainTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]"
+stderr = ""

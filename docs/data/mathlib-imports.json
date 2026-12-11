@@ -1,0 +1,616 @@
+{
+  "description": "For each node, direct Mathlib.* imports appearing in the node's recursive Tablet.* import closure. Mathlib's own transitive imports are not expanded.",
+  "generated_at": "2026-12-11T21:05:39.133025+00:00",
+  "kind": "tablet_recursive_mathlib_imports",
+  "nodes": {
+    "ArmNormalization": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "ChargeConservation": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "CornerAvoidingFrame": [
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "Discharging": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "DrawingEdgePorts": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "DrawingVertexClearance": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "EffectiveDegree": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "FaceOrbitGirth": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.GroupTheory.Perm.Cycle.Factors",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "FinalCharge": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "FirstReturnContourLists": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.GroupTheory.Perm.Cycle.Factors",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "ForestPackets": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "ForestStripSeparateMarks": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.GroupTheory.Perm.Cycle.Factors",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "FractionalArborization": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "FractionalVertexArboricity": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "FundamentalPolygonParity": [
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Analysis.Normed.Module.FiniteDimension",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.GroupTheory.Perm.Cycle.Basic",
+      "Mathlib.GroupTheory.Perm.Fin",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "InducedPlanarGirth": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "LightPathConfiguration": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "LightVertex": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "MainTheorem": [
+      "Mathlib.Analysis.Convex.Between",
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Analysis.Convex.Topology",
+      "Mathlib.Analysis.Convex.Visible",
+      "Mathlib.Analysis.Normed.Module.Convex",
+      "Mathlib.Analysis.Normed.Module.FiniteDimension",
+      "Mathlib.Analysis.Normed.Module.HahnBanach",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.Data.Fin.Tuple.Basic",
+      "Mathlib.Data.Finset.Sort",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.GroupTheory.Perm.Cycle.Basic",
+      "Mathlib.GroupTheory.Perm.Cycle.Factors",
+      "Mathlib.GroupTheory.Perm.Cycle.Type",
+      "Mathlib.GroupTheory.Perm.Fin",
+      "Mathlib.Logic.Equiv.Fin.Rotate",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+      "Mathlib.Order.Interval.Finset.Fin",
+      "Mathlib.Tactic.NormNum",
+      "Mathlib.Topology.Connected.Clopen",
+      "Mathlib.Topology.Connected.TotallyDisconnected",
+      "Mathlib.Topology.MetricSpace.Thickening",
+      "Mathlib.Topology.Order.OrderClosed"
+    ],
+    "MarkedIntervalCoversPiece": [
+      "Mathlib.Analysis.Convex.Between",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "MinimalPacketObstruction": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "NonbacktrackingWalkGirth": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "OffshootAllocate": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "OffshootMask": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "OrientedBoundarySplice": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.GroupTheory.Perm.Cycle.Type",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "OrientedContourDartCycles": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.GroupTheory.Perm.Cycle.Factors",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "OrientedSquareContacts": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "PacketCritical": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "PacketMass": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "PacketMinDegree": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "PacketRealization": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "PacketRestriction": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "PacketTrim": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "PathCoverage": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "PathDemand": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "PathGluing": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "PathJointLists": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "PathReduction": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "PathUnitAllocation": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "PlanarFaceBound": [
+      "Mathlib.Analysis.Convex.Between",
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Analysis.Convex.Topology",
+      "Mathlib.Analysis.Convex.Visible",
+      "Mathlib.Analysis.Normed.Module.Convex",
+      "Mathlib.Analysis.Normed.Module.FiniteDimension",
+      "Mathlib.Analysis.Normed.Module.HahnBanach",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.Data.Fin.Tuple.Basic",
+      "Mathlib.Data.Finset.Sort",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.GroupTheory.Perm.Cycle.Basic",
+      "Mathlib.GroupTheory.Perm.Cycle.Factors",
+      "Mathlib.GroupTheory.Perm.Cycle.Type",
+      "Mathlib.GroupTheory.Perm.Fin",
+      "Mathlib.Logic.Equiv.Fin.Rotate",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+      "Mathlib.Order.Interval.Finset.Fin",
+      "Mathlib.Topology.Connected.Clopen",
+      "Mathlib.Topology.Connected.TotallyDisconnected",
+      "Mathlib.Topology.MetricSpace.Thickening",
+      "Mathlib.Topology.Order.OrderClosed"
+    ],
+    "PlanarSparse": [
+      "Mathlib.Analysis.Convex.Between",
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Analysis.Convex.Topology",
+      "Mathlib.Analysis.Convex.Visible",
+      "Mathlib.Analysis.Normed.Module.Convex",
+      "Mathlib.Analysis.Normed.Module.FiniteDimension",
+      "Mathlib.Analysis.Normed.Module.HahnBanach",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.Data.Fin.Tuple.Basic",
+      "Mathlib.Data.Finset.Sort",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.GroupTheory.Perm.Cycle.Basic",
+      "Mathlib.GroupTheory.Perm.Cycle.Factors",
+      "Mathlib.GroupTheory.Perm.Cycle.Type",
+      "Mathlib.GroupTheory.Perm.Fin",
+      "Mathlib.Logic.Equiv.Fin.Rotate",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+      "Mathlib.Order.Interval.Finset.Fin",
+      "Mathlib.Topology.Connected.Clopen",
+      "Mathlib.Topology.Connected.TotallyDisconnected",
+      "Mathlib.Topology.MetricSpace.Thickening",
+      "Mathlib.Topology.Order.OrderClosed"
+    ],
+    "PlaneDrawable": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "PlaneDrawingRouting": [
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Analysis.Normed.Module.Convex",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+      "Mathlib.Topology.Connected.Clopen"
+    ],
+    "PolygonalCoreCorridors": [
+      "Mathlib.Analysis.Normed.Module.Convex",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+      "Mathlib.Topology.Connected.Clopen"
+    ],
+    "PolygonalEdgeRouting": [
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "PolygonalEulerRotation": [
+      "Mathlib.Analysis.Convex.Between",
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Analysis.Convex.Topology",
+      "Mathlib.Analysis.Convex.Visible",
+      "Mathlib.Analysis.Normed.Module.Convex",
+      "Mathlib.Analysis.Normed.Module.FiniteDimension",
+      "Mathlib.Analysis.Normed.Module.HahnBanach",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.Data.Fin.Tuple.Basic",
+      "Mathlib.Data.Finset.Sort",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.GroupTheory.Perm.Cycle.Basic",
+      "Mathlib.GroupTheory.Perm.Cycle.Factors",
+      "Mathlib.GroupTheory.Perm.Cycle.Type",
+      "Mathlib.GroupTheory.Perm.Fin",
+      "Mathlib.Logic.Equiv.Fin.Rotate",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+      "Mathlib.Order.Interval.Finset.Fin",
+      "Mathlib.Topology.Connected.TotallyDisconnected",
+      "Mathlib.Topology.MetricSpace.Thickening",
+      "Mathlib.Topology.Order.OrderClosed"
+    ],
+    "PolygonalRayCrossingParity": [
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Analysis.Normed.Module.FiniteDimension",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.GroupTheory.Perm.Cycle.Basic",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "Preamble": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "RoutedChainClipping": [
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Analysis.Convex.Visible",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "RoutedSubdivisionGeometry": [
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Analysis.Normed.Module.Convex",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "RoutedSubdivisionGraph": [
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.Data.Fin.Tuple.Basic",
+      "Mathlib.Data.Fintype.BigOperators",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "SegmentArrangementMarks": [
+      "Mathlib.Analysis.Convex.Topology",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "SegmentArrangementSubdivision": [
+      "Mathlib.Analysis.Convex.Between",
+      "Mathlib.Analysis.Convex.Topology",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "SegmentChainFirstContact": [
+      "Mathlib.Analysis.Convex.Visible",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "SimplePolygonalChainExtraction": [
+      "Mathlib.Analysis.Convex.Between",
+      "Mathlib.Analysis.Convex.Topology",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "SimpleSquarePerimeter": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+      "Mathlib.Topology.Order.OrderClosed"
+    ],
+    "SquareBoundaryPoint": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "SquareMarkRotation": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.Data.Finset.Sort",
+      "Mathlib.GroupTheory.Perm.Cycle.Factors",
+      "Mathlib.Logic.Equiv.Fin.Rotate",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "SquarePerimeterGaps": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+      "Mathlib.Order.Interval.Finset.Fin"
+    ],
+    "SquareStripChart": [
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Analysis.Normed.Module.HahnBanach",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "StarConfiguration": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "StarCoverage": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "StarDemand": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "StarGluing": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "StarLists": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "StarReduction": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "StarUnitAllocation": [
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "StraightDrawingDisjointStrips": [
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Analysis.Normed.Module.HahnBanach",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+      "Mathlib.Topology.MetricSpace.Thickening"
+    ],
+    "StraightDrawingEulerRotation": [
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Analysis.Normed.Module.Convex",
+      "Mathlib.Analysis.Normed.Module.FiniteDimension",
+      "Mathlib.Analysis.Normed.Module.HahnBanach",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.Data.Finset.Sort",
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.GroupTheory.Perm.Cycle.Basic",
+      "Mathlib.GroupTheory.Perm.Cycle.Factors",
+      "Mathlib.GroupTheory.Perm.Cycle.Type",
+      "Mathlib.GroupTheory.Perm.Fin",
+      "Mathlib.Logic.Equiv.Fin.Rotate",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+      "Mathlib.Order.Interval.Finset.Fin",
+      "Mathlib.Topology.Connected.TotallyDisconnected",
+      "Mathlib.Topology.MetricSpace.Thickening",
+      "Mathlib.Topology.Order.OrderClosed"
+    ],
+    "StraightDrawingSquareContacts": [
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Analysis.Normed.Module.Convex",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "StraightStripSkeletonClearance": [
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "StripInsertionParity": [
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Analysis.Normed.Module.FiniteDimension",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.Data.ZMod.Basic",
+      "Mathlib.GroupTheory.Perm.Cycle.Basic",
+      "Mathlib.GroupTheory.Perm.Fin",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+      "Mathlib.Topology.Connected.TotallyDisconnected"
+    ],
+    "StripMarkSuccessor": [
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "SubdivisionContourTrace": [
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.GroupTheory.Perm.Cycle.Factors",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ],
+    "SubdivisionPiece": [
+      "Mathlib.Analysis.Convex.Segment",
+      "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+      "Mathlib.Combinatorics.SimpleGraph.DegreeSum",
+      "Mathlib.Combinatorics.SimpleGraph.Girth",
+      "Mathlib.MeasureTheory.Measure.Lebesgue.Basic"
+    ]
+  },
+  "schema_version": 1,
+  "source_repo": "/home/tkelly36/trellis/publication/fractional-vertex-arboricity/repository"
+}

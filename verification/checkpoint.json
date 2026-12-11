@@ -1,0 +1,950 @@
+{
+  "cycle": 47,
+  "phase": "Complete",
+  "gate_kind": "None",
+  "active_node": null,
+  "committed": {
+    "present_nodes": [
+      "ArmNormalization",
+      "ChargeConservation",
+      "CornerAvoidingFrame",
+      "Discharging",
+      "DrawingEdgePorts",
+      "DrawingVertexClearance",
+      "EffectiveDegree",
+      "FaceOrbitGirth",
+      "FinalCharge",
+      "FirstReturnContourLists",
+      "ForestPackets",
+      "ForestStripSeparateMarks",
+      "FractionalArborization",
+      "FractionalVertexArboricity",
+      "FundamentalPolygonParity",
+      "InducedPlanarGirth",
+      "LightPathConfiguration",
+      "LightVertex",
+      "MainTheorem",
+      "MarkedIntervalCoversPiece",
+      "MinimalPacketObstruction",
+      "NonbacktrackingWalkGirth",
+      "OffshootAllocate",
+      "OffshootMask",
+      "OrientedBoundarySplice",
+      "OrientedContourDartCycles",
+      "OrientedSquareContacts",
+      "PacketCritical",
+      "PacketMass",
+      "PacketMinDegree",
+      "PacketRealization",
+      "PacketRestriction",
+      "PacketTrim",
+      "PathCoverage",
+      "PathDemand",
+      "PathGluing",
+      "PathJointLists",
+      "PathReduction",
+      "PathUnitAllocation",
+      "PlanarFaceBound",
+      "PlanarSparse",
+      "PlaneDrawable",
+      "PlaneDrawingRouting",
+      "PolygonalCoreCorridors",
+      "PolygonalEdgeRouting",
+      "PolygonalEulerRotation",
+      "PolygonalRayCrossingParity",
+      "Preamble",
+      "RoutedChainClipping",
+      "RoutedSubdivisionGeometry",
+      "RoutedSubdivisionGraph",
+      "SegmentArrangementMarks",
+      "SegmentArrangementSubdivision",
+      "SegmentChainFirstContact",
+      "SimplePolygonalChainExtraction",
+      "SimpleSquarePerimeter",
+      "SquareBoundaryPoint",
+      "SquareMarkRotation",
+      "SquarePerimeterGaps",
+      "SquareStripChart",
+      "StarConfiguration",
+      "StarCoverage",
+      "StarDemand",
+      "StarGluing",
+      "StarLists",
+      "StarReduction",
+      "StarUnitAllocation",
+      "StraightDrawingDisjointStrips",
+      "StraightDrawingEulerRotation",
+      "StraightDrawingSquareContacts",
+      "StraightStripSkeletonClearance",
+      "StripInsertionParity",
+      "StripMarkSuccessor",
+      "SubdivisionContourTrace",
+      "SubdivisionPiece"
+    ],
+    "open_nodes": [],
+    "coverage": {
+      "main-thm": [
+        "MainTheorem"
+      ]
+    },
+    "target_fingerprints": {
+      "ArmNormalization": "{\"own_tex\":\"afc3b1882110be6fc63e3f17ab26251a97aa43b161a2246be46d56e79d096cce\",\"lean_semantic_closure\":\"af238f201bc74413979e7071a715f8ac0f959dd34e70be7f25d9366003d3ad41\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "ChargeConservation": "{\"own_tex\":\"c46b62ee7ea6ff4a9f8c6aeabb31a2350058b5d75a682a3a3e43a35a3a111a1e\",\"lean_semantic_closure\":\"cb7b3b99491efb9061920cf73642364a6754bb957f6c692e65f9c890e4c5db50\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"FinalCharge\":\"fb9d2ce4b8e55ce90e9147a2ff6ebe1f470a7a15dc115924adab2e6c3a130742\",\"LightVertex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"FinalCharge\",\"LightVertex\"],\"preamble_tex\":\"\"}",
+      "CornerAvoidingFrame": "{\"own_tex\":\"a45d29406fe972bbb9978f21fd25579efa5521ee580d911c6df42ecc864d5dab\",\"lean_semantic_closure\":\"33afad2c427a39d6ba392d1da3eea43092db87bd4332914a9964d59c156c2a20\",\"preamble_tex\":\"\"}",
+      "Discharging": "{\"own_tex\":\"363867e4e153a48a7c103cb15e5c5a31a1f179108415bf8bae09e197fc6c629a\",\"lean_semantic_closure\":\"3c22455bcd1ff6e7836bfcb82936f639ea1d2163dcd2dccfea256716319f0a4c\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"LightVertex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"LightVertex\"],\"preamble_tex\":\"\"}",
+      "DrawingEdgePorts": "{\"own_tex\":\"02d0e0384c14632350bbcb4643884837a7bf9326311b1a834ecfca644b6f5a66\",\"lean_semantic_closure\":\"a0addd0f9a49f5d6b74c91d081d995c8111cca9bce0f2d890957bc3a42007097\",\"preamble_tex\":\"\"}",
+      "DrawingVertexClearance": "{\"own_tex\":\"30fbd99f2482175d20a17ec7934820f21d4dbec2f384ffdcb62c65bbf79e4808\",\"lean_semantic_closure\":\"6f0e6bade49be440e5bb0a9662c695945ca879d08a68e2e606606a5b7ff00758\",\"preamble_tex\":\"\"}",
+      "EffectiveDegree": "{\"own_tex\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"lean_semantic_closure\":\"34652e68431077f1e725e4c04510718a48b9dfaed7ead0b0f9127fcdd19fae3e\",\"preamble_tex\":\"\"}",
+      "FaceOrbitGirth": "{\"own_tex\":\"e850700fe14120c0cfc24f026f82cba4c430041087b3277935cdd68253de36c6\",\"lean_semantic_closure\":\"bf0c98cc80e1b0e9399d697c1c2bde846b952fc7ef6c557d229fc7f1570d4f35\",\"preamble_tex\":\"\"}",
+      "FinalCharge": "{\"own_tex\":\"fb9d2ce4b8e55ce90e9147a2ff6ebe1f470a7a15dc115924adab2e6c3a130742\",\"lean_semantic_closure\":\"e060aab9d40079c80bf299fa8d7bfc8bff460b0ac2650954489fee3093e1d28b\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"LightVertex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"LightVertex\"],\"preamble_tex\":\"\"}",
+      "FirstReturnContourLists": "{\"own_tex\":\"6feeb4ee2d19ff9672ab91f3d3392864a35d776507e1e2c553ddb2a07ce395aa\",\"lean_semantic_closure\":\"906291ea8e468a4adb3fd010acce2e43b2b14a68b248ea27f1910121089943e8\",\"preamble_tex\":\"\"}",
+      "ForestPackets": "{\"own_tex\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"lean_semantic_closure\":\"0c23a4658114b793ad790d469c8f433e23979f82a38b52fbeaaeaf195c360258\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "ForestStripSeparateMarks": "{\"own_tex\":\"3baa201d2a867d1ed27c6f219d2c8fd99e3af802d72faca28787a81c30cc2e15\",\"lean_semantic_closure\":\"4e6a9b0c23e28854cb9256124e82bb785943582867ebb457c0ba3d4f79edf5c6\",\"preamble_tex\":\"\"}",
+      "FractionalArborization": "{\"own_tex\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\",\"lean_semantic_closure\":\"9c4efcb167fb84e1f71545ea5f45ec729a6c6ea52936058bbf7415e46f6a986e\",\"preamble_tex\":\"\"}",
+      "FractionalVertexArboricity": "{\"own_tex\":\"f40c413478018e5c858f9b4711566886c284948932d00a49c748b960ea8df121\",\"lean_semantic_closure\":\"5cc127b3a955fb5078c7ee127f357e7ee06aac158cb0d1b0bb210d093ba1c402\",\"lean_relevant_definition_descendants\":{\"FractionalArborization\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\"},\"lean_relevant_dependencies\":[\"FractionalArborization\"],\"preamble_tex\":\"\"}",
+      "FundamentalPolygonParity": "{\"own_tex\":\"74f4862c0f5627b8a6cd05702d0991512de1fec9c66547ecfcdd58c11bf09b56\",\"lean_semantic_closure\":\"29eb542ece2ef961d08388e21e531cc79db9fde02c858eeb7bb0cbf21755bca4\",\"preamble_tex\":\"\"}",
+      "InducedPlanarGirth": "{\"own_tex\":\"f684a5a41fa1f51821e7ffc57cfeb51c229859af62ecf4e542e963575b5831c1\",\"lean_semantic_closure\":\"9390e6fa2ddf0ba994de6218317bc12bf031665139b0d79a5a2ca0cc3b93bb69\",\"lean_relevant_definition_descendants\":{\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\"},\"lean_relevant_dependencies\":[\"PlaneDrawable\"],\"preamble_tex\":\"\"}",
+      "LightPathConfiguration": "{\"own_tex\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"lean_semantic_closure\":\"440e85361ed9337fece8d4dabce7420c187a2499f5a96067c346c226318028ea\",\"preamble_tex\":\"\"}",
+      "LightVertex": "{\"own_tex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\",\"lean_semantic_closure\":\"b23a6cdb978ef8b6cc47cbf58e26bdff64bbff3442839a00e1dbce7dd2ea8a19\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\"],\"preamble_tex\":\"\"}",
+      "MainTheorem": "{\"own_tex\":\"eddd9a7f28b9400af610fd3a107263b68bbc3639ba927d0542897992cafbffd4\",\"lean_semantic_closure\":\"6ce0dcdae4f551ffbd3f3fedc3f5ab3ce26aebfa956823d61ca970c281f0b047\",\"lean_relevant_definition_descendants\":{\"FractionalArborization\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\",\"FractionalVertexArboricity\":\"f40c413478018e5c858f9b4711566886c284948932d00a49c748b960ea8df121\",\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\"},\"lean_relevant_dependencies\":[\"FractionalArborization\",\"FractionalVertexArboricity\",\"PlaneDrawable\"],\"preamble_tex\":\"\"}",
+      "MarkedIntervalCoversPiece": "{\"own_tex\":\"435f799cff2c304489f7c1b23b1d564a3eac8c64cfb0465941d3ba6aec1d199a\",\"lean_semantic_closure\":\"187eb2eb835c4b383c691015847622fae3a194d4aa10a8b4a09e0b62c0139bde\",\"preamble_tex\":\"\"}",
+      "MinimalPacketObstruction": "{\"own_tex\":\"d8a3f93a38ecf5c389255013746196981c36dc49d5b0ad9fc69259d8f7acb4fc\",\"lean_semantic_closure\":\"0447a84c5e6d60b8c93b3d97108320a17b58809fa161f021924600e151f84dc4\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "NonbacktrackingWalkGirth": "{\"own_tex\":\"83e621f0cda4b61d9c15ad9067d89545d332bef47df34a2aa5f74b1c6354e8b4\",\"lean_semantic_closure\":\"59ad2a3e04b5fccd68adf303537f5ae2e3a261edca851bf5eba269524d3e127e\",\"preamble_tex\":\"\"}",
+      "OffshootAllocate": "{\"own_tex\":\"2b9b1fd231e8bae10396a98f03aadb27dc05dbf08d597f73161a1b1edbbbfa61\",\"lean_semantic_closure\":\"ab2eeef6a568eeb56fa3fc9d6f35e976bdcb814c0b4613afc331830f080cd45d\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"OffshootMask\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "OffshootMask": "{\"own_tex\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"lean_semantic_closure\":\"a146dfa618de2816b7805fb33a0ecd9c397557407308f7e0a23a1a90f0f07c62\",\"preamble_tex\":\"\"}",
+      "OrientedBoundarySplice": "{\"own_tex\":\"16e15c7938000d5f9c727e8c8097e56bd2b87545ab8a978a9e9fa548721cf393\",\"lean_semantic_closure\":\"5f5018a3e7907f96994a5199e74aa68a6921d3ce4363b04a03c76382ab10209c\",\"preamble_tex\":\"\"}",
+      "OrientedContourDartCycles": "{\"own_tex\":\"06d9a1374c575eb8734fd63c02dd4114e3402cf0e0361e02929f8b3f4a80f8a0\",\"lean_semantic_closure\":\"2fc02d0608d592df8715f391767213d808d501211b679a7fb048778a7cca9b5f\",\"preamble_tex\":\"\"}",
+      "OrientedSquareContacts": "{\"own_tex\":\"5d21936b8e2ed4343c9ac88d0738122abded2d91d0954971f19f1d00c4e0583d\",\"lean_semantic_closure\":\"62d9c35d01013888ec652ab412a7e4501db8a23715009359da472c7343269fa2\",\"lean_relevant_definition_descendants\":{\"SquareBoundaryPoint\":\"ff3a2f438e12e64e44ef7bc2774dcb5e6b4506ea75e1ed57bbec55241b97f2da\"},\"lean_relevant_dependencies\":[\"SquareBoundaryPoint\"],\"preamble_tex\":\"\"}",
+      "PacketCritical": "{\"own_tex\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"lean_semantic_closure\":\"12d26510e9f4041436b2c54c2afbcfcf155051290d9864ef3b5aeac2f796338d\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "PacketMass": "{\"own_tex\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"lean_semantic_closure\":\"dd98ef9903d7f01cf44c75322c19ddcebb27734f7bb01bdd38269779d69e94ab\",\"preamble_tex\":\"\"}",
+      "PacketMinDegree": "{\"own_tex\":\"56c60ab51febb6e592f47ea11adda80ef735a118a30806a8a8589c86f8e245e0\",\"lean_semantic_closure\":\"678ce764c8cff03b4a2b3733fea60ecda5bda11a749ae295bd677826660d472b\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "PacketRealization": "{\"own_tex\":\"ff9340c135fbd65b83613647e04b63d994365712afc74cbc28a177493457734f\",\"lean_semantic_closure\":\"c618e78dd9d52390d7cf9d2ce029cc144e04eb5ae491ae2fedc1baf12fb45c58\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"FractionalArborization\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"FractionalArborization\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "PacketRestriction": "{\"own_tex\":\"07b6c94c440775c81cfe52f4b5489e269df8725ed1a91a98de78e76ee4743524\",\"lean_semantic_closure\":\"4adab5ab343290729e1a9449dab67037c80690eb935bf8eb8a34e055f057efd4\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "PacketTrim": "{\"own_tex\":\"bb1399cb58cfb29ebec31b57c27664457410d33d7affede02f5cf7feec178592\",\"lean_semantic_closure\":\"54c60ff3d23d9c24cf05edfb72d07e2a52d54fc6a70d6e20f127c80703ce5c49\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "PathCoverage": "{\"own_tex\":\"f175208818b67c64c943adf987744c68b3e9354526dbb28b2f891b55f5de4fd7\",\"lean_semantic_closure\":\"bb3717795db0663bc952191cef01f04d3e7363552759e7ecf6dda0076a9b79f4\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"PathDemand\":\"37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926\"},\"lean_relevant_dependencies\":[\"PacketMass\",\"PathDemand\"],\"preamble_tex\":\"\"}",
+      "PathDemand": "{\"own_tex\":\"37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926\",\"lean_semantic_closure\":\"80773c5665dbb11e0578a131ff8f9c425a5872a7249f16cf5ab70db029bcdc0c\",\"preamble_tex\":\"\"}",
+      "PathGluing": "{\"own_tex\":\"17e9401f5ab262dcc3c51374b51f6c97ac55f12d4234612f567163a49a4ab83b\",\"lean_semantic_closure\":\"5c6730beba039c0162fe0d610a9d5218558dcc910bb0f9392b8e550f75f56fcc\",\"lean_relevant_definition_descendants\":{\"LightPathConfiguration\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\"},\"lean_relevant_dependencies\":[\"LightPathConfiguration\",\"OffshootMask\"],\"preamble_tex\":\"\"}",
+      "PathJointLists": "{\"own_tex\":\"f5ddf69675b0b7be5c234911929f66ff9f2d4ffc93e9ad714645292d08ad256c\",\"lean_semantic_closure\":\"f0ebb8c50c134be759ba0a415594418ea12bb74ebb0702144405f2bb00a12486\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"LightPathConfiguration\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"LightPathConfiguration\",\"OffshootMask\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "PathReduction": "{\"own_tex\":\"60a516bcd1ce88b7ed65a8f3248d92a4f3501a7be3521a966a7054e2493ea30e\",\"lean_semantic_closure\":\"d117bd4423a16c9c08f2ba85a67ddfd17d85b8b2ba3dcdd1483a473218c419cd\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"LightVertex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"ForestPackets\",\"LightVertex\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "PathUnitAllocation": "{\"own_tex\":\"866debfc85b654ed6552655d0363f51c8dcde7383a1df029307c979bb987129e\",\"lean_semantic_closure\":\"7aebf93fb6c9dd213ff53a2fdd5846c6cfd30e45fea7b5b8ebed52301de24563\",\"lean_relevant_definition_descendants\":{\"LightPathConfiguration\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"PathDemand\":\"37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926\"},\"lean_relevant_dependencies\":[\"LightPathConfiguration\",\"OffshootMask\",\"PacketMass\",\"PathDemand\"],\"preamble_tex\":\"\"}",
+      "PlanarFaceBound": "{\"own_tex\":\"f4117b5b6b89ef677aa04ea09fb7cda401a568d7729b1dc79a2b6d4ccb887ecb\",\"lean_semantic_closure\":\"81e0d8a77b701443b2deceef4b35525ba601fd9cfc25fbf9524f5028c24c8e67\",\"lean_relevant_definition_descendants\":{\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\"},\"lean_relevant_dependencies\":[\"PlaneDrawable\"],\"preamble_tex\":\"\"}",
+      "PlanarSparse": "{\"own_tex\":\"beedd9cdb60c897841615c7404f94b3b1d9c3a6d4fcac12c792fd5838890cd3c\",\"lean_semantic_closure\":\"c3802121c205982bf02426b59905f68e1a6325c23c23ac191b78f6bdcee675ad\",\"lean_relevant_definition_descendants\":{\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\"},\"lean_relevant_dependencies\":[\"PlaneDrawable\"],\"preamble_tex\":\"\"}",
+      "PlaneDrawable": "{\"own_tex\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\",\"lean_semantic_closure\":\"4ef5349ace81a55624764f132261d1a5ca1b4c301c74d11b543c936fc4c6e812\",\"preamble_tex\":\"\"}",
+      "PlaneDrawingRouting": "{\"own_tex\":\"53ad1ecd0227df8c814722dea4580380d0e651432ea14ad552cd8d112721d989\",\"lean_semantic_closure\":\"8e7110e67fbe8a962707b7d68b83e7a68d7060bac2d8857daf4e16f21c48d1d0\",\"lean_relevant_definition_descendants\":{\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\",\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\"},\"lean_relevant_dependencies\":[\"PlaneDrawable\",\"PolygonalEdgeRouting\"],\"preamble_tex\":\"\"}",
+      "PolygonalCoreCorridors": "{\"own_tex\":\"a9d8dd250d35d17b2d82ab0bc6a32efdb6e8bc15baedc69218900c35305f95a1\",\"lean_semantic_closure\":\"59985fc3e72c04bc50d2a61f0aa998a16d2d3f311b5cbe46a0d607eb1f2beaa0\",\"preamble_tex\":\"\"}",
+      "PolygonalEdgeRouting": "{\"own_tex\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\",\"lean_semantic_closure\":\"a83034e1214641094a5e117e10bc2af6cc1cbb01c0954dcdbf0fd2b55103857d\",\"preamble_tex\":\"\"}",
+      "PolygonalEulerRotation": "{\"own_tex\":\"12fb3e5b9a875a137b3ed185ff9d9af82fa8a9575795372b6d816c404fd514da\",\"lean_semantic_closure\":\"39274a60270d25f33b2213dac6e58e14e2231e225fc8a8b03c039bf1cf35e6ae\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\"],\"preamble_tex\":\"\"}",
+      "PolygonalRayCrossingParity": "{\"own_tex\":\"d93aa99fe6d30e86c7dda2f59f4c96a378179220d0b92f3ac83aeacccd3e7acc\",\"lean_semantic_closure\":\"5f943d15d173d48ec66fd58e2614eb7ff549e8117566e0156e902397e2515e20\",\"preamble_tex\":\"\"}",
+      "Preamble": "",
+      "RoutedChainClipping": "{\"own_tex\":\"07b192a158b3640110af40ff8b477e20a5c3becef6f2a4583b597a9a53c19e43\",\"lean_semantic_closure\":\"da428f8d05ad98ead5e26d62e18e066728123fdc7a022f07c3b20329b5e0bde9\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\"],\"preamble_tex\":\"\"}",
+      "RoutedSubdivisionGeometry": "{\"own_tex\":\"de2b1a7e971e7f4b09cdc0617aaac411b9e9cf4df4c05a07a1bef8ffead60d60\",\"lean_semantic_closure\":\"2c270a84123c7aaa4baeb87004192cb479d3f45f05a763390aeb967fdd744e50\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\",\"SubdivisionPiece\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\",\"SubdivisionPiece\"],\"preamble_tex\":\"\"}",
+      "RoutedSubdivisionGraph": "{\"own_tex\":\"ae83f8176f187b34fec560d45cc73634c8b14518aa48ddba2326587ff6ddc206\",\"lean_semantic_closure\":\"1611a1d04de9818c336f7176b0d401d911c8e13b12573ff4eefcbea13d08c1bc\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\",\"SubdivisionPiece\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\",\"SubdivisionPiece\"],\"preamble_tex\":\"\"}",
+      "SegmentArrangementMarks": "{\"own_tex\":\"b3ff9e714f89014ac3a723178dbb576ffc9bb94df88bb1a6cf03bf019822ec76\",\"lean_semantic_closure\":\"cf4e5ecf5ad9036ecfee8507c57e4c387e34d9382dbbbbe4d8845e5a184cb4ad\",\"preamble_tex\":\"\"}",
+      "SegmentArrangementSubdivision": "{\"own_tex\":\"d0fdad0fdf400159795130cd73471822bd15fb665453edc6d36de99c430ffbd1\",\"lean_semantic_closure\":\"65405d619eafd9441d6385efde8652d21630b5f64e1fa7f50aa03622c14369e0\",\"preamble_tex\":\"\"}",
+      "SegmentChainFirstContact": "{\"own_tex\":\"2c4f9bb85ae43640cd8f993ed4ea5cea1e849085ffd29f676477572a41e1eeb2\",\"lean_semantic_closure\":\"d3835352d9a58869eb21b5df309c7a4c0099a6e3971e9c7ab5c39a39f74be23c\",\"preamble_tex\":\"\"}",
+      "SimplePolygonalChainExtraction": "{\"own_tex\":\"2a9c7df875d4f66ff4c3af5cdc570085ed2834b2bcf569a4fab51edc4af16a38\",\"lean_semantic_closure\":\"8dc22654e2d7cea6bb6d6ce83ec49b53d7abc2e41803715670a9edc885f051e4\",\"preamble_tex\":\"\"}",
+      "SimpleSquarePerimeter": "{\"own_tex\":\"49b877f85c060394e0ec327074f8dc36e16c54491930bdce476e4a49d2af2776\",\"lean_semantic_closure\":\"8d4735cda439b68b972b005c328885ea77157e5b872a3e1ca1182bc6bae9b4e8\",\"lean_relevant_definition_descendants\":{\"SquareBoundaryPoint\":\"ff3a2f438e12e64e44ef7bc2774dcb5e6b4506ea75e1ed57bbec55241b97f2da\"},\"lean_relevant_dependencies\":[\"SquareBoundaryPoint\"],\"preamble_tex\":\"\"}",
+      "SquareBoundaryPoint": "{\"own_tex\":\"ff3a2f438e12e64e44ef7bc2774dcb5e6b4506ea75e1ed57bbec55241b97f2da\",\"lean_semantic_closure\":\"6295a5a371e36254d60b2657e96675df780b036f5de0f8bdf623cf4c87de4c1c\",\"preamble_tex\":\"\"}",
+      "SquareMarkRotation": "{\"own_tex\":\"f4832ff21c03222d751e1950ef2c2a1ded047099dca4e173225b23aa5ffd53ac\",\"lean_semantic_closure\":\"3aa43878d8bce387c2577ae3dfdb18d1ac3449b423861b649cc56d26f1dffe23\",\"preamble_tex\":\"\"}",
+      "SquarePerimeterGaps": "{\"own_tex\":\"9eecdb2985e1fe4c58d4c16f793425e708ae56ed3e60e3789ed8cb67f9ee2ae1\",\"lean_semantic_closure\":\"966d61dfeb756d0050e5bb8cc0cffa097b99cee9ff2defd1ecd3e17499cabea3\",\"preamble_tex\":\"\"}",
+      "SquareStripChart": "{\"own_tex\":\"8da349b7596789b18cb2a33e954a6da5889e12343e167166d3cf6387beaae55d\",\"lean_semantic_closure\":\"88a6fadaaf0c1f97bc02048f109192ee0504f6dcc02387e2d118f954d841d856\",\"preamble_tex\":\"\"}",
+      "StarConfiguration": "{\"own_tex\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\",\"lean_semantic_closure\":\"49ddbc7a005cd998397a518da33a281f36a849cae445c488148a516da96b8995\",\"preamble_tex\":\"\"}",
+      "StarCoverage": "{\"own_tex\":\"aef2032b739a0ef3fb88fe4535889f022238671ff4b6ee6b0742db745659176c\",\"lean_semantic_closure\":\"debb0e468f934e1ea824f40e02504895e41025a459314e6c8edf679605f82755\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"StarDemand\":\"fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93\"},\"lean_relevant_dependencies\":[\"PacketMass\",\"StarDemand\"],\"preamble_tex\":\"\"}",
+      "StarDemand": "{\"own_tex\":\"fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93\",\"lean_semantic_closure\":\"077f099b971a1d3d20df962d9befa815d1e6074507a9b9b468d295d042cf0684\",\"preamble_tex\":\"\"}",
+      "StarGluing": "{\"own_tex\":\"85bf997ccfc07b75d4d17822caf2731a89e125327d9b59a1c18a7b4f36a583fe\",\"lean_semantic_closure\":\"c2d25d7b70b300668772786ef6f0656d7e781d48653433d06666de3048f9d24e\",\"lean_relevant_definition_descendants\":{\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"StarConfiguration\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\"},\"lean_relevant_dependencies\":[\"OffshootMask\",\"StarConfiguration\"],\"preamble_tex\":\"\"}",
+      "StarLists": "{\"own_tex\":\"937dc2700384b61d3eb954e78b8274d70b2b28a7dca5fc42c22bc8a58c93d74e\",\"lean_semantic_closure\":\"e7438efba101eb77caa19a9b38d6c659caadf806292ec6d2103c0d7998e94685\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"StarConfiguration\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"OffshootMask\",\"PacketMass\",\"StarConfiguration\"],\"preamble_tex\":\"\"}",
+      "StarReduction": "{\"own_tex\":\"477ed4c058b89226b95ee6d849ef88fc3a2d55accf60b336366d30049a227204\",\"lean_semantic_closure\":\"75245bf7a4e4899de9b007b2b6abb88e9783771539a1f8a267492ba5300eeace\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"ForestPackets\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "StarUnitAllocation": "{\"own_tex\":\"55a0605ec8553b71869312dc9ef0e5f2650fdca94443669f67301a0becc6b87e\",\"lean_semantic_closure\":\"41aac6f46e08a49c0ba82d40504820e9c446871bc031515952bf3aa6b30c8151\",\"lean_relevant_definition_descendants\":{\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"StarConfiguration\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\",\"StarDemand\":\"fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93\"},\"lean_relevant_dependencies\":[\"OffshootMask\",\"PacketMass\",\"StarConfiguration\",\"StarDemand\"],\"preamble_tex\":\"\"}",
+      "StraightDrawingDisjointStrips": "{\"own_tex\":\"470c0f630248b761cbb8bb9289fbf7c741a6ea059db7f85391f6707b60c84f8c\",\"lean_semantic_closure\":\"1f1fb858a5ecb6902f61ff4fd357254ab739f0b75e1e4d41f41a93d75ccc8898\",\"preamble_tex\":\"\"}",
+      "StraightDrawingEulerRotation": "{\"own_tex\":\"a2fd74ffd74fe6f6a40b2df055de8899506135f48966f337c4ebd71189ce1315\",\"lean_semantic_closure\":\"3be07537ff93a68b0a76d3c17d2e4f4aa552b0e65838083c0d7e3a5bd7a03d5e\",\"preamble_tex\":\"\"}",
+      "StraightDrawingSquareContacts": "{\"own_tex\":\"753c0fbad7cff44bd33588326e637933c2c1b4d28299afd005496233d4addf04\",\"lean_semantic_closure\":\"1153f06620fd2496ddd9824c8123949ad936ad5ea5c569129c2434d33f78a650\",\"preamble_tex\":\"\"}",
+      "StraightStripSkeletonClearance": "{\"own_tex\":\"6f6bc346173f21d414204359bf7ed022176a198aaee350155c2965c156a2399e\",\"lean_semantic_closure\":\"78b859cc9820ffa7e10086ca2917df2ee8ada15cabee9f00f2ee45a0b17bc9c4\",\"preamble_tex\":\"\"}",
+      "StripInsertionParity": "{\"own_tex\":\"169ac299e3ed2baaf5129c453b7b793dfba5f0ff2fe803670fa0dc5b7e9eeafa\",\"lean_semantic_closure\":\"b65c0ad4db207135164b5fc343ef2aeb48cebb4b7f39043ddc48c74d906156e0\",\"preamble_tex\":\"\"}",
+      "StripMarkSuccessor": "{\"own_tex\":\"f656a9a8309a7ad345c032672cb7b44115505ec39d6a110973b111d20d6cf7c5\",\"lean_semantic_closure\":\"e8480b87f7a7e9d0aca3da85d8fda73e35cd6c0ba3719a56086abbf709bbb71e\",\"preamble_tex\":\"\"}",
+      "SubdivisionContourTrace": "{\"own_tex\":\"c96aaa39a421278471cad398bd8e0fcf6ccae4bd871fc5ca1610c4ff6282b978\",\"lean_semantic_closure\":\"2233c0b9082a37ea3cebc5b50fe33eb22bd9f054d2852f806b115470e47ea20f\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\",\"SubdivisionPiece\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\",\"SubdivisionPiece\"],\"preamble_tex\":\"\"}",
+      "SubdivisionPiece": "{\"own_tex\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\",\"lean_semantic_closure\":\"6b4ee59c0d56064877f03bfb453dba8eaf8539f8ad097ed507040df49b13ec1d\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\"],\"preamble_tex\":\"\"}"
+    },
+    "corr_current_fingerprints": {
+      "ArmNormalization": "{\"own_tex\":\"afc3b1882110be6fc63e3f17ab26251a97aa43b161a2246be46d56e79d096cce\",\"lean_semantic_closure\":\"af238f201bc74413979e7071a715f8ac0f959dd34e70be7f25d9366003d3ad41\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "ChargeConservation": "{\"own_tex\":\"c46b62ee7ea6ff4a9f8c6aeabb31a2350058b5d75a682a3a3e43a35a3a111a1e\",\"lean_semantic_closure\":\"cb7b3b99491efb9061920cf73642364a6754bb957f6c692e65f9c890e4c5db50\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"FinalCharge\":\"fb9d2ce4b8e55ce90e9147a2ff6ebe1f470a7a15dc115924adab2e6c3a130742\",\"LightVertex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"FinalCharge\",\"LightVertex\"],\"preamble_tex\":\"\"}",
+      "CornerAvoidingFrame": "{\"own_tex\":\"a45d29406fe972bbb9978f21fd25579efa5521ee580d911c6df42ecc864d5dab\",\"lean_semantic_closure\":\"33afad2c427a39d6ba392d1da3eea43092db87bd4332914a9964d59c156c2a20\",\"preamble_tex\":\"\"}",
+      "Discharging": "{\"own_tex\":\"363867e4e153a48a7c103cb15e5c5a31a1f179108415bf8bae09e197fc6c629a\",\"lean_semantic_closure\":\"3c22455bcd1ff6e7836bfcb82936f639ea1d2163dcd2dccfea256716319f0a4c\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"LightVertex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"LightVertex\"],\"preamble_tex\":\"\"}",
+      "DrawingEdgePorts": "{\"own_tex\":\"02d0e0384c14632350bbcb4643884837a7bf9326311b1a834ecfca644b6f5a66\",\"lean_semantic_closure\":\"a0addd0f9a49f5d6b74c91d081d995c8111cca9bce0f2d890957bc3a42007097\",\"preamble_tex\":\"\"}",
+      "DrawingVertexClearance": "{\"own_tex\":\"30fbd99f2482175d20a17ec7934820f21d4dbec2f384ffdcb62c65bbf79e4808\",\"lean_semantic_closure\":\"6f0e6bade49be440e5bb0a9662c695945ca879d08a68e2e606606a5b7ff00758\",\"preamble_tex\":\"\"}",
+      "EffectiveDegree": "{\"own_tex\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"lean_semantic_closure\":\"34652e68431077f1e725e4c04510718a48b9dfaed7ead0b0f9127fcdd19fae3e\",\"preamble_tex\":\"\"}",
+      "FaceOrbitGirth": "{\"own_tex\":\"e850700fe14120c0cfc24f026f82cba4c430041087b3277935cdd68253de36c6\",\"lean_semantic_closure\":\"bf0c98cc80e1b0e9399d697c1c2bde846b952fc7ef6c557d229fc7f1570d4f35\",\"preamble_tex\":\"\"}",
+      "FinalCharge": "{\"own_tex\":\"fb9d2ce4b8e55ce90e9147a2ff6ebe1f470a7a15dc115924adab2e6c3a130742\",\"lean_semantic_closure\":\"e060aab9d40079c80bf299fa8d7bfc8bff460b0ac2650954489fee3093e1d28b\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"LightVertex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"LightVertex\"],\"preamble_tex\":\"\"}",
+      "FirstReturnContourLists": "{\"own_tex\":\"6feeb4ee2d19ff9672ab91f3d3392864a35d776507e1e2c553ddb2a07ce395aa\",\"lean_semantic_closure\":\"906291ea8e468a4adb3fd010acce2e43b2b14a68b248ea27f1910121089943e8\",\"preamble_tex\":\"\"}",
+      "ForestPackets": "{\"own_tex\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"lean_semantic_closure\":\"0c23a4658114b793ad790d469c8f433e23979f82a38b52fbeaaeaf195c360258\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "ForestStripSeparateMarks": "{\"own_tex\":\"3baa201d2a867d1ed27c6f219d2c8fd99e3af802d72faca28787a81c30cc2e15\",\"lean_semantic_closure\":\"4e6a9b0c23e28854cb9256124e82bb785943582867ebb457c0ba3d4f79edf5c6\",\"preamble_tex\":\"\"}",
+      "FractionalArborization": "{\"own_tex\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\",\"lean_semantic_closure\":\"9c4efcb167fb84e1f71545ea5f45ec729a6c6ea52936058bbf7415e46f6a986e\",\"preamble_tex\":\"\"}",
+      "FractionalVertexArboricity": "{\"own_tex\":\"f40c413478018e5c858f9b4711566886c284948932d00a49c748b960ea8df121\",\"lean_semantic_closure\":\"5cc127b3a955fb5078c7ee127f357e7ee06aac158cb0d1b0bb210d093ba1c402\",\"lean_relevant_definition_descendants\":{\"FractionalArborization\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\"},\"lean_relevant_dependencies\":[\"FractionalArborization\"],\"preamble_tex\":\"\"}",
+      "FundamentalPolygonParity": "{\"own_tex\":\"74f4862c0f5627b8a6cd05702d0991512de1fec9c66547ecfcdd58c11bf09b56\",\"lean_semantic_closure\":\"29eb542ece2ef961d08388e21e531cc79db9fde02c858eeb7bb0cbf21755bca4\",\"preamble_tex\":\"\"}",
+      "InducedPlanarGirth": "{\"own_tex\":\"f684a5a41fa1f51821e7ffc57cfeb51c229859af62ecf4e542e963575b5831c1\",\"lean_semantic_closure\":\"9390e6fa2ddf0ba994de6218317bc12bf031665139b0d79a5a2ca0cc3b93bb69\",\"lean_relevant_definition_descendants\":{\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\"},\"lean_relevant_dependencies\":[\"PlaneDrawable\"],\"preamble_tex\":\"\"}",
+      "LightPathConfiguration": "{\"own_tex\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"lean_semantic_closure\":\"440e85361ed9337fece8d4dabce7420c187a2499f5a96067c346c226318028ea\",\"preamble_tex\":\"\"}",
+      "LightVertex": "{\"own_tex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\",\"lean_semantic_closure\":\"b23a6cdb978ef8b6cc47cbf58e26bdff64bbff3442839a00e1dbce7dd2ea8a19\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\"],\"preamble_tex\":\"\"}",
+      "MainTheorem": "{\"own_tex\":\"eddd9a7f28b9400af610fd3a107263b68bbc3639ba927d0542897992cafbffd4\",\"lean_semantic_closure\":\"6ce0dcdae4f551ffbd3f3fedc3f5ab3ce26aebfa956823d61ca970c281f0b047\",\"lean_relevant_definition_descendants\":{\"FractionalArborization\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\",\"FractionalVertexArboricity\":\"f40c413478018e5c858f9b4711566886c284948932d00a49c748b960ea8df121\",\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\"},\"lean_relevant_dependencies\":[\"FractionalArborization\",\"FractionalVertexArboricity\",\"PlaneDrawable\"],\"preamble_tex\":\"\"}",
+      "MarkedIntervalCoversPiece": "{\"own_tex\":\"435f799cff2c304489f7c1b23b1d564a3eac8c64cfb0465941d3ba6aec1d199a\",\"lean_semantic_closure\":\"187eb2eb835c4b383c691015847622fae3a194d4aa10a8b4a09e0b62c0139bde\",\"preamble_tex\":\"\"}",
+      "MinimalPacketObstruction": "{\"own_tex\":\"d8a3f93a38ecf5c389255013746196981c36dc49d5b0ad9fc69259d8f7acb4fc\",\"lean_semantic_closure\":\"0447a84c5e6d60b8c93b3d97108320a17b58809fa161f021924600e151f84dc4\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "NonbacktrackingWalkGirth": "{\"own_tex\":\"83e621f0cda4b61d9c15ad9067d89545d332bef47df34a2aa5f74b1c6354e8b4\",\"lean_semantic_closure\":\"59ad2a3e04b5fccd68adf303537f5ae2e3a261edca851bf5eba269524d3e127e\",\"preamble_tex\":\"\"}",
+      "OffshootAllocate": "{\"own_tex\":\"2b9b1fd231e8bae10396a98f03aadb27dc05dbf08d597f73161a1b1edbbbfa61\",\"lean_semantic_closure\":\"ab2eeef6a568eeb56fa3fc9d6f35e976bdcb814c0b4613afc331830f080cd45d\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"OffshootMask\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "OffshootMask": "{\"own_tex\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"lean_semantic_closure\":\"a146dfa618de2816b7805fb33a0ecd9c397557407308f7e0a23a1a90f0f07c62\",\"preamble_tex\":\"\"}",
+      "OrientedBoundarySplice": "{\"own_tex\":\"16e15c7938000d5f9c727e8c8097e56bd2b87545ab8a978a9e9fa548721cf393\",\"lean_semantic_closure\":\"5f5018a3e7907f96994a5199e74aa68a6921d3ce4363b04a03c76382ab10209c\",\"preamble_tex\":\"\"}",
+      "OrientedContourDartCycles": "{\"own_tex\":\"06d9a1374c575eb8734fd63c02dd4114e3402cf0e0361e02929f8b3f4a80f8a0\",\"lean_semantic_closure\":\"2fc02d0608d592df8715f391767213d808d501211b679a7fb048778a7cca9b5f\",\"preamble_tex\":\"\"}",
+      "OrientedSquareContacts": "{\"own_tex\":\"5d21936b8e2ed4343c9ac88d0738122abded2d91d0954971f19f1d00c4e0583d\",\"lean_semantic_closure\":\"62d9c35d01013888ec652ab412a7e4501db8a23715009359da472c7343269fa2\",\"lean_relevant_definition_descendants\":{\"SquareBoundaryPoint\":\"ff3a2f438e12e64e44ef7bc2774dcb5e6b4506ea75e1ed57bbec55241b97f2da\"},\"lean_relevant_dependencies\":[\"SquareBoundaryPoint\"],\"preamble_tex\":\"\"}",
+      "PacketCritical": "{\"own_tex\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"lean_semantic_closure\":\"12d26510e9f4041436b2c54c2afbcfcf155051290d9864ef3b5aeac2f796338d\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "PacketMass": "{\"own_tex\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"lean_semantic_closure\":\"dd98ef9903d7f01cf44c75322c19ddcebb27734f7bb01bdd38269779d69e94ab\",\"preamble_tex\":\"\"}",
+      "PacketMinDegree": "{\"own_tex\":\"56c60ab51febb6e592f47ea11adda80ef735a118a30806a8a8589c86f8e245e0\",\"lean_semantic_closure\":\"678ce764c8cff03b4a2b3733fea60ecda5bda11a749ae295bd677826660d472b\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "PacketRealization": "{\"own_tex\":\"ff9340c135fbd65b83613647e04b63d994365712afc74cbc28a177493457734f\",\"lean_semantic_closure\":\"c618e78dd9d52390d7cf9d2ce029cc144e04eb5ae491ae2fedc1baf12fb45c58\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"FractionalArborization\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"FractionalArborization\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "PacketRestriction": "{\"own_tex\":\"07b6c94c440775c81cfe52f4b5489e269df8725ed1a91a98de78e76ee4743524\",\"lean_semantic_closure\":\"4adab5ab343290729e1a9449dab67037c80690eb935bf8eb8a34e055f057efd4\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "PacketTrim": "{\"own_tex\":\"bb1399cb58cfb29ebec31b57c27664457410d33d7affede02f5cf7feec178592\",\"lean_semantic_closure\":\"54c60ff3d23d9c24cf05edfb72d07e2a52d54fc6a70d6e20f127c80703ce5c49\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "PathCoverage": "{\"own_tex\":\"f175208818b67c64c943adf987744c68b3e9354526dbb28b2f891b55f5de4fd7\",\"lean_semantic_closure\":\"bb3717795db0663bc952191cef01f04d3e7363552759e7ecf6dda0076a9b79f4\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"PathDemand\":\"37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926\"},\"lean_relevant_dependencies\":[\"PacketMass\",\"PathDemand\"],\"preamble_tex\":\"\"}",
+      "PathDemand": "{\"own_tex\":\"37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926\",\"lean_semantic_closure\":\"80773c5665dbb11e0578a131ff8f9c425a5872a7249f16cf5ab70db029bcdc0c\",\"preamble_tex\":\"\"}",
+      "PathGluing": "{\"own_tex\":\"17e9401f5ab262dcc3c51374b51f6c97ac55f12d4234612f567163a49a4ab83b\",\"lean_semantic_closure\":\"5c6730beba039c0162fe0d610a9d5218558dcc910bb0f9392b8e550f75f56fcc\",\"lean_relevant_definition_descendants\":{\"LightPathConfiguration\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\"},\"lean_relevant_dependencies\":[\"LightPathConfiguration\",\"OffshootMask\"],\"preamble_tex\":\"\"}",
+      "PathJointLists": "{\"own_tex\":\"f5ddf69675b0b7be5c234911929f66ff9f2d4ffc93e9ad714645292d08ad256c\",\"lean_semantic_closure\":\"f0ebb8c50c134be759ba0a415594418ea12bb74ebb0702144405f2bb00a12486\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"LightPathConfiguration\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"LightPathConfiguration\",\"OffshootMask\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "PathReduction": "{\"own_tex\":\"60a516bcd1ce88b7ed65a8f3248d92a4f3501a7be3521a966a7054e2493ea30e\",\"lean_semantic_closure\":\"d117bd4423a16c9c08f2ba85a67ddfd17d85b8b2ba3dcdd1483a473218c419cd\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"LightVertex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"ForestPackets\",\"LightVertex\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "PathUnitAllocation": "{\"own_tex\":\"866debfc85b654ed6552655d0363f51c8dcde7383a1df029307c979bb987129e\",\"lean_semantic_closure\":\"7aebf93fb6c9dd213ff53a2fdd5846c6cfd30e45fea7b5b8ebed52301de24563\",\"lean_relevant_definition_descendants\":{\"LightPathConfiguration\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"PathDemand\":\"37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926\"},\"lean_relevant_dependencies\":[\"LightPathConfiguration\",\"OffshootMask\",\"PacketMass\",\"PathDemand\"],\"preamble_tex\":\"\"}",
+      "PlanarFaceBound": "{\"own_tex\":\"f4117b5b6b89ef677aa04ea09fb7cda401a568d7729b1dc79a2b6d4ccb887ecb\",\"lean_semantic_closure\":\"81e0d8a77b701443b2deceef4b35525ba601fd9cfc25fbf9524f5028c24c8e67\",\"lean_relevant_definition_descendants\":{\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\"},\"lean_relevant_dependencies\":[\"PlaneDrawable\"],\"preamble_tex\":\"\"}",
+      "PlanarSparse": "{\"own_tex\":\"beedd9cdb60c897841615c7404f94b3b1d9c3a6d4fcac12c792fd5838890cd3c\",\"lean_semantic_closure\":\"c3802121c205982bf02426b59905f68e1a6325c23c23ac191b78f6bdcee675ad\",\"lean_relevant_definition_descendants\":{\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\"},\"lean_relevant_dependencies\":[\"PlaneDrawable\"],\"preamble_tex\":\"\"}",
+      "PlaneDrawable": "{\"own_tex\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\",\"lean_semantic_closure\":\"4ef5349ace81a55624764f132261d1a5ca1b4c301c74d11b543c936fc4c6e812\",\"preamble_tex\":\"\"}",
+      "PlaneDrawingRouting": "{\"own_tex\":\"53ad1ecd0227df8c814722dea4580380d0e651432ea14ad552cd8d112721d989\",\"lean_semantic_closure\":\"8e7110e67fbe8a962707b7d68b83e7a68d7060bac2d8857daf4e16f21c48d1d0\",\"lean_relevant_definition_descendants\":{\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\",\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\"},\"lean_relevant_dependencies\":[\"PlaneDrawable\",\"PolygonalEdgeRouting\"],\"preamble_tex\":\"\"}",
+      "PolygonalCoreCorridors": "{\"own_tex\":\"a9d8dd250d35d17b2d82ab0bc6a32efdb6e8bc15baedc69218900c35305f95a1\",\"lean_semantic_closure\":\"59985fc3e72c04bc50d2a61f0aa998a16d2d3f311b5cbe46a0d607eb1f2beaa0\",\"preamble_tex\":\"\"}",
+      "PolygonalEdgeRouting": "{\"own_tex\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\",\"lean_semantic_closure\":\"a83034e1214641094a5e117e10bc2af6cc1cbb01c0954dcdbf0fd2b55103857d\",\"preamble_tex\":\"\"}",
+      "PolygonalEulerRotation": "{\"own_tex\":\"12fb3e5b9a875a137b3ed185ff9d9af82fa8a9575795372b6d816c404fd514da\",\"lean_semantic_closure\":\"39274a60270d25f33b2213dac6e58e14e2231e225fc8a8b03c039bf1cf35e6ae\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\"],\"preamble_tex\":\"\"}",
+      "PolygonalRayCrossingParity": "{\"own_tex\":\"d93aa99fe6d30e86c7dda2f59f4c96a378179220d0b92f3ac83aeacccd3e7acc\",\"lean_semantic_closure\":\"5f943d15d173d48ec66fd58e2614eb7ff549e8117566e0156e902397e2515e20\",\"preamble_tex\":\"\"}",
+      "Preamble": "",
+      "RoutedChainClipping": "{\"own_tex\":\"07b192a158b3640110af40ff8b477e20a5c3becef6f2a4583b597a9a53c19e43\",\"lean_semantic_closure\":\"da428f8d05ad98ead5e26d62e18e066728123fdc7a022f07c3b20329b5e0bde9\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\"],\"preamble_tex\":\"\"}",
+      "RoutedSubdivisionGeometry": "{\"own_tex\":\"de2b1a7e971e7f4b09cdc0617aaac411b9e9cf4df4c05a07a1bef8ffead60d60\",\"lean_semantic_closure\":\"2c270a84123c7aaa4baeb87004192cb479d3f45f05a763390aeb967fdd744e50\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\",\"SubdivisionPiece\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\",\"SubdivisionPiece\"],\"preamble_tex\":\"\"}",
+      "RoutedSubdivisionGraph": "{\"own_tex\":\"ae83f8176f187b34fec560d45cc73634c8b14518aa48ddba2326587ff6ddc206\",\"lean_semantic_closure\":\"1611a1d04de9818c336f7176b0d401d911c8e13b12573ff4eefcbea13d08c1bc\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\",\"SubdivisionPiece\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\",\"SubdivisionPiece\"],\"preamble_tex\":\"\"}",
+      "SegmentArrangementMarks": "{\"own_tex\":\"b3ff9e714f89014ac3a723178dbb576ffc9bb94df88bb1a6cf03bf019822ec76\",\"lean_semantic_closure\":\"cf4e5ecf5ad9036ecfee8507c57e4c387e34d9382dbbbbe4d8845e5a184cb4ad\",\"preamble_tex\":\"\"}",
+      "SegmentArrangementSubdivision": "{\"own_tex\":\"d0fdad0fdf400159795130cd73471822bd15fb665453edc6d36de99c430ffbd1\",\"lean_semantic_closure\":\"65405d619eafd9441d6385efde8652d21630b5f64e1fa7f50aa03622c14369e0\",\"preamble_tex\":\"\"}",
+      "SegmentChainFirstContact": "{\"own_tex\":\"2c4f9bb85ae43640cd8f993ed4ea5cea1e849085ffd29f676477572a41e1eeb2\",\"lean_semantic_closure\":\"d3835352d9a58869eb21b5df309c7a4c0099a6e3971e9c7ab5c39a39f74be23c\",\"preamble_tex\":\"\"}",
+      "SimplePolygonalChainExtraction": "{\"own_tex\":\"2a9c7df875d4f66ff4c3af5cdc570085ed2834b2bcf569a4fab51edc4af16a38\",\"lean_semantic_closure\":\"8dc22654e2d7cea6bb6d6ce83ec49b53d7abc2e41803715670a9edc885f051e4\",\"preamble_tex\":\"\"}",
+      "SimpleSquarePerimeter": "{\"own_tex\":\"49b877f85c060394e0ec327074f8dc36e16c54491930bdce476e4a49d2af2776\",\"lean_semantic_closure\":\"8d4735cda439b68b972b005c328885ea77157e5b872a3e1ca1182bc6bae9b4e8\",\"lean_relevant_definition_descendants\":{\"SquareBoundaryPoint\":\"ff3a2f438e12e64e44ef7bc2774dcb5e6b4506ea75e1ed57bbec55241b97f2da\"},\"lean_relevant_dependencies\":[\"SquareBoundaryPoint\"],\"preamble_tex\":\"\"}",
+      "SquareBoundaryPoint": "{\"own_tex\":\"ff3a2f438e12e64e44ef7bc2774dcb5e6b4506ea75e1ed57bbec55241b97f2da\",\"lean_semantic_closure\":\"6295a5a371e36254d60b2657e96675df780b036f5de0f8bdf623cf4c87de4c1c\",\"preamble_tex\":\"\"}",
+      "SquareMarkRotation": "{\"own_tex\":\"f4832ff21c03222d751e1950ef2c2a1ded047099dca4e173225b23aa5ffd53ac\",\"lean_semantic_closure\":\"3aa43878d8bce387c2577ae3dfdb18d1ac3449b423861b649cc56d26f1dffe23\",\"preamble_tex\":\"\"}",
+      "SquarePerimeterGaps": "{\"own_tex\":\"9eecdb2985e1fe4c58d4c16f793425e708ae56ed3e60e3789ed8cb67f9ee2ae1\",\"lean_semantic_closure\":\"966d61dfeb756d0050e5bb8cc0cffa097b99cee9ff2defd1ecd3e17499cabea3\",\"preamble_tex\":\"\"}",
+      "SquareStripChart": "{\"own_tex\":\"8da349b7596789b18cb2a33e954a6da5889e12343e167166d3cf6387beaae55d\",\"lean_semantic_closure\":\"88a6fadaaf0c1f97bc02048f109192ee0504f6dcc02387e2d118f954d841d856\",\"preamble_tex\":\"\"}",
+      "StarConfiguration": "{\"own_tex\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\",\"lean_semantic_closure\":\"49ddbc7a005cd998397a518da33a281f36a849cae445c488148a516da96b8995\",\"preamble_tex\":\"\"}",
+      "StarCoverage": "{\"own_tex\":\"aef2032b739a0ef3fb88fe4535889f022238671ff4b6ee6b0742db745659176c\",\"lean_semantic_closure\":\"debb0e468f934e1ea824f40e02504895e41025a459314e6c8edf679605f82755\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"StarDemand\":\"fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93\"},\"lean_relevant_dependencies\":[\"PacketMass\",\"StarDemand\"],\"preamble_tex\":\"\"}",
+      "StarDemand": "{\"own_tex\":\"fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93\",\"lean_semantic_closure\":\"077f099b971a1d3d20df962d9befa815d1e6074507a9b9b468d295d042cf0684\",\"preamble_tex\":\"\"}",
+      "StarGluing": "{\"own_tex\":\"85bf997ccfc07b75d4d17822caf2731a89e125327d9b59a1c18a7b4f36a583fe\",\"lean_semantic_closure\":\"c2d25d7b70b300668772786ef6f0656d7e781d48653433d06666de3048f9d24e\",\"lean_relevant_definition_descendants\":{\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"StarConfiguration\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\"},\"lean_relevant_dependencies\":[\"OffshootMask\",\"StarConfiguration\"],\"preamble_tex\":\"\"}",
+      "StarLists": "{\"own_tex\":\"937dc2700384b61d3eb954e78b8274d70b2b28a7dca5fc42c22bc8a58c93d74e\",\"lean_semantic_closure\":\"e7438efba101eb77caa19a9b38d6c659caadf806292ec6d2103c0d7998e94685\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"StarConfiguration\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"OffshootMask\",\"PacketMass\",\"StarConfiguration\"],\"preamble_tex\":\"\"}",
+      "StarReduction": "{\"own_tex\":\"477ed4c058b89226b95ee6d849ef88fc3a2d55accf60b336366d30049a227204\",\"lean_semantic_closure\":\"75245bf7a4e4899de9b007b2b6abb88e9783771539a1f8a267492ba5300eeace\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"ForestPackets\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+      "StarUnitAllocation": "{\"own_tex\":\"55a0605ec8553b71869312dc9ef0e5f2650fdca94443669f67301a0becc6b87e\",\"lean_semantic_closure\":\"41aac6f46e08a49c0ba82d40504820e9c446871bc031515952bf3aa6b30c8151\",\"lean_relevant_definition_descendants\":{\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"StarConfiguration\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\",\"StarDemand\":\"fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93\"},\"lean_relevant_dependencies\":[\"OffshootMask\",\"PacketMass\",\"StarConfiguration\",\"StarDemand\"],\"preamble_tex\":\"\"}",
+      "StraightDrawingDisjointStrips": "{\"own_tex\":\"470c0f630248b761cbb8bb9289fbf7c741a6ea059db7f85391f6707b60c84f8c\",\"lean_semantic_closure\":\"1f1fb858a5ecb6902f61ff4fd357254ab739f0b75e1e4d41f41a93d75ccc8898\",\"preamble_tex\":\"\"}",
+      "StraightDrawingEulerRotation": "{\"own_tex\":\"a2fd74ffd74fe6f6a40b2df055de8899506135f48966f337c4ebd71189ce1315\",\"lean_semantic_closure\":\"3be07537ff93a68b0a76d3c17d2e4f4aa552b0e65838083c0d7e3a5bd7a03d5e\",\"preamble_tex\":\"\"}",
+      "StraightDrawingSquareContacts": "{\"own_tex\":\"753c0fbad7cff44bd33588326e637933c2c1b4d28299afd005496233d4addf04\",\"lean_semantic_closure\":\"1153f06620fd2496ddd9824c8123949ad936ad5ea5c569129c2434d33f78a650\",\"preamble_tex\":\"\"}",
+      "StraightStripSkeletonClearance": "{\"own_tex\":\"6f6bc346173f21d414204359bf7ed022176a198aaee350155c2965c156a2399e\",\"lean_semantic_closure\":\"78b859cc9820ffa7e10086ca2917df2ee8ada15cabee9f00f2ee45a0b17bc9c4\",\"preamble_tex\":\"\"}",
+      "StripInsertionParity": "{\"own_tex\":\"169ac299e3ed2baaf5129c453b7b793dfba5f0ff2fe803670fa0dc5b7e9eeafa\",\"lean_semantic_closure\":\"b65c0ad4db207135164b5fc343ef2aeb48cebb4b7f39043ddc48c74d906156e0\",\"preamble_tex\":\"\"}",
+      "StripMarkSuccessor": "{\"own_tex\":\"f656a9a8309a7ad345c032672cb7b44115505ec39d6a110973b111d20d6cf7c5\",\"lean_semantic_closure\":\"e8480b87f7a7e9d0aca3da85d8fda73e35cd6c0ba3719a56086abbf709bbb71e\",\"preamble_tex\":\"\"}",
+      "SubdivisionContourTrace": "{\"own_tex\":\"c96aaa39a421278471cad398bd8e0fcf6ccae4bd871fc5ca1610c4ff6282b978\",\"lean_semantic_closure\":\"2233c0b9082a37ea3cebc5b50fe33eb22bd9f054d2852f806b115470e47ea20f\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\",\"SubdivisionPiece\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\",\"SubdivisionPiece\"],\"preamble_tex\":\"\"}",
+      "SubdivisionPiece": "{\"own_tex\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\",\"lean_semantic_closure\":\"6b4ee59c0d56064877f03bfb453dba8eaf8539f8ad097ed507040df49b13ec1d\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\"],\"preamble_tex\":\"\"}"
+    },
+    "paper_current_fingerprints": {
+      "main-thm": "{\"target\":\"main-thm\",\"covering_nodes\":{\"MainTheorem\":\"d936c7957bada65f2c9be7d0117f34514ddf556515d65fb655f596f99e8ebe8c\"},\"lean_relevant_definition_descendants\":{\"FractionalArborization\":\"f2e4d00015a35c8a2492db7e004f51f13399cc00ac1e777ec943bcb2d60f5ef2\",\"FractionalVertexArboricity\":\"f5af47c34faa84f752b92b4acd1b083437552fb05e6de5388977b43ae4c630a3\",\"PlaneDrawable\":\"aa28fd20b0c10db9d4173576aada4afb2ac204740831e9ca5fb8c8b36162e26f\"},\"preamble_definition_hashes\":[]}"
+    },
+    "sound_current_fingerprints": {
+      "ArmNormalization": "sound-v2:58df96332337a25472f452376fcf20d7aa90dc799a5ea9616eb182310cd3b428",
+      "ChargeConservation": "sound-v2:33d6dfdb2d6ba9c154a162f227dbdf49a7e7025f24017202b6f92ce81a449f6b",
+      "CornerAvoidingFrame": "sound-v2:837c40f2967d035d5f6e4fac26be4dca8cafee83a7a076a1aedaa61167773429",
+      "Discharging": "sound-v2:9070aabccfd634298c3ee2227f43ac068177a46c58e2b721965751e73aff485b",
+      "DrawingEdgePorts": "sound-v2:eb154228eba26dba3b60e6e904ea7621260a5cdac1d33e9381992f64a64e12df",
+      "DrawingVertexClearance": "sound-v2:21c647120a0f7471dd402e88791a694c78ea6fa894df7dad2f159215088850d6",
+      "EffectiveDegree": "sound-v2:1c094d171f741418ffccef8d399a3a1741ea4655d786607c3e6b39f155e96669",
+      "FaceOrbitGirth": "sound-v2:b57db5585e18882abc5598682e2d8fe046a66c6d748a17fbc47f008da90fdf0d",
+      "FinalCharge": "sound-v2:ef0a5f0eb3d0c2864fb82351493548fa14f21749883706f1b5648d8875d7e78a",
+      "FirstReturnContourLists": "sound-v2:7c73badea519ac4d9260e62d77b59c876f82c482a583e1a44e9759e903b22555",
+      "ForestPackets": "sound-v2:d998f7894ddba45596668ae404837b5c41791cf638145572e595a91d1621aeda",
+      "ForestStripSeparateMarks": "sound-v2:0c5ca742aaf3acd455dcca01d5120261e65122650f7d4618d5740a9052428825",
+      "FractionalArborization": "sound-v2:53e994d9992a095be6f14d559a0528a4865e91ea885fdd6560cefcf2d34b0038",
+      "FractionalVertexArboricity": "sound-v2:21ff56721d06e69f21302be78a9d511073c69cee8df506b1087a2f9c88e696cf",
+      "FundamentalPolygonParity": "sound-v2:d5499ad91b58a72a94c51e8f3ded3c29f3729e64552893f3375a961ab0b15d19",
+      "InducedPlanarGirth": "sound-v2:caf51a93e9209a878f11e281277b993baa38b34451d6254e42631f2373f3102a",
+      "LightPathConfiguration": "sound-v2:83b68228358a07398b52decdeacca813444f28e8f4d9c0b44570bee3a865d6a7",
+      "LightVertex": "sound-v2:e59a40f49d547210631d472ecc96f8440a334ae6487eac35e01e9d35aa2cf5c8",
+      "MainTheorem": "sound-v2:578f485489dd7fa8a953ba25150911ad123b1d8120cb53661dad3413b6aa4fd2",
+      "MarkedIntervalCoversPiece": "sound-v2:31e2c9f4461dd9d99c61a56dceee2afe09bd2003735a7f173c04deb129d683b6",
+      "MinimalPacketObstruction": "sound-v2:c97f9f580abc6c764f794407f8641131e43506e85ed9e3c831446c7e924befe5",
+      "NonbacktrackingWalkGirth": "sound-v2:3b1a27e53a3ecfb5088f9f6cee902ec150b592d984663493521431646efe5cf3",
+      "OffshootAllocate": "sound-v2:359d893f1d68a941a96f77dc01a4f795a75d841ff10ea2776cc133b2f3631c83",
+      "OffshootMask": "sound-v2:7047449a7822a1bf6f7b3aa4a9e29630146aab0104d3c6d606a56d4c3c5f9307",
+      "OrientedBoundarySplice": "sound-v2:26825f7171e3e9caf4adda197d5739f2ac28fa637282c3e74595729ddf091982",
+      "OrientedContourDartCycles": "sound-v2:d8eaac6cfe7bcf996b9fe9a484f84bf4d43fdc555641db575dd3980056c54862",
+      "OrientedSquareContacts": "sound-v2:d213115f5eaf6956332df44b8fabbe3712169c9827d3643a3d75ac5e768659ad",
+      "PacketCritical": "sound-v2:4cc2b5ef74a6072c7d0edfe942e8e2788483d9ebcd471eed64fa1c1012662fc8",
+      "PacketMass": "sound-v2:5934a0bd48e3abfa434fee4377d38123185416625405b23ec2521a313db254ca",
+      "PacketMinDegree": "sound-v2:a780ec55105d6a92380dca349fda4f286e589a271c1e4cfb38ff4eb3fb1a5d49",
+      "PacketRealization": "sound-v2:3118eafdc2dc0b2e60ea96d91df8f115c40fb359b0bc40dc0c1c54526bc7de6f",
+      "PacketRestriction": "sound-v2:2eb41fe5ecf0b7e781cd7d0b2c39c41219f13b90d6f28c9b635be705bd46d796",
+      "PacketTrim": "sound-v2:f5533b85087d43c22b976d63f9341face2fb4589eae48b0940d1f602a7238f0b",
+      "PathCoverage": "sound-v2:9ee49c0761414b8ca9995c1a85f4199ba19058b90a4150f8cdae7ead8f987117",
+      "PathDemand": "sound-v2:9b1c12ce7c31b046e4285ac1c4046978b82c1471227f8babc01c1daf11dc2c16",
+      "PathGluing": "sound-v2:010c91b2632c3e79d62c09574e563ef0b66bf947ead04ec2d706a9c6ea2054c7",
+      "PathJointLists": "sound-v2:211fc8317e595d4a047de82d5a1f8a1d9526f2bac903beb500b13803df932056",
+      "PathReduction": "sound-v2:c6d42a4a58526d378f7684e2b74bb5123c0db58c6feb381d0485ad5d567655b6",
+      "PathUnitAllocation": "sound-v2:f988f9c7788e95b0fa5b545352fad6c0ffea2f774603f249ea5901fc676a3533",
+      "PlanarFaceBound": "sound-v2:598faf697f2790e64c4f16ba2c54f9f8274889ec4da5483044c4a5560ed1c519",
+      "PlanarSparse": "sound-v2:f78fbf53df3ec605221c2c6fbee9aa6437491c06a13099355a18b1ad105cb748",
+      "PlaneDrawable": "sound-v2:f255a7d5eae1ba54c985af5b6fcd5c674a9273f60639beb85627ccd824746d46",
+      "PlaneDrawingRouting": "sound-v2:87e5f9165903456a95cbc90128b90366aa0a133c022ea3bb01778a5824d7c136",
+      "PolygonalCoreCorridors": "sound-v2:036dc7de35b024b50783f8f9633018e0c5d031b9ac053cc80221fb54eb837cf7",
+      "PolygonalEdgeRouting": "sound-v2:d43ca2773fd2e1bdc33ae9bf2e0be7c40c59befaba7b3c37c6d9a38466d80401",
+      "PolygonalEulerRotation": "sound-v2:86d941de3d67fb1f5d9a7316f138ffbf8e1b5e5716ab3ee8950ed2f112690594",
+      "PolygonalRayCrossingParity": "sound-v2:daba30fad1b9b04e2bc58822699352ed6b6526829243c712ced4c799170fd532",
+      "RoutedChainClipping": "sound-v2:f1db132c89896f534e1f6cea8ee7931d8a90295dcdb2beef03a7ab6f91275b52",
+      "RoutedSubdivisionGeometry": "sound-v2:923cd70450ef7f37f3a1b03e8eae0d7f3c65cae356e65e57defa6e76819084c9",
+      "RoutedSubdivisionGraph": "sound-v2:441fd106d9b98115f17011de35c3bb3be8900c1d4d57a1581621992fc6cf52c7",
+      "SegmentArrangementMarks": "sound-v2:39a2b4ec0a2397b478206a800933a196bf9d3b3476d592cbc8e2fb138be48b4d",
+      "SegmentArrangementSubdivision": "sound-v2:aace163857a3b8a8d53f88ff61fb935cf5962441b7d0bc11475aa99696c0b97e",
+      "SegmentChainFirstContact": "sound-v2:72f86d0f9d6f2d3b04d58b33c39b561abe86759edfb588e3e0f2d2708ea7c21b",
+      "SimplePolygonalChainExtraction": "sound-v2:cf0e5629f344b52942416d58a9e196906433c1e864f96b193343876ae72f5eef",
+      "SimpleSquarePerimeter": "sound-v2:8f7d494cac25724cee52b5a1ab7198bd30a76e02d6d2603b19ad4daa882fc5fc",
+      "SquareBoundaryPoint": "sound-v2:ba16d3e42069413b93d13af9a3283aaeee427d9f6b8815e19c199d237e7f0ce9",
+      "SquareMarkRotation": "sound-v2:478fbd7d50a3d099bcf5b72c0f92718f6b669c865e8c2fd3e51ba97293dc6f88",
+      "SquarePerimeterGaps": "sound-v2:4e8e865638f40b79596f0a2054b2933841afc760029f1ed7887c8708411f423d",
+      "SquareStripChart": "sound-v2:725f15a1efd80779d0f731d332e99b578f518b9cdfcc159bbba56480b29a7d63",
+      "StarConfiguration": "sound-v2:e9372e1440ca3f4ad588c0ee62566b81e50f09dfa14fd8ac966b1b2864e173e1",
+      "StarCoverage": "sound-v2:91e0dc567536a27cbdea6d3a415fc4471074fe6568ad16a977005b619fc10e87",
+      "StarDemand": "sound-v2:762387208752f72b2770650aac8ed3c8ec7deec749919f0b55f1f0e70b939788",
+      "StarGluing": "sound-v2:19437843b43f47bc8042668b940718dd7f1454cf75e05d10419333821de04814",
+      "StarLists": "sound-v2:d0fabd9ce752599f8305431c64948dd1edc1a43f071a970a9e6384586d074f9c",
+      "StarReduction": "sound-v2:92ba0a0f2f52d006cfdb374c5ab32ffcc09e0825dad7e28612dccbbb434077dd",
+      "StarUnitAllocation": "sound-v2:d74c21fe20588c5609f4caaabfe02e130440fd98c0d75991e3c6d286d95b6ad8",
+      "StraightDrawingDisjointStrips": "sound-v2:05b81ff9a7b72b04510d6144ed3efe992d7bb0d58e7f29c6a1a4d3db742f707a",
+      "StraightDrawingEulerRotation": "sound-v2:594f8a063bc79aedb13fe9635e577edc94a7643cfcefb33cab65fd6faf1806b2",
+      "StraightDrawingSquareContacts": "sound-v2:66a1d3169082dadb4a55eff67eb320ca72ed39ce4e3830f7ea75f5bbec1b166a",
+      "StraightStripSkeletonClearance": "sound-v2:a0b86bc83591136a7dcf2db7e969e5b38d390e67b54e26af3dce9426bcd928e2",
+      "StripInsertionParity": "sound-v2:31d9dd652a070a09c1927834c747a4a0c7c131615e6bb019b6a00fa0fd4ca8d6",
+      "StripMarkSuccessor": "sound-v2:3581817ac471cd78340f06152dd413354f3b2d8dc5b06b7bd297db3ab6041c18",
+      "SubdivisionContourTrace": "sound-v2:494bdb9e69f539ac5da79ec5b3ff803c9bf093af2e9cc5a70a01bf9fb51cc47c",
+      "SubdivisionPiece": "sound-v2:aeb51e4ed2a34ac00d78511b5212b2bcbd5e6565197bcaf61bdcdb9160e4cdb5"
+    },
+    "deviation_current_fingerprints": {
+      "exact-packet-palette": "e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51",
+      "joint-endpoint-availability": "d400abc9ae203e8485b9d67af28fb08d3756bce4507c84792c47b35e47b387a2",
+      "offshoot-allocation-errata": "2a477832d3c9b8fc1ef85c0e55a1a1671542c9f241b3ccac5c764469860f3978"
+    },
+    "sound_current_fingerprint_parts": {
+      "ArmNormalization": {
+        "own_tex_hash": "dbbf53932e41d02ff7b2b054426d21dd804b646537c1b669860401e09b0fa893",
+        "dep_statement_hashes": {
+          "ForestPackets": "e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013",
+          "PacketMass": "a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6"
+        },
+        "combined_sound_fp": "sound-v2:58df96332337a25472f452376fcf20d7aa90dc799a5ea9616eb182310cd3b428"
+      },
+      "ChargeConservation": {
+        "own_tex_hash": "a8a028f9f7b0345aff897d730d0ddcb34f7514912182f1df0b9284af2cfd35a6",
+        "dep_statement_hashes": {
+          "FinalCharge": "fb9d2ce4b8e55ce90e9147a2ff6ebe1f470a7a15dc115924adab2e6c3a130742"
+        },
+        "combined_sound_fp": "sound-v2:33d6dfdb2d6ba9c154a162f227dbdf49a7e7025f24017202b6f92ce81a449f6b"
+      },
+      "CornerAvoidingFrame": {
+        "own_tex_hash": "659b90d190731e8e5133c317d90acbe93660b92782a8a97f44d4a77425d50628",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:837c40f2967d035d5f6e4fac26be4dca8cafee83a7a076a1aedaa61167773429"
+      },
+      "Discharging": {
+        "own_tex_hash": "723bcb0be8d8bfb07c67e0c7eff24d3e4cdce7bc0a24eda4e7105a5f3373f79d",
+        "dep_statement_hashes": {
+          "ChargeConservation": "c46b62ee7ea6ff4a9f8c6aeabb31a2350058b5d75a682a3a3e43a35a3a111a1e",
+          "EffectiveDegree": "17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2",
+          "FinalCharge": "fb9d2ce4b8e55ce90e9147a2ff6ebe1f470a7a15dc115924adab2e6c3a130742",
+          "LightVertex": "1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225"
+        },
+        "combined_sound_fp": "sound-v2:9070aabccfd634298c3ee2227f43ac068177a46c58e2b721965751e73aff485b"
+      },
+      "DrawingEdgePorts": {
+        "own_tex_hash": "d7e2ff5554c2be4dd036571a8f033cde0c084355164e3b13f1200798bd24465b",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:eb154228eba26dba3b60e6e904ea7621260a5cdac1d33e9381992f64a64e12df"
+      },
+      "DrawingVertexClearance": {
+        "own_tex_hash": "692d648118a49ca63496c5b575d4b7031d39cb90b61bd938794273a9449c5651",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:21c647120a0f7471dd402e88791a694c78ea6fa894df7dad2f159215088850d6"
+      },
+      "EffectiveDegree": {
+        "own_tex_hash": "ed2ffa359f7560d89fb688560204dcc93efe1b0b844265c58b80b8bca1bfbeed",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:1c094d171f741418ffccef8d399a3a1741ea4655d786607c3e6b39f155e96669"
+      },
+      "FaceOrbitGirth": {
+        "own_tex_hash": "18436aefff979b6b9f2149811e0c9b4122a98a21afcb1cd33d6cefeec7f3c9f0",
+        "dep_statement_hashes": {
+          "NonbacktrackingWalkGirth": "83e621f0cda4b61d9c15ad9067d89545d332bef47df34a2aa5f74b1c6354e8b4"
+        },
+        "combined_sound_fp": "sound-v2:b57db5585e18882abc5598682e2d8fe046a66c6d748a17fbc47f008da90fdf0d"
+      },
+      "FinalCharge": {
+        "own_tex_hash": "8165b291dad5319c66031c667447b610ce1032191bf342208f28c0d61f74bd9e",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:ef0a5f0eb3d0c2864fb82351493548fa14f21749883706f1b5648d8875d7e78a"
+      },
+      "FirstReturnContourLists": {
+        "own_tex_hash": "fe0fc7a7e1c6943e3e9033eb6786a6bc91bb01dd1c2db4b4337b966ff56aaceb",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:7c73badea519ac4d9260e62d77b59c876f82c482a583e1a44e9759e903b22555"
+      },
+      "ForestPackets": {
+        "own_tex_hash": "6bbc7eaa6fb8d3954a8751cef4384a1c297962af8dfea3864f30dd0314dd162e",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:d998f7894ddba45596668ae404837b5c41791cf638145572e595a91d1621aeda"
+      },
+      "ForestStripSeparateMarks": {
+        "own_tex_hash": "285aa3ec0863189d1ac7e577e175bfb994835c08913fb10aaafbf314ddfc8b64",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:0c5ca742aaf3acd455dcca01d5120261e65122650f7d4618d5740a9052428825"
+      },
+      "FractionalArborization": {
+        "own_tex_hash": "63b95b9d87bd07b5d06c0f532ed2174281eefc0c834ef86f3317f53986427ac9",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:53e994d9992a095be6f14d559a0528a4865e91ea885fdd6560cefcf2d34b0038"
+      },
+      "FractionalVertexArboricity": {
+        "own_tex_hash": "98f5a554fc84b91a6dde4bba9fa2c8d3648a4ef7c89e7bb8004669d1ebd37c6a",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:21ff56721d06e69f21302be78a9d511073c69cee8df506b1087a2f9c88e696cf"
+      },
+      "FundamentalPolygonParity": {
+        "own_tex_hash": "9038fc933ee98e8b681504d32f194c8d7960647283187d756d6eb5955a9997fb",
+        "dep_statement_hashes": {
+          "PolygonalRayCrossingParity": "d93aa99fe6d30e86c7dda2f59f4c96a378179220d0b92f3ac83aeacccd3e7acc"
+        },
+        "combined_sound_fp": "sound-v2:d5499ad91b58a72a94c51e8f3ded3c29f3729e64552893f3375a961ab0b15d19"
+      },
+      "InducedPlanarGirth": {
+        "own_tex_hash": "519671f355fd75e9c5a6bba7240025a8923e79ad8c0613b48e4b5c6d211bb435",
+        "dep_statement_hashes": {
+          "PlaneDrawable": "e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213"
+        },
+        "combined_sound_fp": "sound-v2:caf51a93e9209a878f11e281277b993baa38b34451d6254e42631f2373f3102a"
+      },
+      "LightPathConfiguration": {
+        "own_tex_hash": "d47f2e08c8deeb3293abd160e6fdd20dbc350824867470d4b129f8f27ffcfa1f",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:83b68228358a07398b52decdeacca813444f28e8f4d9c0b44570bee3a865d6a7"
+      },
+      "LightVertex": {
+        "own_tex_hash": "8e2f81d508bb7ea4e5ee24252b2b0e5eaa6118e5492cf0389b95a3c1ae77137d",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:e59a40f49d547210631d472ecc96f8440a334ae6487eac35e01e9d35aa2cf5c8"
+      },
+      "MainTheorem": {
+        "own_tex_hash": "c6e1f921a1c0a66e025c864f4e959e8cc45fd72ac50d0373d0762a3d5a5a409c",
+        "dep_statement_hashes": {
+          "Discharging": "363867e4e153a48a7c103cb15e5c5a31a1f179108415bf8bae09e197fc6c629a",
+          "EffectiveDegree": "17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2",
+          "FractionalArborization": "fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf",
+          "FractionalVertexArboricity": "f40c413478018e5c858f9b4711566886c284948932d00a49c748b960ea8df121",
+          "InducedPlanarGirth": "f684a5a41fa1f51821e7ffc57cfeb51c229859af62ecf4e542e963575b5831c1",
+          "MinimalPacketObstruction": "d8a3f93a38ecf5c389255013746196981c36dc49d5b0ad9fc69259d8f7acb4fc",
+          "PacketCritical": "9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948",
+          "PacketMinDegree": "56c60ab51febb6e592f47ea11adda80ef735a118a30806a8a8589c86f8e245e0",
+          "PacketRealization": "ff9340c135fbd65b83613647e04b63d994365712afc74cbc28a177493457734f",
+          "PathReduction": "60a516bcd1ce88b7ed65a8f3248d92a4f3501a7be3521a966a7054e2493ea30e",
+          "PlanarSparse": "beedd9cdb60c897841615c7404f94b3b1d9c3a6d4fcac12c792fd5838890cd3c",
+          "StarReduction": "477ed4c058b89226b95ee6d849ef88fc3a2d55accf60b336366d30049a227204"
+        },
+        "combined_sound_fp": "sound-v2:578f485489dd7fa8a953ba25150911ad123b1d8120cb53661dad3413b6aa4fd2"
+      },
+      "MarkedIntervalCoversPiece": {
+        "own_tex_hash": "756fc5c6a1a9c1356d8a779d501b764ef710203e6bd94fdd8caf21fd1fe3e65e",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:31e2c9f4461dd9d99c61a56dceee2afe09bd2003735a7f173c04deb129d683b6"
+      },
+      "MinimalPacketObstruction": {
+        "own_tex_hash": "87948c1014451da1e31be0fdaefe5301df2b807a12719560823b5d040e3083b3",
+        "dep_statement_hashes": {
+          "ForestPackets": "e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013",
+          "PacketCritical": "9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948"
+        },
+        "combined_sound_fp": "sound-v2:c97f9f580abc6c764f794407f8641131e43506e85ed9e3c831446c7e924befe5"
+      },
+      "NonbacktrackingWalkGirth": {
+        "own_tex_hash": "1a1394eb787745809709b8b75fc1dc8642eb75d66c7bd43ede599bf67438080b",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:3b1a27e53a3ecfb5088f9f6cee902ec150b592d984663493521431646efe5cf3"
+      },
+      "OffshootAllocate": {
+        "own_tex_hash": "b028304ede8a0b43f7b1f9c103637045736b3ac4383298b856126f077e922415",
+        "dep_statement_hashes": {
+          "OffshootMask": "cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a",
+          "PacketTrim": "bb1399cb58cfb29ebec31b57c27664457410d33d7affede02f5cf7feec178592"
+        },
+        "combined_sound_fp": "sound-v2:359d893f1d68a941a96f77dc01a4f795a75d841ff10ea2776cc133b2f3631c83"
+      },
+      "OffshootMask": {
+        "own_tex_hash": "27ee98b883cf7e1545c15e5a58812ed46fc09bdbea8ec1edf713f92623625b81",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:7047449a7822a1bf6f7b3aa4a9e29630146aab0104d3c6d606a56d4c3c5f9307"
+      },
+      "OrientedBoundarySplice": {
+        "own_tex_hash": "5c0422bcb3d78b540aee8e95f098b6cb085ce4e6b2a8c43a8d46da0fd078a927",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:26825f7171e3e9caf4adda197d5739f2ac28fa637282c3e74595729ddf091982"
+      },
+      "OrientedContourDartCycles": {
+        "own_tex_hash": "3a8fff51d6f5a0a9f5b8943f9454fbfcd2540d825c83211de1aae54d9b0b51ef",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:d8eaac6cfe7bcf996b9fe9a484f84bf4d43fdc555641db575dd3980056c54862"
+      },
+      "OrientedSquareContacts": {
+        "own_tex_hash": "12f475691443a62d3533b88baf4e9b4978dfd59ec6c4d98b441d362177ded88f",
+        "dep_statement_hashes": {
+          "SquareBoundaryPoint": "ff3a2f438e12e64e44ef7bc2774dcb5e6b4506ea75e1ed57bbec55241b97f2da"
+        },
+        "combined_sound_fp": "sound-v2:d213115f5eaf6956332df44b8fabbe3712169c9827d3643a3d75ac5e768659ad"
+      },
+      "PacketCritical": {
+        "own_tex_hash": "ea7942859fe2409bb73823245dd18c2187799a674449f5332f780054744dfe32",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:4cc2b5ef74a6072c7d0edfe942e8e2788483d9ebcd471eed64fa1c1012662fc8"
+      },
+      "PacketMass": {
+        "own_tex_hash": "ee55a6d5c5c49879e5b6573a0ac60430429dda0aebd567b97db8a172bcb9dab6",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:5934a0bd48e3abfa434fee4377d38123185416625405b23ec2521a313db254ca"
+      },
+      "PacketMinDegree": {
+        "own_tex_hash": "0b1dbf0c8ed78e0465f2bab0d88f9f8efd7fc33b54b0f8a06c2c1663477f1288",
+        "dep_statement_hashes": {
+          "PacketCritical": "9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948",
+          "PacketTrim": "bb1399cb58cfb29ebec31b57c27664457410d33d7affede02f5cf7feec178592"
+        },
+        "combined_sound_fp": "sound-v2:a780ec55105d6a92380dca349fda4f286e589a271c1e4cfb38ff4eb3fb1a5d49"
+      },
+      "PacketRealization": {
+        "own_tex_hash": "dcde7be4c7ee7993b6a4d576215a8dc26b5bd6a13e3d6cf25ac075914b7fae65",
+        "dep_statement_hashes": {
+          "ForestPackets": "e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013",
+          "FractionalArborization": "fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf",
+          "PacketMass": "a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6"
+        },
+        "combined_sound_fp": "sound-v2:3118eafdc2dc0b2e60ea96d91df8f115c40fb359b0bc40dc0c1c54526bc7de6f"
+      },
+      "PacketRestriction": {
+        "own_tex_hash": "74de129a1a414b56933da9ffdab54afb11a38c6520a2038fdca422f8b3d13b7e",
+        "dep_statement_hashes": {
+          "ForestPackets": "e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013"
+        },
+        "combined_sound_fp": "sound-v2:2eb41fe5ecf0b7e781cd7d0b2c39c41219f13b90d6f28c9b635be705bd46d796"
+      },
+      "PacketTrim": {
+        "own_tex_hash": "029d679ffee40f2bf00e480de37b092be28e6479cff01c44216cf740543d6929",
+        "dep_statement_hashes": {
+          "ForestPackets": "e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013"
+        },
+        "combined_sound_fp": "sound-v2:f5533b85087d43c22b976d63f9341face2fb4589eae48b0940d1f602a7238f0b"
+      },
+      "PathCoverage": {
+        "own_tex_hash": "bdee6ec26a1c5b145d83fded0addc5912c890afb36e2b87b55ede84cb9c4daff",
+        "dep_statement_hashes": {
+          "PacketMass": "a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6",
+          "PathDemand": "37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926"
+        },
+        "combined_sound_fp": "sound-v2:9ee49c0761414b8ca9995c1a85f4199ba19058b90a4150f8cdae7ead8f987117"
+      },
+      "PathDemand": {
+        "own_tex_hash": "6f72a396627e11da8c6b53054124f7ab73842f75b2b23f61e57f88597495d55b",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:9b1c12ce7c31b046e4285ac1c4046978b82c1471227f8babc01c1daf11dc2c16"
+      },
+      "PathGluing": {
+        "own_tex_hash": "682bdcabafe385fbde6aa2171207371edc85d19863879b3e026fceccc165ccb0",
+        "dep_statement_hashes": {
+          "LightPathConfiguration": "58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b",
+          "OffshootMask": "cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a"
+        },
+        "combined_sound_fp": "sound-v2:010c91b2632c3e79d62c09574e563ef0b66bf947ead04ec2d706a9c6ea2054c7"
+      },
+      "PathJointLists": {
+        "own_tex_hash": "daf3b97cc95c5f3a208bb52af6db3ea70a2141837ff6d0f675bdd21324a68a36",
+        "dep_statement_hashes": {
+          "ForestPackets": "e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013",
+          "LightPathConfiguration": "58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b",
+          "PacketMass": "a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6",
+          "PathGluing": "17e9401f5ab262dcc3c51374b51f6c97ac55f12d4234612f567163a49a4ab83b"
+        },
+        "combined_sound_fp": "sound-v2:211fc8317e595d4a047de82d5a1f8a1d9526f2bac903beb500b13803df932056"
+      },
+      "PathReduction": {
+        "own_tex_hash": "4f5195fb6211083cd96b1a1fc379ddbf764f528cd5536eac97ccdccab4465772",
+        "dep_statement_hashes": {
+          "ArmNormalization": "afc3b1882110be6fc63e3f17ab26251a97aa43b161a2246be46d56e79d096cce",
+          "EffectiveDegree": "17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2",
+          "ForestPackets": "e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013",
+          "LightPathConfiguration": "58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b",
+          "LightVertex": "1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225",
+          "OffshootAllocate": "2b9b1fd231e8bae10396a98f03aadb27dc05dbf08d597f73161a1b1edbbbfa61",
+          "OffshootMask": "cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a",
+          "PacketCritical": "9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948",
+          "PacketMass": "a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6",
+          "PacketRestriction": "07b6c94c440775c81cfe52f4b5489e269df8725ed1a91a98de78e76ee4743524",
+          "PathCoverage": "f175208818b67c64c943adf987744c68b3e9354526dbb28b2f891b55f5de4fd7",
+          "PathDemand": "37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926",
+          "PathJointLists": "f5ddf69675b0b7be5c234911929f66ff9f2d4ffc93e9ad714645292d08ad256c",
+          "PathUnitAllocation": "866debfc85b654ed6552655d0363f51c8dcde7383a1df029307c979bb987129e",
+          "StarReduction": "477ed4c058b89226b95ee6d849ef88fc3a2d55accf60b336366d30049a227204"
+        },
+        "combined_sound_fp": "sound-v2:c6d42a4a58526d378f7684e2b74bb5123c0db58c6feb381d0485ad5d567655b6"
+      },
+      "PathUnitAllocation": {
+        "own_tex_hash": "a2666a9271de8cacce422d0d334c277600ee81ef6a1d7e2534cb09f7ec952528",
+        "dep_statement_hashes": {
+          "LightPathConfiguration": "58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b",
+          "OffshootMask": "cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a",
+          "PathDemand": "37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926"
+        },
+        "combined_sound_fp": "sound-v2:f988f9c7788e95b0fa5b545352fad6c0ffea2f774603f249ea5901fc676a3533"
+      },
+      "PlanarFaceBound": {
+        "own_tex_hash": "8bbcc422440132102dfe55c1b9a5d88be73b1f83ac36dee3b42c7ed3c8497126",
+        "dep_statement_hashes": {
+          "PlaneDrawable": "e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213"
+        },
+        "combined_sound_fp": "sound-v2:598faf697f2790e64c4f16ba2c54f9f8274889ec4da5483044c4a5560ed1c519"
+      },
+      "PlanarSparse": {
+        "own_tex_hash": "e6a9ad464700361cc82ab4e0cd64d5dcdb79478c42fa3abe8341ee2786634adc",
+        "dep_statement_hashes": {
+          "InducedPlanarGirth": "f684a5a41fa1f51821e7ffc57cfeb51c229859af62ecf4e542e963575b5831c1",
+          "PlanarFaceBound": "f4117b5b6b89ef677aa04ea09fb7cda401a568d7729b1dc79a2b6d4ccb887ecb"
+        },
+        "combined_sound_fp": "sound-v2:f78fbf53df3ec605221c2c6fbee9aa6437491c06a13099355a18b1ad105cb748"
+      },
+      "PlaneDrawable": {
+        "own_tex_hash": "477464db89cc5ff437bbc74826a710d7800b13b066cc8368d178f9024c34b4a6",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:f255a7d5eae1ba54c985af5b6fcd5c674a9273f60639beb85627ccd824746d46"
+      },
+      "PlaneDrawingRouting": {
+        "own_tex_hash": "01667e263ec8b1cc7cbe822250d51d9fbf1237ed342303f44942cbbc69c09112",
+        "dep_statement_hashes": {
+          "DrawingEdgePorts": "02d0e0384c14632350bbcb4643884837a7bf9326311b1a834ecfca644b6f5a66",
+          "DrawingVertexClearance": "30fbd99f2482175d20a17ec7934820f21d4dbec2f384ffdcb62c65bbf79e4808",
+          "PlaneDrawable": "e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213",
+          "PolygonalCoreCorridors": "a9d8dd250d35d17b2d82ab0bc6a32efdb6e8bc15baedc69218900c35305f95a1",
+          "PolygonalEdgeRouting": "bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c"
+        },
+        "combined_sound_fp": "sound-v2:87e5f9165903456a95cbc90128b90366aa0a133c022ea3bb01778a5824d7c136"
+      },
+      "PolygonalCoreCorridors": {
+        "own_tex_hash": "3d254f2e3ec8e1c1a548eb27454394e5eaca96eccf16f599b5a3a08e24ffa4df",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:036dc7de35b024b50783f8f9633018e0c5d031b9ac053cc80221fb54eb837cf7"
+      },
+      "PolygonalEdgeRouting": {
+        "own_tex_hash": "863284005fc48bd7523ab4aa17681e8337c1a872a0ab4ef7170d16d46d7a5967",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:d43ca2773fd2e1bdc33ae9bf2e0be7c40c59befaba7b3c37c6d9a38466d80401"
+      },
+      "PolygonalEulerRotation": {
+        "own_tex_hash": "b5767143a0a88cacce7acb4a7ff0fc129e0fed91f8b8cc7b74cb8f27708688ea",
+        "dep_statement_hashes": {
+          "CornerAvoidingFrame": "a45d29406fe972bbb9978f21fd25579efa5521ee580d911c6df42ecc864d5dab",
+          "OrientedContourDartCycles": "06d9a1374c575eb8734fd63c02dd4114e3402cf0e0361e02929f8b3f4a80f8a0",
+          "PolygonalEdgeRouting": "bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c",
+          "RoutedChainClipping": "07b192a158b3640110af40ff8b477e20a5c3becef6f2a4583b597a9a53c19e43",
+          "RoutedSubdivisionGeometry": "de2b1a7e971e7f4b09cdc0617aaac411b9e9cf4df4c05a07a1bef8ffead60d60",
+          "RoutedSubdivisionGraph": "ae83f8176f187b34fec560d45cc73634c8b14518aa48ddba2326587ff6ddc206",
+          "SimplePolygonalChainExtraction": "2a9c7df875d4f66ff4c3af5cdc570085ed2834b2bcf569a4fab51edc4af16a38",
+          "StraightDrawingEulerRotation": "a2fd74ffd74fe6f6a40b2df055de8899506135f48966f337c4ebd71189ce1315",
+          "SubdivisionContourTrace": "c96aaa39a421278471cad398bd8e0fcf6ccae4bd871fc5ca1610c4ff6282b978"
+        },
+        "combined_sound_fp": "sound-v2:86d941de3d67fb1f5d9a7316f138ffbf8e1b5e5716ab3ee8950ed2f112690594"
+      },
+      "PolygonalRayCrossingParity": {
+        "own_tex_hash": "3193f69993782c194623b7cf5641de7e8e99056c1188d0e7e8e583ff432567a7",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:daba30fad1b9b04e2bc58822699352ed6b6526829243c712ced4c799170fd532"
+      },
+      "RoutedChainClipping": {
+        "own_tex_hash": "787096821f5908b6022b8d1c0099cc0c7f6c12b9b4c303e2543a34da9a30f90d",
+        "dep_statement_hashes": {
+          "PolygonalEdgeRouting": "bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c",
+          "SegmentChainFirstContact": "2c4f9bb85ae43640cd8f993ed4ea5cea1e849085ffd29f676477572a41e1eeb2"
+        },
+        "combined_sound_fp": "sound-v2:f1db132c89896f534e1f6cea8ee7931d8a90295dcdb2beef03a7ab6f91275b52"
+      },
+      "RoutedSubdivisionGeometry": {
+        "own_tex_hash": "3bf4e2d192b7c72196abce421ea1054b1a90142359d198f190c9791a2d9dddce",
+        "dep_statement_hashes": {
+          "PolygonalEdgeRouting": "bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c",
+          "SubdivisionPiece": "b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561"
+        },
+        "combined_sound_fp": "sound-v2:923cd70450ef7f37f3a1b03e8eae0d7f3c65cae356e65e57defa6e76819084c9"
+      },
+      "RoutedSubdivisionGraph": {
+        "own_tex_hash": "813c234ca77de4affe4fba31358f2635581e296f92e11d3f1f05d37dc5830460",
+        "dep_statement_hashes": {
+          "PolygonalEdgeRouting": "bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c",
+          "SubdivisionPiece": "b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561"
+        },
+        "combined_sound_fp": "sound-v2:441fd106d9b98115f17011de35c3bb3be8900c1d4d57a1581621992fc6cf52c7"
+      },
+      "SegmentArrangementMarks": {
+        "own_tex_hash": "03b506e2a769d2b30882e9c1c5eddacbe5a1fc4b488d35ba6a074de2df76d334",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:39a2b4ec0a2397b478206a800933a196bf9d3b3476d592cbc8e2fb138be48b4d"
+      },
+      "SegmentArrangementSubdivision": {
+        "own_tex_hash": "4aac0f5f733242ca8644b1917bd33d0ea41441269cc7c9e360f152efea1bda34",
+        "dep_statement_hashes": {
+          "MarkedIntervalCoversPiece": "435f799cff2c304489f7c1b23b1d564a3eac8c64cfb0465941d3ba6aec1d199a",
+          "SegmentArrangementMarks": "b3ff9e714f89014ac3a723178dbb576ffc9bb94df88bb1a6cf03bf019822ec76"
+        },
+        "combined_sound_fp": "sound-v2:aace163857a3b8a8d53f88ff61fb935cf5962441b7d0bc11475aa99696c0b97e"
+      },
+      "SegmentChainFirstContact": {
+        "own_tex_hash": "385e90b17347e8945f2835fd26a7fcfbeffd2536227bf247889870f51691e501",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:72f86d0f9d6f2d3b04d58b33c39b561abe86759edfb588e3e0f2d2708ea7c21b"
+      },
+      "SimplePolygonalChainExtraction": {
+        "own_tex_hash": "c9c4963e1b3d944ff317b65e1108abbd9016d6bc4549177a3a5c7f8c9f7af311",
+        "dep_statement_hashes": {
+          "SegmentArrangementSubdivision": "d0fdad0fdf400159795130cd73471822bd15fb665453edc6d36de99c430ffbd1"
+        },
+        "combined_sound_fp": "sound-v2:cf0e5629f344b52942416d58a9e196906433c1e864f96b193343876ae72f5eef"
+      },
+      "SimpleSquarePerimeter": {
+        "own_tex_hash": "f45790c04481dcfc954a5d9bc37b0e14a2343306dd5db31980bedecf4844f813",
+        "dep_statement_hashes": {
+          "SquareBoundaryPoint": "ff3a2f438e12e64e44ef7bc2774dcb5e6b4506ea75e1ed57bbec55241b97f2da"
+        },
+        "combined_sound_fp": "sound-v2:8f7d494cac25724cee52b5a1ab7198bd30a76e02d6d2603b19ad4daa882fc5fc"
+      },
+      "SquareBoundaryPoint": {
+        "own_tex_hash": "1b1be94290955473b5c2e9228849016495d73a1a1c16866c07594ba86ec25b7b",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:ba16d3e42069413b93d13af9a3283aaeee427d9f6b8815e19c199d237e7f0ce9"
+      },
+      "SquareMarkRotation": {
+        "own_tex_hash": "0e3752fde231823a16026866a1042da73a0bed48af769181430732cd8d669c2a",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:478fbd7d50a3d099bcf5b72c0f92718f6b669c865e8c2fd3e51ba97293dc6f88"
+      },
+      "SquarePerimeterGaps": {
+        "own_tex_hash": "0215b45a04c2dd401310b5572d904c147f7d5e9eeac6459714b96acda7bcf12d",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:4e8e865638f40b79596f0a2054b2933841afc760029f1ed7887c8708411f423d"
+      },
+      "SquareStripChart": {
+        "own_tex_hash": "9b55d32d3398ac7b3cd01261c9887e3dd80065a20f05fc131a4e27c839ffd823",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:725f15a1efd80779d0f731d332e99b578f518b9cdfcc159bbba56480b29a7d63"
+      },
+      "StarConfiguration": {
+        "own_tex_hash": "d070fa50cda8ce4b80ab8034a84c7c83924f3a3bf7fc202d16de9b2abfa8bbeb",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:e9372e1440ca3f4ad588c0ee62566b81e50f09dfa14fd8ac966b1b2864e173e1"
+      },
+      "StarCoverage": {
+        "own_tex_hash": "2c7a03f0468590a6a769745401a9d598ab78e7ce2417fd7d55e5a6ddde2ed50b",
+        "dep_statement_hashes": {
+          "PacketMass": "a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6",
+          "StarDemand": "fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93"
+        },
+        "combined_sound_fp": "sound-v2:91e0dc567536a27cbdea6d3a415fc4471074fe6568ad16a977005b619fc10e87"
+      },
+      "StarDemand": {
+        "own_tex_hash": "b723e665a67c1b4e07e3e1b6868429a50dc82c2ebcf055a616a068b2bda0e875",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:762387208752f72b2770650aac8ed3c8ec7deec749919f0b55f1f0e70b939788"
+      },
+      "StarGluing": {
+        "own_tex_hash": "fcb4d4f9b66ce0b4d199feddb02de3912d41d65181fbb331b771c6ce53c0c0d0",
+        "dep_statement_hashes": {
+          "OffshootMask": "cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a",
+          "StarConfiguration": "f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f"
+        },
+        "combined_sound_fp": "sound-v2:19437843b43f47bc8042668b940718dd7f1454cf75e05d10419333821de04814"
+      },
+      "StarLists": {
+        "own_tex_hash": "356370c29afb2109d72e6a1623ecf96089b1532484aaa34408b16237c5fd52f9",
+        "dep_statement_hashes": {
+          "ForestPackets": "e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013",
+          "PacketMass": "a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6",
+          "StarConfiguration": "f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f",
+          "StarGluing": "85bf997ccfc07b75d4d17822caf2731a89e125327d9b59a1c18a7b4f36a583fe"
+        },
+        "combined_sound_fp": "sound-v2:d0fabd9ce752599f8305431c64948dd1edc1a43f071a970a9e6384586d074f9c"
+      },
+      "StarReduction": {
+        "own_tex_hash": "eeb1769e95703a325195c7b1b2fe5e266be7c062c9a753388292cfbce9faad2d",
+        "dep_statement_hashes": {
+          "EffectiveDegree": "17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2",
+          "ForestPackets": "e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013",
+          "OffshootAllocate": "2b9b1fd231e8bae10396a98f03aadb27dc05dbf08d597f73161a1b1edbbbfa61",
+          "PacketCritical": "9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948",
+          "PacketMass": "a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6",
+          "PacketRestriction": "07b6c94c440775c81cfe52f4b5489e269df8725ed1a91a98de78e76ee4743524",
+          "StarConfiguration": "f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f",
+          "StarCoverage": "aef2032b739a0ef3fb88fe4535889f022238671ff4b6ee6b0742db745659176c",
+          "StarDemand": "fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93",
+          "StarLists": "937dc2700384b61d3eb954e78b8274d70b2b28a7dca5fc42c22bc8a58c93d74e",
+          "StarUnitAllocation": "55a0605ec8553b71869312dc9ef0e5f2650fdca94443669f67301a0becc6b87e"
+        },
+        "combined_sound_fp": "sound-v2:92ba0a0f2f52d006cfdb374c5ab32ffcc09e0825dad7e28612dccbbb434077dd"
+      },
+      "StarUnitAllocation": {
+        "own_tex_hash": "18675633db591140ed8bcb6a499d5d8c987f2a450db7d8dcaa9277bd0c2ca6a8",
+        "dep_statement_hashes": {
+          "OffshootMask": "cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a",
+          "StarConfiguration": "f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f",
+          "StarDemand": "fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93"
+        },
+        "combined_sound_fp": "sound-v2:d74c21fe20588c5609f4caaabfe02e130440fd98c0d75991e3c6d286d95b6ad8"
+      },
+      "StraightDrawingDisjointStrips": {
+        "own_tex_hash": "4ababce73d8b13e504e823fba044ff8ee77b7a891d7a9f6245fbd241288e478e",
+        "dep_statement_hashes": {
+          "SquareStripChart": "8da349b7596789b18cb2a33e954a6da5889e12343e167166d3cf6387beaae55d"
+        },
+        "combined_sound_fp": "sound-v2:05b81ff9a7b72b04510d6144ed3efe992d7bb0d58e7f29c6a1a4d3db742f707a"
+      },
+      "StraightDrawingEulerRotation": {
+        "own_tex_hash": "9607d6fe3be72b4c79b5cf934eb11cd04b691ff066af0a684a4a22c5b6864b10",
+        "dep_statement_hashes": {
+          "ForestStripSeparateMarks": "3baa201d2a867d1ed27c6f219d2c8fd99e3af802d72faca28787a81c30cc2e15",
+          "OrientedBoundarySplice": "16e15c7938000d5f9c727e8c8097e56bd2b87545ab8a978a9e9fa548721cf393",
+          "OrientedSquareContacts": "5d21936b8e2ed4343c9ac88d0738122abded2d91d0954971f19f1d00c4e0583d",
+          "SimpleSquarePerimeter": "49b877f85c060394e0ec327074f8dc36e16c54491930bdce476e4a49d2af2776",
+          "SquareMarkRotation": "f4832ff21c03222d751e1950ef2c2a1ded047099dca4e173225b23aa5ffd53ac",
+          "SquarePerimeterGaps": "9eecdb2985e1fe4c58d4c16f793425e708ae56ed3e60e3789ed8cb67f9ee2ae1",
+          "StraightDrawingDisjointStrips": "470c0f630248b761cbb8bb9289fbf7c741a6ea059db7f85391f6707b60c84f8c",
+          "StraightDrawingSquareContacts": "753c0fbad7cff44bd33588326e637933c2c1b4d28299afd005496233d4addf04",
+          "StraightStripSkeletonClearance": "6f6bc346173f21d414204359bf7ed022176a198aaee350155c2965c156a2399e",
+          "StripInsertionParity": "169ac299e3ed2baaf5129c453b7b793dfba5f0ff2fe803670fa0dc5b7e9eeafa",
+          "StripMarkSuccessor": "f656a9a8309a7ad345c032672cb7b44115505ec39d6a110973b111d20d6cf7c5"
+        },
+        "combined_sound_fp": "sound-v2:594f8a063bc79aedb13fe9635e577edc94a7643cfcefb33cab65fd6faf1806b2"
+      },
+      "StraightDrawingSquareContacts": {
+        "own_tex_hash": "e66d649d2c4e41ec0bc1e4624079155d1a68fefbfd2a4b8a55eb407e10226bf6",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:66a1d3169082dadb4a55eff67eb320ca72ed39ce4e3830f7ea75f5bbec1b166a"
+      },
+      "StraightStripSkeletonClearance": {
+        "own_tex_hash": "b40e998a59a2e8350c0fb248d0c74c356bbc6e64f3d2963b0cb975a80f3c7e94",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:a0b86bc83591136a7dcf2db7e969e5b38d390e67b54e26af3dce9426bcd928e2"
+      },
+      "StripInsertionParity": {
+        "own_tex_hash": "c263510ce8c6a355591b06bb2d95d34385b2cb520193cfc1451999307a2a3c3a",
+        "dep_statement_hashes": {
+          "FundamentalPolygonParity": "74f4862c0f5627b8a6cd05702d0991512de1fec9c66547ecfcdd58c11bf09b56"
+        },
+        "combined_sound_fp": "sound-v2:31d9dd652a070a09c1927834c747a4a0c7c131615e6bb019b6a00fa0fd4ca8d6"
+      },
+      "StripMarkSuccessor": {
+        "own_tex_hash": "ef1d4277c5f7d7d4ab511ad38ead26b152dd7c138041598dd43d583135327146",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:3581817ac471cd78340f06152dd413354f3b2d8dc5b06b7bd297db3ab6041c18"
+      },
+      "SubdivisionContourTrace": {
+        "own_tex_hash": "a5d392d803a1d4e23672543bf114057f85dd1c88118de0fb9ad12c67f50968c4",
+        "dep_statement_hashes": {
+          "FirstReturnContourLists": "6feeb4ee2d19ff9672ab91f3d3392864a35d776507e1e2c553ddb2a07ce395aa",
+          "PolygonalEdgeRouting": "bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c",
+          "SubdivisionPiece": "b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561"
+        },
+        "combined_sound_fp": "sound-v2:494bdb9e69f539ac5da79ec5b3ff803c9bf093af2e9cc5a70a01bf9fb51cc47c"
+      },
+      "SubdivisionPiece": {
+        "own_tex_hash": "6a7ef8c8435aefa29babbfbf669ac690893c5ce3783f2bbdf583b8f55086926e",
+        "dep_statement_hashes": {},
+        "combined_sound_fp": "sound-v2:aeb51e4ed2a34ac00d78511b5212b2bcbd5e6565197bcaf61bdcdb9160e4cdb5"
+      }
+    },
+    "sketch_proof_nodes": [],
+    "placeholder_definition_nodes": [],
+    "substantiveness_current_fingerprints": {
+      "ArmNormalization": "{\"own_tex\":\"afc3b1882110be6fc63e3f17ab26251a97aa43b161a2246be46d56e79d096cce\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
+      "ChargeConservation": "{\"own_tex\":\"c46b62ee7ea6ff4a9f8c6aeabb31a2350058b5d75a682a3a3e43a35a3a111a1e\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "CornerAvoidingFrame": "{\"own_tex\":\"a45d29406fe972bbb9978f21fd25579efa5521ee580d911c6df42ecc864d5dab\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "Discharging": "{\"own_tex\":\"363867e4e153a48a7c103cb15e5c5a31a1f179108415bf8bae09e197fc6c629a\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "DrawingEdgePorts": "{\"own_tex\":\"02d0e0384c14632350bbcb4643884837a7bf9326311b1a834ecfca644b6f5a66\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "DrawingVertexClearance": "{\"own_tex\":\"30fbd99f2482175d20a17ec7934820f21d4dbec2f384ffdcb62c65bbf79e4808\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "EffectiveDegree": "{\"own_tex\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
+      "FaceOrbitGirth": "{\"own_tex\":\"e850700fe14120c0cfc24f026f82cba4c430041087b3277935cdd68253de36c6\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "FinalCharge": "{\"own_tex\":\"fb9d2ce4b8e55ce90e9147a2ff6ebe1f470a7a15dc115924adab2e6c3a130742\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
+      "FirstReturnContourLists": "{\"own_tex\":\"6feeb4ee2d19ff9672ab91f3d3392864a35d776507e1e2c553ddb2a07ce395aa\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "ForestPackets": "{\"own_tex\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
+      "ForestStripSeparateMarks": "{\"own_tex\":\"3baa201d2a867d1ed27c6f219d2c8fd99e3af802d72faca28787a81c30cc2e15\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "FractionalArborization": "{\"own_tex\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
+      "FractionalVertexArboricity": "{\"own_tex\":\"f40c413478018e5c858f9b4711566886c284948932d00a49c748b960ea8df121\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
+      "FundamentalPolygonParity": "{\"own_tex\":\"74f4862c0f5627b8a6cd05702d0991512de1fec9c66547ecfcdd58c11bf09b56\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "InducedPlanarGirth": "{\"own_tex\":\"f684a5a41fa1f51821e7ffc57cfeb51c229859af62ecf4e542e963575b5831c1\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "LightPathConfiguration": "{\"own_tex\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
+      "LightVertex": "{\"own_tex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
+      "MainTheorem": "{\"own_tex\":\"eddd9a7f28b9400af610fd3a107263b68bbc3639ba927d0542897992cafbffd4\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "MarkedIntervalCoversPiece": "{\"own_tex\":\"435f799cff2c304489f7c1b23b1d564a3eac8c64cfb0465941d3ba6aec1d199a\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "MinimalPacketObstruction": "{\"own_tex\":\"d8a3f93a38ecf5c389255013746196981c36dc49d5b0ad9fc69259d8f7acb4fc\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
+      "NonbacktrackingWalkGirth": "{\"own_tex\":\"83e621f0cda4b61d9c15ad9067d89545d332bef47df34a2aa5f74b1c6354e8b4\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "OffshootAllocate": "{\"own_tex\":\"2b9b1fd231e8bae10396a98f03aadb27dc05dbf08d597f73161a1b1edbbbfa61\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\",\"offshoot-allocation-errata\":\"2a477832d3c9b8fc1ef85c0e55a1a1671542c9f241b3ccac5c764469860f3978\"}}",
+      "OffshootMask": "{\"own_tex\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{\"offshoot-allocation-errata\":\"2a477832d3c9b8fc1ef85c0e55a1a1671542c9f241b3ccac5c764469860f3978\"}}",
+      "OrientedBoundarySplice": "{\"own_tex\":\"16e15c7938000d5f9c727e8c8097e56bd2b87545ab8a978a9e9fa548721cf393\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "OrientedContourDartCycles": "{\"own_tex\":\"06d9a1374c575eb8734fd63c02dd4114e3402cf0e0361e02929f8b3f4a80f8a0\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "OrientedSquareContacts": "{\"own_tex\":\"5d21936b8e2ed4343c9ac88d0738122abded2d91d0954971f19f1d00c4e0583d\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "PacketCritical": "{\"own_tex\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
+      "PacketMass": "{\"own_tex\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
+      "PacketMinDegree": "{\"own_tex\":\"56c60ab51febb6e592f47ea11adda80ef735a118a30806a8a8589c86f8e245e0\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
+      "PacketRealization": "{\"own_tex\":\"ff9340c135fbd65b83613647e04b63d994365712afc74cbc28a177493457734f\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
+      "PacketRestriction": "{\"own_tex\":\"07b6c94c440775c81cfe52f4b5489e269df8725ed1a91a98de78e76ee4743524\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
+      "PacketTrim": "{\"own_tex\":\"bb1399cb58cfb29ebec31b57c27664457410d33d7affede02f5cf7feec178592\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
+      "PathCoverage": "{\"own_tex\":\"f175208818b67c64c943adf987744c68b3e9354526dbb28b2f891b55f5de4fd7\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
+      "PathDemand": "{\"own_tex\":\"37f0e57d79564307214acfca13b7fccd8093787459e5428270e643cfa2939926\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
+      "PathGluing": "{\"own_tex\":\"17e9401f5ab262dcc3c51374b51f6c97ac55f12d4234612f567163a49a4ab83b\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"joint-endpoint-availability\":\"d400abc9ae203e8485b9d67af28fb08d3756bce4507c84792c47b35e47b387a2\"}}",
+      "PathJointLists": "{\"own_tex\":\"f5ddf69675b0b7be5c234911929f66ff9f2d4ffc93e9ad714645292d08ad256c\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\",\"joint-endpoint-availability\":\"d400abc9ae203e8485b9d67af28fb08d3756bce4507c84792c47b35e47b387a2\"}}",
+      "PathReduction": "{\"own_tex\":\"60a516bcd1ce88b7ed65a8f3248d92a4f3501a7be3521a966a7054e2493ea30e\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
+      "PathUnitAllocation": "{\"own_tex\":\"866debfc85b654ed6552655d0363f51c8dcde7383a1df029307c979bb987129e\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\",\"offshoot-allocation-errata\":\"2a477832d3c9b8fc1ef85c0e55a1a1671542c9f241b3ccac5c764469860f3978\"}}",
+      "PlanarFaceBound": "{\"own_tex\":\"f4117b5b6b89ef677aa04ea09fb7cda401a568d7729b1dc79a2b6d4ccb887ecb\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "PlanarSparse": "{\"own_tex\":\"beedd9cdb60c897841615c7404f94b3b1d9c3a6d4fcac12c792fd5838890cd3c\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "PlaneDrawable": "{\"own_tex\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
+      "PlaneDrawingRouting": "{\"own_tex\":\"53ad1ecd0227df8c814722dea4580380d0e651432ea14ad552cd8d112721d989\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "PolygonalCoreCorridors": "{\"own_tex\":\"a9d8dd250d35d17b2d82ab0bc6a32efdb6e8bc15baedc69218900c35305f95a1\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "PolygonalEdgeRouting": "{\"own_tex\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
+      "PolygonalEulerRotation": "{\"own_tex\":\"12fb3e5b9a875a137b3ed185ff9d9af82fa8a9575795372b6d816c404fd514da\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "PolygonalRayCrossingParity": "{\"own_tex\":\"d93aa99fe6d30e86c7dda2f59f4c96a378179220d0b92f3ac83aeacccd3e7acc\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "Preamble": "",
+      "RoutedChainClipping": "{\"own_tex\":\"07b192a158b3640110af40ff8b477e20a5c3becef6f2a4583b597a9a53c19e43\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "RoutedSubdivisionGeometry": "{\"own_tex\":\"de2b1a7e971e7f4b09cdc0617aaac411b9e9cf4df4c05a07a1bef8ffead60d60\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "RoutedSubdivisionGraph": "{\"own_tex\":\"ae83f8176f187b34fec560d45cc73634c8b14518aa48ddba2326587ff6ddc206\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "SegmentArrangementMarks": "{\"own_tex\":\"b3ff9e714f89014ac3a723178dbb576ffc9bb94df88bb1a6cf03bf019822ec76\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "SegmentArrangementSubdivision": "{\"own_tex\":\"d0fdad0fdf400159795130cd73471822bd15fb665453edc6d36de99c430ffbd1\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "SegmentChainFirstContact": "{\"own_tex\":\"2c4f9bb85ae43640cd8f993ed4ea5cea1e849085ffd29f676477572a41e1eeb2\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "SimplePolygonalChainExtraction": "{\"own_tex\":\"2a9c7df875d4f66ff4c3af5cdc570085ed2834b2bcf569a4fab51edc4af16a38\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "SimpleSquarePerimeter": "{\"own_tex\":\"49b877f85c060394e0ec327074f8dc36e16c54491930bdce476e4a49d2af2776\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "SquareBoundaryPoint": "{\"own_tex\":\"ff3a2f438e12e64e44ef7bc2774dcb5e6b4506ea75e1ed57bbec55241b97f2da\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
+      "SquareMarkRotation": "{\"own_tex\":\"f4832ff21c03222d751e1950ef2c2a1ded047099dca4e173225b23aa5ffd53ac\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "SquarePerimeterGaps": "{\"own_tex\":\"9eecdb2985e1fe4c58d4c16f793425e708ae56ed3e60e3789ed8cb67f9ee2ae1\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "SquareStripChart": "{\"own_tex\":\"8da349b7596789b18cb2a33e954a6da5889e12343e167166d3cf6387beaae55d\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "StarConfiguration": "{\"own_tex\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
+      "StarCoverage": "{\"own_tex\":\"aef2032b739a0ef3fb88fe4535889f022238671ff4b6ee6b0742db745659176c\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\",\"offshoot-allocation-errata\":\"2a477832d3c9b8fc1ef85c0e55a1a1671542c9f241b3ccac5c764469860f3978\"}}",
+      "StarDemand": "{\"own_tex\":\"fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{\"offshoot-allocation-errata\":\"2a477832d3c9b8fc1ef85c0e55a1a1671542c9f241b3ccac5c764469860f3978\"}}",
+      "StarGluing": "{\"own_tex\":\"85bf997ccfc07b75d4d17822caf2731a89e125327d9b59a1c18a7b4f36a583fe\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "StarLists": "{\"own_tex\":\"937dc2700384b61d3eb954e78b8274d70b2b28a7dca5fc42c22bc8a58c93d74e\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
+      "StarReduction": "{\"own_tex\":\"477ed4c058b89226b95ee6d849ef88fc3a2d55accf60b336366d30049a227204\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
+      "StarUnitAllocation": "{\"own_tex\":\"55a0605ec8553b71869312dc9ef0e5f2650fdca94443669f67301a0becc6b87e\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\",\"offshoot-allocation-errata\":\"2a477832d3c9b8fc1ef85c0e55a1a1671542c9f241b3ccac5c764469860f3978\"}}",
+      "StraightDrawingDisjointStrips": "{\"own_tex\":\"470c0f630248b761cbb8bb9289fbf7c741a6ea059db7f85391f6707b60c84f8c\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "StraightDrawingEulerRotation": "{\"own_tex\":\"a2fd74ffd74fe6f6a40b2df055de8899506135f48966f337c4ebd71189ce1315\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "StraightDrawingSquareContacts": "{\"own_tex\":\"753c0fbad7cff44bd33588326e637933c2c1b4d28299afd005496233d4addf04\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "StraightStripSkeletonClearance": "{\"own_tex\":\"6f6bc346173f21d414204359bf7ed022176a198aaee350155c2965c156a2399e\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "StripInsertionParity": "{\"own_tex\":\"169ac299e3ed2baaf5129c453b7b793dfba5f0ff2fe803670fa0dc5b7e9eeafa\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "StripMarkSuccessor": "{\"own_tex\":\"f656a9a8309a7ad345c032672cb7b44115505ec39d6a110973b111d20d6cf7c5\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "SubdivisionContourTrace": "{\"own_tex\":\"c96aaa39a421278471cad398bd8e0fcf6ccae4bd871fc5ca1610c4ff6282b978\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+      "SubdivisionPiece": "{\"own_tex\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}"
+    },
+    "protected_closure_nodes_per_target": {
+      "main-thm": [
+        "FractionalArborization",
+        "FractionalVertexArboricity",
+        "PlaneDrawable"
+      ]
+    }
+  }
+}

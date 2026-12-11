@@ -1,14 +1,21 @@
 {
   "raw": {
     "outcome": "valid",
-    "summary": "Aligned StripMarkSuccessor's TeX statement with its closed Lean theorem, allowing singular affine maps and arbitrary real-parameter point maps.",
-    "comments": "The TeX retains positive width, exactly the reversal and endpoint identities, and one family indexed by finite edge sets with the initial value, successor, endpoint, segment-image, and right-swap laws. Its proof uses only reversal, affine preservation of segments, and the permutation construction; no geometric nondegeneracy is needed. PolygonalEulerRotation uses the successor lemma for links and swaps, with geometric injectivity supplied separately by the strip construction used for the Euler step in paper/paper.tex:511. The closed Lean proof and its importer are unchanged.",
-    "target_claim_updates": {},
-    "deleted_nodes": [],
+    "summary": "Closed PolygonalEulerRotation and all five new helpers in Lean, preserving the parent signature, its edge-count inductions, and all existing support nodes.",
+    "comments": "The non-tree insertion test now uses a sheared fundamental polygon, link and gap transport, opposite half-strip labels, and the backward right swap. The independent trace proof identifies old-tail spokes, shows degree two and forced passage through each internal vertex, and enumerates first returns in the full orbits. All new nodes have paired TeX proofs. The statement-level citation audit is in .trellis/scratch/worker125-euler-audit.md.",
+    "target_claim_updates": {
+      "FirstReturnContourLists": [],
+      "FundamentalPolygonParity": [],
+      "StraightStripSkeletonClearance": [],
+      "StripInsertionParity": [],
+      "SubdivisionContourTrace": []
+    },
     "difficulty_updates": {},
-    "node_deviation_claims": {},
+    "deleted_nodes": [],
     "deviation_requests": {},
-    "deviation_deletions": []
+    "node_deviation_claims": {},
+    "deviation_deletions": [],
+    "memory_challenges": []
   },
   "response": {
     "acceptance_check_passed": true,
@@ -18,10 +25,61 @@
     "authored_citation_locator": "",
     "authored_claim_class": "",
     "authored_rust_justification": "",
-    "comments": "The TeX retains positive width, exactly the reversal and endpoint identities, and one family indexed by finite edge sets with the initial value, successor, endpoint, segment-image, and right-swap laws. Its proof uses only reversal, affine preservation of segments, and the permutation construction; no geometric nondegeneracy is needed. PolygonalEulerRotation uses the successor lemma for links and swaps, with geometric injectivity supplied separately by the strip construction used for the Euler step in paper/paper.tex:511. The closed Lean proof and its importer are unchanged.",
-    "cycle": 41,
+    "comments": "The non-tree insertion test now uses a sheared fundamental polygon, link and gap transport, opposite half-strip labels, and the backward right swap. The independent trace proof identifies old-tail spokes, shows degree two and forced passage through each internal vertex, and enumerates first returns in the full orbits. All new nodes have paired TeX proofs. The statement-level citation audit is in .trellis/scratch/worker125-euler-audit.md.",
+    "cycle": 42,
     "deleted_nodes": [],
-    "dep_updates": {},
+    "dep_updates": {
+      "FirstReturnContourLists": {
+        "Set": [
+          "Preamble"
+        ]
+      },
+      "FundamentalPolygonParity": {
+        "Set": [
+          "PolygonalRayCrossingParity"
+        ]
+      },
+      "PolygonalEulerRotation": {
+        "Set": [
+          "CornerAvoidingFrame",
+          "ForestStripSeparateMarks",
+          "OrientedBoundarySplice",
+          "OrientedContourDartCycles",
+          "OrientedSquareContacts",
+          "PolygonalEdgeRouting",
+          "PolygonalRayCrossingParity",
+          "RoutedChainClipping",
+          "RoutedSubdivisionGeometry",
+          "RoutedSubdivisionGraph",
+          "SimplePolygonalChainExtraction",
+          "SimpleSquarePerimeter",
+          "SquareMarkRotation",
+          "SquarePerimeterGaps",
+          "StraightDrawingDisjointStrips",
+          "StraightDrawingSquareContacts",
+          "StraightStripSkeletonClearance",
+          "StripInsertionParity",
+          "StripMarkSuccessor",
+          "SubdivisionContourTrace"
+        ]
+      },
+      "StraightStripSkeletonClearance": {
+        "Set": [
+          "Preamble"
+        ]
+      },
+      "StripInsertionParity": {
+        "Set": [
+          "FundamentalPolygonParity"
+        ]
+      },
+      "SubdivisionContourTrace": {
+        "Set": [
+          "FirstReturnContourLists",
+          "SubdivisionPiece"
+        ]
+      }
+    },
     "deterministic_rejection_reasons": [],
     "deviation_deletions": [],
     "deviation_requests": {},
@@ -31,9 +89,987 @@
     "local_closure_revalidation": {
       "refreshed": [
         [
+          "FirstReturnContourLists",
+          {
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-42",
+            "active_decl_hash": "1a53a850fc7fc66ad51a4047782a53c26983560a04abd8fc623931a53a41b98b",
+            "active_statement_hash": "cdcf90cc0ce0e62a377a8a2f0a72d29fcf223304bbc7dbf2ae17636bb4f91910",
+            "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
+            "axcheck_status": "Agreed",
+            "boundary_theorems": {},
+            "checker_script_hash": "c8e4a03273e23b9a8f2e141020652a4e0b7b0a8ab0883366ea9d031ca3f37aa1",
+            "closure_version": "patch_c_v1",
+            "kernel_axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "kernel_semantic_hashes": {},
+            "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
+            "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
+            "lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+            "node": "FirstReturnContourLists",
+            "node_certificate": {
+              "artifact_bundle": [
+                {
+                  "level": "exported",
+                  "sha256": "6f62fb040b671c38b04b3a47e2139697fa8faf9b0cfeb850171a882440ee38ed",
+                  "size_bytes": 273352
+                }
+              ],
+              "artifact_bundle_root": "418ba33f613c56c6c1e21e36276e1b3923dc7d1b3e958c8d6300789aafdc8a14",
+              "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
+              "build_root": "30f0f02e8fd19d81f8dbe1a62a628f875103dc897a7e7f4d783e615e0145eb9d",
+              "certified_node_root": "ba7aaf104a6af2f8b967cd6b01ac3c9f239b6398f4bf7600e91cb7468842b52c",
+              "declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "FirstReturnContourLists"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FirstReturnContourLists._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FirstReturnContourLists._proof_1_2"
+                }
+              ],
+              "declaration_manifest_root": "81d7c00e7c0edeaa3aadf5bab2c8cefb11b595d7b1f08d201b1ceab505a47b8d",
+              "dependency_certificate_roots": {},
+              "exact_use_witnesses": [],
+              "local_module_root": "e890e9fb0e0a43abc1e82cab1dd8e0e66f112b5208fff57761921462b62f5ebd",
+              "logic_root": "ca4de99649aa6b945fb51041497479bcb33f27a93b6796179a84533400b7d10b",
+              "module_name": "Tablet.FirstReturnContourLists",
+              "module_owner": false,
+              "node": "FirstReturnContourLists",
+              "observed_declaration_uses": [],
+              "principal_declaration": "FirstReturnContourLists",
+              "semantic_root": "d11b81a20ab7b2c6d49113273e9901e2b3233daab9d001ca291c0ccceae50954",
+              "source_sha256": "1a53a850fc7fc66ad51a4047782a53c26983560a04abd8fc623931a53a41b98b",
+              "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
+              "version": "node-certificate-v2",
+              "visibility_manifest_roots": {
+                "exported": "e14cfde634b0c71eb97761d5ef95e0664e8df1d6dce029f22a3093d5d26c8ada"
+              },
+              "visibility_manifests": [
+                {
+                  "declarations": [
+                    {
+                      "kind": "theorem",
+                      "name": "FirstReturnContourLists"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FirstReturnContourLists._proof_1_1"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FirstReturnContourLists._proof_1_2"
+                    }
+                  ],
+                  "level": "exported"
+                }
+              ]
+            },
+            "node_certificate_evidence": {
+              "artifact_bundle": [
+                {
+                  "level": "exported",
+                  "sha256": "6f62fb040b671c38b04b3a47e2139697fa8faf9b0cfeb850171a882440ee38ed",
+                  "size_bytes": 273352
+                }
+              ],
+              "declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "FirstReturnContourLists"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FirstReturnContourLists._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FirstReturnContourLists._proof_1_2"
+                }
+              ],
+              "direct_imports": [
+                "Init",
+                "Mathlib.GroupTheory.Perm.Cycle.Factors",
+                "Tablet.Preamble"
+              ],
+              "exact_declaration_uses": [],
+              "premise_owners": [],
+              "principal_declaration": "FirstReturnContourLists",
+              "replay_declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "FirstReturnContourLists"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FirstReturnContourLists._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FirstReturnContourLists._proof_1_2"
+                }
+              ],
+              "source_sha256": "1a53a850fc7fc66ad51a4047782a53c26983560a04abd8fc623931a53a41b98b",
+              "visibility_manifests": [
+                {
+                  "declarations": [
+                    {
+                      "kind": "theorem",
+                      "name": "FirstReturnContourLists"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FirstReturnContourLists._proof_1_1"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FirstReturnContourLists._proof_1_2"
+                    }
+                  ],
+                  "level": "exported"
+                }
+              ]
+            },
+            "preamble_hash": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
+            "seed_support_definition_deps": {},
+            "seed_support_evidence_root": null,
+            "seed_support_file_hashes": {},
+            "strict_definition_deps": {},
+            "strict_theorem_deps": {},
+            "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          }
+        ],
+        [
+          "FundamentalPolygonParity",
+          {
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-42",
+            "active_decl_hash": "e4c7e762580e38e0b70fec20bb9b304b5f89cf0542e35cd44c782019d841aad8",
+            "active_statement_hash": "47d3100f202d147dbaca0d38937bff404ed3664d8c97baf256a7bbe91f2ddb9b",
+            "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
+            "axcheck_status": "Agreed",
+            "boundary_theorems": {},
+            "checker_script_hash": "c8e4a03273e23b9a8f2e141020652a4e0b7b0a8ab0883366ea9d031ca3f37aa1",
+            "closure_version": "patch_c_v1",
+            "kernel_axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "kernel_semantic_hashes": {
+              "PolygonalRayCrossingParity": "{\"own_tex\":\"d93aa99fe6d30e86c7dda2f59f4c96a378179220d0b92f3ac83aeacccd3e7acc\",\"lean_semantic_closure\":\"5f943d15d173d48ec66fd58e2614eb7ff549e8117566e0156e902397e2515e20\",\"preamble_tex\":\"\"}"
+            },
+            "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
+            "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
+            "lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+            "node": "FundamentalPolygonParity",
+            "node_certificate": {
+              "artifact_bundle": [
+                {
+                  "level": "exported",
+                  "sha256": "92c5856a1cf1043ac3f8e7eb4d69cea8e0d3fba5685d70f609f2906c078eec49",
+                  "size_bytes": 398432
+                }
+              ],
+              "artifact_bundle_root": "f8aa44eb55c40b8b3643b42b9a4f3e758d5bfe21859bf4b58ad9981a7f12d2a4",
+              "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
+              "build_root": "52f453172b15289822b916ce19e1f2061a7cb551283cb5fd26fe2577e337b98e",
+              "certified_node_root": "2258aced975ffd9f2c9535222bfd31629060f108747ece1cab619b0d677e07ec",
+              "declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_2"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_3"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_4"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_5"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_6"
+                }
+              ],
+              "declaration_manifest_root": "11791927786a8568daeec195307912856be244547efa44f79977d4a39565a5cf",
+              "dependency_certificate_roots": {
+                "PolygonalRayCrossingParity": "6f09e436c54eeab2cc066bf6da96937cc4fab46f03073b86cbdb339befca86b4"
+              },
+              "exact_use_witnesses": [
+                {
+                  "consumer": "FundamentalPolygonParity",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "6ce17dc4d4b012e83c87434dcf0535299e442083a07c4dae7977174f07ef2739",
+                  "owner": "PolygonalRayCrossingParity",
+                  "owner_root": "6f09e436c54eeab2cc066bf6da96937cc4fab46f03073b86cbdb339befca86b4",
+                  "reached_declaration": "PolygonalRayCrossingParity",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                }
+              ],
+              "local_module_root": "0d5f44b212847107ef0fc5b3884443d12561556c214e43019cf3f808a9e4fc23",
+              "logic_root": "a1a77d7674847b723da6405c966f9ab16fed7d2091c46955fd8109a343d5922a",
+              "module_name": "Tablet.FundamentalPolygonParity",
+              "module_owner": false,
+              "node": "FundamentalPolygonParity",
+              "observed_declaration_uses": [
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PolygonalRayCrossingParity",
+                  "reached_declaration": "PolygonalRayCrossingParity",
+                  "visibility": "exported"
+                }
+              ],
+              "principal_declaration": "FundamentalPolygonParity",
+              "semantic_root": "e53b86d36d4032e293f585598cd10bba5da06aab374a60ba88a730b70a8ecb57",
+              "source_sha256": "e4c7e762580e38e0b70fec20bb9b304b5f89cf0542e35cd44c782019d841aad8",
+              "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
+              "version": "node-certificate-v2",
+              "visibility_manifest_roots": {
+                "exported": "bc6324c450dafe8c190fc19f564c552b275a0674edc8f2628e01ca17c5d008f7"
+              },
+              "visibility_manifests": [
+                {
+                  "declarations": [
+                    {
+                      "kind": "theorem",
+                      "name": "FundamentalPolygonParity"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FundamentalPolygonParity._proof_1_1"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FundamentalPolygonParity._proof_1_2"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FundamentalPolygonParity._proof_1_3"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FundamentalPolygonParity._proof_1_4"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FundamentalPolygonParity._proof_1_5"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FundamentalPolygonParity._proof_1_6"
+                    }
+                  ],
+                  "level": "exported"
+                }
+              ]
+            },
+            "node_certificate_evidence": {
+              "artifact_bundle": [
+                {
+                  "level": "exported",
+                  "sha256": "92c5856a1cf1043ac3f8e7eb4d69cea8e0d3fba5685d70f609f2906c078eec49",
+                  "size_bytes": 398432
+                }
+              ],
+              "declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_2"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_3"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_4"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_5"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_6"
+                }
+              ],
+              "direct_imports": [
+                "Init",
+                "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+                "Mathlib.GroupTheory.Perm.Fin",
+                "Tablet.PolygonalRayCrossingParity"
+              ],
+              "exact_declaration_uses": [
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PolygonalRayCrossingParity",
+                  "reached_declaration": "PolygonalRayCrossingParity",
+                  "visibility": "exported"
+                }
+              ],
+              "premise_owners": [],
+              "principal_declaration": "FundamentalPolygonParity",
+              "replay_declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_2"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_3"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_4"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_5"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "FundamentalPolygonParity._proof_1_6"
+                }
+              ],
+              "source_sha256": "e4c7e762580e38e0b70fec20bb9b304b5f89cf0542e35cd44c782019d841aad8",
+              "visibility_manifests": [
+                {
+                  "declarations": [
+                    {
+                      "kind": "theorem",
+                      "name": "FundamentalPolygonParity"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FundamentalPolygonParity._proof_1_1"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FundamentalPolygonParity._proof_1_2"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FundamentalPolygonParity._proof_1_3"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FundamentalPolygonParity._proof_1_4"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FundamentalPolygonParity._proof_1_5"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "FundamentalPolygonParity._proof_1_6"
+                    }
+                  ],
+                  "level": "exported"
+                }
+              ]
+            },
+            "preamble_hash": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
+            "seed_support_definition_deps": {},
+            "seed_support_evidence_root": null,
+            "seed_support_file_hashes": {},
+            "strict_definition_deps": {},
+            "strict_theorem_deps": {
+              "PolygonalRayCrossingParity": "be04671d06854cab"
+            },
+            "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          }
+        ],
+        [
+          "MainTheorem",
+          {
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-42",
+            "active_decl_hash": "5ecd043242dfeeaad47af7c49e58dd086cdd8cdb7d81ac8e0f7c7764f7faf180",
+            "active_statement_hash": "39945b35c6e2cffd614c13453c42841dfd27169bf699cd9c9c95c1b202b42524",
+            "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
+            "axcheck_status": "Agreed",
+            "boundary_theorems": {},
+            "checker_script_hash": "c8e4a03273e23b9a8f2e141020652a4e0b7b0a8ab0883366ea9d031ca3f37aa1",
+            "closure_version": "patch_c_v1",
+            "kernel_axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "kernel_semantic_hashes": {
+              "Discharging": "{\"own_tex\":\"363867e4e153a48a7c103cb15e5c5a31a1f179108415bf8bae09e197fc6c629a\",\"lean_semantic_closure\":\"3c22455bcd1ff6e7836bfcb82936f639ea1d2163dcd2dccfea256716319f0a4c\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"LightVertex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"LightVertex\"],\"preamble_tex\":\"\"}",
+              "EffectiveDegree": "{\"own_tex\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"lean_semantic_closure\":\"34652e68431077f1e725e4c04510718a48b9dfaed7ead0b0f9127fcdd19fae3e\",\"preamble_tex\":\"\"}",
+              "ForestPackets": "{\"own_tex\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"lean_semantic_closure\":\"0c23a4658114b793ad790d469c8f433e23979f82a38b52fbeaaeaf195c360258\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"PacketMass\"],\"preamble_tex\":\"\"}",
+              "FractionalArborization": "{\"own_tex\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\",\"lean_semantic_closure\":\"9c4efcb167fb84e1f71545ea5f45ec729a6c6ea52936058bbf7415e46f6a986e\",\"preamble_tex\":\"\"}",
+              "FractionalVertexArboricity": "{\"own_tex\":\"f40c413478018e5c858f9b4711566886c284948932d00a49c748b960ea8df121\",\"lean_semantic_closure\":\"5cc127b3a955fb5078c7ee127f357e7ee06aac158cb0d1b0bb210d093ba1c402\",\"lean_relevant_definition_descendants\":{\"FractionalArborization\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\"},\"lean_relevant_dependencies\":[\"FractionalArborization\"],\"preamble_tex\":\"\"}",
+              "InducedPlanarGirth": "{\"own_tex\":\"f684a5a41fa1f51821e7ffc57cfeb51c229859af62ecf4e542e963575b5831c1\",\"lean_semantic_closure\":\"9390e6fa2ddf0ba994de6218317bc12bf031665139b0d79a5a2ca0cc3b93bb69\",\"lean_relevant_definition_descendants\":{\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\"},\"lean_relevant_dependencies\":[\"PlaneDrawable\"],\"preamble_tex\":\"\"}",
+              "LightVertex": "{\"own_tex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\",\"lean_semantic_closure\":\"b23a6cdb978ef8b6cc47cbf58e26bdff64bbff3442839a00e1dbce7dd2ea8a19\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\"],\"preamble_tex\":\"\"}",
+              "MinimalPacketObstruction": "{\"own_tex\":\"d8a3f93a38ecf5c389255013746196981c36dc49d5b0ad9fc69259d8f7acb4fc\",\"lean_semantic_closure\":\"0447a84c5e6d60b8c93b3d97108320a17b58809fa161f021924600e151f84dc4\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+              "PacketCritical": "{\"own_tex\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"lean_semantic_closure\":\"12d26510e9f4041436b2c54c2afbcfcf155051290d9864ef3b5aeac2f796338d\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+              "PacketMinDegree": "{\"own_tex\":\"56c60ab51febb6e592f47ea11adda80ef735a118a30806a8a8589c86f8e245e0\",\"lean_semantic_closure\":\"678ce764c8cff03b4a2b3733fea60ecda5bda11a749ae295bd677826660d472b\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+              "PacketRealization": "{\"own_tex\":\"ff9340c135fbd65b83613647e04b63d994365712afc74cbc28a177493457734f\",\"lean_semantic_closure\":\"c618e78dd9d52390d7cf9d2ce029cc144e04eb5ae491ae2fedc1baf12fb45c58\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"FractionalArborization\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"FractionalArborization\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+              "PathReduction": "{\"own_tex\":\"60a516bcd1ce88b7ed65a8f3248d92a4f3501a7be3521a966a7054e2493ea30e\",\"lean_semantic_closure\":\"d117bd4423a16c9c08f2ba85a67ddfd17d85b8b2ba3dcdd1483a473218c419cd\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"LightVertex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"ForestPackets\",\"LightVertex\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}",
+              "PlanarSparse": "{\"own_tex\":\"beedd9cdb60c897841615c7404f94b3b1d9c3a6d4fcac12c792fd5838890cd3c\",\"lean_semantic_closure\":\"c3802121c205982bf02426b59905f68e1a6325c23c23ac191b78f6bdcee675ad\",\"lean_relevant_definition_descendants\":{\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\"},\"lean_relevant_dependencies\":[\"PlaneDrawable\"],\"preamble_tex\":\"\"}",
+              "PlaneDrawable": "{\"own_tex\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\",\"lean_semantic_closure\":\"4ef5349ace81a55624764f132261d1a5ca1b4c301c74d11b543c936fc4c6e812\",\"preamble_tex\":\"\"}",
+              "StarReduction": "{\"own_tex\":\"477ed4c058b89226b95ee6d849ef88fc3a2d55accf60b336366d30049a227204\",\"lean_semantic_closure\":\"75245bf7a4e4899de9b007b2b6abb88e9783771539a1f8a267492ba5300eeace\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketCritical\":\"9ed777c313f6b2ad5597dc8eb9c7764b4d65514833acce8faed9706d80e7e948\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"ForestPackets\",\"PacketCritical\",\"PacketMass\"],\"preamble_tex\":\"\"}"
+            },
+            "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
+            "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
+            "lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+            "node": "MainTheorem",
+            "node_certificate": {
+              "artifact_bundle": [
+                {
+                  "level": "exported",
+                  "sha256": "1e0ddfea98db7c71009f3867aec28df2136ef7beaa177e3876fb14137cdac5fd",
+                  "size_bytes": 213192
+                }
+              ],
+              "artifact_bundle_root": "2376d9d63d5765b873fb303e9f20b912497eed21ca7e130c99377e532e2adce2",
+              "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
+              "build_root": "9431e45de1040db783baaaa7ed8ad8fb5c61ed0e6c68187148ea31b1ac6d7899",
+              "certified_node_root": "02fce13fa383e579ef1ab989fff9ecf60b12a7cdeda5f8365d173e32c9d6a069",
+              "declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "MainTheorem"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "MainTheorem._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "MainTheorem._proof_1_2"
+                }
+              ],
+              "declaration_manifest_root": "5ea742a89e97bd4a4174c2776256c99ac229d2d28b0973d7854b7e5721ed80ab",
+              "dependency_certificate_roots": {
+                "Discharging": "5fd36a9615f4b7a3888176261aa2bb525f0ca6d021805e556d78643da0013d62",
+                "EffectiveDegree": "8bf9a8e629b235cdea33ece89f556afad1befc1c49947784b409b831765fc1dc",
+                "ForestPackets": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                "FractionalArborization": "6667bcabf53e94c11bdd4dedfd3de1764d7137a06c116852854d0aa932e7cf00",
+                "FractionalVertexArboricity": "5ab4b28f0cc962585731056c5bd2d92b4a18d26940e975bcf41f007d251c7177",
+                "InducedPlanarGirth": "c0a6d55bf31bef10b5af5eee35a74677e0878c2fd46bef8a9089613498e43fa0",
+                "LightVertex": "28d3b1f3b0fc7fd023932369a1f4df70de7a44bd927415eb0543a6dcee823491",
+                "MinimalPacketObstruction": "495e99d3af14366012d118708022cea50d97d7ff81c25d6eacf0c5eda20059d8",
+                "PacketCritical": "f4f3d073d9c657f951f2c77552abb9258c91e8f8fc0b3b824cb841b8200349b1",
+                "PacketMinDegree": "36393a58d6d8ed3fb5032bfdbe8dbb61f1906f19d0bdc58136137a46c2f860d2",
+                "PacketRealization": "d6f68506f3e46c6a3cf07c425af15fc7c7759660e018bc7a2e9721e3d4ab0a48",
+                "PathReduction": "57c2ce50a1818c57ab6fa567acec0b08567a5b82553a9ee61355d079e3734d4a",
+                "PlanarSparse": "cf4207bdb4d780e3bf6639c2443dcabcbc5e58d7aef31d3c0a91d7228addac90",
+                "PlaneDrawable": "cd662c33a4e7c50a3cff1c8c35e119daec733e858a08decd303e904cb29bf132",
+                "StarReduction": "ad9ee983235f37484100b4dde30274fd7c1f0342ab0440f2bd346751d05424dd"
+              },
+              "exact_use_witnesses": [
+                {
+                  "consumer": "MainTheorem",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "f1224638b914a5501ade32d505558e50978f232757d3a88a69480682b96c9cfa",
+                  "owner": "Discharging",
+                  "owner_root": "5fd36a9615f4b7a3888176261aa2bb525f0ca6d021805e556d78643da0013d62",
+                  "reached_declaration": "Discharging",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "MainTheorem",
+                  "declaration_kind": "definition",
+                  "membership_witness": "65240881c2c4ef0f5151099963604efbcbc6ffb4183c8d80e0475f51ccfb24ad",
+                  "owner": "EffectiveDegree",
+                  "owner_root": "8bf9a8e629b235cdea33ece89f556afad1befc1c49947784b409b831765fc1dc",
+                  "reached_declaration": "EffectiveDegree",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "MainTheorem",
+                  "declaration_kind": "inductive",
+                  "membership_witness": "c72a8c69f9d4c99cd7fff7ec7f588a9bc3a27c45e14043dcf0d3c7b036ba2a24",
+                  "owner": "ForestPackets",
+                  "owner_root": "b34ed13489672b99ffefe880cd32a48015d0f771c45bba998ae75dbb069f7e2a",
+                  "reached_declaration": "ForestPackets",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "MainTheorem",
+                  "declaration_kind": "definition",
+                  "membership_witness": "5f1c73ea24ede16a4df0e87af0aa2faae31ee82f168fc14dd4090de3e86652c0",
+                  "owner": "FractionalArborization",
+                  "owner_root": "6667bcabf53e94c11bdd4dedfd3de1764d7137a06c116852854d0aa932e7cf00",
+                  "reached_declaration": "FractionalArborization",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "MainTheorem",
+                  "declaration_kind": "definition",
+                  "membership_witness": "040f595b626482c514dc342647a4d1125a99285cf68fe374bd50386006d24e90",
+                  "owner": "FractionalVertexArboricity",
+                  "owner_root": "5ab4b28f0cc962585731056c5bd2d92b4a18d26940e975bcf41f007d251c7177",
+                  "reached_declaration": "FractionalVertexArboricity",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "MainTheorem",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "166e3e462a2edf23c228968419de5ec5adcc7f97d09c6f24f045fad2d566ffee",
+                  "owner": "InducedPlanarGirth",
+                  "owner_root": "c0a6d55bf31bef10b5af5eee35a74677e0878c2fd46bef8a9089613498e43fa0",
+                  "reached_declaration": "InducedPlanarGirth",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "MainTheorem",
+                  "declaration_kind": "definition",
+                  "membership_witness": "0d9251298e1682226622086454fc00249c6022ac8b452588a40bd630d1e4f8d0",
+                  "owner": "LightVertex",
+                  "owner_root": "28d3b1f3b0fc7fd023932369a1f4df70de7a44bd927415eb0543a6dcee823491",
+                  "reached_declaration": "LightVertex",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "MainTheorem",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "9cc3d7d3894cc7ceb4285a7efe561d4e98acd8ad4e01d43022a4665e0478f1b7",
+                  "owner": "MinimalPacketObstruction",
+                  "owner_root": "495e99d3af14366012d118708022cea50d97d7ff81c25d6eacf0c5eda20059d8",
+                  "reached_declaration": "MinimalPacketObstruction",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "MainTheorem",
+                  "declaration_kind": "definition",
+                  "membership_witness": "c37d29871bf8a7cb608e395220dd466671efde7686f2adcc77a9df2b3df09273",
+                  "owner": "PacketCritical",
+                  "owner_root": "f4f3d073d9c657f951f2c77552abb9258c91e8f8fc0b3b824cb841b8200349b1",
+                  "reached_declaration": "PacketCritical",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "MainTheorem",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "e32541aa89da40d2c06905e620bbe6d9fd8b88db246ad8ad929cbae4d970d22d",
+                  "owner": "PacketMinDegree",
+                  "owner_root": "36393a58d6d8ed3fb5032bfdbe8dbb61f1906f19d0bdc58136137a46c2f860d2",
+                  "reached_declaration": "PacketMinDegree",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "MainTheorem",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "591d39d72c33fead1c4c326e0383604dfce85ea2106097eae9b61da7880d7a11",
+                  "owner": "PacketRealization",
+                  "owner_root": "d6f68506f3e46c6a3cf07c425af15fc7c7759660e018bc7a2e9721e3d4ab0a48",
+                  "reached_declaration": "PacketRealization",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "MainTheorem",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "de264dabfaa819b1a31fbd7f862f7a7c528b92df690da7b4778b752947e4f086",
+                  "owner": "PathReduction",
+                  "owner_root": "57c2ce50a1818c57ab6fa567acec0b08567a5b82553a9ee61355d079e3734d4a",
+                  "reached_declaration": "PathReduction",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "MainTheorem",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "ab984360a733a7a8e974219dfd06a286012302a9546a94c7d8ab52a96f8c2387",
+                  "owner": "PlanarSparse",
+                  "owner_root": "cf4207bdb4d780e3bf6639c2443dcabcbc5e58d7aef31d3c0a91d7228addac90",
+                  "reached_declaration": "PlanarSparse",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "MainTheorem",
+                  "declaration_kind": "definition",
+                  "membership_witness": "3825994db518dc9ca2caffbe75047c9d26120de198d339be1382fc48172cb8b8",
+                  "owner": "PlaneDrawable",
+                  "owner_root": "cd662c33a4e7c50a3cff1c8c35e119daec733e858a08decd303e904cb29bf132",
+                  "reached_declaration": "PlaneDrawable",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "MainTheorem",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "f88306b3bc63896fc296b7d6ee91853cea35ac307928ee806f86424bf0ff645f",
+                  "owner": "StarReduction",
+                  "owner_root": "ad9ee983235f37484100b4dde30274fd7c1f0342ab0440f2bd346751d05424dd",
+                  "reached_declaration": "StarReduction",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                }
+              ],
+              "local_module_root": "22fa99e4aa9aac4aa75a37b894a85a803f711233671b89a8d63c26b950ffaa74",
+              "logic_root": "e18737ac735484ddc84e53ab6a1c2fdf2c2143a7ba6325e50e5f8ca788394ed2",
+              "module_name": "Tablet.MainTheorem",
+              "module_owner": false,
+              "node": "MainTheorem",
+              "observed_declaration_uses": [
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "Discharging",
+                  "reached_declaration": "Discharging",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "EffectiveDegree",
+                  "reached_declaration": "EffectiveDegree",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "inductive",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "FractionalArborization",
+                  "reached_declaration": "FractionalArborization",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "FractionalVertexArboricity",
+                  "reached_declaration": "FractionalVertexArboricity",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "InducedPlanarGirth",
+                  "reached_declaration": "InducedPlanarGirth",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "LightVertex",
+                  "reached_declaration": "LightVertex",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "MinimalPacketObstruction",
+                  "reached_declaration": "MinimalPacketObstruction",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "PacketCritical",
+                  "reached_declaration": "PacketCritical",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PacketMinDegree",
+                  "reached_declaration": "PacketMinDegree",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PacketRealization",
+                  "reached_declaration": "PacketRealization",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PathReduction",
+                  "reached_declaration": "PathReduction",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PlanarSparse",
+                  "reached_declaration": "PlanarSparse",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "PlaneDrawable",
+                  "reached_declaration": "PlaneDrawable",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "StarReduction",
+                  "reached_declaration": "StarReduction",
+                  "visibility": "exported"
+                }
+              ],
+              "principal_declaration": "MainTheorem",
+              "semantic_root": "af29ef9903a29ef9204b79a598b3ec45f60a7c92a36025c22d53935c300143b8",
+              "source_sha256": "5ecd043242dfeeaad47af7c49e58dd086cdd8cdb7d81ac8e0f7c7764f7faf180",
+              "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
+              "version": "node-certificate-v2",
+              "visibility_manifest_roots": {
+                "exported": "5ff33bd20b9b67877fab05c514a0cf71fd0016dc6df64bce5e6ec9bc65149ef4"
+              },
+              "visibility_manifests": [
+                {
+                  "declarations": [
+                    {
+                      "kind": "theorem",
+                      "name": "MainTheorem"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "MainTheorem._proof_1_1"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "MainTheorem._proof_1_2"
+                    }
+                  ],
+                  "level": "exported"
+                }
+              ]
+            },
+            "node_certificate_evidence": {
+              "artifact_bundle": [
+                {
+                  "level": "exported",
+                  "sha256": "1e0ddfea98db7c71009f3867aec28df2136ef7beaa177e3876fb14137cdac5fd",
+                  "size_bytes": 213192
+                }
+              ],
+              "declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "MainTheorem"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "MainTheorem._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "MainTheorem._proof_1_2"
+                }
+              ],
+              "direct_imports": [
+                "Init",
+                "Mathlib.Tactic.NormNum",
+                "Tablet.Discharging",
+                "Tablet.FractionalArborization",
+                "Tablet.FractionalVertexArboricity",
+                "Tablet.InducedPlanarGirth",
+                "Tablet.MinimalPacketObstruction",
+                "Tablet.PacketMinDegree",
+                "Tablet.PacketRealization",
+                "Tablet.PathReduction",
+                "Tablet.PlanarSparse",
+                "Tablet.PlaneDrawable",
+                "Tablet.StarReduction"
+              ],
+              "exact_declaration_uses": [
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "Discharging",
+                  "reached_declaration": "Discharging",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "EffectiveDegree",
+                  "reached_declaration": "EffectiveDegree",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "inductive",
+                  "owner": "ForestPackets",
+                  "reached_declaration": "ForestPackets",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "FractionalArborization",
+                  "reached_declaration": "FractionalArborization",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "FractionalVertexArboricity",
+                  "reached_declaration": "FractionalVertexArboricity",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "InducedPlanarGirth",
+                  "reached_declaration": "InducedPlanarGirth",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "LightVertex",
+                  "reached_declaration": "LightVertex",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "MinimalPacketObstruction",
+                  "reached_declaration": "MinimalPacketObstruction",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "PacketCritical",
+                  "reached_declaration": "PacketCritical",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PacketMinDegree",
+                  "reached_declaration": "PacketMinDegree",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PacketRealization",
+                  "reached_declaration": "PacketRealization",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PathReduction",
+                  "reached_declaration": "PathReduction",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PlanarSparse",
+                  "reached_declaration": "PlanarSparse",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "PlaneDrawable",
+                  "reached_declaration": "PlaneDrawable",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "StarReduction",
+                  "reached_declaration": "StarReduction",
+                  "visibility": "exported"
+                }
+              ],
+              "premise_owners": [],
+              "principal_declaration": "MainTheorem",
+              "replay_declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "MainTheorem"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "MainTheorem._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "MainTheorem._proof_1_2"
+                }
+              ],
+              "source_sha256": "5ecd043242dfeeaad47af7c49e58dd086cdd8cdb7d81ac8e0f7c7764f7faf180",
+              "visibility_manifests": [
+                {
+                  "declarations": [
+                    {
+                      "kind": "theorem",
+                      "name": "MainTheorem"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "MainTheorem._proof_1_1"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "MainTheorem._proof_1_2"
+                    }
+                  ],
+                  "level": "exported"
+                }
+              ]
+            },
+            "preamble_hash": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
+            "seed_support_definition_deps": {},
+            "seed_support_evidence_root": null,
+            "seed_support_file_hashes": {},
+            "strict_definition_deps": {
+              "EffectiveDegree": "e63e734ae06e3728",
+              "ForestPackets": "b5dc2683ed08e99e",
+              "FractionalArborization": "12037ddc2347b1b4",
+              "FractionalVertexArboricity": "8c951c550fdbe8a6",
+              "LightVertex": "5f6699df65b4fbe2",
+              "PacketCritical": "9213e739d219275e",
+              "PlaneDrawable": "02594bde3fb5c0b9"
+            },
+            "strict_theorem_deps": {
+              "Discharging": "f11208a79f5f8113",
+              "InducedPlanarGirth": "a15c33b7d8de0609",
+              "MinimalPacketObstruction": "779db46ca764e090",
+              "PacketMinDegree": "91553ec3fcbd1e85",
+              "PacketRealization": "d04e8cdf5021a5ed",
+              "PathReduction": "5b2adb3eb6b5cf2f",
+              "PlanarSparse": "115a67fead8e708a",
+              "StarReduction": "a0f7df8f6b027f3d"
+            },
+            "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          }
+        ],
+        [
           "PlanarFaceBound",
           {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-41",
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-42",
             "active_decl_hash": "1473d9649771555fb08c3ecde3257c3d0bffea8666b8ff95f6de9b041488c663",
             "active_statement_hash": "b31cdfced8774d41fb85ec95d55237d8fea898bf955885be0717059e9027e225",
             "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
@@ -61,14 +1097,14 @@
               "artifact_bundle": [
                 {
                   "level": "exported",
-                  "sha256": "3142347b76ecf19ed768c3226c73a353e84864de948b21d83124d5789bb96441",
-                  "size_bytes": 81336
+                  "sha256": "c7bceb9e7a518c3cc52f718c1e115a0ed0a800589751c8a87d6805d6d4e0d90e",
+                  "size_bytes": 81256
                 }
               ],
-              "artifact_bundle_root": "11dc148855a9e55be990f947c8197fd1f65f7ad6e6d7b306dad9af7011e48339",
+              "artifact_bundle_root": "f3c9736e7d8e11dfa052729e825e8954a49437629f56e39fb178e314e2849ffa",
               "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "b3c6fe690e39f73366505ef3073b9b337f4cfcc2e39cb0e3c792ee10103ccd29",
-              "certified_node_root": "4a0da8b1f3b65091a495664f05dc72a3a5df5da4057a36eb52829cd2f200460c",
+              "build_root": "4fd90b467d5b350783b502e89a665a2ad0662365d222857fec105acbb4e144e8",
+              "certified_node_root": "8e6b9249c033db444afc2c1d4f682301d4ecaacb764d518bd66b8d6ea78f2499",
               "declaration_manifest": [
                 {
                   "kind": "theorem",
@@ -81,7 +1117,7 @@
                 "PlaneDrawable": "cd662c33a4e7c50a3cff1c8c35e119daec733e858a08decd303e904cb29bf132",
                 "PlaneDrawingRouting": "33e9d0e45cb3270d59839400f1a431c6767a7a2a6b8bad3966be5d1d06424f2f",
                 "PolygonalEdgeRouting": "2469851af4d285f4586b3324da75e882c353a819aad226ebdc48c947d04c85fe",
-                "PolygonalEulerRotation": "03f0be8bba75eda9abc3563ce1194b956d5703f2ed7ec5956b13db42cefe352f"
+                "PolygonalEulerRotation": "1d907ad6355e63691cd700678ef7a44820bcd2f851957e07cbf42e89bef51e40"
               },
               "exact_use_witnesses": [
                 {
@@ -127,16 +1163,16 @@
                 {
                   "consumer": "PlanarFaceBound",
                   "declaration_kind": "theorem",
-                  "membership_witness": "c6d54d48dd139c666a9df2a2861bde5904c2b30712bb5fb0a825c9206490286c",
+                  "membership_witness": "2af6d5bde011144164bd59a8983f47cb42e8de89afeaa8a4e852075c5589b74b",
                   "owner": "PolygonalEulerRotation",
-                  "owner_root": "03f0be8bba75eda9abc3563ce1194b956d5703f2ed7ec5956b13db42cefe352f",
+                  "owner_root": "1d907ad6355e63691cd700678ef7a44820bcd2f851957e07cbf42e89bef51e40",
                   "reached_declaration": "PolygonalEulerRotation",
                   "semantics": "principal_assumption",
                   "visibility": "exported"
                 }
               ],
-              "local_module_root": "1266e757c11a8c5a364480b688ceb565ab5b5464452ffe69a5b0514d26748777",
-              "logic_root": "c33e4f0c82d05137a1dca11e440484b816d91edabdce995ff1c5271d56e79f6b",
+              "local_module_root": "7133dd2d539c0fa50ec4039f5bc7654f2a6607b1e5026ced342bd5f8665088e8",
+              "logic_root": "619a30787aa6d5e1b8e2af1f7c659735a901c17eb17e46fb33e2113bbe1ac13b",
               "module_name": "Tablet.PlanarFaceBound",
               "module_owner": false,
               "node": "PlanarFaceBound",
@@ -196,8 +1232,8 @@
               "artifact_bundle": [
                 {
                   "level": "exported",
-                  "sha256": "3142347b76ecf19ed768c3226c73a353e84864de948b21d83124d5789bb96441",
-                  "size_bytes": 81336
+                  "sha256": "c7bceb9e7a518c3cc52f718c1e115a0ed0a800589751c8a87d6805d6d4e0d90e",
+                  "size_bytes": 81256
                 }
               ],
               "declaration_manifest": [
@@ -284,10 +1320,230 @@
           }
         ],
         [
+          "PlanarSparse",
+          {
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-42",
+            "active_decl_hash": "8a0045fdc3b05fc60faa8410c451fcfc254d3f402e910f2ee27dce433340d50c",
+            "active_statement_hash": "8883c3e9445e50c29ca3d28212d764a2dd6908eaae98f049e0de58a52ece357e",
+            "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
+            "axcheck_status": "Agreed",
+            "boundary_theorems": {},
+            "checker_script_hash": "c8e4a03273e23b9a8f2e141020652a4e0b7b0a8ab0883366ea9d031ca3f37aa1",
+            "closure_version": "patch_c_v1",
+            "kernel_axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "kernel_semantic_hashes": {
+              "InducedPlanarGirth": "{\"own_tex\":\"f684a5a41fa1f51821e7ffc57cfeb51c229859af62ecf4e542e963575b5831c1\",\"lean_semantic_closure\":\"9390e6fa2ddf0ba994de6218317bc12bf031665139b0d79a5a2ca0cc3b93bb69\",\"lean_relevant_definition_descendants\":{\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\"},\"lean_relevant_dependencies\":[\"PlaneDrawable\"],\"preamble_tex\":\"\"}",
+              "PlanarFaceBound": "{\"own_tex\":\"f4117b5b6b89ef677aa04ea09fb7cda401a568d7729b1dc79a2b6d4ccb887ecb\",\"lean_semantic_closure\":\"81e0d8a77b701443b2deceef4b35525ba601fd9cfc25fbf9524f5028c24c8e67\",\"lean_relevant_definition_descendants\":{\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\"},\"lean_relevant_dependencies\":[\"PlaneDrawable\"],\"preamble_tex\":\"\"}",
+              "PlaneDrawable": "{\"own_tex\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\",\"lean_semantic_closure\":\"4ef5349ace81a55624764f132261d1a5ca1b4c301c74d11b543c936fc4c6e812\",\"preamble_tex\":\"\"}"
+            },
+            "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
+            "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
+            "lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+            "node": "PlanarSparse",
+            "node_certificate": {
+              "artifact_bundle": [
+                {
+                  "level": "exported",
+                  "sha256": "71c60fe68c7835e38332d082b475e2466e30e704e05fb9a0f99475bfcd8113ee",
+                  "size_bytes": 145016
+                }
+              ],
+              "artifact_bundle_root": "0405ca7c0ac170e086ce9b70ac0b89638fe53d6d24b58fc8da0c85402ec171c4",
+              "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
+              "build_root": "ecaf721a344d1ce76a0c699d8bf1943a84d1b77681adbdd46cb8c2d2a1d63c7c",
+              "certified_node_root": "cf4207bdb4d780e3bf6639c2443dcabcbc5e58d7aef31d3c0a91d7228addac90",
+              "declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "PlanarSparse"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PlanarSparse._proof_1_1"
+                }
+              ],
+              "declaration_manifest_root": "04a989f129a7be525b576b056b1dae8df0ad00ce86698817b0a54b1b007551c6",
+              "dependency_certificate_roots": {
+                "InducedPlanarGirth": "c0a6d55bf31bef10b5af5eee35a74677e0878c2fd46bef8a9089613498e43fa0",
+                "PlanarFaceBound": "8e6b9249c033db444afc2c1d4f682301d4ecaacb764d518bd66b8d6ea78f2499",
+                "PlaneDrawable": "cd662c33a4e7c50a3cff1c8c35e119daec733e858a08decd303e904cb29bf132"
+              },
+              "exact_use_witnesses": [
+                {
+                  "consumer": "PlanarSparse",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "166e3e462a2edf23c228968419de5ec5adcc7f97d09c6f24f045fad2d566ffee",
+                  "owner": "InducedPlanarGirth",
+                  "owner_root": "c0a6d55bf31bef10b5af5eee35a74677e0878c2fd46bef8a9089613498e43fa0",
+                  "reached_declaration": "InducedPlanarGirth",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PlanarSparse",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "e3deb4b29fa5f55b1bdecfa37f02c581d98e7510e709c91f354b9a1705fe0c28",
+                  "owner": "PlanarFaceBound",
+                  "owner_root": "8e6b9249c033db444afc2c1d4f682301d4ecaacb764d518bd66b8d6ea78f2499",
+                  "reached_declaration": "PlanarFaceBound",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PlanarSparse",
+                  "declaration_kind": "definition",
+                  "membership_witness": "3825994db518dc9ca2caffbe75047c9d26120de198d339be1382fc48172cb8b8",
+                  "owner": "PlaneDrawable",
+                  "owner_root": "cd662c33a4e7c50a3cff1c8c35e119daec733e858a08decd303e904cb29bf132",
+                  "reached_declaration": "PlaneDrawable",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                }
+              ],
+              "local_module_root": "ad85ab0021090de7a79f3a5b2044d7badfa6e16a5d20c8bddc98ade2e53cd31f",
+              "logic_root": "c93ef6c14c8d84026e6e1b2e7b4529a90e39f8fc7193b605c129e2d46ed16346",
+              "module_name": "Tablet.PlanarSparse",
+              "module_owner": false,
+              "node": "PlanarSparse",
+              "observed_declaration_uses": [
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "InducedPlanarGirth",
+                  "reached_declaration": "InducedPlanarGirth",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PlanarFaceBound",
+                  "reached_declaration": "PlanarFaceBound",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "PlaneDrawable",
+                  "reached_declaration": "PlaneDrawable",
+                  "visibility": "exported"
+                }
+              ],
+              "principal_declaration": "PlanarSparse",
+              "semantic_root": "4ff82bb476d15530e36cfe980d9aef69bcb0640fbb950d5d0c6f0cf8455fc734",
+              "source_sha256": "8a0045fdc3b05fc60faa8410c451fcfc254d3f402e910f2ee27dce433340d50c",
+              "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
+              "version": "node-certificate-v2",
+              "visibility_manifest_roots": {
+                "exported": "c144de9ae25cfa24447c2661af11800841845a5ad5f12c5cafc292c357c633f3"
+              },
+              "visibility_manifests": [
+                {
+                  "declarations": [
+                    {
+                      "kind": "theorem",
+                      "name": "PlanarSparse"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PlanarSparse._proof_1_1"
+                    }
+                  ],
+                  "level": "exported"
+                }
+              ]
+            },
+            "node_certificate_evidence": {
+              "artifact_bundle": [
+                {
+                  "level": "exported",
+                  "sha256": "71c60fe68c7835e38332d082b475e2466e30e704e05fb9a0f99475bfcd8113ee",
+                  "size_bytes": 145016
+                }
+              ],
+              "declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "PlanarSparse"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PlanarSparse._proof_1_1"
+                }
+              ],
+              "direct_imports": [
+                "Init",
+                "Tablet.InducedPlanarGirth",
+                "Tablet.PlanarFaceBound"
+              ],
+              "exact_declaration_uses": [
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "InducedPlanarGirth",
+                  "reached_declaration": "InducedPlanarGirth",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PlanarFaceBound",
+                  "reached_declaration": "PlanarFaceBound",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "PlaneDrawable",
+                  "reached_declaration": "PlaneDrawable",
+                  "visibility": "exported"
+                }
+              ],
+              "premise_owners": [],
+              "principal_declaration": "PlanarSparse",
+              "replay_declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "PlanarSparse"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PlanarSparse._proof_1_1"
+                }
+              ],
+              "source_sha256": "8a0045fdc3b05fc60faa8410c451fcfc254d3f402e910f2ee27dce433340d50c",
+              "visibility_manifests": [
+                {
+                  "declarations": [
+                    {
+                      "kind": "theorem",
+                      "name": "PlanarSparse"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PlanarSparse._proof_1_1"
+                    }
+                  ],
+                  "level": "exported"
+                }
+              ]
+            },
+            "preamble_hash": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
+            "seed_support_definition_deps": {},
+            "seed_support_evidence_root": null,
+            "seed_support_file_hashes": {},
+            "strict_definition_deps": {
+              "PlaneDrawable": "02594bde3fb5c0b9"
+            },
+            "strict_theorem_deps": {
+              "InducedPlanarGirth": "a15c33b7d8de0609",
+              "PlanarFaceBound": "09557931990d744a"
+            },
+            "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          }
+        ],
+        [
           "PolygonalEulerRotation",
           {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-41",
-            "active_decl_hash": "85b655313892687c49680da7ff02c89658b76fe03f57e5d08d04b667c1428d7c",
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-42",
+            "active_decl_hash": "9f4b0a2cfc6ca87a62defcf54d9b1aea33acc4c60e00db12c9e90234ac1153b9",
             "active_statement_hash": "987d6747592b6f279fdeaedd58f67a0bab64fd90cddb7d1be4fc8233704aeb3c",
             "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
             "axcheck_status": "Agreed",
@@ -297,8 +1553,7 @@
             "kernel_axioms": [
               "Classical.choice",
               "Quot.sound",
-              "propext",
-              "sorryAx"
+              "propext"
             ],
             "kernel_semantic_hashes": {
               "CornerAvoidingFrame": "{\"own_tex\":\"a45d29406fe972bbb9978f21fd25579efa5521ee580d911c6df42ecc864d5dab\",\"lean_semantic_closure\":\"33afad2c427a39d6ba392d1da3eea43092db87bd4332914a9964d59c156c2a20\",\"preamble_tex\":\"\"}",
@@ -317,7 +1572,10 @@
               "SquarePerimeterGaps": "{\"own_tex\":\"9eecdb2985e1fe4c58d4c16f793425e708ae56ed3e60e3789ed8cb67f9ee2ae1\",\"lean_semantic_closure\":\"966d61dfeb756d0050e5bb8cc0cffa097b99cee9ff2defd1ecd3e17499cabea3\",\"preamble_tex\":\"\"}",
               "StraightDrawingDisjointStrips": "{\"own_tex\":\"470c0f630248b761cbb8bb9289fbf7c741a6ea059db7f85391f6707b60c84f8c\",\"lean_semantic_closure\":\"1f1fb858a5ecb6902f61ff4fd357254ab739f0b75e1e4d41f41a93d75ccc8898\",\"preamble_tex\":\"\"}",
               "StraightDrawingSquareContacts": "{\"own_tex\":\"753c0fbad7cff44bd33588326e637933c2c1b4d28299afd005496233d4addf04\",\"lean_semantic_closure\":\"1153f06620fd2496ddd9824c8123949ad936ad5ea5c569129c2434d33f78a650\",\"preamble_tex\":\"\"}",
+              "StraightStripSkeletonClearance": "{\"own_tex\":\"6f6bc346173f21d414204359bf7ed022176a198aaee350155c2965c156a2399e\",\"lean_semantic_closure\":\"78b859cc9820ffa7e10086ca2917df2ee8ada15cabee9f00f2ee45a0b17bc9c4\",\"preamble_tex\":\"\"}",
+              "StripInsertionParity": "{\"own_tex\":\"169ac299e3ed2baaf5129c453b7b793dfba5f0ff2fe803670fa0dc5b7e9eeafa\",\"lean_semantic_closure\":\"b65c0ad4db207135164b5fc343ef2aeb48cebb4b7f39043ddc48c74d906156e0\",\"preamble_tex\":\"\"}",
               "StripMarkSuccessor": "{\"own_tex\":\"f656a9a8309a7ad345c032672cb7b44115505ec39d6a110973b111d20d6cf7c5\",\"lean_semantic_closure\":\"e8480b87f7a7e9d0aca3da85d8fda73e35cd6c0ba3719a56086abbf709bbb71e\",\"preamble_tex\":\"\"}",
+              "SubdivisionContourTrace": "{\"own_tex\":\"b1a6bd70d7fe2663f9a47df3262fac44f53ae148725d31c569cb6953bf4042f6\",\"lean_semantic_closure\":\"2233c0b9082a37ea3cebc5b50fe33eb22bd9f054d2852f806b115470e47ea20f\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\",\"SubdivisionPiece\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\",\"SubdivisionPiece\"],\"preamble_tex\":\"\"}",
               "SubdivisionPiece": "{\"own_tex\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\",\"lean_semantic_closure\":\"6b4ee59c0d56064877f03bfb453dba8eaf8539f8ad097ed507040df49b13ec1d\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\"],\"preamble_tex\":\"\"}"
             },
             "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
@@ -328,14 +1586,14 @@
               "artifact_bundle": [
                 {
                   "level": "exported",
-                  "sha256": "46e54232ff41f735eb2ef5dc01b42bcb371c91e51d2980965471ac4bcd5f3440",
-                  "size_bytes": 1880264
+                  "sha256": "1441bd0c4f35c9bb0ca7fa1b82949dac404c37d8a70abdeda2486b5506458ebf",
+                  "size_bytes": 2291864
                 }
               ],
-              "artifact_bundle_root": "327379d24ff9ccc1ee8f70f7b4a1cbdae2364311c33301a43b5c4c9121ea6a7e",
+              "artifact_bundle_root": "333ec0b5997cb563466ab8a560b5cbc58dbb24db86aa69cf2a5731952062a01a",
               "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "7ee1e85cba393a115a6d2e032eee214db661d6c560244314ca70bd880397fdd3",
-              "certified_node_root": "03f0be8bba75eda9abc3563ce1194b956d5703f2ed7ec5956b13db42cefe352f",
+              "build_root": "971cc8f5d88a0ae5c0a3ac4dc78a2c23e5a36235fb78bfe29a2065480256bce8",
+              "certified_node_root": "1d907ad6355e63691cd700678ef7a44820bcd2f851957e07cbf42e89bef51e40",
               "declaration_manifest": [
                 {
                   "kind": "theorem",
@@ -352,6 +1610,14 @@
                 {
                   "kind": "theorem",
                   "name": "PolygonalEulerRotation._proof_1_12"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PolygonalEulerRotation._proof_1_13"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PolygonalEulerRotation._proof_1_16"
                 },
                 {
                   "kind": "theorem",
@@ -383,6 +1649,14 @@
                 },
                 {
                   "kind": "theorem",
+                  "name": "PolygonalEulerRotation._simp_1_14"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PolygonalEulerRotation._simp_1_15"
+                },
+                {
+                  "kind": "theorem",
                   "name": "PolygonalEulerRotation._simp_1_3"
                 },
                 {
@@ -390,7 +1664,7 @@
                   "name": "PolygonalEulerRotation._simp_1_9"
                 }
               ],
-              "declaration_manifest_root": "393f24cd196c6ad6f188632a7874fc21cbed1faf7f011fbf83bf7d3b4e622e2c",
+              "declaration_manifest_root": "4103d3b812d9258f31b6a9ea6359c92e1202ae327e369871672d1d3cd88c7375",
               "dependency_certificate_roots": {
                 "CornerAvoidingFrame": "a43e675666ea71bd3d6c68527e02091c4f8ffa6931e719fd5728d5c58377ccc6",
                 "ForestStripSeparateMarks": "2ce64b7e36fb58890d03b546dc6ead300e067c21469bb38c23557e8ee5c53b71",
@@ -409,7 +1683,10 @@
                 "SquarePerimeterGaps": "121443fe19bae5da5be6c006809305a91b293b174fd88016a26fba2a73d5a0b1",
                 "StraightDrawingDisjointStrips": "c83b4c3f3d5829cd966a764adc6790f37f0542ec3f6c6971ace6967a4107f922",
                 "StraightDrawingSquareContacts": "9aa4ffa75ceb46c7fc844188aabce8b8a1064655d38e6375ab8a7d378c0e6bf2",
+                "StraightStripSkeletonClearance": "cbb7532b728ffe972b8485a782811acff80ac70c5c748ffc11a0b3264a6119d6",
+                "StripInsertionParity": "442a97281baa67669bff77770ffcb9f4597dcd31e43d36f6b50484dd78d7c0ec",
                 "StripMarkSuccessor": "4a568a2f865299fb8f11f3663d7c03d244d97b798ec8fae37ebe32fb22a5824e",
+                "SubdivisionContourTrace": "298421e1d1597d306e6676d703c4d7d1fe55a63b40999279020e08f9cf3f9d7e",
                 "SubdivisionPiece": "fd582c549e0e924f1a3be9525e4cecfb46dc49469438d82d6a6bf8a5163096f6"
               },
               "exact_use_witnesses": [
@@ -626,10 +1903,40 @@
                 {
                   "consumer": "PolygonalEulerRotation",
                   "declaration_kind": "theorem",
+                  "membership_witness": "c0d6ad830b3d1eba541f0920c952ecc6abedc46af953ab0f9b7b3944674faa5d",
+                  "owner": "StraightStripSkeletonClearance",
+                  "owner_root": "cbb7532b728ffe972b8485a782811acff80ac70c5c748ffc11a0b3264a6119d6",
+                  "reached_declaration": "StraightStripSkeletonClearance",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PolygonalEulerRotation",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "a1796e0ffdba412b37d82f5a6e01c0b5a4da5ac0651ccec0c0883e115eba5449",
+                  "owner": "StripInsertionParity",
+                  "owner_root": "442a97281baa67669bff77770ffcb9f4597dcd31e43d36f6b50484dd78d7c0ec",
+                  "reached_declaration": "StripInsertionParity",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PolygonalEulerRotation",
+                  "declaration_kind": "theorem",
                   "membership_witness": "8ae6eb3de3cb0a33854e5b107bf977e9211642e1371d39b9f941feb34143fcda",
                   "owner": "StripMarkSuccessor",
                   "owner_root": "4a568a2f865299fb8f11f3663d7c03d244d97b798ec8fae37ebe32fb22a5824e",
                   "reached_declaration": "StripMarkSuccessor",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "PolygonalEulerRotation",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "eb0d73abcf48d4ca8a1a6e73782aefa6c247e084a39f87606f5fd86880e27c13",
+                  "owner": "SubdivisionContourTrace",
+                  "owner_root": "298421e1d1597d306e6676d703c4d7d1fe55a63b40999279020e08f9cf3f9d7e",
+                  "reached_declaration": "SubdivisionContourTrace",
                   "semantics": "principal_assumption",
                   "visibility": "exported"
                 },
@@ -644,8 +1951,8 @@
                   "visibility": "exported"
                 }
               ],
-              "local_module_root": "438a93dcbdfbea99bda6c107fc2e63f9802a9478f044f0f922729b6f6ff1fc8b",
-              "logic_root": "471e81a149db1cbe39f6754adce058d65d39405593cfc0edd55e772de038ea81",
+              "local_module_root": "385b2d2e75380907bf1d7c277027091e708205b76646a7c4b572442ca8e5eede",
+              "logic_root": "604348cace716ec827196287c68f7362c639f9732f8c017cc726134c349c6354",
               "module_name": "Tablet.PolygonalEulerRotation",
               "module_owner": false,
               "node": "PolygonalEulerRotation",
@@ -778,8 +2085,26 @@
                 },
                 {
                   "declaration_kind": "theorem",
+                  "owner": "StraightStripSkeletonClearance",
+                  "reached_declaration": "StraightStripSkeletonClearance",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "StripInsertionParity",
+                  "reached_declaration": "StripInsertionParity",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
                   "owner": "StripMarkSuccessor",
                   "reached_declaration": "StripMarkSuccessor",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "SubdivisionContourTrace",
+                  "reached_declaration": "SubdivisionContourTrace",
                   "visibility": "exported"
                 },
                 {
@@ -791,11 +2116,11 @@
               ],
               "principal_declaration": "PolygonalEulerRotation",
               "semantic_root": "02c1d0322e02e4d7e4b65cc0d0cc16f250cf12bccfc609469eda028847084e70",
-              "source_sha256": "85b655313892687c49680da7ff02c89658b76fe03f57e5d08d04b667c1428d7c",
+              "source_sha256": "9f4b0a2cfc6ca87a62defcf54d9b1aea33acc4c60e00db12c9e90234ac1153b9",
               "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
               "version": "node-certificate-v2",
               "visibility_manifest_roots": {
-                "exported": "f7bb27a8e9ac4dd83994c1eca818351a4a20d2be92479d198884f089df66cdf8"
+                "exported": "40d80a391f70d49698e1c3a8a666827fc298fc2663157401ae65eba423899019"
               },
               "visibility_manifests": [
                 {
@@ -815,6 +2140,14 @@
                     {
                       "kind": "theorem",
                       "name": "PolygonalEulerRotation._proof_1_12"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PolygonalEulerRotation._proof_1_13"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PolygonalEulerRotation._proof_1_16"
                     },
                     {
                       "kind": "theorem",
@@ -846,6 +2179,14 @@
                     },
                     {
                       "kind": "theorem",
+                      "name": "PolygonalEulerRotation._simp_1_14"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PolygonalEulerRotation._simp_1_15"
+                    },
+                    {
+                      "kind": "theorem",
                       "name": "PolygonalEulerRotation._simp_1_3"
                     },
                     {
@@ -861,8 +2202,8 @@
               "artifact_bundle": [
                 {
                   "level": "exported",
-                  "sha256": "46e54232ff41f735eb2ef5dc01b42bcb371c91e51d2980965471ac4bcd5f3440",
-                  "size_bytes": 1880264
+                  "sha256": "1441bd0c4f35c9bb0ca7fa1b82949dac404c37d8a70abdeda2486b5506458ebf",
+                  "size_bytes": 2291864
                 }
               ],
               "declaration_manifest": [
@@ -881,6 +2222,14 @@
                 {
                   "kind": "theorem",
                   "name": "PolygonalEulerRotation._proof_1_12"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PolygonalEulerRotation._proof_1_13"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PolygonalEulerRotation._proof_1_16"
                 },
                 {
                   "kind": "theorem",
@@ -912,6 +2261,14 @@
                 },
                 {
                   "kind": "theorem",
+                  "name": "PolygonalEulerRotation._simp_1_14"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PolygonalEulerRotation._simp_1_15"
+                },
+                {
+                  "kind": "theorem",
                   "name": "PolygonalEulerRotation._simp_1_3"
                 },
                 {
@@ -939,7 +2296,10 @@
                 "Tablet.SquarePerimeterGaps",
                 "Tablet.StraightDrawingDisjointStrips",
                 "Tablet.StraightDrawingSquareContacts",
-                "Tablet.StripMarkSuccessor"
+                "Tablet.StraightStripSkeletonClearance",
+                "Tablet.StripInsertionParity",
+                "Tablet.StripMarkSuccessor",
+                "Tablet.SubdivisionContourTrace"
               ],
               "exact_declaration_uses": [
                 {
@@ -1070,8 +2430,26 @@
                 },
                 {
                   "declaration_kind": "theorem",
+                  "owner": "StraightStripSkeletonClearance",
+                  "reached_declaration": "StraightStripSkeletonClearance",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "StripInsertionParity",
+                  "reached_declaration": "StripInsertionParity",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
                   "owner": "StripMarkSuccessor",
                   "reached_declaration": "StripMarkSuccessor",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "SubdivisionContourTrace",
+                  "reached_declaration": "SubdivisionContourTrace",
                   "visibility": "exported"
                 },
                 {
@@ -1099,6 +2477,14 @@
                 {
                   "kind": "theorem",
                   "name": "PolygonalEulerRotation._proof_1_12"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PolygonalEulerRotation._proof_1_13"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PolygonalEulerRotation._proof_1_16"
                 },
                 {
                   "kind": "theorem",
@@ -1130,6 +2516,14 @@
                 },
                 {
                   "kind": "theorem",
+                  "name": "PolygonalEulerRotation._simp_1_14"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "PolygonalEulerRotation._simp_1_15"
+                },
+                {
+                  "kind": "theorem",
                   "name": "PolygonalEulerRotation._simp_1_3"
                 },
                 {
@@ -1137,7 +2531,7 @@
                   "name": "PolygonalEulerRotation._simp_1_9"
                 }
               ],
-              "source_sha256": "85b655313892687c49680da7ff02c89658b76fe03f57e5d08d04b667c1428d7c",
+              "source_sha256": "9f4b0a2cfc6ca87a62defcf54d9b1aea33acc4c60e00db12c9e90234ac1153b9",
               "visibility_manifests": [
                 {
                   "declarations": [
@@ -1156,6 +2550,14 @@
                     {
                       "kind": "theorem",
                       "name": "PolygonalEulerRotation._proof_1_12"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PolygonalEulerRotation._proof_1_13"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PolygonalEulerRotation._proof_1_16"
                     },
                     {
                       "kind": "theorem",
@@ -1184,6 +2586,14 @@
                     {
                       "kind": "theorem",
                       "name": "PolygonalEulerRotation._simp_1_11"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PolygonalEulerRotation._simp_1_14"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "PolygonalEulerRotation._simp_1_15"
                     },
                     {
                       "kind": "theorem",
@@ -1223,17 +2633,20 @@
               "SquarePerimeterGaps": "ce2cde4755169aed",
               "StraightDrawingDisjointStrips": "d3b3535e6a8758f8",
               "StraightDrawingSquareContacts": "bc95f692491c7bc5",
-              "StripMarkSuccessor": "667b87e1dd5c5f5f"
+              "StraightStripSkeletonClearance": "d4e26cce7054c26b",
+              "StripInsertionParity": "7f0bd475482f0f09",
+              "StripMarkSuccessor": "667b87e1dd5c5f5f",
+              "SubdivisionContourTrace": "ca9fd5a06e54de4f"
             },
             "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
           }
         ],
         [
-          "StripMarkSuccessor",
+          "StraightStripSkeletonClearance",
           {
-            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-41",
-            "active_decl_hash": "73fd447b7a3a2cb42f2a7da4e5fb31e06130442a637047059c9a36f9d0947403",
-            "active_statement_hash": "38e34c9a98120c9f9ed44a3c0b19ee771b504c14719a6ea27061727601d965c5",
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-42",
+            "active_decl_hash": "df43b0fc662ca0068e52e24af30d847f9c3ef890c502ea76fd5f7cf7437c1c4c",
+            "active_statement_hash": "3d678c2ee87d9c0c997e851139dd9a90e0ab9c2d3ccfca60e8d213aa93a88c49",
             "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
             "axcheck_status": "Agreed",
             "boundary_theorems": {},
@@ -1248,48 +2661,48 @@
             "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
             "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
             "lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
-            "node": "StripMarkSuccessor",
+            "node": "StraightStripSkeletonClearance",
             "node_certificate": {
               "artifact_bundle": [
                 {
                   "level": "exported",
-                  "sha256": "680e568f4279ffd07871f968baf9bb89d7bc63fbfe696a7e2b366f65b5db91e2",
-                  "size_bytes": 146032
+                  "sha256": "d788ad24315529f911939fdd9206df15cea5c6894af7c37664bc21f9d046357b",
+                  "size_bytes": 199752
                 }
               ],
-              "artifact_bundle_root": "93b75d941f06b09cdbfbd59f720259b06f728718e37625517d68f6c3c83414a0",
+              "artifact_bundle_root": "8e1275f82b798373c75cfe33f3dc803de7afb7d9c8c75d0b60f4fa2970893fd8",
               "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
-              "build_root": "2edc88a6a9499267274a0f826db9074162f75faf70d2fc1dffd5737236f59432",
-              "certified_node_root": "4a568a2f865299fb8f11f3663d7c03d244d97b798ec8fae37ebe32fb22a5824e",
+              "build_root": "5484c6e73196782c5bee3e8739c3171f2383b7eeecc95705064d95b589f1ecc5",
+              "certified_node_root": "cbb7532b728ffe972b8485a782811acff80ac70c5c748ffc11a0b3264a6119d6",
               "declaration_manifest": [
                 {
                   "kind": "theorem",
-                  "name": "StripMarkSuccessor"
+                  "name": "StraightStripSkeletonClearance"
                 }
               ],
-              "declaration_manifest_root": "53a295ec4a2295466957ec82eb2f9fe003a5c974ebc92cef75172ef467deba32",
+              "declaration_manifest_root": "45fd62a835a36f56fefd6a39bcbc714216e2bf84268f73262c1fc0082b864754",
               "dependency_certificate_roots": {},
               "exact_use_witnesses": [],
-              "local_module_root": "f1bfc9284ec968ddfcca251a4c0ae9c61cee806637ef376e8ab61e565cb6e51a",
-              "logic_root": "22e466ba850836a1607c37426fedfd44153ccc8a0a01f3dc1fee071197420c62",
-              "module_name": "Tablet.StripMarkSuccessor",
+              "local_module_root": "a4b188379daefe1ef837d7d4d13c2a565f0afc3675af2eaa47be9cdf54893983",
+              "logic_root": "e735b59d7ef43754929cc2ea89dd815ca042d3d8aee7fa72042d22876de85826",
+              "module_name": "Tablet.StraightStripSkeletonClearance",
               "module_owner": false,
-              "node": "StripMarkSuccessor",
+              "node": "StraightStripSkeletonClearance",
               "observed_declaration_uses": [],
-              "principal_declaration": "StripMarkSuccessor",
-              "semantic_root": "c1c0c0fc18aa25afa5b507043e5c9e0badf23f58f10bcc84e93ddb200cee8fc3",
-              "source_sha256": "73fd447b7a3a2cb42f2a7da4e5fb31e06130442a637047059c9a36f9d0947403",
+              "principal_declaration": "StraightStripSkeletonClearance",
+              "semantic_root": "fa82f18f0bada22ea4cf4a2700ae813a60d904d017de6122dccfd57c424b0a6c",
+              "source_sha256": "df43b0fc662ca0068e52e24af30d847f9c3ef890c502ea76fd5f7cf7437c1c4c",
               "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
               "version": "node-certificate-v2",
               "visibility_manifest_roots": {
-                "exported": "676433f20ecfe320c331ef0c992ff75a5e8732ed9d5b3aafd5ee5f647aeb2a0e"
+                "exported": "a4129e2a93449b43957d2419f03745a3f6880d95132fdfbca5e0ab06202843f2"
               },
               "visibility_manifests": [
                 {
                   "declarations": [
                     {
                       "kind": "theorem",
-                      "name": "StripMarkSuccessor"
+                      "name": "StraightStripSkeletonClearance"
                     }
                   ],
                   "level": "exported"
@@ -1300,14 +2713,14 @@
               "artifact_bundle": [
                 {
                   "level": "exported",
-                  "sha256": "680e568f4279ffd07871f968baf9bb89d7bc63fbfe696a7e2b366f65b5db91e2",
-                  "size_bytes": 146032
+                  "sha256": "d788ad24315529f911939fdd9206df15cea5c6894af7c37664bc21f9d046357b",
+                  "size_bytes": 199752
                 }
               ],
               "declaration_manifest": [
                 {
                   "kind": "theorem",
-                  "name": "StripMarkSuccessor"
+                  "name": "StraightStripSkeletonClearance"
                 }
               ],
               "direct_imports": [
@@ -1317,20 +2730,20 @@
               ],
               "exact_declaration_uses": [],
               "premise_owners": [],
-              "principal_declaration": "StripMarkSuccessor",
+              "principal_declaration": "StraightStripSkeletonClearance",
               "replay_declaration_manifest": [
                 {
                   "kind": "theorem",
-                  "name": "StripMarkSuccessor"
+                  "name": "StraightStripSkeletonClearance"
                 }
               ],
-              "source_sha256": "73fd447b7a3a2cb42f2a7da4e5fb31e06130442a637047059c9a36f9d0947403",
+              "source_sha256": "df43b0fc662ca0068e52e24af30d847f9c3ef890c502ea76fd5f7cf7437c1c4c",
               "visibility_manifests": [
                 {
                   "declarations": [
                     {
                       "kind": "theorem",
-                      "name": "StripMarkSuccessor"
+                      "name": "StraightStripSkeletonClearance"
                     }
                   ],
                   "level": "exported"
@@ -1345,17 +2758,547 @@
             "strict_theorem_deps": {},
             "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
           }
+        ],
+        [
+          "StripInsertionParity",
+          {
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-42",
+            "active_decl_hash": "114f626877f9a194c86f85813fac233125183c6e2e333407a1ccee0235298880",
+            "active_statement_hash": "40e01d1d19b753786e0b22c81e1d64086041d76431e0f2df3434401884a59b9c",
+            "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
+            "axcheck_status": "Agreed",
+            "boundary_theorems": {},
+            "checker_script_hash": "c8e4a03273e23b9a8f2e141020652a4e0b7b0a8ab0883366ea9d031ca3f37aa1",
+            "closure_version": "patch_c_v1",
+            "kernel_axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "kernel_semantic_hashes": {
+              "FundamentalPolygonParity": "{\"own_tex\":\"74f4862c0f5627b8a6cd05702d0991512de1fec9c66547ecfcdd58c11bf09b56\",\"lean_semantic_closure\":\"29eb542ece2ef961d08388e21e531cc79db9fde02c858eeb7bb0cbf21755bca4\",\"preamble_tex\":\"\"}"
+            },
+            "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
+            "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
+            "lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+            "node": "StripInsertionParity",
+            "node_certificate": {
+              "artifact_bundle": [
+                {
+                  "level": "exported",
+                  "sha256": "480883ad47a97f2dc614431c2b0a30ebe4f159d50bac9f08eb8bf6e0c7b7085c",
+                  "size_bytes": 620960
+                }
+              ],
+              "artifact_bundle_root": "84b77e4ca68acf59c55a39b0bdb6c2361f39a52e105e99ce56d8fa5fd6b0e30b",
+              "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
+              "build_root": "70ad724c17a9cb55752ffac1fb59a931e005412ba29b7c5439b69513b487c18b",
+              "certified_node_root": "442a97281baa67669bff77770ffcb9f4597dcd31e43d36f6b50484dd78d7c0ec",
+              "declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "StripInsertionParity"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StripInsertionParity._simp_1_1"
+                }
+              ],
+              "declaration_manifest_root": "5f01e18c2a13370accfb4341d8453509e51976e713344562b0624c5e6df57294",
+              "dependency_certificate_roots": {
+                "FundamentalPolygonParity": "2258aced975ffd9f2c9535222bfd31629060f108747ece1cab619b0d677e07ec"
+              },
+              "exact_use_witnesses": [
+                {
+                  "consumer": "StripInsertionParity",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "96271e952eb4a405245c37bda2365156058881ee9eba230c0d8b42cf2b18dc5e",
+                  "owner": "FundamentalPolygonParity",
+                  "owner_root": "2258aced975ffd9f2c9535222bfd31629060f108747ece1cab619b0d677e07ec",
+                  "reached_declaration": "FundamentalPolygonParity",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                }
+              ],
+              "local_module_root": "fef5e2539d30c66944137e43822dcf8861a7c8c3a59f4a8cf4f228053c5ecc8b",
+              "logic_root": "6afa8f2bc2279ed4b7335ec2408507ed0760f564462b2557bdf378773ab979c7",
+              "module_name": "Tablet.StripInsertionParity",
+              "module_owner": false,
+              "node": "StripInsertionParity",
+              "observed_declaration_uses": [
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "FundamentalPolygonParity",
+                  "reached_declaration": "FundamentalPolygonParity",
+                  "visibility": "exported"
+                }
+              ],
+              "principal_declaration": "StripInsertionParity",
+              "semantic_root": "9c68f923c31db56b8192ea910b2517d0cd1a7430ba03e4a4264470408db18799",
+              "source_sha256": "114f626877f9a194c86f85813fac233125183c6e2e333407a1ccee0235298880",
+              "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
+              "version": "node-certificate-v2",
+              "visibility_manifest_roots": {
+                "exported": "7fd639bf89f54e41cd77caedd87f47475f8b8bc56d36b3cacddca6ae538ad75b"
+              },
+              "visibility_manifests": [
+                {
+                  "declarations": [
+                    {
+                      "kind": "theorem",
+                      "name": "StripInsertionParity"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StripInsertionParity._simp_1_1"
+                    }
+                  ],
+                  "level": "exported"
+                }
+              ]
+            },
+            "node_certificate_evidence": {
+              "artifact_bundle": [
+                {
+                  "level": "exported",
+                  "sha256": "480883ad47a97f2dc614431c2b0a30ebe4f159d50bac9f08eb8bf6e0c7b7085c",
+                  "size_bytes": 620960
+                }
+              ],
+              "declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "StripInsertionParity"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StripInsertionParity._simp_1_1"
+                }
+              ],
+              "direct_imports": [
+                "Init",
+                "Mathlib.Topology.Connected.TotallyDisconnected",
+                "Tablet.FundamentalPolygonParity"
+              ],
+              "exact_declaration_uses": [
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "FundamentalPolygonParity",
+                  "reached_declaration": "FundamentalPolygonParity",
+                  "visibility": "exported"
+                }
+              ],
+              "premise_owners": [],
+              "principal_declaration": "StripInsertionParity",
+              "replay_declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "StripInsertionParity"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "StripInsertionParity._simp_1_1"
+                }
+              ],
+              "source_sha256": "114f626877f9a194c86f85813fac233125183c6e2e333407a1ccee0235298880",
+              "visibility_manifests": [
+                {
+                  "declarations": [
+                    {
+                      "kind": "theorem",
+                      "name": "StripInsertionParity"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "StripInsertionParity._simp_1_1"
+                    }
+                  ],
+                  "level": "exported"
+                }
+              ]
+            },
+            "preamble_hash": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
+            "seed_support_definition_deps": {},
+            "seed_support_evidence_root": null,
+            "seed_support_file_hashes": {},
+            "strict_definition_deps": {},
+            "strict_theorem_deps": {
+              "FundamentalPolygonParity": "33840dc41c8126dc"
+            },
+            "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          }
+        ],
+        [
+          "SubdivisionContourTrace",
+          {
+            "accepted_at_snapshot_id": "worker-result-local-closure-issuance-cycle-42",
+            "active_decl_hash": "211624f1a5017632aa3815d0b6ef3d682476f9b6f87a3e58a10cdddac0bb35f0",
+            "active_statement_hash": "8b42f7d7178e51e13353e7541f925648d2abd88bf7fca14b96e6388f5d3338ce",
+            "approved_axioms_hash": "a38d052bcea60ddba4763fcaadc9bafc21d26983f53dc8a52d64b26c36f67f27",
+            "axcheck_status": "Agreed",
+            "boundary_theorems": {},
+            "checker_script_hash": "c8e4a03273e23b9a8f2e141020652a4e0b7b0a8ab0883366ea9d031ca3f37aa1",
+            "closure_version": "patch_c_v1",
+            "kernel_axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ],
+            "kernel_semantic_hashes": {
+              "FirstReturnContourLists": "{\"own_tex\":\"6feeb4ee2d19ff9672ab91f3d3392864a35d776507e1e2c553ddb2a07ce395aa\",\"lean_semantic_closure\":\"906291ea8e468a4adb3fd010acce2e43b2b14a68b248ea27f1910121089943e8\",\"preamble_tex\":\"\"}",
+              "PolygonalEdgeRouting": "{\"own_tex\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\",\"lean_semantic_closure\":\"a83034e1214641094a5e117e10bc2af6cc1cbb01c0954dcdbf0fd2b55103857d\",\"preamble_tex\":\"\"}",
+              "SubdivisionPiece": "{\"own_tex\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\",\"lean_semantic_closure\":\"6b4ee59c0d56064877f03bfb453dba8eaf8539f8ad097ed507040df49b13ec1d\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\"],\"preamble_tex\":\"\"}"
+            },
+            "lake_executable_hash": "60330ab6f07dce20f3fa9ebb08e8b984ea9549eac172afeb15d9d2227060e2b3",
+            "lake_manifest_hash": "4fdd7a6e1c7682fa953f455afd57a10bd36dc86744f743504f5d6add3370bee1",
+            "lean_executable_hash": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+            "node": "SubdivisionContourTrace",
+            "node_certificate": {
+              "artifact_bundle": [
+                {
+                  "level": "exported",
+                  "sha256": "b40aa1add0e1d597bc1eef68f0093cffda1bfa6411aa07f54493c9fe528a866d",
+                  "size_bytes": 589416
+                }
+              ],
+              "artifact_bundle_root": "d29aee9dfa812136a4f0bc4a2b517f3adde13816920c141d85e6bcc2c7bcdf4b",
+              "axiom_policy_root": "4444f88ca0d3ac4190f5456f3e05b7984582426224b3e6b699ce91f0d934f3f1",
+              "build_root": "1924edddd5913ff598a99cf72b9375281d181554b1ac53bd353b5cfe298e6e74",
+              "certified_node_root": "298421e1d1597d306e6676d703c4d7d1fe55a63b40999279020e08f9cf3f9d7e",
+              "declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "SubdivisionContourTrace"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "SubdivisionContourTrace._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "SubdivisionContourTrace._proof_1_2"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "SubdivisionContourTrace._proof_1_3"
+                }
+              ],
+              "declaration_manifest_root": "715960fc75229ca30092ff0a37527424eb08ee18faf1c985a240242d3a8b6660",
+              "dependency_certificate_roots": {
+                "FirstReturnContourLists": "ba7aaf104a6af2f8b967cd6b01ac3c9f239b6398f4bf7600e91cb7468842b52c",
+                "PolygonalEdgeRouting": "2469851af4d285f4586b3324da75e882c353a819aad226ebdc48c947d04c85fe",
+                "SubdivisionPiece": "fd582c549e0e924f1a3be9525e4cecfb46dc49469438d82d6a6bf8a5163096f6"
+              },
+              "exact_use_witnesses": [
+                {
+                  "consumer": "SubdivisionContourTrace",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "9d66d6c783dc402af55b7f530a556ed2e84f55117a11a1f39ccfc02b581aec2f",
+                  "owner": "FirstReturnContourLists",
+                  "owner_root": "ba7aaf104a6af2f8b967cd6b01ac3c9f239b6398f4bf7600e91cb7468842b52c",
+                  "reached_declaration": "FirstReturnContourLists",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "SubdivisionContourTrace",
+                  "declaration_kind": "inductive",
+                  "membership_witness": "f8a85cdb0fcd7186914baeb0085baa6c1efb9b40c7accea1055412ea3653b8e5",
+                  "owner": "PolygonalEdgeRouting",
+                  "owner_root": "2469851af4d285f4586b3324da75e882c353a819aad226ebdc48c947d04c85fe",
+                  "reached_declaration": "PolygonalEdgeRouting",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "SubdivisionContourTrace",
+                  "declaration_kind": "definition",
+                  "membership_witness": "ebcaade8ad102cc14fb639c9c788f94cb381ea3c834212db9696692fc6e64322",
+                  "owner": "PolygonalEdgeRouting",
+                  "owner_root": "2469851af4d285f4586b3324da75e882c353a819aad226ebdc48c947d04c85fe",
+                  "reached_declaration": "PolygonalEdgeRouting.orient",
+                  "semantics": "semantic_definition_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "SubdivisionContourTrace",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "9a3ab0bfa403b34ab49ffa912235e5e1f6661dc5fddf6a1369977575e412ff84",
+                  "owner": "PolygonalEdgeRouting",
+                  "owner_root": "2469851af4d285f4586b3324da75e882c353a819aad226ebdc48c947d04c85fe",
+                  "reached_declaration": "PolygonalEdgeRouting.represents",
+                  "semantics": "certified_module_use",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "SubdivisionContourTrace",
+                  "declaration_kind": "definition",
+                  "membership_witness": "7bd673669edc6b3a38229426b2f616c40dee775d30ea5928c2bdac5de1b7d21e",
+                  "owner": "SubdivisionPiece",
+                  "owner_root": "fd582c549e0e924f1a3be9525e4cecfb46dc49469438d82d6a6bf8a5163096f6",
+                  "reached_declaration": "SubdivisionPiece",
+                  "semantics": "principal_assumption",
+                  "visibility": "exported"
+                },
+                {
+                  "consumer": "SubdivisionContourTrace",
+                  "declaration_kind": "theorem",
+                  "membership_witness": "36a6e46fddd166947ef55e4c80e1c3af75c785c7cd9bb1dece065c09aefc9e48",
+                  "owner": "SubdivisionPiece",
+                  "owner_root": "fd582c549e0e924f1a3be9525e4cecfb46dc49469438d82d6a6bf8a5163096f6",
+                  "reached_declaration": "SubdivisionPiece._proof_1",
+                  "semantics": "certified_module_use",
+                  "visibility": "exported"
+                }
+              ],
+              "local_module_root": "57d34a462a3b32fa00a3c1c3d2109f598c1e8a0d449f31d0cf32bbbf6b4b09ac",
+              "logic_root": "11f8b141710c2f22dfd19068f31719eae8ad807ad221baefc5c856f2bcfab86b",
+              "module_name": "Tablet.SubdivisionContourTrace",
+              "module_owner": false,
+              "node": "SubdivisionContourTrace",
+              "observed_declaration_uses": [
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "FirstReturnContourLists",
+                  "reached_declaration": "FirstReturnContourLists",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "PolygonalEdgeRouting",
+                  "reached_declaration": "PolygonalEdgeRouting.orient",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PolygonalEdgeRouting",
+                  "reached_declaration": "PolygonalEdgeRouting.represents",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "inductive",
+                  "owner": "PolygonalEdgeRouting",
+                  "reached_declaration": "PolygonalEdgeRouting",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "SubdivisionPiece",
+                  "reached_declaration": "SubdivisionPiece._proof_1",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "SubdivisionPiece",
+                  "reached_declaration": "SubdivisionPiece",
+                  "visibility": "exported"
+                }
+              ],
+              "principal_declaration": "SubdivisionContourTrace",
+              "semantic_root": "f046e4369f975b4f31e4c15b10126467bda0777c02f1304d944756ac62060ecb",
+              "source_sha256": "211624f1a5017632aa3815d0b6ef3d682476f9b6f87a3e58a10cdddac0bb35f0",
+              "toolchain_root": "0e16ec7519a4f538f339170784c996dc84bda8a2cb58c95b94efe8886965b9d5",
+              "version": "node-certificate-v2",
+              "visibility_manifest_roots": {
+                "exported": "c598f15f303a950f63aee3f6d1ebb4ec3f4f3df9b670291589c2140e45bb7f4a"
+              },
+              "visibility_manifests": [
+                {
+                  "declarations": [
+                    {
+                      "kind": "theorem",
+                      "name": "SubdivisionContourTrace"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "SubdivisionContourTrace._proof_1_1"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "SubdivisionContourTrace._proof_1_2"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "SubdivisionContourTrace._proof_1_3"
+                    }
+                  ],
+                  "level": "exported"
+                }
+              ]
+            },
+            "node_certificate_evidence": {
+              "artifact_bundle": [
+                {
+                  "level": "exported",
+                  "sha256": "b40aa1add0e1d597bc1eef68f0093cffda1bfa6411aa07f54493c9fe528a866d",
+                  "size_bytes": 589416
+                }
+              ],
+              "declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "SubdivisionContourTrace"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "SubdivisionContourTrace._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "SubdivisionContourTrace._proof_1_2"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "SubdivisionContourTrace._proof_1_3"
+                }
+              ],
+              "direct_imports": [
+                "Init",
+                "Mathlib.GroupTheory.Perm.Cycle.Factors",
+                "Tablet.FirstReturnContourLists",
+                "Tablet.SubdivisionPiece"
+              ],
+              "exact_declaration_uses": [
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "FirstReturnContourLists",
+                  "reached_declaration": "FirstReturnContourLists",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "PolygonalEdgeRouting",
+                  "reached_declaration": "PolygonalEdgeRouting.orient",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "PolygonalEdgeRouting",
+                  "reached_declaration": "PolygonalEdgeRouting.represents",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "inductive",
+                  "owner": "PolygonalEdgeRouting",
+                  "reached_declaration": "PolygonalEdgeRouting",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "theorem",
+                  "owner": "SubdivisionPiece",
+                  "reached_declaration": "SubdivisionPiece._proof_1",
+                  "visibility": "exported"
+                },
+                {
+                  "declaration_kind": "definition",
+                  "owner": "SubdivisionPiece",
+                  "reached_declaration": "SubdivisionPiece",
+                  "visibility": "exported"
+                }
+              ],
+              "premise_owners": [],
+              "principal_declaration": "SubdivisionContourTrace",
+              "replay_declaration_manifest": [
+                {
+                  "kind": "theorem",
+                  "name": "SubdivisionContourTrace"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "SubdivisionContourTrace._proof_1_1"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "SubdivisionContourTrace._proof_1_2"
+                },
+                {
+                  "kind": "theorem",
+                  "name": "SubdivisionContourTrace._proof_1_3"
+                }
+              ],
+              "source_sha256": "211624f1a5017632aa3815d0b6ef3d682476f9b6f87a3e58a10cdddac0bb35f0",
+              "visibility_manifests": [
+                {
+                  "declarations": [
+                    {
+                      "kind": "theorem",
+                      "name": "SubdivisionContourTrace"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "SubdivisionContourTrace._proof_1_1"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "SubdivisionContourTrace._proof_1_2"
+                    },
+                    {
+                      "kind": "theorem",
+                      "name": "SubdivisionContourTrace._proof_1_3"
+                    }
+                  ],
+                  "level": "exported"
+                }
+              ]
+            },
+            "preamble_hash": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
+            "seed_support_definition_deps": {},
+            "seed_support_evidence_root": null,
+            "seed_support_file_hashes": {},
+            "strict_definition_deps": {
+              "PolygonalEdgeRouting": "dae01a9f5ec3f36a",
+              "SubdivisionPiece": "3ce589d3b8fe0bb8"
+            },
+            "strict_theorem_deps": {
+              "FirstReturnContourLists": "1ff09224321ba520",
+              "PolygonalEdgeRouting": "f7080072fd6c7095",
+              "SubdivisionPiece": "fc01ced610c289da"
+            },
+            "toolchain_hash": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+          }
         ]
       ],
       "still_unverified": []
     },
     "needs_restructure_suggested_nodes": [],
     "node_deviation_claims": {},
-    "node_kind_updates": {},
+    "node_kind_updates": {
+      "FirstReturnContourLists": {
+        "Set": "Proof"
+      },
+      "FundamentalPolygonParity": {
+        "Set": "Proof"
+      },
+      "StraightStripSkeletonClearance": {
+        "Set": "Proof"
+      },
+      "StripInsertionParity": {
+        "Set": "Proof"
+      },
+      "SubdivisionContourTrace": {
+        "Set": "Proof"
+      }
+    },
     "outcome": "Valid",
-    "proof_node_updates": {},
+    "proof_node_updates": {
+      "FirstReturnContourLists": {
+        "Set": true
+      },
+      "FundamentalPolygonParity": {
+        "Set": true
+      },
+      "StraightStripSkeletonClearance": {
+        "Set": true
+      },
+      "StripInsertionParity": {
+        "Set": true
+      },
+      "SubdivisionContourTrace": {
+        "Set": true
+      }
+    },
     "protected_semantic_change_nodes": [],
-    "request_id": 119,
+    "request_id": 125,
     "snapshot": {
       "corr_current_fingerprints": {
         "ArmNormalization": "{\"own_tex\":\"afc3b1882110be6fc63e3f17ab26251a97aa43b161a2246be46d56e79d096cce\",\"lean_semantic_closure\":\"af238f201bc74413979e7071a715f8ac0f959dd34e70be7f25d9366003d3ad41\",\"lean_relevant_definition_descendants\":{\"ForestPackets\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"ForestPackets\",\"PacketMass\"],\"preamble_tex\":\"\"}",
@@ -1367,10 +3310,12 @@
         "EffectiveDegree": "{\"own_tex\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"lean_semantic_closure\":\"34652e68431077f1e725e4c04510718a48b9dfaed7ead0b0f9127fcdd19fae3e\",\"preamble_tex\":\"\"}",
         "FaceOrbitGirth": "{\"own_tex\":\"e850700fe14120c0cfc24f026f82cba4c430041087b3277935cdd68253de36c6\",\"lean_semantic_closure\":\"bf0c98cc80e1b0e9399d697c1c2bde846b952fc7ef6c557d229fc7f1570d4f35\",\"preamble_tex\":\"\"}",
         "FinalCharge": "{\"own_tex\":\"fb9d2ce4b8e55ce90e9147a2ff6ebe1f470a7a15dc115924adab2e6c3a130742\",\"lean_semantic_closure\":\"e060aab9d40079c80bf299fa8d7bfc8bff460b0ac2650954489fee3093e1d28b\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"LightVertex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"LightVertex\"],\"preamble_tex\":\"\"}",
+        "FirstReturnContourLists": "{\"own_tex\":\"6feeb4ee2d19ff9672ab91f3d3392864a35d776507e1e2c553ddb2a07ce395aa\",\"lean_semantic_closure\":\"906291ea8e468a4adb3fd010acce2e43b2b14a68b248ea27f1910121089943e8\",\"preamble_tex\":\"\"}",
         "ForestPackets": "{\"own_tex\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"lean_semantic_closure\":\"0c23a4658114b793ad790d469c8f433e23979f82a38b52fbeaaeaf195c360258\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"PacketMass\"],\"preamble_tex\":\"\"}",
         "ForestStripSeparateMarks": "{\"own_tex\":\"3baa201d2a867d1ed27c6f219d2c8fd99e3af802d72faca28787a81c30cc2e15\",\"lean_semantic_closure\":\"4e6a9b0c23e28854cb9256124e82bb785943582867ebb457c0ba3d4f79edf5c6\",\"preamble_tex\":\"\"}",
         "FractionalArborization": "{\"own_tex\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\",\"lean_semantic_closure\":\"9c4efcb167fb84e1f71545ea5f45ec729a6c6ea52936058bbf7415e46f6a986e\",\"preamble_tex\":\"\"}",
         "FractionalVertexArboricity": "{\"own_tex\":\"f40c413478018e5c858f9b4711566886c284948932d00a49c748b960ea8df121\",\"lean_semantic_closure\":\"5cc127b3a955fb5078c7ee127f357e7ee06aac158cb0d1b0bb210d093ba1c402\",\"lean_relevant_definition_descendants\":{\"FractionalArborization\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\"},\"lean_relevant_dependencies\":[\"FractionalArborization\"],\"preamble_tex\":\"\"}",
+        "FundamentalPolygonParity": "{\"own_tex\":\"74f4862c0f5627b8a6cd05702d0991512de1fec9c66547ecfcdd58c11bf09b56\",\"lean_semantic_closure\":\"29eb542ece2ef961d08388e21e531cc79db9fde02c858eeb7bb0cbf21755bca4\",\"preamble_tex\":\"\"}",
         "InducedPlanarGirth": "{\"own_tex\":\"f684a5a41fa1f51821e7ffc57cfeb51c229859af62ecf4e542e963575b5831c1\",\"lean_semantic_closure\":\"9390e6fa2ddf0ba994de6218317bc12bf031665139b0d79a5a2ca0cc3b93bb69\",\"lean_relevant_definition_descendants\":{\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\"},\"lean_relevant_dependencies\":[\"PlaneDrawable\"],\"preamble_tex\":\"\"}",
         "LightPathConfiguration": "{\"own_tex\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"lean_semantic_closure\":\"440e85361ed9337fece8d4dabce7420c187a2499f5a96067c346c226318028ea\",\"preamble_tex\":\"\"}",
         "LightVertex": "{\"own_tex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\",\"lean_semantic_closure\":\"b23a6cdb978ef8b6cc47cbf58e26bdff64bbff3442839a00e1dbce7dd2ea8a19\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\"],\"preamble_tex\":\"\"}",
@@ -1425,7 +3370,10 @@
         "StarUnitAllocation": "{\"own_tex\":\"55a0605ec8553b71869312dc9ef0e5f2650fdca94443669f67301a0becc6b87e\",\"lean_semantic_closure\":\"41aac6f46e08a49c0ba82d40504820e9c446871bc031515952bf3aa6b30c8151\",\"lean_relevant_definition_descendants\":{\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"StarConfiguration\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\",\"StarDemand\":\"fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93\"},\"lean_relevant_dependencies\":[\"OffshootMask\",\"PacketMass\",\"StarConfiguration\",\"StarDemand\"],\"preamble_tex\":\"\"}",
         "StraightDrawingDisjointStrips": "{\"own_tex\":\"470c0f630248b761cbb8bb9289fbf7c741a6ea059db7f85391f6707b60c84f8c\",\"lean_semantic_closure\":\"1f1fb858a5ecb6902f61ff4fd357254ab739f0b75e1e4d41f41a93d75ccc8898\",\"preamble_tex\":\"\"}",
         "StraightDrawingSquareContacts": "{\"own_tex\":\"753c0fbad7cff44bd33588326e637933c2c1b4d28299afd005496233d4addf04\",\"lean_semantic_closure\":\"1153f06620fd2496ddd9824c8123949ad936ad5ea5c569129c2434d33f78a650\",\"preamble_tex\":\"\"}",
+        "StraightStripSkeletonClearance": "{\"own_tex\":\"6f6bc346173f21d414204359bf7ed022176a198aaee350155c2965c156a2399e\",\"lean_semantic_closure\":\"78b859cc9820ffa7e10086ca2917df2ee8ada15cabee9f00f2ee45a0b17bc9c4\",\"preamble_tex\":\"\"}",
+        "StripInsertionParity": "{\"own_tex\":\"169ac299e3ed2baaf5129c453b7b793dfba5f0ff2fe803670fa0dc5b7e9eeafa\",\"lean_semantic_closure\":\"b65c0ad4db207135164b5fc343ef2aeb48cebb4b7f39043ddc48c74d906156e0\",\"preamble_tex\":\"\"}",
         "StripMarkSuccessor": "{\"own_tex\":\"f656a9a8309a7ad345c032672cb7b44115505ec39d6a110973b111d20d6cf7c5\",\"lean_semantic_closure\":\"e8480b87f7a7e9d0aca3da85d8fda73e35cd6c0ba3719a56086abbf709bbb71e\",\"preamble_tex\":\"\"}",
+        "SubdivisionContourTrace": "{\"own_tex\":\"b1a6bd70d7fe2663f9a47df3262fac44f53ae148725d31c569cb6953bf4042f6\",\"lean_semantic_closure\":\"2233c0b9082a37ea3cebc5b50fe33eb22bd9f054d2852f806b115470e47ea20f\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\",\"SubdivisionPiece\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\",\"SubdivisionPiece\"],\"preamble_tex\":\"\"}",
         "SubdivisionPiece": "{\"own_tex\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\",\"lean_semantic_closure\":\"6b4ee59c0d56064877f03bfb453dba8eaf8539f8ad097ed507040df49b13ec1d\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\"],\"preamble_tex\":\"\"}"
       },
       "coverage": {
@@ -1438,9 +3386,7 @@
         "joint-endpoint-availability": "d400abc9ae203e8485b9d67af28fb08d3756bce4507c84792c47b35e47b387a2",
         "offshoot-allocation-errata": "2a477832d3c9b8fc1ef85c0e55a1a1671542c9f241b3ccac5c764469860f3978"
       },
-      "open_nodes": [
-        "PolygonalEulerRotation"
-      ],
+      "open_nodes": [],
       "paper_current_fingerprints": {
         "main-thm": "{\"target\":\"main-thm\",\"covering_nodes\":{\"MainTheorem\":\"d936c7957bada65f2c9be7d0117f34514ddf556515d65fb655f596f99e8ebe8c\"},\"lean_relevant_definition_descendants\":{\"FractionalArborization\":\"f2e4d00015a35c8a2492db7e004f51f13399cc00ac1e777ec943bcb2d60f5ef2\",\"FractionalVertexArboricity\":\"f5af47c34faa84f752b92b4acd1b083437552fb05e6de5388977b43ae4c630a3\",\"PlaneDrawable\":\"aa28fd20b0c10db9d4173576aada4afb2ac204740831e9ca5fb8c8b36162e26f\"},\"preamble_definition_hashes\":[]}"
       },
@@ -1455,10 +3401,12 @@
         "EffectiveDegree",
         "FaceOrbitGirth",
         "FinalCharge",
+        "FirstReturnContourLists",
         "ForestPackets",
         "ForestStripSeparateMarks",
         "FractionalArborization",
         "FractionalVertexArboricity",
+        "FundamentalPolygonParity",
         "InducedPlanarGirth",
         "LightPathConfiguration",
         "LightVertex",
@@ -1513,7 +3461,10 @@
         "StarUnitAllocation",
         "StraightDrawingDisjointStrips",
         "StraightDrawingSquareContacts",
+        "StraightStripSkeletonClearance",
+        "StripInsertionParity",
         "StripMarkSuccessor",
+        "SubdivisionContourTrace",
         "SubdivisionPiece"
       ],
       "protected_closure_nodes_per_target": {
@@ -1582,6 +3533,11 @@
           "dep_statement_hashes": {},
           "own_tex_hash": "8165b291dad5319c66031c667447b610ce1032191bf342208f28c0d61f74bd9e"
         },
+        "FirstReturnContourLists": {
+          "combined_sound_fp": "sound-v2:7c73badea519ac4d9260e62d77b59c876f82c482a583e1a44e9759e903b22555",
+          "dep_statement_hashes": {},
+          "own_tex_hash": "fe0fc7a7e1c6943e3e9033eb6786a6bc91bb01dd1c2db4b4337b966ff56aaceb"
+        },
         "ForestPackets": {
           "combined_sound_fp": "sound-v2:d998f7894ddba45596668ae404837b5c41791cf638145572e595a91d1621aeda",
           "dep_statement_hashes": {},
@@ -1601,6 +3557,13 @@
           "combined_sound_fp": "sound-v2:21ff56721d06e69f21302be78a9d511073c69cee8df506b1087a2f9c88e696cf",
           "dep_statement_hashes": {},
           "own_tex_hash": "98f5a554fc84b91a6dde4bba9fa2c8d3648a4ef7c89e7bb8004669d1ebd37c6a"
+        },
+        "FundamentalPolygonParity": {
+          "combined_sound_fp": "sound-v2:d5499ad91b58a72a94c51e8f3ded3c29f3729e64552893f3375a961ab0b15d19",
+          "dep_statement_hashes": {
+            "PolygonalRayCrossingParity": "d93aa99fe6d30e86c7dda2f59f4c96a378179220d0b92f3ac83aeacccd3e7acc"
+          },
+          "own_tex_hash": "9038fc933ee98e8b681504d32f194c8d7960647283187d756d6eb5955a9997fb"
         },
         "InducedPlanarGirth": {
           "combined_sound_fp": "sound-v2:caf51a93e9209a878f11e281277b993baa38b34451d6254e42631f2373f3102a",
@@ -1829,7 +3792,7 @@
           "own_tex_hash": "863284005fc48bd7523ab4aa17681e8337c1a872a0ab4ef7170d16d46d7a5967"
         },
         "PolygonalEulerRotation": {
-          "combined_sound_fp": "sound-v2:db733bcb6febd2fbde684aa7c7b3620110b611ad30fa1fc5055b3bee8dbca828",
+          "combined_sound_fp": "sound-v2:a4137b621bd0a16d094bb03d8389f2fcbfb9073cc1d7dbc0ddf766c377eb23c8",
           "dep_statement_hashes": {
             "CornerAvoidingFrame": "a45d29406fe972bbb9978f21fd25579efa5521ee580d911c6df42ecc864d5dab",
             "ForestStripSeparateMarks": "3baa201d2a867d1ed27c6f219d2c8fd99e3af802d72faca28787a81c30cc2e15",
@@ -1837,7 +3800,6 @@
             "OrientedContourDartCycles": "06d9a1374c575eb8734fd63c02dd4114e3402cf0e0361e02929f8b3f4a80f8a0",
             "OrientedSquareContacts": "5d21936b8e2ed4343c9ac88d0738122abded2d91d0954971f19f1d00c4e0583d",
             "PolygonalEdgeRouting": "bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c",
-            "PolygonalRayCrossingParity": "d93aa99fe6d30e86c7dda2f59f4c96a378179220d0b92f3ac83aeacccd3e7acc",
             "RoutedChainClipping": "07b192a158b3640110af40ff8b477e20a5c3becef6f2a4583b597a9a53c19e43",
             "RoutedSubdivisionGeometry": "de2b1a7e971e7f4b09cdc0617aaac411b9e9cf4df4c05a07a1bef8ffead60d60",
             "RoutedSubdivisionGraph": "ae83f8176f187b34fec560d45cc73634c8b14518aa48ddba2326587ff6ddc206",
@@ -1847,9 +3809,12 @@
             "SquarePerimeterGaps": "9eecdb2985e1fe4c58d4c16f793425e708ae56ed3e60e3789ed8cb67f9ee2ae1",
             "StraightDrawingDisjointStrips": "470c0f630248b761cbb8bb9289fbf7c741a6ea059db7f85391f6707b60c84f8c",
             "StraightDrawingSquareContacts": "753c0fbad7cff44bd33588326e637933c2c1b4d28299afd005496233d4addf04",
-            "StripMarkSuccessor": "f656a9a8309a7ad345c032672cb7b44115505ec39d6a110973b111d20d6cf7c5"
+            "StraightStripSkeletonClearance": "6f6bc346173f21d414204359bf7ed022176a198aaee350155c2965c156a2399e",
+            "StripInsertionParity": "169ac299e3ed2baaf5129c453b7b793dfba5f0ff2fe803670fa0dc5b7e9eeafa",
+            "StripMarkSuccessor": "f656a9a8309a7ad345c032672cb7b44115505ec39d6a110973b111d20d6cf7c5",
+            "SubdivisionContourTrace": "b1a6bd70d7fe2663f9a47df3262fac44f53ae148725d31c569cb6953bf4042f6"
           },
-          "own_tex_hash": "032416e056437c7635aae6e6f8aa9ec1e18f060a2bbc2411364ca24160776a01"
+          "own_tex_hash": "b712f65e2d66d7c687bb6a39bcc67522a82fe78fd6a63c83277051d98d5506fd"
         },
         "PolygonalRayCrossingParity": {
           "combined_sound_fp": "sound-v2:daba30fad1b9b04e2bc58822699352ed6b6526829243c712ced4c799170fd532",
@@ -2006,10 +3971,31 @@
           "dep_statement_hashes": {},
           "own_tex_hash": "e66d649d2c4e41ec0bc1e4624079155d1a68fefbfd2a4b8a55eb407e10226bf6"
         },
+        "StraightStripSkeletonClearance": {
+          "combined_sound_fp": "sound-v2:a0b86bc83591136a7dcf2db7e969e5b38d390e67b54e26af3dce9426bcd928e2",
+          "dep_statement_hashes": {},
+          "own_tex_hash": "b40e998a59a2e8350c0fb248d0c74c356bbc6e64f3d2963b0cb975a80f3c7e94"
+        },
+        "StripInsertionParity": {
+          "combined_sound_fp": "sound-v2:31d9dd652a070a09c1927834c747a4a0c7c131615e6bb019b6a00fa0fd4ca8d6",
+          "dep_statement_hashes": {
+            "FundamentalPolygonParity": "74f4862c0f5627b8a6cd05702d0991512de1fec9c66547ecfcdd58c11bf09b56"
+          },
+          "own_tex_hash": "c263510ce8c6a355591b06bb2d95d34385b2cb520193cfc1451999307a2a3c3a"
+        },
         "StripMarkSuccessor": {
           "combined_sound_fp": "sound-v2:3581817ac471cd78340f06152dd413354f3b2d8dc5b06b7bd297db3ab6041c18",
           "dep_statement_hashes": {},
           "own_tex_hash": "ef1d4277c5f7d7d4ab511ad38ead26b152dd7c138041598dd43d583135327146"
+        },
+        "SubdivisionContourTrace": {
+          "combined_sound_fp": "sound-v2:a1346542f233836750ea7493ac1bedf1c7273032549e95e10e369b0fc610c356",
+          "dep_statement_hashes": {
+            "FirstReturnContourLists": "6feeb4ee2d19ff9672ab91f3d3392864a35d776507e1e2c553ddb2a07ce395aa",
+            "PolygonalEdgeRouting": "bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c",
+            "SubdivisionPiece": "b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561"
+          },
+          "own_tex_hash": "750587e107e61d3f6bf93fb2a23e90fde29b1cc07e545d1f65276527bb7a9d0a"
         },
         "SubdivisionPiece": {
           "combined_sound_fp": "sound-v2:aeb51e4ed2a34ac00d78511b5212b2bcbd5e6565197bcaf61bdcdb9160e4cdb5",
@@ -2027,10 +4013,12 @@
         "EffectiveDegree": "sound-v2:1c094d171f741418ffccef8d399a3a1741ea4655d786607c3e6b39f155e96669",
         "FaceOrbitGirth": "sound-v2:b57db5585e18882abc5598682e2d8fe046a66c6d748a17fbc47f008da90fdf0d",
         "FinalCharge": "sound-v2:ef0a5f0eb3d0c2864fb82351493548fa14f21749883706f1b5648d8875d7e78a",
+        "FirstReturnContourLists": "sound-v2:7c73badea519ac4d9260e62d77b59c876f82c482a583e1a44e9759e903b22555",
         "ForestPackets": "sound-v2:d998f7894ddba45596668ae404837b5c41791cf638145572e595a91d1621aeda",
         "ForestStripSeparateMarks": "sound-v2:0c5ca742aaf3acd455dcca01d5120261e65122650f7d4618d5740a9052428825",
         "FractionalArborization": "sound-v2:53e994d9992a095be6f14d559a0528a4865e91ea885fdd6560cefcf2d34b0038",
         "FractionalVertexArboricity": "sound-v2:21ff56721d06e69f21302be78a9d511073c69cee8df506b1087a2f9c88e696cf",
+        "FundamentalPolygonParity": "sound-v2:d5499ad91b58a72a94c51e8f3ded3c29f3729e64552893f3375a961ab0b15d19",
         "InducedPlanarGirth": "sound-v2:caf51a93e9209a878f11e281277b993baa38b34451d6254e42631f2373f3102a",
         "LightPathConfiguration": "sound-v2:83b68228358a07398b52decdeacca813444f28e8f4d9c0b44570bee3a865d6a7",
         "LightVertex": "sound-v2:e59a40f49d547210631d472ecc96f8440a334ae6487eac35e01e9d35aa2cf5c8",
@@ -2061,7 +4049,7 @@
         "PlaneDrawingRouting": "sound-v2:87e5f9165903456a95cbc90128b90366aa0a133c022ea3bb01778a5824d7c136",
         "PolygonalCoreCorridors": "sound-v2:036dc7de35b024b50783f8f9633018e0c5d031b9ac053cc80221fb54eb837cf7",
         "PolygonalEdgeRouting": "sound-v2:d43ca2773fd2e1bdc33ae9bf2e0be7c40c59befaba7b3c37c6d9a38466d80401",
-        "PolygonalEulerRotation": "sound-v2:db733bcb6febd2fbde684aa7c7b3620110b611ad30fa1fc5055b3bee8dbca828",
+        "PolygonalEulerRotation": "sound-v2:a4137b621bd0a16d094bb03d8389f2fcbfb9073cc1d7dbc0ddf766c377eb23c8",
         "PolygonalRayCrossingParity": "sound-v2:daba30fad1b9b04e2bc58822699352ed6b6526829243c712ced4c799170fd532",
         "RoutedChainClipping": "sound-v2:f1db132c89896f534e1f6cea8ee7931d8a90295dcdb2beef03a7ab6f91275b52",
         "RoutedSubdivisionGeometry": "sound-v2:923cd70450ef7f37f3a1b03e8eae0d7f3c65cae356e65e57defa6e76819084c9",
@@ -2084,7 +4072,10 @@
         "StarUnitAllocation": "sound-v2:d74c21fe20588c5609f4caaabfe02e130440fd98c0d75991e3c6d286d95b6ad8",
         "StraightDrawingDisjointStrips": "sound-v2:05b81ff9a7b72b04510d6144ed3efe992d7bb0d58e7f29c6a1a4d3db742f707a",
         "StraightDrawingSquareContacts": "sound-v2:66a1d3169082dadb4a55eff67eb320ca72ed39ce4e3830f7ea75f5bbec1b166a",
+        "StraightStripSkeletonClearance": "sound-v2:a0b86bc83591136a7dcf2db7e969e5b38d390e67b54e26af3dce9426bcd928e2",
+        "StripInsertionParity": "sound-v2:31d9dd652a070a09c1927834c747a4a0c7c131615e6bb019b6a00fa0fd4ca8d6",
         "StripMarkSuccessor": "sound-v2:3581817ac471cd78340f06152dd413354f3b2d8dc5b06b7bd297db3ab6041c18",
+        "SubdivisionContourTrace": "sound-v2:a1346542f233836750ea7493ac1bedf1c7273032549e95e10e369b0fc610c356",
         "SubdivisionPiece": "sound-v2:aeb51e4ed2a34ac00d78511b5212b2bcbd5e6565197bcaf61bdcdb9160e4cdb5"
       },
       "substantiveness_current_fingerprints": {
@@ -2097,10 +4088,12 @@
         "EffectiveDegree": "{\"own_tex\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
         "FaceOrbitGirth": "{\"own_tex\":\"e850700fe14120c0cfc24f026f82cba4c430041087b3277935cdd68253de36c6\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
         "FinalCharge": "{\"own_tex\":\"fb9d2ce4b8e55ce90e9147a2ff6ebe1f470a7a15dc115924adab2e6c3a130742\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
+        "FirstReturnContourLists": "{\"own_tex\":\"6feeb4ee2d19ff9672ab91f3d3392864a35d776507e1e2c553ddb2a07ce395aa\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
         "ForestPackets": "{\"own_tex\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\"}}",
         "ForestStripSeparateMarks": "{\"own_tex\":\"3baa201d2a867d1ed27c6f219d2c8fd99e3af802d72faca28787a81c30cc2e15\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
         "FractionalArborization": "{\"own_tex\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
         "FractionalVertexArboricity": "{\"own_tex\":\"f40c413478018e5c858f9b4711566886c284948932d00a49c748b960ea8df121\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
+        "FundamentalPolygonParity": "{\"own_tex\":\"74f4862c0f5627b8a6cd05702d0991512de1fec9c66547ecfcdd58c11bf09b56\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
         "InducedPlanarGirth": "{\"own_tex\":\"f684a5a41fa1f51821e7ffc57cfeb51c229859af62ecf4e542e963575b5831c1\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
         "LightPathConfiguration": "{\"own_tex\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
         "LightVertex": "{\"own_tex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}",
@@ -2155,7 +4148,10 @@
         "StarUnitAllocation": "{\"own_tex\":\"55a0605ec8553b71869312dc9ef0e5f2650fdca94443669f67301a0becc6b87e\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{\"exact-packet-palette\":\"e33163ea24b76724fb8655484d200d2e05b6d29f9edf3827ef473219bdb9ca51\",\"offshoot-allocation-errata\":\"2a477832d3c9b8fc1ef85c0e55a1a1671542c9f241b3ccac5c764469860f3978\"}}",
         "StraightDrawingDisjointStrips": "{\"own_tex\":\"470c0f630248b761cbb8bb9289fbf7c741a6ea059db7f85391f6707b60c84f8c\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
         "StraightDrawingSquareContacts": "{\"own_tex\":\"753c0fbad7cff44bd33588326e637933c2c1b4d28299afd005496233d4addf04\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+        "StraightStripSkeletonClearance": "{\"own_tex\":\"6f6bc346173f21d414204359bf7ed022176a198aaee350155c2965c156a2399e\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+        "StripInsertionParity": "{\"own_tex\":\"169ac299e3ed2baaf5129c453b7b793dfba5f0ff2fe803670fa0dc5b7e9eeafa\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
         "StripMarkSuccessor": "{\"own_tex\":\"f656a9a8309a7ad345c032672cb7b44115505ec39d6a110973b111d20d6cf7c5\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
+        "SubdivisionContourTrace": "{\"own_tex\":\"b1a6bd70d7fe2663f9a47df3262fac44f53ae148725d31c569cb6953bf4042f6\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"proof\",\"claimed_deviation_fingerprints\":{}}",
         "SubdivisionPiece": "{\"own_tex\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\",\"paper_source_sha\":\"8499d2774db55c171e8ab2bdc21761d5f0f7ede37f224d1814d0098c3dddc2ea\",\"node_kind\":\"definition\",\"claimed_deviation_fingerprints\":{}}"
       },
       "target_fingerprints": {
@@ -2168,10 +4164,12 @@
         "EffectiveDegree": "{\"own_tex\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"lean_semantic_closure\":\"34652e68431077f1e725e4c04510718a48b9dfaed7ead0b0f9127fcdd19fae3e\",\"preamble_tex\":\"\"}",
         "FaceOrbitGirth": "{\"own_tex\":\"e850700fe14120c0cfc24f026f82cba4c430041087b3277935cdd68253de36c6\",\"lean_semantic_closure\":\"bf0c98cc80e1b0e9399d697c1c2bde846b952fc7ef6c557d229fc7f1570d4f35\",\"preamble_tex\":\"\"}",
         "FinalCharge": "{\"own_tex\":\"fb9d2ce4b8e55ce90e9147a2ff6ebe1f470a7a15dc115924adab2e6c3a130742\",\"lean_semantic_closure\":\"e060aab9d40079c80bf299fa8d7bfc8bff460b0ac2650954489fee3093e1d28b\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\",\"LightVertex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\",\"LightVertex\"],\"preamble_tex\":\"\"}",
+        "FirstReturnContourLists": "{\"own_tex\":\"6feeb4ee2d19ff9672ab91f3d3392864a35d776507e1e2c553ddb2a07ce395aa\",\"lean_semantic_closure\":\"906291ea8e468a4adb3fd010acce2e43b2b14a68b248ea27f1910121089943e8\",\"preamble_tex\":\"\"}",
         "ForestPackets": "{\"own_tex\":\"e96311b112e8b7e30e50b2cbe87e9f78f05f3fea78380957883234903f1a9013\",\"lean_semantic_closure\":\"0c23a4658114b793ad790d469c8f433e23979f82a38b52fbeaaeaf195c360258\",\"lean_relevant_definition_descendants\":{\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\"},\"lean_relevant_dependencies\":[\"PacketMass\"],\"preamble_tex\":\"\"}",
         "ForestStripSeparateMarks": "{\"own_tex\":\"3baa201d2a867d1ed27c6f219d2c8fd99e3af802d72faca28787a81c30cc2e15\",\"lean_semantic_closure\":\"4e6a9b0c23e28854cb9256124e82bb785943582867ebb457c0ba3d4f79edf5c6\",\"preamble_tex\":\"\"}",
         "FractionalArborization": "{\"own_tex\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\",\"lean_semantic_closure\":\"9c4efcb167fb84e1f71545ea5f45ec729a6c6ea52936058bbf7415e46f6a986e\",\"preamble_tex\":\"\"}",
         "FractionalVertexArboricity": "{\"own_tex\":\"f40c413478018e5c858f9b4711566886c284948932d00a49c748b960ea8df121\",\"lean_semantic_closure\":\"5cc127b3a955fb5078c7ee127f357e7ee06aac158cb0d1b0bb210d093ba1c402\",\"lean_relevant_definition_descendants\":{\"FractionalArborization\":\"fadcb90f221c3d79fbe93a9b0f7353c875c3173bb0dae9a2d217c73b694a0baf\"},\"lean_relevant_dependencies\":[\"FractionalArborization\"],\"preamble_tex\":\"\"}",
+        "FundamentalPolygonParity": "{\"own_tex\":\"74f4862c0f5627b8a6cd05702d0991512de1fec9c66547ecfcdd58c11bf09b56\",\"lean_semantic_closure\":\"29eb542ece2ef961d08388e21e531cc79db9fde02c858eeb7bb0cbf21755bca4\",\"preamble_tex\":\"\"}",
         "InducedPlanarGirth": "{\"own_tex\":\"f684a5a41fa1f51821e7ffc57cfeb51c229859af62ecf4e542e963575b5831c1\",\"lean_semantic_closure\":\"9390e6fa2ddf0ba994de6218317bc12bf031665139b0d79a5a2ca0cc3b93bb69\",\"lean_relevant_definition_descendants\":{\"PlaneDrawable\":\"e04a2bf2440b1b2e789f0e1b983d22482a580494f0a354d2d13219494d689213\"},\"lean_relevant_dependencies\":[\"PlaneDrawable\"],\"preamble_tex\":\"\"}",
         "LightPathConfiguration": "{\"own_tex\":\"58ab2ca86f90993ca4dd6126093b09f0d90e907c4103277f1ae163845d3b591b\",\"lean_semantic_closure\":\"440e85361ed9337fece8d4dabce7420c187a2499f5a96067c346c226318028ea\",\"preamble_tex\":\"\"}",
         "LightVertex": "{\"own_tex\":\"1b360f8859e2ff5ade7faf9294c2e64d13babc2404d047478ec274f8a4c69225\",\"lean_semantic_closure\":\"b23a6cdb978ef8b6cc47cbf58e26bdff64bbff3442839a00e1dbce7dd2ea8a19\",\"lean_relevant_definition_descendants\":{\"EffectiveDegree\":\"17d1c15c49058841945f15b1a5ad7322b7472e80af76e5a79bc8e1f0367370d2\"},\"lean_relevant_dependencies\":[\"EffectiveDegree\"],\"preamble_tex\":\"\"}",
@@ -2226,15 +4224,34 @@
         "StarUnitAllocation": "{\"own_tex\":\"55a0605ec8553b71869312dc9ef0e5f2650fdca94443669f67301a0becc6b87e\",\"lean_semantic_closure\":\"41aac6f46e08a49c0ba82d40504820e9c446871bc031515952bf3aa6b30c8151\",\"lean_relevant_definition_descendants\":{\"OffshootMask\":\"cfae369b39255937b98f2545ab07ffdd58656bc7adf62dd6fa68f00050a78f5a\",\"PacketMass\":\"a2370bbbf88a51fbf19161b33e8b5478fd7802bd0b3b32732296e7f6dafd23b6\",\"StarConfiguration\":\"f513860032e9b3b5a7964bc52159712f6e30fecc9aa8260dcb2422a18e97a96f\",\"StarDemand\":\"fb90c161114b8f2b5185cf75eebcae03e3dd5f0748936bcfe347e27d0d924e93\"},\"lean_relevant_dependencies\":[\"OffshootMask\",\"PacketMass\",\"StarConfiguration\",\"StarDemand\"],\"preamble_tex\":\"\"}",
         "StraightDrawingDisjointStrips": "{\"own_tex\":\"470c0f630248b761cbb8bb9289fbf7c741a6ea059db7f85391f6707b60c84f8c\",\"lean_semantic_closure\":\"1f1fb858a5ecb6902f61ff4fd357254ab739f0b75e1e4d41f41a93d75ccc8898\",\"preamble_tex\":\"\"}",
         "StraightDrawingSquareContacts": "{\"own_tex\":\"753c0fbad7cff44bd33588326e637933c2c1b4d28299afd005496233d4addf04\",\"lean_semantic_closure\":\"1153f06620fd2496ddd9824c8123949ad936ad5ea5c569129c2434d33f78a650\",\"preamble_tex\":\"\"}",
+        "StraightStripSkeletonClearance": "{\"own_tex\":\"6f6bc346173f21d414204359bf7ed022176a198aaee350155c2965c156a2399e\",\"lean_semantic_closure\":\"78b859cc9820ffa7e10086ca2917df2ee8ada15cabee9f00f2ee45a0b17bc9c4\",\"preamble_tex\":\"\"}",
+        "StripInsertionParity": "{\"own_tex\":\"169ac299e3ed2baaf5129c453b7b793dfba5f0ff2fe803670fa0dc5b7e9eeafa\",\"lean_semantic_closure\":\"b65c0ad4db207135164b5fc343ef2aeb48cebb4b7f39043ddc48c74d906156e0\",\"preamble_tex\":\"\"}",
         "StripMarkSuccessor": "{\"own_tex\":\"f656a9a8309a7ad345c032672cb7b44115505ec39d6a110973b111d20d6cf7c5\",\"lean_semantic_closure\":\"e8480b87f7a7e9d0aca3da85d8fda73e35cd6c0ba3719a56086abbf709bbb71e\",\"preamble_tex\":\"\"}",
+        "SubdivisionContourTrace": "{\"own_tex\":\"b1a6bd70d7fe2663f9a47df3262fac44f53ae148725d31c569cb6953bf4042f6\",\"lean_semantic_closure\":\"2233c0b9082a37ea3cebc5b50fe33eb22bd9f054d2852f806b115470e47ea20f\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\",\"SubdivisionPiece\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\",\"SubdivisionPiece\"],\"preamble_tex\":\"\"}",
         "SubdivisionPiece": "{\"own_tex\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\",\"lean_semantic_closure\":\"6b4ee59c0d56064877f03bfb453dba8eaf8539f8ad097ed507040df49b13ec1d\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\"],\"preamble_tex\":\"\"}"
       }
     },
     "staged_assumption_lean_statement": "",
     "staged_assumption_nl_statement": "",
     "status": "Ok",
-    "summary": "Aligned StripMarkSuccessor's TeX statement with its closed Lean theorem, allowing singular affine maps and arbitrary real-parameter point maps.",
-    "target_claim_updates": {},
+    "summary": "Closed PolygonalEulerRotation and all five new helpers in Lean, preserving the parent signature, its edge-count inductions, and all existing support nodes.",
+    "target_claim_updates": {
+      "FirstReturnContourLists": {
+        "Set": []
+      },
+      "FundamentalPolygonParity": {
+        "Set": []
+      },
+      "StraightStripSkeletonClearance": {
+        "Set": []
+      },
+      "StripInsertionParity": {
+        "Set": []
+      },
+      "SubdivisionContourTrace": {
+        "Set": []
+      }
+    },
     "transport_failure": false,
     "under_model_disproof": "",
     "under_model_reasoning": "",
@@ -2259,6 +4276,8 @@
     "FaceOrbitGirth.tex": "18436aefff979b6b9f2149811e0c9b4122a98a21afcb1cd33d6cefeec7f3c9f0",
     "FinalCharge.lean": "1a342f4c4fdd019eb63612dd83c577619e694238ca573f86db0cecff9c34f34c",
     "FinalCharge.tex": "8165b291dad5319c66031c667447b610ce1032191bf342208f28c0d61f74bd9e",
+    "FirstReturnContourLists.lean": "1a53a850fc7fc66ad51a4047782a53c26983560a04abd8fc623931a53a41b98b",
+    "FirstReturnContourLists.tex": "fe0fc7a7e1c6943e3e9033eb6786a6bc91bb01dd1c2db4b4337b966ff56aaceb",
     "ForestPackets.lean": "16c40b02e679794e036882ea102e6dc852549765397e7be7d90205c8c9a3721b",
     "ForestPackets.tex": "6bbc7eaa6fb8d3954a8751cef4384a1c297962af8dfea3864f30dd0314dd162e",
     "ForestStripSeparateMarks.lean": "c9e462f13a257231d23f8249bd9f6b1bf89afecb720d2a8a4696c7293ccd59c0",
@@ -2267,7 +4286,9 @@
     "FractionalArborization.tex": "63b95b9d87bd07b5d06c0f532ed2174281eefc0c834ef86f3317f53986427ac9",
     "FractionalVertexArboricity.lean": "5d492ad331fdde0ffb75a6ae41d80a2b4c4ca9f31a24223242dd8d623d90f115",
     "FractionalVertexArboricity.tex": "98f5a554fc84b91a6dde4bba9fa2c8d3648a4ef7c89e7bb8004669d1ebd37c6a",
-    "INDEX.md": "71ea8d406a1b93583fdc51c271dec53d8a4abb39c61915499233ccc8a878e0e7",
+    "FundamentalPolygonParity.lean": "e4c7e762580e38e0b70fec20bb9b304b5f89cf0542e35cd44c782019d841aad8",
+    "FundamentalPolygonParity.tex": "9038fc933ee98e8b681504d32f194c8d7960647283187d756d6eb5955a9997fb",
+    "INDEX.md": "27ecf82265a983d858800bdd65c96ee1fe9abbdf908bb51c15f058731083a93e",
     "InducedPlanarGirth.lean": "1c2fdf1271119bc76dc8857cdf7214fadec44f67c5fc00fcd92995343a93d9b4",
     "InducedPlanarGirth.tex": "519671f355fd75e9c5a6bba7240025a8923e79ad8c0613b48e4b5c6d211bb435",
     "LightPathConfiguration.lean": "2266f997a717be7bccf04e74b3a162d566328b9d5703e2c03b355ce55a6d91c1",
@@ -2328,13 +4349,13 @@
     "PolygonalCoreCorridors.tex": "3d254f2e3ec8e1c1a548eb27454394e5eaca96eccf16f599b5a3a08e24ffa4df",
     "PolygonalEdgeRouting.lean": "c82c51ce29f9559522f49700cadb89d9c329855146e864a7605b34d8ae538650",
     "PolygonalEdgeRouting.tex": "863284005fc48bd7523ab4aa17681e8337c1a872a0ab4ef7170d16d46d7a5967",
-    "PolygonalEulerRotation.lean": "85b655313892687c49680da7ff02c89658b76fe03f57e5d08d04b667c1428d7c",
-    "PolygonalEulerRotation.tex": "032416e056437c7635aae6e6f8aa9ec1e18f060a2bbc2411364ca24160776a01",
+    "PolygonalEulerRotation.lean": "9f4b0a2cfc6ca87a62defcf54d9b1aea33acc4c60e00db12c9e90234ac1153b9",
+    "PolygonalEulerRotation.tex": "b712f65e2d66d7c687bb6a39bcc67522a82fe78fd6a63c83277051d98d5506fd",
     "PolygonalRayCrossingParity.lean": "00a18cfd898f19fe00c5b80da9da4fb15d5877b429d34ebf4785553c052a2009",
     "PolygonalRayCrossingParity.tex": "3193f69993782c194623b7cf5641de7e8e99056c1188d0e7e8e583ff432567a7",
     "Preamble.lean": "94a67c3d63ed8f7fcb2a5a88f09b612b71674b30e33e6855655f7f2881ba45c6",
     "Preamble.tex": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "README.md": "78c163b6ad14bf8c42820218889c69b7bc4629da6173d1bc8529d58da0cb2ce5",
+    "README.md": "49f7e0a4180adca372531fa85170aa5ac7e7fcbbcba0cc72e4288a35d325aaf0",
     "RoutedChainClipping.lean": "c08577aff50b51d76ae809bae516304e5ee2b61b360a205358f26ece09eec76d",
     "RoutedChainClipping.tex": "787096821f5908b6022b8d1c0099cc0c7f6c12b9b4c303e2543a34da9a30f90d",
     "RoutedSubdivisionGeometry.lean": "6112aaa49a8ca708a92e52aea06f7d9aeab00f176189e230722ba902854b838a",
@@ -2377,8 +4398,14 @@
     "StraightDrawingDisjointStrips.tex": "4ababce73d8b13e504e823fba044ff8ee77b7a891d7a9f6245fbd241288e478e",
     "StraightDrawingSquareContacts.lean": "54a90e335d042da7aad443cf458bb3648b47400b9905cdfedc29300f3ca28ada",
     "StraightDrawingSquareContacts.tex": "e66d649d2c4e41ec0bc1e4624079155d1a68fefbfd2a4b8a55eb407e10226bf6",
+    "StraightStripSkeletonClearance.lean": "df43b0fc662ca0068e52e24af30d847f9c3ef890c502ea76fd5f7cf7437c1c4c",
+    "StraightStripSkeletonClearance.tex": "b40e998a59a2e8350c0fb248d0c74c356bbc6e64f3d2963b0cb975a80f3c7e94",
+    "StripInsertionParity.lean": "114f626877f9a194c86f85813fac233125183c6e2e333407a1ccee0235298880",
+    "StripInsertionParity.tex": "c263510ce8c6a355591b06bb2d95d34385b2cb520193cfc1451999307a2a3c3a",
     "StripMarkSuccessor.lean": "73fd447b7a3a2cb42f2a7da4e5fb31e06130442a637047059c9a36f9d0947403",
     "StripMarkSuccessor.tex": "ef1d4277c5f7d7d4ab511ad38ead26b152dd7c138041598dd43d583135327146",
+    "SubdivisionContourTrace.lean": "211624f1a5017632aa3815d0b6ef3d682476f9b6f87a3e58a10cdddac0bb35f0",
+    "SubdivisionContourTrace.tex": "750587e107e61d3f6bf93fb2a23e90fde29b1cc07e545d1f65276527bb7a9d0a",
     "SubdivisionPiece.lean": "187c6536119acdf7c30c05ae2d1f1db35de32e797c249bd017d25f0bf00f3d71",
     "SubdivisionPiece.tex": "6a7ef8c8435aefa29babbfbf669ac690893c5ce3783f2bbdf583b8f55086926e",
     "header.tex": "869f7181550712d438fb395f073247946d3736f88f32667d9db02571997b3249"
@@ -2458,6 +4485,14 @@
         "kind": "file",
         "sha256": "8165b291dad5319c66031c667447b610ce1032191bf342208f28c0d61f74bd9e"
       },
+      "FirstReturnContourLists.lean": {
+        "kind": "file",
+        "sha256": "1a53a850fc7fc66ad51a4047782a53c26983560a04abd8fc623931a53a41b98b"
+      },
+      "FirstReturnContourLists.tex": {
+        "kind": "file",
+        "sha256": "fe0fc7a7e1c6943e3e9033eb6786a6bc91bb01dd1c2db4b4337b966ff56aaceb"
+      },
       "ForestPackets.lean": {
         "kind": "file",
         "sha256": "16c40b02e679794e036882ea102e6dc852549765397e7be7d90205c8c9a3721b"
@@ -2490,9 +4525,17 @@
         "kind": "file",
         "sha256": "98f5a554fc84b91a6dde4bba9fa2c8d3648a4ef7c89e7bb8004669d1ebd37c6a"
       },
+      "FundamentalPolygonParity.lean": {
+        "kind": "file",
+        "sha256": "e4c7e762580e38e0b70fec20bb9b304b5f89cf0542e35cd44c782019d841aad8"
+      },
+      "FundamentalPolygonParity.tex": {
+        "kind": "file",
+        "sha256": "9038fc933ee98e8b681504d32f194c8d7960647283187d756d6eb5955a9997fb"
+      },
       "INDEX.md": {
         "kind": "file",
-        "sha256": "71ea8d406a1b93583fdc51c271dec53d8a4abb39c61915499233ccc8a878e0e7"
+        "sha256": "27ecf82265a983d858800bdd65c96ee1fe9abbdf908bb51c15f058731083a93e"
       },
       "InducedPlanarGirth.lean": {
         "kind": "file",
@@ -2736,11 +4779,11 @@
       },
       "PolygonalEulerRotation.lean": {
         "kind": "file",
-        "sha256": "85b655313892687c49680da7ff02c89658b76fe03f57e5d08d04b667c1428d7c"
+        "sha256": "9f4b0a2cfc6ca87a62defcf54d9b1aea33acc4c60e00db12c9e90234ac1153b9"
       },
       "PolygonalEulerRotation.tex": {
         "kind": "file",
-        "sha256": "032416e056437c7635aae6e6f8aa9ec1e18f060a2bbc2411364ca24160776a01"
+        "sha256": "b712f65e2d66d7c687bb6a39bcc67522a82fe78fd6a63c83277051d98d5506fd"
       },
       "PolygonalRayCrossingParity.lean": {
         "kind": "file",
@@ -2760,7 +4803,7 @@
       },
       "README.md": {
         "kind": "file",
-        "sha256": "78c163b6ad14bf8c42820218889c69b7bc4629da6173d1bc8529d58da0cb2ce5"
+        "sha256": "49f7e0a4180adca372531fa85170aa5ac7e7fcbbcba0cc72e4288a35d325aaf0"
       },
       "RoutedChainClipping.lean": {
         "kind": "file",
@@ -2930,6 +4973,22 @@
         "kind": "file",
         "sha256": "e66d649d2c4e41ec0bc1e4624079155d1a68fefbfd2a4b8a55eb407e10226bf6"
       },
+      "StraightStripSkeletonClearance.lean": {
+        "kind": "file",
+        "sha256": "df43b0fc662ca0068e52e24af30d847f9c3ef890c502ea76fd5f7cf7437c1c4c"
+      },
+      "StraightStripSkeletonClearance.tex": {
+        "kind": "file",
+        "sha256": "b40e998a59a2e8350c0fb248d0c74c356bbc6e64f3d2963b0cb975a80f3c7e94"
+      },
+      "StripInsertionParity.lean": {
+        "kind": "file",
+        "sha256": "114f626877f9a194c86f85813fac233125183c6e2e333407a1ccee0235298880"
+      },
+      "StripInsertionParity.tex": {
+        "kind": "file",
+        "sha256": "c263510ce8c6a355591b06bb2d95d34385b2cb520193cfc1451999307a2a3c3a"
+      },
       "StripMarkSuccessor.lean": {
         "kind": "file",
         "sha256": "73fd447b7a3a2cb42f2a7da4e5fb31e06130442a637047059c9a36f9d0947403"
@@ -2937,6 +4996,14 @@
       "StripMarkSuccessor.tex": {
         "kind": "file",
         "sha256": "ef1d4277c5f7d7d4ab511ad38ead26b152dd7c138041598dd43d583135327146"
+      },
+      "SubdivisionContourTrace.lean": {
+        "kind": "file",
+        "sha256": "211624f1a5017632aa3815d0b6ef3d682476f9b6f87a3e58a10cdddac0bb35f0"
+      },
+      "SubdivisionContourTrace.tex": {
+        "kind": "file",
+        "sha256": "750587e107e61d3f6bf93fb2a23e90fde29b1cc07e545d1f65276527bb7a9d0a"
       },
       "SubdivisionPiece.lean": {
         "kind": "file",
@@ -2966,7 +5033,7 @@
       }
     }
   },
-  "acceptance_context_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/private/trellis_worker_119_result.acceptance.json",
+  "acceptance_context_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/private/trellis_worker_125_result.acceptance.json",
   "authoritative_repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/supervisor/repo",
   "errors": [],
   "validation_errors": [],

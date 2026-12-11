@@ -1,0 +1,69 @@
+\begin{lemma}
+Let $H$ be a finite simple graph with injective vertex positions $q$
+in the plane such that distinct vertex positions have coordinate
+differences of unequal absolute values and distinct straight edges meet
+only at endpoints of both. Let $T\subseteq H$ be connected and spanning.
+Distinguish a dart $d$ whose edge is outside $T$, and let the installed
+edge set $S$ contain both its edge and all of $T$.
+
+For each dart $a=uv$ let $F_a$ be an injective affine plane chart
+with $F_a(s,0)=q_u+s(q_v-q_u)$. Give it a time $0<t_a<1-t_a$, a
+sign $b_a=\pm1$, and a common width $w>0$. Assume
+$t_{\bar a}=t_a$, $b_{\bar a}=-b_a$, and
+$F_{\bar a}(1-s,j)=F_a(s,j)$. The image of the rectangle
+$[t_a,1-t_a]\times[-w,w]$ misses the full segment of each edge
+different from that of $a$.
+
+In chart coordinates put $A_a=(t_a,-b_aw)$. For an installed edge
+put $B_a=(1-t_a,-b_aw)$; otherwise put $B_a=(t_a,b_aw)$.
+Suppose $\pi$ permutes the darts and, for each $a$, there is a plane
+map on the real line continuous on a closed interval $[l,h]$, $l<h$,
+running from $F_a(B_a)$ to $F_{\pi a}(A_{\pi a})$ on that interval
+and missing every straight edge on its open interval.
+Then there is a label on the darts in $\mathbb Z/2$ invariant under
+$\pi$, with distinct labels on $d$ and $\bar d$.
+\end{lemma}
+\begin{proof}
+Apply \noderef{FundamentalPolygonParity} with $T$ and $d$ to obtain
+$\chi$. Call a point free if it lies on no installed edge segment.
+Every free point has a neighborhood of constant $\chi$, since all
+segments of $T$ and the distinguished edge are installed. Thus on
+any connected set of free points $\chi$ is constant: each fiber is
+relatively open and its complement is the union of the other open fibers.
+Assign to each mark $a$ the value $\chi(F_a(A_a))$.
+
+In the chart rectangle all points avoid other edge segments. The
+segment of the chart's own edge has the parametrization $F_a(s,0)$,
+$0\le s\le 1$, so by injectivity no point with nonzero transverse
+coordinate belongs to it. For an installed edge the segment from
+$A_a$ to $B_a$ has transverse coordinate $-b_aw\ne0$. For an absent
+edge that segment lies in the rectangle and need not avoid its own edge.
+In both cases its image is a connected set of free points. In particular
+all starts and finishes are free. The given gap from this finish to the
+next start has free interior by hypothesis and free endpoints by what
+we just proved. Its image, continuous on the closed interval, is again
+connected. Constancy first along the link and then along the gap proves
+invariance of the mark labels.
+
+For separation use the single chart $F_d$. Each of the two rectangles
+$[t_d,1-t_d]\times(0,w]$ and $[t_d,1-t_d]\times[-w,0)$ is convex.
+Its image is connected and free by the same clearance and injectivity.
+In this chart the two starts have coordinates $(t_d,-b_dw)$ and
+$(1-t_d,b_dw)$ by the reversal formulas, one in each rectangle.
+It remains to distinguish their constant values.
+
+Along $F_d(s,0)$ the height $x+y$ is affine with nonzero slope:
+zero slope would make the endpoint coordinate differences opposite.
+Each vertex height forbids at most one parameter, so choose
+$t_d<s<1-t_d$ avoiding all those finitely many parameters and put
+$z=F_d(s,0)$. The linear part of $F_d$ is injective, hence invertible
+in dimension two. Let $(k,j)$ be its inverse image of $(1,-1)$.
+Then $j\ne0$: the image of the parameter axis is parallel to the
+edge, whose height has nonzero slope, whereas $(1,-1)$ has zero
+height and is not zero. The points $z\pm h(1,-1)$ have parameters
+$(s\pm hk,\pm hj)$. For sufficiently small $h>0$ these are in the
+two respective half rectangles by the strict choice of $s$ and $w>0$.
+At this nonvertex height the crossing conclusion of
+\noderef{FundamentalPolygonParity} distinguishes their values. Hence
+the two half rectangles, and thus the two starts, have different labels.
+\end{proof}

@@ -13,10 +13,12 @@
 | EffectiveDegree | definition | - | closed |
 | FaceOrbitGirth | proof | - | closed |
 | FinalCharge | definition | - | closed |
+| FirstReturnContourLists | proof | - | closed |
 | ForestPackets | definition | - | closed |
 | ForestStripSeparateMarks | proof | - | closed |
 | FractionalArborization | definition | - | closed |
 | FractionalVertexArboricity | definition | - | closed |
+| FundamentalPolygonParity | proof | - | closed |
 | InducedPlanarGirth | proof | - | closed |
 | LightPathConfiguration | definition | - | closed |
 | LightVertex | definition | - | closed |
@@ -47,7 +49,7 @@
 | PlaneDrawingRouting | proof | - | closed |
 | PolygonalCoreCorridors | proof | - | closed |
 | PolygonalEdgeRouting | definition | - | closed |
-| PolygonalEulerRotation | proof | - | open |
+| PolygonalEulerRotation | proof | - | closed |
 | PolygonalRayCrossingParity | proof | - | closed |
 | RoutedChainClipping | proof | - | closed |
 | RoutedSubdivisionGeometry | proof | - | closed |
@@ -70,7 +72,10 @@
 | StarUnitAllocation | proof | - | closed |
 | StraightDrawingDisjointStrips | proof | - | closed |
 | StraightDrawingSquareContacts | proof | - | closed |
+| StraightStripSkeletonClearance | proof | - | closed |
+| StripInsertionParity | proof | - | closed |
 | StripMarkSuccessor | proof | - | closed |
+| SubdivisionContourTrace | proof | - | closed |
 | SubdivisionPiece | definition | - | closed |
 
-**Summary:** 67/68 closed
+**Summary:** 73/73 closed

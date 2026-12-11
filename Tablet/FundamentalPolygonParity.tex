@@ -1,0 +1,42 @@
+\begin{lemma}
+Let $T\subseteq H$ be simple graphs on the same vertices, with $T$
+connected. Let $q$ place the vertices injectively in the plane so that
+distinct positions have coordinate differences of unequal absolute
+values. Suppose two different edges of $H$ have straight segments meeting
+only at endpoints of both. Let $d=uv$ be a dart of $H$ with $uv$ not an
+edge of $T$. There exists $\chi:\mathbb R^2\to\mathbb Z/2$ locally
+constant at every point off $[q_u,q_v]$ and all the segments of $T$.
+For every $z=(x,y)\in[q_u,q_v]$ for which $x+y$ is not the sum of
+the coordinates of any vertex position, the values at $(x-h,y+h)$ and
+$(x+h,y-h)$ differ for all sufficiently small $h>0$.
+\end{lemma}
+\begin{proof}
+Take a path from $v$ to $u$ in $T$ with no repeated vertex, by choosing
+a shortest walk. It has at least two edges: $u\ne v$ and $vu$ is not
+in $T$. Read its vertices cyclically, following the path and closing
+from $u$ to $v$ by $d$. There are at least three distinct vertices; two
+different sides cannot represent the same unordered edge, since the
+vertices are distinct and the cyclic successor on at least three indices
+has no two-cycle.
+
+Apply the invertible shear $A(x,y)=(x,x+y)$. Equality of two transformed
+heights would give opposite original coordinate differences of equal
+absolute value. Thus the heights are distinct. The shear and its inverse
+are linear, so it takes segments onto segments and preserves the
+intersection condition. Write the transformed vertices as $(x_i,h_i)$
+with successor $j$. The $i$th segment is exactly the graph on the
+closed interval between $h_i,h_j$ of
+\[
+ X_i(t)=x_i+(x_j-x_i)(t-h_i)/(h_j-h_i).
+\]
+Indeed the affine parametrization $t\mapsto(X_i(t),t)$ takes the
+interval endpoints to the two vertices, and height recovers its
+parameter. Its terminal abscissa therefore agrees with the next initial
+abscissa. Apply \noderef{PolygonalRayCrossingParity} to this polygon.
+Pull back its parity by $A$. At a point off the stated collection of
+segments the image is off the polygon, so the preimage of a constant
+neighborhood gives local constancy. At a point of the closing segment
+of the indicated height, the two specified displacements become opposite
+horizontal displacements at a nonvertex height. The crossing assertion
+of the same lemma gives the inequality.
+\end{proof}

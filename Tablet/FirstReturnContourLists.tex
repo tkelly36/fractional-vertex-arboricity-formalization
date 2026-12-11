@@ -1,0 +1,35 @@
+\begin{lemma}
+Let $\pi$ be a fixed-point-free permutation of a finite set $D$,
+let $\eta:A\hookrightarrow D$, and let $\sigma$ permute $A$.
+Suppose every orbit of $\pi$ meets $\eta(A)$. For every $a\in A$
+assume there is an integer $t>0$ with $\pi^t\eta(a)=\eta(\sigma a)$
+and $\pi^j\eta(a)\notin\eta(A)$ for $0<j<t$. Let $m$ count the
+nontrivial cycles of $\pi$. There are $m$ nonempty cyclic lists
+whose positions are in bijection with $A$, with successor entry
+$\sigma a$ after entry $a$ (also at wraparound).
+\end{lemma}
+\begin{proof}
+Give each $a$ the index of the cycle of $\pi$ containing $\eta(a)$.
+There are precisely $m$ such indices: there are no fixed points, and
+every cycle meets the image. The first-return equation implies that
+$\sigma a$ has the same index as $a$. Conversely, if
+$\pi^k\eta(a)=\eta(b)$ with $k\ge0$, we show by strong induction on
+$k$ that $b$ is in the $\sigma$-orbit of $a$. For $k=0$ use
+injectivity. For $k>0$ the first-return time $t$ for $a$ cannot
+exceed $k$, for otherwise the $k$th point would not belong to the
+image. Starting at $\eta(\sigma a)$ now leaves $k-t<k$ steps to
+$\eta(b)$; apply induction. Any two points of a finite cycle are
+related by some nonnegative power, so each index fiber is a single
+$\sigma$-orbit. This identifies that orbit with the subsequence of
+the full cyclic list consisting of visits to $\eta(A)$, since no
+image point is skipped between successive returns.
+
+Number the indices from $0$ to $m-1$ and choose one base entry in
+each fiber. In a fiber of size $h$ list the first $h$ successive
+iterates of the base under $\sigma$, starting at exponent zero.
+They are distinct and exhaust the fiber: the first repetition under
+a permutation returns to the base, and its period is the size of its
+orbit. The last entry therefore advances to the first. Distinct fibers
+are disjoint and every entry is in a fiber, proving the required
+position bijection, with row length parameter $h-1$.
+\end{proof}

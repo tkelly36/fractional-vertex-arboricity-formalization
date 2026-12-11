@@ -15,6 +15,9 @@ import Tablet.ForestStripSeparateMarks
 import Tablet.PolygonalRayCrossingParity
 import Tablet.OrientedBoundarySplice
 import Tablet.OrientedContourDartCycles
+import Tablet.StripInsertionParity
+import Tablet.StraightStripSkeletonClearance
+import Tablet.SubdivisionContourTrace
 import Mathlib.Combinatorics.SimpleGraph.Acyclic
 import Mathlib.GroupTheory.Perm.Cycle.Factors
 
@@ -276,4 +279,93 @@ theorem PolygonalEulerRotation {V : Type*} [Fintype V] [DecidableEq V]
     rw [Nat.card_eq_fintype_card, Nat.card_eq_fintype_card]
     clear * - full total treeSize
     omega
-  sorry
+  constructor
+  · intro S hB d fresh
+    let S' := insert (ed d) S
+    let raw (a : H.Dart) (p : ℝ × ℝ) := q a.fst + p.1 • (q a.snd - q a.fst) + p.2 • axis a
+    have asRaw (a : H.Dart) : ⇑(F a) = raw a := funext fun p => chart a p.1 p.2
+    let P (a : H.Dart) := F a '' (Set.Icc (τ a) (1-τ a) ×ˢ Set.Icc (-ε) ε)
+    have tipSphere (a : H.Dart) (j : ℝ) (hj : j ∈ Set.Icc (-ε) ε) :
+        F a (τ a,j) ∈ Metric.sphere (q a.fst) r := by
+      change q a.fst + (τ a • (q a.snd-q a.fst) + j • axis a) ∈ _
+      rw [← add_assoc,← exitFormula]
+      exact contactIntervals a j ((abs_le.mpr hj).trans narrow)
+    have outside (a : H.Dart) (v : W) : Disjoint (P a) (Metric.ball (q v) r) := by
+      as_aux_lemma =>
+        apply Set.disjoint_left.mpr
+        rintro z ⟨⟨s,j⟩,⟨hs,hj⟩,rfl⟩ hb
+        by_cases f : v = a.fst
+        · subst v
+          have eq := ((stripCharts a).2.2.2 _ hs _ hj).1.mp (Metric.ball_subset_closedBall
+            (show raw a (s,j) ∈ _ from asRaw a ▸ hb))
+          change s = τ a at eq
+          subst s
+          exact (Metric.mem_ball.mp hb).ne (tipSphere a j hj)
+        by_cases g : v = a.snd
+        · subst v
+          have eq := ((stripCharts a).2.2.2 _ hs _ hj).2.mp (Metric.ball_subset_closedBall
+            (show raw a (s,j) ∈ _ from asRaw a ▸ hb))
+          change s = 1-τ a at eq
+          subst s
+          rw [← reverse a (1-τ a),sub_sub_cancel,← hτ] at hb
+          exact (Metric.mem_ball.mp hb).ne (tipSphere a.symm j hj)
+        exact Set.disjoint_left.mp (stripSquareClear a v f g)
+          ⟨(s,j),⟨hs,hj⟩,(chart a s j).symm⟩ (Metric.ball_subset_closedBall hb)
+    have disP (a e : H.Dart) (ne : a.edge ≠ e.edge) : Disjoint (P a) (P e) := by
+      dsimp only [P]; rw [asRaw,asRaw]; exact stripDisjoint a e ne
+    obtain ⟨foreign,sphereHit⟩ := StraightStripSkeletonClearance H q P outside disP misses
+      (fun a s hs => ⟨(s,0),⟨hs,by exact ⟨by linarith, hε.le⟩⟩,by simp [chart]⟩)
+    have clear (a e : H.Dart) (ne : a.edge ≠ e.edge) :
+        Disjoint (F a '' (Set.Icc (τ a) (1-τ a) ×ˢ Set.Icc (-w) w))
+          (segment ℝ (q e.fst) (q e.snd)) :=
+      (foreign a e ne).mono_left (Set.image_mono (Set.prod_mono_right fun _ hj =>
+        Set.Icc_subset_Icc (neg_le_neg (half_le_self hε.le)) (half_le_self hε.le) hj))
+    have bdcont (v : W) : Continuous (boundary v) := by
+      have h := SimpleSquarePerimeter hr
+      apply continuous_const.add
+      change Continuous (fun s => SquareBoundaryPoint r (if s < 8*r then s else s-8*r))
+      simp only [apply_ite,lt_iff_not_ge,ite_not]
+      exact (h.1.comp (continuous_id.sub continuous_const)).if_le h.1 continuous_const continuous_id
+        (fun s hs => by change 8*r = s at hs; subst s; simpa using h.2.1.symm)
+    have gap (a : H.Dart) := traceStep S' a
+    obtain ⟨label,invariant,different⟩ := StripInsertionParity H T sub tree.connected q generic proper d
+      (fun h => fresh (hB ((memTree _).mpr h))) S' (Finset.mem_insert_self ..)
+      (fun e h => Finset.mem_insert_of_mem (hB ((memTree _).mpr h))) F τ b hw
+      (fun e => ⟨div_pos hr (dist_pos.mpr (q.injective.ne e.adj.ne.symm)),(stripCharts e).1⟩)
+      signs back hτ reverse (fun e => asRaw e ▸ (stripCharts e).2.1) (fun e s => by simp [chart]) clear (π S') (by
+        intro a
+        obtain ⟨v,i,_,_,lo,_,hi⟩ := gap a
+        refine ⟨key v i+w,U v i,boundary v,((arcs v).1 i).1,(bdcont v).continuousOn,lo,
+          hi.trans (link S' (π S' a)).1.symm,?_⟩
+        intro s hs e hit
+        have rangeS := (((arcs v).1 i).2.2.2 s hs).1
+        have sph := (SimpleSquarePerimeter hr).2.2.mapsTo rangeS
+        have norm : ‖SquareBoundaryPoint r (wrap s)‖ = r := by simpa [Metric.mem_sphere] using sph
+        have onSq : boundary v s ∈ Metric.sphere (q v) r := by
+          simpa only [boundary,Metric.mem_sphere,dist_eq_norm,add_sub_cancel_left] using norm
+        obtain ⟨e',hv,eq⟩ := sphereHit v e _ onSq hit
+        obtain ⟨⟨u,j⟩,rfl⟩ := marks.surjective e'
+        obtain rfl : u = v := (base u j).symm.trans hv
+        apply interiorClear u i s hs j 0 (by simpa using hw.le)
+        rw [along _ 0 (by simpa using hw.le),mul_zero,zero_smul,add_zero,exitFormula]
+        exact eq)
+    have diff : ¬(π S').SameCycle d d.symm := by
+      intro h
+      obtain ⟨k,_,hk⟩ := h.exists_pow_eq'
+      have iter (i : ℕ) : label ((π S' ^ i) d) = label d := by
+        induction i with
+        | zero => rfl
+        | succ i ih => rw [pow_succ',Equiv.Perm.mul_apply,invariant,ih]
+      exact different ((iter k).symm.trans (congrArg label hk))
+    by_contra old
+    have fwd := (splice S d fresh).2 old
+    have undo := (OrientedBoundarySplice (π S') d.symm_ne.symm).2 diff
+    have undoEq : π S' * Equiv.swap d d.symm = π S := by
+      rw [show π S' = π S * Equiv.swap d d.symm from install S d fresh,Equiv.mul_swap_mul_self]
+    dsimp only at undo
+    rw [undoEq] at undo
+    change count S' = count S + 1 at undo
+    change count S = count S' + 1 at fwd
+    omega
+  · exact SubdivisionContourTrace R n H edge represented paths ρH (π Finset.univ) cyclic
+      (fun a => by simpa using next Finset.univ a)

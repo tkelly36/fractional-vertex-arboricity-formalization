@@ -1,83 +1,101 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "StripMarkSuccessor passes correspondence and PolygonalEulerRotation passes soundness. The existing Lean work closes the tree count and the count induction once two independent facts are supplied. Prove the parent from separate geometric separation and subdivision-compression lemmas instead of leaving both arguments in its last sorry.",
-    "comments": "Replace the final conjunction in PolygonalEulerRotation by applications of two substantive children. Preserve the parent signature, the checked induction, and all existing support nodes. For the geometric child, after inserting the missing edge, use that edge plus its simple spanning-tree path as a straight polygon. Shear to heights x+y and use ray parity at the contact starts. Prove transport along each new link and its fixed gap off the polygon, and separation of the two starts via the opposite half-strips of the inserted edge. The backward right-swap argument then gives the old same-orbit fact; the algebraic StripMarkSuccessor hypotheses alone cannot give it (pm-0005). Checked starting points are .trellis/stuck-math-audit/cycle-41-request-123/StraightCycleParity.lean and .trellis/stuck-math-audit/cycle-41-request-123/AfterParity.lean. For the independent trace child, identify old-tail darts with first steps along the represented directed chains, use the exact edge bijection to prove degree two at each internal vertex, and show every full orbit hits an old tail. Filter the cyclic lists to these entries and transport the vertex rotations; first return must be reversal followed by the transported rotation. Do not assume either the orbit count or the desired trace in the helpers. Supply complete paired TeX proofs and update the parent's proof to cite the actual route. Prefer closing the children too; leave only these explicit, applied obligations open if necessary, and remove the parent's own sorry.",
-    "task_blocker_ids": [],
+    "reason": "SubdivisionContourTrace is closed in Lean, but its TeX wording can exclude empty outgoing dart fibers that Lean permits. A TeX-only repair aligns the hypothesis and conclusion without reopening the completed Euler proof.",
+    "comments": "In SubdivisionContourTrace.tex state, for both rho_H in the hypothesis and rho in the conclusion, that the permutation maps each outgoing dart fiber bijectively onto itself and acts transitively on each nonempty fiber. Empty fibers impose no extra condition; singleton fibers are one orbit. Reflect this wording in the conjugation argument: transport the fiber bijection and the transitivity on nonempty fibers. Leave the trace, count, Lean files, and all other nodes unchanged. Do not add an assumption excluding isolated vertices. Re-run correspondence on this pair.",
+    "task_blocker_ids": [
+      "nodecorr:node:SubdivisionContourTrace:{\"own_tex\":\"b1a6bd70d7fe2663f9a47df3262fac44f53ae148725d31c569cb6953bf4042f6\",\"lean_semantic_closure\":\"2233c0b9082a37ea3cebc5b50fe33eb22bd9f054d2852f806b115470e47ea20f\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\",\"SubdivisionPiece\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\",\"SubdivisionPiece\"],\"preamble_tex\":\"\"}"
+    ],
     "reset_blocker_ids": [],
-    "next_active": "PolygonalEulerRotation",
+    "next_active": "SubdivisionContourTrace",
     "next_active_coarse": "",
     "next_mode": "restructure",
     "reset": "none",
     "reset_node": "",
     "difficulty_updates": {},
-    "allow_new_obligations": true,
-    "must_close_active": true,
+    "allow_new_obligations": false,
+    "must_close_active": false,
     "authorized_node_ids": [
-      "PolygonalEulerRotation"
+      "SubdivisionContourTrace"
     ],
     "next_worker_context_mode": "resume",
-    "work_style_hint": "restructure",
+    "dismiss_audit_plan": true,
+    "stuck_math_audit": {
+      "notes": "Audit 123's three mathematical tasks are implemented: the parent uses the fundamental-polygon parity argument and the old-tail trace compression. A read-only Lean probe checked Equiv.Perm.isCycleOn_empty and confirmed that SubdivisionContourTrace and PolygonalEulerRotation depend only on propext, Classical.choice, and Quot.sound. The remaining issue is solely the TeX correspondence wording. Retain pm-0005."
+    },
     "paper_focus_ranges": [
       {
         "start_line": 510,
         "end_line": 512,
-        "reason": "The planar girth-five average-degree bound is where the main proof uses Euler's formula."
+        "reason": "The main proof uses Euler's formula for the strict average-degree bound."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The final proof uses Euler's formula to obtain average degree strictly below 10/3. The two children formalize the planar separation and subdivision bookkeeping needed for the same facial count, leaving the approved PlanarFaceBound interface unchanged."
+      "basis_summary": "The final proof uses the strict average-degree consequence of Euler's formula. SubdivisionContourTrace transports the facial walks used for that count. Clarifying its empty-fiber convention changes neither the count nor the paper's application."
     }
   },
   "response": {
-    "allow_new_obligations": true,
+    "allow_new_obligations": false,
     "assumption_authoring_request": false,
     "audit_request": null,
     "authorized_nodes": [
-      "PolygonalEulerRotation"
+      "SubdivisionContourTrace"
     ],
     "cleanup_dismiss_tasks": [],
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "Replace the final conjunction in PolygonalEulerRotation by applications of two substantive children. Preserve the parent signature, the checked induction, and all existing support nodes. For the geometric child, after inserting the missing edge, use that edge plus its simple spanning-tree path as a straight polygon. Shear to heights x+y and use ray parity at the contact starts. Prove transport along each new link and its fixed gap off the polygon, and separation of the two starts via the opposite half-strips of the inserted edge. The backward right-swap argument then gives the old same-orbit fact; the algebraic StripMarkSuccessor hypotheses alone cannot give it (pm-0005). Checked starting points are .trellis/stuck-math-audit/cycle-41-request-123/StraightCycleParity.lean and .trellis/stuck-math-audit/cycle-41-request-123/AfterParity.lean. For the independent trace child, identify old-tail darts with first steps along the represented directed chains, use the exact edge bijection to prove degree two at each internal vertex, and show every full orbit hits an old tail. Filter the cyclic lists to these entries and transport the vertex rotations; first return must be reversal followed by the transported rotation. Do not assume either the orbit count or the desired trace in the helpers. Supply complete paired TeX proofs and update the parent's proof to cite the actual route. Prefer closing the children too; leave only these explicit, applied obligations open if necessary, and remove the parent's own sorry.",
+    "comments": "In SubdivisionContourTrace.tex state, for both rho_H in the hypothesis and rho in the conclusion, that the permutation maps each outgoing dart fiber bijectively onto itself and acts transitively on each nonempty fiber. Empty fibers impose no extra condition; singleton fibers are one orbit. Reflect this wording in the conjugation argument: transport the fiber bijection and the transitivity on nonempty fibers. Leave the trace, count, Lean files, and all other nodes unchanged. Do not add an assumption excluding isolated vertices. Re-run correspondence on this pair.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 41,
+    "cycle": 42,
     "decision": "Continue",
     "difficulty_updates": {},
-    "dismiss_audit_plan": false,
+    "dismiss_audit_plan": true,
     "dismissed_tasks": [],
     "global_repair_request": null,
     "kind": "review",
-    "must_close_active": true,
-    "next_active": "PolygonalEulerRotation",
+    "must_close_active": false,
+    "next_active": "SubdivisionContourTrace",
     "next_active_coarse": null,
     "next_mode": "Restructure",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
         "end_line": 512,
-        "reason": "The planar girth-five average-degree bound is where the main proof uses Euler's formula.",
+        "reason": "The main proof uses Euler's formula for the strict average-degree bound.",
         "start_line": 510
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The final proof uses Euler's formula to obtain average degree strictly below 10/3. The two children formalize the planar separation and subdivision bookkeeping needed for the same facial count, leaving the approved PlanarFaceBound interface unchanged.",
+      "basis_summary": "The final proof uses the strict average-degree consequence of Euler's formula. SubdivisionContourTrace transports the facial walks used for that count. Clarifying its empty-fiber convention changes neither the count nor the paper's application.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "StripMarkSuccessor passes correspondence and PolygonalEulerRotation passes soundness. The existing Lean work closes the tree count and the count induction once two independent facts are supplied. Prove the parent from separate geometric separation and subdivision-compression lemmas instead of leaving both arguments in its last sorry.",
-    "request_id": 124,
+    "reason": "SubdivisionContourTrace is closed in Lean, but its TeX wording can exclude empty outgoing dart fibers that Lean permits. A TeX-only repair aligns the hypothesis and conclusion without reopening the completed Euler proof.",
+    "request_id": 128,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
     "reset_node": null,
     "status": "Ok",
-    "stuck_math_audit": null,
-    "task_blockers": [],
-    "work_style_hint": "restructure"
+    "stuck_math_audit": {
+      "notes": "Audit 123's three mathematical tasks are implemented: the parent uses the fundamental-polygon parity argument and the old-tail trace compression. A read-only Lean probe checked Equiv.Perm.isCycleOn_empty and confirmed that SubdivisionContourTrace and PolygonalEulerRotation depend only on propext, Classical.choice, and Quot.sound. The remaining issue is solely the TeX correspondence wording. Retain pm-0005.",
+      "reviewer_lean_product": null
+    },
+    "task_blockers": [
+      {
+        "deferred": false,
+        "fingerprint": "{\"own_tex\":\"b1a6bd70d7fe2663f9a47df3262fac44f53ae148725d31c569cb6953bf4042f6\",\"lean_semantic_closure\":\"2233c0b9082a37ea3cebc5b50fe33eb22bd9f054d2852f806b115470e47ea20f\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\",\"SubdivisionPiece\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\",\"SubdivisionPiece\"],\"preamble_tex\":\"\"}",
+        "kind": "NodeCorr",
+        "object": {
+          "node": "SubdivisionContourTrace",
+          "otype": "node"
+        }
+      }
+    ],
+    "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_124_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_128_decision.context.json"
 }

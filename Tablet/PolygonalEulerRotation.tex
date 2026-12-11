@@ -69,8 +69,9 @@ $C_d(a)=p_{d^-}+B_r(k_d+a)=F_d(t_d,b_da)$ for $|a|\le w$, where
 $k_d$ is the counterclockwise perimeter coordinate and the signs satisfy
 $b_{\bar d}=-b_d$. Call $C_d(-w)$ the start and $C_d(w)$ the end.
 By \noderef{SimpleSquarePerimeter} the half-open parameter interval
-$[0,8r)$ traverses the square boundary bijectively and the wrap is
-continuous since $B_r(8r)=B_r(0)$. The closed parameter intervals
+$[0,8r)$ traverses the square boundary bijectively and the boundary
+point varies continuously across the wrap since $B_r(8r)=B_r(0)$.
+The closed parameter intervals
 $[k_d-w,k_d+w]$ lie in $(0,8r)$ and are disjoint on each square:
 a common parameter would give a common contact point.
 
@@ -97,74 +98,66 @@ arc after its end gives a permutation $\pi_S$ of the marks. It takes
 $d$ to $\rho_H d$ or $\rho_H\bar d$, respectively. Installing a missing
 strip composes $\pi_S$ on the right with the transposition of its two darts.
 
-These traces are exactly the oriented boundary polygons. In the interior
-of an installed attaching interval material is present on both sides,
-whereas the two long sides have material on only one side. Away from
-these contacts no square boundary is removed. Thus the boundary consists
-of the stated links and fixed arcs. They have no intersections except
-the prescribed joins: different strips and different squares are disjoint;
-a strip meets only its two end squares and only in the attaching intervals;
-the two long sides of a single strip are disjoint by chart injectivity.
-At each join there is just one incoming and one outgoing piece, and all
-starts and ends are distinct by disjointness and positive contact lengths.
-Consequently every orbit traces a simple polygon, disjoint from those of
-other orbits. Fixed arcs stay oriented counterclockwise; each new long
-side runs from a start to the opposite end, extending the orientation
-with material on the left. Every polygon contains a marked link.
+Count all orbits of $\pi_S$, including fixed darts, and denote this
+number by $c_S$. By \noderef{OrientedBoundarySplice}, a splice between
+different orbits decreases this count by one; a splice in one orbit
+increases it by one. Choose a spanning tree with edge set $B$.
+While installing its edges, \noderef{ForestStripSeparateMarks} puts
+the two darts of each missing tree edge in different orbits, since
+the installed edges and this edge belong to the same forest and
+$\rho_H$ preserves tails. Thus $c_S+|S|=|V(H)|$ by induction on
+$S\subseteq B$, starting with the sorted square rows at $S=\emptyset$.
+Since $|B|=|V(H)|-1$, this gives $c_B=1$.
 
-By \noderef{OrientedBoundarySplice} the number of polygons decreases
-by one for a splice between different orbits and increases by one for
-a splice in one orbit. Add a spanning tree first, growing it from a
-vertex until connectivity leaves none outside. At every partial stage
-\noderef{ForestStripSeparateMarks} puts the two darts of any missing
-tree edge in different orbits, since $\rho_H$ preserves tails.
-The $|V(H)|-1$ tree strips therefore leave one polygon. The interior of
-the material is path connected: the interior of each square and of each
-strip is convex, and near a point strictly inside an attaching interval
-the two pieces fill the two sides of a small disk. Paths between their
-interiors can cross through that disk. The tree connects all squares
-in this way, and further strips preserve this connectivity.
+For a later insertion suppose $B\subseteq S$ and $d$ represents a
+missing edge $e$. Work first with the successor for $S'=S\cup\{e\}$.
+We check the geometric hypotheses for a label on these new orbits.
+The full width-$\varepsilon$ rectangle misses the open vertex squares:
+it misses nonincident closed squares, and in an endpoint square only
+its attaching face can be present. That entire face lies on the sphere
+by the contact-interval formula, including at the far end by reversal.
+The edge's central segment from $t_d$ to $1-t_d$ is in its rectangle.
+Consequently \noderef{StraightStripSkeletonClearance} puts every
+foreign edge segment outside this rectangle and hence outside its
+narrowing to width $w$. It also says that any intersection of a straight
+edge segment with a square perimeter must be a central exit of a dart
+at that square.
 
-We justify why both attachments of each further strip are on the same
-old boundary polygon. For a simple closed boundary polygon $C$ choose
-coordinates in which the vertices have distinct heights: exclude the
-finitely many vertical-axis directions orthogonal to vertex differences.
-Each side then has abscissa affine in height between its endpoints, and
-the side interiors are disjoint from the other sides.
-By \noderef{PolygonalRayCrossingParity}, parity is locally constant on
-the complement of $C$ and takes opposite values immediately to the left
-and right of a side at a nonvertex height.
+The fixed gap following a link is the image of its closed parameter
+interval under the wrapped square parametrization described above.
+This map is continuous there: on the two sides of the wrap the formulas
+are continuous and at the wrap they agree by
+\noderef{SimpleSquarePerimeter}. The endpoint formulas of
+\noderef{StripMarkSuccessor} and the sorted rows give the finish of
+the link and the next start. Each point at a strictly intermediate
+time is on the sphere, and by \noderef{SquarePerimeterGaps} its wrapped
+coordinate misses all the marked intervals. Injectivity of the
+half-open perimeter parametrization implies that the point is not
+a central exit. By the preceding clearance result the open gap
+therefore misses every straight edge segment.
 
-Let $C$ contain the first attaching interval. The interior of the old
-material has constant parity relative to $C$, by path connectivity and
-local constancy. Choose an interior point of this interval at a nonvertex
-height; the side is not horizontal in the chosen coordinates, so such
-points exist. Two sufficiently small opposite horizontal displacements lie
-on opposite sides of the interval, in the old square interior and the new
-strip interior respectively. Thus the new strip interior has the opposite
-parity; this holds on its entire interior since it is convex and misses
-$C$. If the second interval were on another boundary, its midpoint would
-be off $C$ and would have a neighborhood of constant parity. That
-neighborhood meets both interiors, contradicting their opposite parities.
-The common-contour case of the splice therefore
-increases the number of boundaries by one per nontree strip.
-Its final value is $1+(|E(H)|-|V(H)|+1)=2+|E|-|V|$.
+Apply \noderef{StripInsertionParity} to the spanning tree, $d$, and
+the installed set $S'$. Its parity label is invariant under
+$\pi_{S'}$ and differs at $d,\bar d$: it tests the straight polygon
+consisting of $d$ and its simple tree path, with the two starts in the
+opposite half strips. Thus the darts are in different new orbits.
+Splicing at them now undoes the insertion, since the transposition
+is its own inverse, so \noderef{OrientedBoundarySplice} gives
+$c_{S'}=c_S+1$. If the darts had been in different old orbits, the
+forward splice would instead give $c_S=c_{S'}+1$, a contradiction.
+They were in the same old orbit, as needed at every nontree insertion.
+Induction over the complement of $B$ now gives
+$c_{E(H)}=1+|E(H)|-|B|$, or $|V(H)|+c_{E(H)}=|E(H)|+2$.
 
-Finally trace these oriented boundaries. Each long side is traversed
-exactly once; the two sides of a strip run in opposite directions, even
-when both lie on the same contour as happens at a bridge. At a square the
-trace goes from one attaching interval to the next in the cyclic order
-of its boundary. This gives the same next-after-the-reverse rule at every
-visit, including separate visits to a cut vertex through different sectors.
-No boundary consists of just a square since the connected graph has an
-edge and no isolated vertex. At a subdivision vertex the next attachment
-is the other of its two edges, so tracing through all bends identifies
-the traversals with the two darts of each original edge. In particular
-every contour traverses some original dart. On the original vertices take
-the cyclic orders just constructed; their union is $\rho$. Index the
-nonempty cyclic lists by their contours. They list each original dart
-once and follow the successor $\rho(\bar d)$, so
-\noderef{OrientedContourDartCycles} gives the permutation $\sigma$
-and counts exactly these lists among its nontrivial cycles. The contour
-count above proves the equality.
+For the full installed set the successor is $d\mapsto\rho_H(\bar d)$.
+Use \noderef{SubdivisionContourTrace} with the piece bijection and
+injective chains of \noderef{RoutedSubdivisionGraph}. Its lists are
+the full orbits with the internal steps suppressed: each goes from an
+old-tail dart along a chain to the next old tail, transporting the
+old vertex rotation. The lists have $c_{E(H)}$ rows, cover every
+original dart once, and follow $a\mapsto\rho(\bar a)$ with $\rho$
+cyclic at each original vertex. Apply \noderef{OrientedContourDartCycles}
+to obtain $\sigma$ with this successor and $c_{E(H)}$ nontrivial cycles.
+Finally the subdivision balance $|E(H)|-|V(H)|=|E|-|V|$ turns the
+full count into $|V|+c(\sigma)=|E|+2$.
 \end{proof}

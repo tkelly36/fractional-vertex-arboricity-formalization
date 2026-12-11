@@ -1,0 +1,24 @@
+\begin{lemma}
+Let $H$ be a simple graph with injective positions $q$ in the plane
+with the maximum norm, and let $r$ be real. For each dart $d=uv$ put
+$M_d(s)=q_u+s(q_v-q_u)$ and $t_d=r/\|q_v-q_u\|$. Suppose $P_d$ is a
+set containing $M_d([t_d,1-t_d])$, disjoint from every open radius-$r$
+vertex ball, and disjoint from $P_e$ whenever $e$ represents a different
+unoriented edge. Assume each closed radius-$r$ vertex ball misses the
+straight segments of nonincident edges. Then $P_d$ misses the entire
+straight segment of each different edge. Furthermore, if $z$ on an edge
+segment belongs to the radius-$r$ sphere at $v$, then $z=M_a(t_a)$
+for some dart $a$ starting at $v$.
+\end{lemma}
+\begin{proof}
+Write a point of the segment of $e=ij$ as $M_e(s)$ with $0\le s\le1$.
+Its distances from $q_i,q_j$ are respectively $sD$ and $(1-s)D$,
+where $D=\|q_j-q_i\|>0$. This follows by homogeneity of the norm.
+If $s<t_e$ or $1-s<t_e$ the point is in one of the two open balls and
+cannot belong to $P_d$. Otherwise $t_e\le s\le1-t_e$ puts it in $P_e$,
+which excludes $P_d$ for a different edge. This proves the first claim.
+For the second, a sphere is contained in its closed ball, so the
+nonincidence hypothesis forces $v$ to be an endpoint. Orient the segment
+by the dart $a$ pointing away from $v$. Its parameter $s$ at $z$ satisfies
+$sD=r$, so $s=t_a$, as asserted.
+\end{proof}

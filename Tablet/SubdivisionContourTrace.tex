@@ -1,0 +1,61 @@
+\begin{lemma}
+Let $G$ have a polygonal routing, and assign a nonnegative integer
+$n_e$ to each edge. On the disjoint union of the old vertices and
+the labels $(e,k)$, $0\le k\le n_e$, let $H$ be a simple graph with
+finitely many darts. Assume a bijection from the piece indices of
+\noderef{SubdivisionPiece} onto the edges of $H$ giving exactly their
+specified unordered endpoints. For each oriented edge $e=uv$ assume
+that $u,(e,0),\ldots,(e,n_e),v$ is an injective sequence with consecutive
+vertices adjacent. Suppose $\rho_H$ permutes $H$'s darts in a single
+cycle on each outgoing vertex fiber, and $\pi$ permutes them by
+$\pi a=\rho_H(\bar a)$. Count the nontrivial cycles of $\pi$ plus
+its fixed darts and call the total $m$.
+There are a permutation $\rho$ of $G$'s darts cyclic on every outgoing
+fiber and $m$ nonempty cyclic lists whose positions are in bijection
+with the darts of $G$, such that the entry after $a$ is $\rho(\bar a)$.
+\end{lemma}
+\begin{proof}
+Index an oriented traversal by an edge $e$ and a choice of end.
+The orientations of \noderef{PolygonalEdgeRouting} give exactly the
+two original darts this way: the underlying edge recovers $e$, and
+its distinct endpoints distinguish the two choices. Map each original
+dart to the first step of its directed chain, the spoke out of that
+old endpoint. This is a bijection $\eta$ onto the old-tail darts.
+Indeed \noderef{SubdivisionPiece} and the edge bijection show that
+a dart with old tail must point out along a spoke, and its edge index
+determines both the original edge and the end. The map preserves the
+old tail, so $\rho_H$ restricts to the old-tail darts. Conjugate this
+restriction by $\eta$ to obtain $\rho$. It is cyclic on each outgoing
+fiber, since the bijection identifies that fiber with the entire fiber
+at the corresponding old vertex and transports all powers of the rotation.
+
+Every dart of $H$ occurs along a directed chain. Its edge index is
+either a spoke or a step between consecutive labels of one edge;
+orient the chain in the direction of that step. At a label $(e,k)$
+the two outgoing darts are exactly those to the predecessor and the
+successor in its chain. In detail, no piece from another edge can
+touch this label. In its own chain the unique occurrence of the
+label is at position $k+1$, so only the steps immediately before
+and after that position touch it. They both exist even when $n_e=0$,
+and their other endpoints are distinct by path injectivity. There
+are no other edges by surjectivity of the piece bijection. The
+one-cycle rotation on this two-element fiber must exchange its darts.
+
+For either direction write $a_0,\ldots,a_{n_e+1}$ for the chain's
+successive darts, with $a_0=\eta(a)$. At an internal vertex rotation
+takes the reverse of the incoming dart to the other outgoing dart,
+so $\pi a_i=a_{i+1}$ before the last step. Induction gives
+$\pi^i\eta(a)=a_i$ for every listed position. This proves every
+full orbit meets an old tail, since the chains cover the darts.
+For $1\le i\le n_e+1$ the tail is internal, hence $a_i$ is not
+in the image of $\eta$. The reverse of the last step is the first
+spoke of the opposite traversal, namely $\eta(\bar a)$. Consequently
+$\pi^{n_e+2}\eta(a)=\rho_H\eta(\bar a)=\eta(\rho(\bar a))$.
+This is the first positive return to the old-tail darts.
+
+Finally $\pi$ changes the tail from the tail to the head of a dart,
+which are distinct in a simple graph. Thus its fixed-dart summand is
+zero. Apply \noderef{FirstReturnContourLists} with $\sigma$ equal to
+reversal followed by $\rho$. The resulting lists have exactly the
+specified count, bijection, and cyclic successor.
+\end{proof}

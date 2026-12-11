@@ -11,10 +11,12 @@
 | EffectiveDegree | definition | definition | closed | - | - | Preamble |
 | FaceOrbitGirth | lemma | proof | closed | - | - | NonbacktrackingWalkGirth |
 | FinalCharge | definition | definition | closed | - | - | LightVertex |
+| FirstReturnContourLists | lemma | proof | closed | - | - | Preamble |
 | ForestPackets | definition | definition | closed | - | - | PacketMass |
 | ForestStripSeparateMarks | lemma | proof | closed | - | - | Preamble |
 | FractionalArborization | definition | definition | closed | - | - | Preamble |
 | FractionalVertexArboricity | definition | definition | closed | - | - | FractionalArborization |
+| FundamentalPolygonParity | lemma | proof | closed | - | - | PolygonalRayCrossingParity |
 | InducedPlanarGirth | lemma | proof | closed | - | - | PlaneDrawable |
 | LightPathConfiguration | definition | definition | closed | - | - | Preamble |
 | LightVertex | definition | definition | closed | - | - | EffectiveDegree |
@@ -45,7 +47,7 @@
 | PlaneDrawingRouting | lemma | proof | closed | - | - | DrawingEdgePorts, DrawingVertexClearance, PlaneDrawable, PolygonalCoreCorridors, PolygonalEdgeRouting |
 | PolygonalCoreCorridors | lemma | proof | closed | - | - | Preamble |
 | PolygonalEdgeRouting | definition | definition | closed | - | - | Preamble |
-| PolygonalEulerRotation | lemma | proof | open | - | - | CornerAvoidingFrame, ForestStripSeparateMarks, OrientedBoundarySplice, OrientedContourDartCycles, OrientedSquareContacts, PolygonalEdgeRouting, PolygonalRayCrossingParity, RoutedChainClipping, RoutedSubdivisionGeometry, RoutedSubdivisionGraph, SimplePolygonalChainExtraction, SimpleSquarePerimeter, SquareMarkRotation, SquarePerimeterGaps, StraightDrawingDisjointStrips, StraightDrawingSquareContacts, StripMarkSuccessor |
+| PolygonalEulerRotation | lemma | proof | closed | - | - | CornerAvoidingFrame, ForestStripSeparateMarks, OrientedBoundarySplice, OrientedContourDartCycles, OrientedSquareContacts, PolygonalEdgeRouting, PolygonalRayCrossingParity, RoutedChainClipping, RoutedSubdivisionGeometry, RoutedSubdivisionGraph, SimplePolygonalChainExtraction, SimpleSquarePerimeter, SquareMarkRotation, SquarePerimeterGaps, StraightDrawingDisjointStrips, StraightDrawingSquareContacts, StraightStripSkeletonClearance, StripInsertionParity, StripMarkSuccessor, SubdivisionContourTrace |
 | PolygonalRayCrossingParity | lemma | proof | closed | - | - | Preamble |
 | Preamble | preamble | preamble | closed | - | - | - |
 | RoutedChainClipping | lemma | proof | closed | - | - | PolygonalEdgeRouting, SegmentChainFirstContact |
@@ -69,7 +71,10 @@
 | StarUnitAllocation | lemma | proof | closed | - | - | OffshootMask, PacketMass, StarConfiguration, StarDemand |
 | StraightDrawingDisjointStrips | lemma | proof | closed | - | - | SquareStripChart |
 | StraightDrawingSquareContacts | lemma | proof | closed | - | - | Preamble |
+| StraightStripSkeletonClearance | lemma | proof | closed | - | - | Preamble |
+| StripInsertionParity | lemma | proof | closed | - | - | FundamentalPolygonParity |
 | StripMarkSuccessor | lemma | proof | closed | - | - | Preamble |
+| SubdivisionContourTrace | lemma | proof | closed | - | - | FirstReturnContourLists, SubdivisionPiece |
 | SubdivisionPiece | definition | definition | closed | - | - | PolygonalEdgeRouting |
 
-**Total:** 68 nodes | **Closed:** 67 | **Open:** 1
+**Total:** 73 nodes | **Closed:** 73 | **Open:** 0

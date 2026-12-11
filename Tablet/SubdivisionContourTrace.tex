@@ -6,13 +6,17 @@ finitely many darts. Assume a bijection from the piece indices of
 \noderef{SubdivisionPiece} onto the edges of $H$ giving exactly their
 specified unordered endpoints. For each oriented edge $e=uv$ assume
 that $u,(e,0),\ldots,(e,n_e),v$ is an injective sequence with consecutive
-vertices adjacent. Suppose $\rho_H$ permutes $H$'s darts in a single
-cycle on each outgoing vertex fiber, and $\pi$ permutes them by
+vertices adjacent. Suppose $\rho_H$ permutes $H$'s darts, maps each
+outgoing dart fiber bijectively onto itself, and acts transitively on
+each nonempty fiber. Let $\pi$ permute the darts of $H$ by
 $\pi a=\rho_H(\bar a)$. Count the nontrivial cycles of $\pi$ plus
 its fixed darts and call the total $m$.
-There are a permutation $\rho$ of $G$'s darts cyclic on every outgoing
-fiber and $m$ nonempty cyclic lists whose positions are in bijection
+There are a permutation $\rho$ of $G$'s darts and $m$ nonempty
+cyclic lists whose positions are in bijection
 with the darts of $G$, such that the entry after $a$ is $\rho(\bar a)$.
+The permutation $\rho$ maps each outgoing dart fiber bijectively onto
+itself and acts transitively on each nonempty fiber. In both graphs
+an empty fiber imposes no condition, and a singleton fiber is one orbit.
 \end{lemma}
 \begin{proof}
 Index an oriented traversal by an edge $e$ and a choice of end.
@@ -23,11 +27,16 @@ dart to the first step of its directed chain, the spoke out of that
 old endpoint. This is a bijection $\eta$ onto the old-tail darts.
 Indeed \noderef{SubdivisionPiece} and the edge bijection show that
 a dart with old tail must point out along a spoke, and its edge index
-determines both the original edge and the end. The map preserves the
-old tail, so $\rho_H$ restricts to the old-tail darts. Conjugate this
-restriction by $\eta$ to obtain $\rho$. It is cyclic on each outgoing
-fiber, since the bijection identifies that fiber with the entire fiber
-at the corresponding old vertex and transports all powers of the rotation.
+determines both the original edge and the end. Since $\eta$ preserves
+tails, it identifies the outgoing fiber of each old vertex in $G$ with
+its entire outgoing fiber in $H$. The latter fibers are each mapped
+bijectively onto themselves by $\rho_H$, so $\rho_H$ restricts to a
+permutation of their union. Conjugating this restriction by $\eta$ gives
+$\rho=\eta^{-1}\rho_H\eta$, which therefore maps each outgoing fiber
+of $G$ bijectively onto itself. For any darts $a,b$ in a nonempty such
+fiber, transitivity in $H$ gives an integer $k$ with
+$\rho_H^k\eta(a)=\eta(b)$. Conjugation gives $\rho^k a=b$, proving
+transitivity on that fiber.
 
 Every dart of $H$ occurs along a directed chain. Its edge index is
 either a spoke or a step between consecutive labels of one edge;

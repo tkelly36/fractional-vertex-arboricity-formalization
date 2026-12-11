@@ -1,95 +1,83 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "The correspondence verdict for StripMarkSuccessor is valid: Lean permits arbitrary real affine maps, including singular maps, while the TeX's affine plane charts imply injective coordinates. The stated endpoint and segment identities hold without injectivity, so only the TeX needs repair.",
-    "comments": "In StripMarkSuccessor.tex, take each F_d to be an arbitrary (possibly singular) affine map from the real plane to itself. Introduce C_d as a family of real-parameter point maps, not as parametrizations required to give nondegenerate or disjoint intervals. Keep exactly the stated reversal and endpoint identities, positive w, and the single family of permutations indexed by finite installed-edge sets, with the same endpoint, segment-image, and right-swap conclusions. Leave the closed Lean proof and PolygonalEulerRotation unchanged: the latter obtains geometric injectivity where needed from its actual strip charts, not from this algebraic lemma. Recheck this pair before taking up PolygonalEulerRotation soundness.",
-    "task_blocker_ids": [
-      "nodecorr:node:StripMarkSuccessor:{\"own_tex\":\"0aae3522e7018cb34fa762f37a7771d3713f554e6f8a6ad522922f3632bd3cd1\",\"lean_semantic_closure\":\"e8480b87f7a7e9d0aca3da85d8fda73e35cd6c0ba3719a56086abbf709bbb71e\",\"preamble_tex\":\"\"}"
-    ],
+    "reason": "StripMarkSuccessor passes correspondence and PolygonalEulerRotation passes soundness. The existing Lean work closes the tree count and the count induction once two independent facts are supplied. Prove the parent from separate geometric separation and subdivision-compression lemmas instead of leaving both arguments in its last sorry.",
+    "comments": "Replace the final conjunction in PolygonalEulerRotation by applications of two substantive children. Preserve the parent signature, the checked induction, and all existing support nodes. For the geometric child, after inserting the missing edge, use that edge plus its simple spanning-tree path as a straight polygon. Shear to heights x+y and use ray parity at the contact starts. Prove transport along each new link and its fixed gap off the polygon, and separation of the two starts via the opposite half-strips of the inserted edge. The backward right-swap argument then gives the old same-orbit fact; the algebraic StripMarkSuccessor hypotheses alone cannot give it (pm-0005). Checked starting points are .trellis/stuck-math-audit/cycle-41-request-123/StraightCycleParity.lean and .trellis/stuck-math-audit/cycle-41-request-123/AfterParity.lean. For the independent trace child, identify old-tail darts with first steps along the represented directed chains, use the exact edge bijection to prove degree two at each internal vertex, and show every full orbit hits an old tail. Filter the cyclic lists to these entries and transport the vertex rotations; first return must be reversal followed by the transported rotation. Do not assume either the orbit count or the desired trace in the helpers. Supply complete paired TeX proofs and update the parent's proof to cite the actual route. Prefer closing the children too; leave only these explicit, applied obligations open if necessary, and remove the parent's own sorry.",
+    "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "next_active": "StripMarkSuccessor",
+    "next_active": "PolygonalEulerRotation",
     "next_active_coarse": "",
     "next_mode": "restructure",
     "reset": "none",
     "reset_node": "",
     "difficulty_updates": {},
-    "allow_new_obligations": false,
-    "must_close_active": false,
+    "allow_new_obligations": true,
+    "must_close_active": true,
     "authorized_node_ids": [
-      "StripMarkSuccessor"
+      "PolygonalEulerRotation"
     ],
     "next_worker_context_mode": "resume",
+    "work_style_hint": "restructure",
     "paper_focus_ranges": [
       {
         "start_line": 510,
         "end_line": 512,
-        "reason": "The main proof uses Euler's formula for the strict average-degree bound."
+        "reason": "The planar girth-five average-degree bound is where the main proof uses Euler's formula."
       }
     ],
     "paper_grounding": {
       "consulted_cited_ranges": true,
-      "basis_summary": "The main proof applies Euler's formula to the planar critical graph of girth at least five. The strip successor is an algebraic step in the tablet's derivation of that count. Describing its affine maps accurately leaves the geometry of the actual strips and the paper's use of Euler's formula unchanged."
-    },
-    "system_feedback": "Review 118 lists a live correspondence failure for StripMarkSuccessor but provides empty current correspondence evidence and only the later passing findings from trellis_corr_117_v1 in previous_corr_lane_findings. The actionable diagnosis was recovered from staging/trellis_corr_116_v1.raw.json. Please retain the verifier explanation for live blockers across multiple correspondence batches in the same cycle."
+      "basis_summary": "The final proof uses Euler's formula to obtain average degree strictly below 10/3. The two children formalize the planar separation and subdivision bookkeeping needed for the same facial count, leaving the approved PlanarFaceBound interface unchanged."
+    }
   },
   "response": {
-    "allow_new_obligations": false,
+    "allow_new_obligations": true,
     "assumption_authoring_request": false,
     "audit_request": null,
     "authorized_nodes": [
-      "StripMarkSuccessor"
+      "PolygonalEulerRotation"
     ],
     "cleanup_dismiss_tasks": [],
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "In StripMarkSuccessor.tex, take each F_d to be an arbitrary (possibly singular) affine map from the real plane to itself. Introduce C_d as a family of real-parameter point maps, not as parametrizations required to give nondegenerate or disjoint intervals. Keep exactly the stated reversal and endpoint identities, positive w, and the single family of permutations indexed by finite installed-edge sets, with the same endpoint, segment-image, and right-swap conclusions. Leave the closed Lean proof and PolygonalEulerRotation unchanged: the latter obtains geometric injectivity where needed from its actual strip charts, not from this algebraic lemma. Recheck this pair before taking up PolygonalEulerRotation soundness.",
+    "comments": "Replace the final conjunction in PolygonalEulerRotation by applications of two substantive children. Preserve the parent signature, the checked induction, and all existing support nodes. For the geometric child, after inserting the missing edge, use that edge plus its simple spanning-tree path as a straight polygon. Shear to heights x+y and use ray parity at the contact starts. Prove transport along each new link and its fixed gap off the polygon, and separation of the two starts via the opposite half-strips of the inserted edge. The backward right-swap argument then gives the old same-orbit fact; the algebraic StripMarkSuccessor hypotheses alone cannot give it (pm-0005). Checked starting points are .trellis/stuck-math-audit/cycle-41-request-123/StraightCycleParity.lean and .trellis/stuck-math-audit/cycle-41-request-123/AfterParity.lean. For the independent trace child, identify old-tail darts with first steps along the represented directed chains, use the exact edge bijection to prove degree two at each internal vertex, and show every full orbit hits an old tail. Filter the cyclic lists to these entries and transport the vertex rotations; first return must be reversal followed by the transported rotation. Do not assume either the orbit count or the desired trace in the helpers. Supply complete paired TeX proofs and update the parent's proof to cite the actual route. Prefer closing the children too; leave only these explicit, applied obligations open if necessary, and remove the parent's own sorry.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 40,
+    "cycle": 41,
     "decision": "Continue",
     "difficulty_updates": {},
     "dismiss_audit_plan": false,
     "dismissed_tasks": [],
     "global_repair_request": null,
     "kind": "review",
-    "must_close_active": false,
-    "next_active": "StripMarkSuccessor",
+    "must_close_active": true,
+    "next_active": "PolygonalEulerRotation",
     "next_active_coarse": null,
     "next_mode": "Restructure",
     "next_worker_context_mode": "resume",
     "paper_focus_ranges": [
       {
         "end_line": 512,
-        "reason": "The main proof uses Euler's formula for the strict average-degree bound.",
+        "reason": "The planar girth-five average-degree bound is where the main proof uses Euler's formula.",
         "start_line": 510
       }
     ],
     "paper_grounding": {
-      "basis_summary": "The main proof applies Euler's formula to the planar critical graph of girth at least five. The strip successor is an algebraic step in the tablet's derivation of that count. Describing its affine maps accurately leaves the geometry of the actual strips and the paper's use of Euler's formula unchanged.",
+      "basis_summary": "The final proof uses Euler's formula to obtain average degree strictly below 10/3. The two children formalize the planar separation and subdivision bookkeeping needed for the same facial count, leaving the approved PlanarFaceBound interface unchanged.",
       "consulted_cited_ranges": true
     },
     "protected_semantic_change_nodes": [],
-    "reason": "The correspondence verdict for StripMarkSuccessor is valid: Lean permits arbitrary real affine maps, including singular maps, while the TeX's affine plane charts imply injective coordinates. The stated endpoint and segment identities hold without injectivity, so only the TeX needs repair.",
-    "request_id": 118,
+    "reason": "StripMarkSuccessor passes correspondence and PolygonalEulerRotation passes soundness. The existing Lean work closes the tree count and the count induction once two independent facts are supplied. Prove the parent from separate geometric separation and subdivision-compression lemmas instead of leaving both arguments in its last sorry.",
+    "request_id": 124,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
     "reset_node": null,
     "status": "Ok",
     "stuck_math_audit": null,
-    "task_blockers": [
-      {
-        "deferred": false,
-        "fingerprint": "{\"own_tex\":\"0aae3522e7018cb34fa762f37a7771d3713f554e6f8a6ad522922f3632bd3cd1\",\"lean_semantic_closure\":\"e8480b87f7a7e9d0aca3da85d8fda73e35cd6c0ba3719a56086abbf709bbb71e\",\"preamble_tex\":\"\"}",
-        "kind": "NodeCorr",
-        "object": {
-          "node": "StripMarkSuccessor",
-          "otype": "node"
-        }
-      }
-    ],
-    "work_style_hint": "none"
+    "task_blockers": [],
+    "work_style_hint": "restructure"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_118_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_124_decision.context.json"
 }

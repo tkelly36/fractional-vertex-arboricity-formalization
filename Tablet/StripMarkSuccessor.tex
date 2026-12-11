@@ -1,27 +1,30 @@
 \begin{lemma}
-Let $\rho$ permute the darts of a simple graph. Write $C_d(a)$ for points
-on its marked intervals, with start $C_d(-w)$ and end $C_d(w)$, $w>0$.
-Let $F_d$ be affine plane charts, with numbers $t_d,b_d$ such that
+Let $\rho$ permute the darts of a simple graph, with $\bar d$ denoting
+the reverse of $d$ and $e(d)$ its underlying edge. For each dart $d$,
+let $C_d\colon\mathbb R\to\mathbb R^2$ be a point map and
+$F_d\colon\mathbb R^2\to\mathbb R^2$ an affine map, possibly singular.
+Let $w>0$ and let $t_d,b_d$ be real numbers such that for every dart $d$,
 $t_{\bar d}=t_d$, $b_{\bar d}=-b_d$,
-$F_{\bar d}(1-s,a)=F_d(s,a)$, and
-$F_d(t_d,b_da)=C_d(a)$ for $|a|\le w$.
-For each set $S$ of finitely many installed edges, there is a successor
-permutation $\pi_S$ on the same darts. Initially $\pi_\varnothing=\rho$.
-For $d$ with edge in $S$, $\pi_S d=\rho\bar d$; otherwise $\pi_S d=\rho d$.
-More precisely, start in chart coordinates at $p=(t_d,-b_dw)$ and finish
-at $q=(1-t_d,-b_dw)$ for an installed edge, or $q=(t_d,b_dw)$ otherwise.
-The chart sends these ordered endpoints to $C_d(-w)$ and
-$C_{\rho^{-1}\pi_S d}(w)$ and their segment onto the segment of those
-images. Installing a missing edge with darts $d,\bar d$ changes
-$\pi_S$ to $\pi_S\circ(d\ \bar d)$.
+$F_{\bar d}(1-s,a)=F_d(s,a)$ for all real $s,a$, and
+$F_d(t_d,b_da)=C_d(a)$ for all $|a|\le w$.
+
+There exists a family $(\pi_S)_S$ of permutations of the darts indexed
+by finite sets $S$ of installed edges, with $\pi_\varnothing=\rho$.
+For every $S,d$, $\pi_S d=\rho\bar d$ if $e(d)\in S$ and
+$\pi_S d=\rho d$ otherwise. Set $p=(t_d,-b_dw)$ and set
+$q=(1-t_d,-b_dw)$ if $e(d)\in S$, or $q=(t_d,b_dw)$ otherwise.
+Then $F_d(p)=C_d(-w)$ and $F_d(q)=C_{\rho^{-1}(\pi_S d)}(w)$,
+and $F_d$ maps the segment $[p,q]$ onto the segment between these
+images. For every $S,d$ with $e(d)\notin S$,
+$\pi_{S\cup\{e(d)\}}=\pi_S\circ(d\ \bar d)$.
 \end{lemma}
 \begin{proof}
 Reverse a dart if its edge is in $S$, and leave it alone otherwise.
 This is an involution since reversal preserves the edge. Follow it
-by $\rho$ to obtain the claimed permutation. The start formula is the
-contact formula with $a=-w$. For an uninstalled edge the end formula
-is the same identity with $a=w$. For an installed edge, use chart
-reversal to get
+by $\rho$ to obtain $\pi_S$ for every $S$, including $\pi_\varnothing=\rho$.
+The start formula is the endpoint identity with $a=-w$. For an
+uninstalled edge the end formula is the same identity with $a=w$.
+For an installed edge, use the reversal identity to get
 $F_d(1-t_d,-b_dw)=F_{\bar d}(t_{\bar d},b_{\bar d}w)=C_{\bar d}(w)$.
 An affine map takes a segment onto the segment between its images
 because it preserves every convex combination of its endpoints.

@@ -1,101 +1,68 @@
 {
   "raw": {
     "decision": "continue",
-    "reason": "SubdivisionContourTrace is closed in Lean, but its TeX wording can exclude empty outgoing dart fibers that Lean permits. A TeX-only repair aligns the hypothesis and conclusion without reopening the completed Euler proof.",
-    "comments": "In SubdivisionContourTrace.tex state, for both rho_H in the hypothesis and rho in the conclusion, that the permutation maps each outgoing dart fiber bijectively onto itself and acts transitively on each nonempty fiber. Empty fibers impose no extra condition; singleton fibers are one orbit. Reflect this wording in the conjugation argument: transport the fiber bijection and the transitivity on nonempty fibers. Leave the trace, count, Lean files, and all other nodes unchanged. Do not add an assumption excluding isolated vertices. Re-run correspondence on this pair.",
-    "task_blocker_ids": [
-      "nodecorr:node:SubdivisionContourTrace:{\"own_tex\":\"b1a6bd70d7fe2663f9a47df3262fac44f53ae148725d31c569cb6953bf4042f6\",\"lean_semantic_closure\":\"2233c0b9082a37ea3cebc5b50fe33eb22bd9f054d2852f806b115470e47ea20f\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\",\"SubdivisionPiece\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\",\"SubdivisionPiece\"],\"preamble_tex\":\"\"}"
-    ],
+    "reason": "Dispatch the three independent LintFix tasks in one burst. Lean reproduced every audited warning on the live files, and none of the targets is protected or depends on another batch target.",
+    "comments": "Keep the existing hypotheses and proofs intact apart from the local warning fixes. Prefix the two unused OffshootAllocate binder names with underscores without dropping their hypotheses; both callers pass them positionally. In FundamentalPolygonParity and SubdivisionContourTrace, simplify only the flagged simpa calls. Leave the just-approved SubdivisionContourTrace manuscript untouched. Keep the PlanarSparse shortening and PolygonalEulerRotation extraction pending for separate bursts.",
+    "task_blocker_ids": [],
     "reset_blocker_ids": [],
-    "next_active": "SubdivisionContourTrace",
-    "next_active_coarse": "",
-    "next_mode": "restructure",
+    "next_active": "",
+    "next_mode": "cleanup",
     "reset": "none",
     "reset_node": "",
     "difficulty_updates": {},
-    "allow_new_obligations": false,
+    "allow_new_obligations": true,
     "must_close_active": false,
-    "authorized_node_ids": [
-      "SubdivisionContourTrace"
-    ],
-    "next_worker_context_mode": "resume",
-    "dismiss_audit_plan": true,
-    "stuck_math_audit": {
-      "notes": "Audit 123's three mathematical tasks are implemented: the parent uses the fundamental-polygon parity argument and the old-tail trace compression. A read-only Lean probe checked Equiv.Perm.isCycleOn_empty and confirmed that SubdivisionContourTrace and PolygonalEulerRotation depend only on propext, Classical.choice, and Quot.sound. The remaining issue is solely the TeX correspondence wording. Retain pm-0005."
-    },
-    "paper_focus_ranges": [
-      {
-        "start_line": 510,
-        "end_line": 512,
-        "reason": "The main proof uses Euler's formula for the strict average-degree bound."
-      }
-    ],
-    "paper_grounding": {
-      "consulted_cited_ranges": true,
-      "basis_summary": "The final proof uses the strict average-degree consequence of Euler's formula. SubdivisionContourTrace transports the facial walks used for that count. Clarifying its empty-fiber convention changes neither the count nor the paper's application."
-    }
+    "cleanup_batch_tasks": [
+      2,
+      3,
+      4
+    ]
   },
   "response": {
-    "allow_new_obligations": false,
+    "allow_new_obligations": true,
     "assumption_authoring_request": false,
     "audit_request": null,
-    "authorized_nodes": [
-      "SubdivisionContourTrace"
+    "authorized_nodes": [],
+    "cleanup_batch_tasks": [
+      2,
+      3,
+      4
     ],
     "cleanup_dismiss_tasks": [],
     "cleanup_next_task": null,
     "cleanup_request_reaudit": false,
     "clear_human_input": false,
-    "comments": "In SubdivisionContourTrace.tex state, for both rho_H in the hypothesis and rho in the conclusion, that the permutation maps each outgoing dart fiber bijectively onto itself and acts transitively on each nonempty fiber. Empty fibers impose no extra condition; singleton fibers are one orbit. Reflect this wording in the conjugation argument: transport the fiber bijection and the transitivity on nonempty fibers. Leave the trace, count, Lean files, and all other nodes unchanged. Do not add an assumption excluding isolated vertices. Re-run correspondence on this pair.",
+    "comments": "Keep the existing hypotheses and proofs intact apart from the local warning fixes. Prefix the two unused OffshootAllocate binder names with underscores without dropping their hypotheses; both callers pass them positionally. In FundamentalPolygonParity and SubdivisionContourTrace, simplify only the flagged simpa calls. Leave the just-approved SubdivisionContourTrace manuscript untouched. Keep the PlanarSparse shortening and PolygonalEulerRotation extraction pending for separate bursts.",
     "confirm_protected_semantic_change_scope": false,
     "consume_global_repair_grant": false,
-    "cycle": 42,
+    "cycle": 44,
     "decision": "Continue",
     "difficulty_updates": {},
-    "dismiss_audit_plan": true,
+    "dismiss_audit_plan": false,
     "dismissed_tasks": [],
     "global_repair_request": null,
     "kind": "review",
     "must_close_active": false,
-    "next_active": "SubdivisionContourTrace",
+    "next_active": null,
     "next_active_coarse": null,
-    "next_mode": "Restructure",
+    "next_mode": "Cleanup",
     "next_worker_context_mode": "resume",
-    "paper_focus_ranges": [
-      {
-        "end_line": 512,
-        "reason": "The main proof uses Euler's formula for the strict average-degree bound.",
-        "start_line": 510
-      }
-    ],
+    "paper_focus_ranges": [],
     "paper_grounding": {
-      "basis_summary": "The final proof uses the strict average-degree consequence of Euler's formula. SubdivisionContourTrace transports the facial walks used for that count. Clarifying its empty-fiber convention changes neither the count nor the paper's application.",
-      "consulted_cited_ranges": true
+      "basis_summary": "",
+      "consulted_cited_ranges": false
     },
     "protected_semantic_change_nodes": [],
-    "reason": "SubdivisionContourTrace is closed in Lean, but its TeX wording can exclude empty outgoing dart fibers that Lean permits. A TeX-only repair aligns the hypothesis and conclusion without reopening the completed Euler proof.",
-    "request_id": 128,
+    "reason": "Dispatch the three independent LintFix tasks in one burst. Lean reproduced every audited warning on the live files, and none of the targets is protected or depends on another batch target.",
+    "request_id": 133,
     "request_sound_verifier_nodes": [],
     "reset": "None",
     "reset_blockers": [],
     "reset_node": null,
     "status": "Ok",
-    "stuck_math_audit": {
-      "notes": "Audit 123's three mathematical tasks are implemented: the parent uses the fundamental-polygon parity argument and the old-tail trace compression. A read-only Lean probe checked Equiv.Perm.isCycleOn_empty and confirmed that SubdivisionContourTrace and PolygonalEulerRotation depend only on propext, Classical.choice, and Quot.sound. The remaining issue is solely the TeX correspondence wording. Retain pm-0005.",
-      "reviewer_lean_product": null
-    },
-    "task_blockers": [
-      {
-        "deferred": false,
-        "fingerprint": "{\"own_tex\":\"b1a6bd70d7fe2663f9a47df3262fac44f53ae148725d31c569cb6953bf4042f6\",\"lean_semantic_closure\":\"2233c0b9082a37ea3cebc5b50fe33eb22bd9f054d2852f806b115470e47ea20f\",\"lean_relevant_definition_descendants\":{\"PolygonalEdgeRouting\":\"bc471454985e971a4afc6fe05ac587cc5e53ee04a8d1fbe03f5c8b495fa5733c\",\"SubdivisionPiece\":\"b51907449a009064e9ab90a2b0fc513de40a0afc1e1e174ad6f43de44836f561\"},\"lean_relevant_dependencies\":[\"PolygonalEdgeRouting\",\"SubdivisionPiece\"],\"preamble_tex\":\"\"}",
-        "kind": "NodeCorr",
-        "object": {
-          "node": "SubdivisionContourTrace",
-          "otype": "node"
-        }
-      }
-    ],
+    "stuck_math_audit": null,
+    "task_blockers": [],
     "work_style_hint": "none"
   },
-  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_128_decision.context.json"
+  "context_json_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/.trellis/runtime/fractional-vertex-arboricity-runtime/staging/trellis_review_133_decision.context.json"
 }

@@ -1,13 +1,15 @@
 {
 "$format": "trellis-shared-state/1",
-"event_count": 173,
+"event_count": 176,
 "metadata": {
 "repo_path": "/home/tkelly36/trellis/fractional-vertex-arboricity",
 "config_path": "/home/tkelly36/trellis/fractional-vertex-arboricity/trellis.config.json",
 "native_history_kinds": [
+"audit",
 "corr",
 "human_gate",
 "paper",
+"review:cleanup",
 "review:proof_formalization",
 "review:theorem_stating",
 "sound",
@@ -40,13 +42,6 @@
 "lean_statement_transforms_seeded": true
 },
 "commands": [
-{
-"command": "sync_tablet_root_for_paper_targets",
-"node_names": [
-"MainTheorem",
-"Preamble"
-]
-},
 {
 "command": "commit_checkpoint"
 }
@@ -585,7 +580,6 @@
 "5ee83e4b45e8f636": "sound-v2:725f15a1efd80779d0f731d332e99b578f518b9cdfcc159bbba56480b29a7d63",
 "5f0db6345e749016": "8f9edded271a875ee496da89801d8063eb6860dd52c16506549fda61c90a8c95",
 "5f81cbaf04e00f3d": "1465b1ee1687c4ac35bc7e5de1d3a73117675697c3537b195e15b921c51931f0",
-"5f96bc4e8564aabc": "The piece and path hypotheses, the count of nontrivial cycles plus fixed darts, and the bijective cyclic-list conclusion also agree.",
 "5ff15240b91f3b54": "676433f20ecfe320c331ef0c992ff75a5e8732ed9d5b3aafd5ee5f647aeb2a0e",
 "600bae0443e2a624": "d5e5e641f1d453f3009849b82d71aa5ac16f9b50ac8a511def45c608cefc37f9",
 "601f452e966ff6d8": "adf5aae708743f9636d02962a3e6b7755562281a92a6f389a0df87b9925f728c",
@@ -1243,7 +1237,6 @@
 "d22b2f44eef588a4": "OrientedBoundarySplice._proof_1_14",
 "d25ef8ed4e5ae92f": "RoutedSubdivisionGraph._proof_1_4",
 "d26bcc066fa09ea8": "3baa201d2a867d1ed27c6f219d2c8fd99e3af802d72faca28787a81c30cc2e15",
-"d28b3be07af5cc53": "SubdivisionContourTrace now corresponds: both rotations preserve every outgoing fiber bijectively and are transitive on each nonempty fiber, with no condition on empty fibers.",
 "d299ac1d8d7ff30c": "ee90e5abb078df524d47f42d8114d0dcbb0df64433d1c25fc2740215c721d345",
 "d2ae8d94b3366129": "sound-v2:aeb51e4ed2a34ac00d78511b5212b2bcbd5e6565197bcaf61bdcdb9160e4cdb5",
 "d2c5269c86cd7517": "Mathlib.Combinatorics.SimpleGraph.Acyclic",
@@ -5851,11 +5844,6 @@
 "kind": "theorem",
 "name": "SquareMarkRotation"
 },
-"2b785bd3c3e1999c": {
-"v1": {
-"$r": "41cbf1a61e5f1b00"
-}
-},
 "2b9491bc56d65030": [
 {
 "$r": "9dd435a2034d9fee"
@@ -8192,20 +8180,6 @@
 },
 "visibility_manifests": {
 "$r": "e786028ab0260582"
-}
-},
-"41cbf1a61e5f1b00": {
-"comments": {
-"$s": "5f96bc4e8564aabc"
-},
-"correspondence": {
-"decision": "PASS",
-"issues": []
-},
-"node": "SubdivisionContourTrace",
-"overall": "APPROVE",
-"summary": {
-"$s": "d28b3be07af5cc53"
 }
 },
 "41cf3f44c29219ce": {
@@ -28195,11 +28169,6 @@
 "$r": "2b9491bc56d65030"
 }
 },
-"feb088752690d394": {
-"SubdivisionContourTrace": {
-"$r": "2b785bd3c3e1999c"
-}
-},
 "fedddfffd1863921": {
 "combined_sound_fp": {
 "$s": "3505f2869d6fd6bc"
@@ -28261,17 +28230,17 @@
 ]
 },
 "checkpoint": {
-"active_node": "SubdivisionContourTrace",
+"active_node": "OffshootAllocate",
 "committed": {
 "$r": "4c4427f274dcae6e"
 },
-"cycle": 43,
+"cycle": 44,
 "gate_kind": "None",
 "phase": "Cleanup"
 },
 "state": {
 "active_coarse_node": null,
-"active_node": "SubdivisionContourTrace",
+"active_node": "OffshootAllocate",
 "approved_targets": {
 "configured_targets": [
 "main-thm"
@@ -28292,11 +28261,90 @@
 "audit_plan": null,
 "audit_routing_consistency_enabled": true,
 "audited_polarity_binding_enabled": true,
+"cleanup_active_batch": [
+2,
+3,
+4
+],
 "cleanup_active_task": null,
-"cleanup_audit_burst_count": 0,
+"cleanup_audit_burst_count": 1,
 "cleanup_audit_round": 1,
 "cleanup_audit_scratchpad": "",
-"cleanup_audit_tasks": [],
+"cleanup_audit_tasks": [
+{
+"audit_origin_round": 1,
+"confidence": "High",
+"kind": {
+"hint": "Extract Euler rotation for a finite connected straight-embedded graph H, starting at StraightDrawingSquareContacts and ending with the spanning-tree and non-tree splice count. Take q, generic, and proper as inputs; return the local rotation and full-installation successor on H with cyclicity, the successor law, and Nat.card W + (nontrivial cycle count + fixed-dart count) = Nat.card H.edgeSet + 2. Use Fintype W, DecidableEq W, Nontrivial W, and DecidableRel H.Adj so the dart instances match the existing square and splice lemmas. Keep the routed subdivision, generic frame, SubdivisionContourTrace, and balance transfer in the parent. This should leave a materially smaller, cheaper parent.",
+"kind": "extract_helper",
+"ordinal": 1
+},
+"rationale": "This is the largest tablet file at 371 lines. In a read-only Lean trial, extracting the straight-embedding argument reduced the parent declaration from about 50,800 to 3,100 heartbeats; the helper compiled at about 28,100.",
+"status": {
+"kind": "pending"
+},
+"swept_parents": [],
+"target_node": "PolygonalEulerRotation"
+},
+{
+"audit_origin_round": 1,
+"confidence": "High",
+"kind": {
+"hint": "Replace the local equivalence e's structure literal and inverse proofs with (Equiv.sigmaFiberEquiv G.connectedComponentMk).symm. Keep the statement and the subsequent cardinality and sum arguments unchanged.",
+"kind": "dead_code_elim"
+},
+"rationale": "The hand-written equivalence and its inverse proofs duplicate the standard equivalence with the sigma of a function's fibers. ConnectedComponent.supp is definitionally the fiber of connectedComponentMk, and the unchanged remainder of the proof elaborates with the library equivalence.",
+"status": {
+"kind": "pending"
+},
+"swept_parents": [],
+"target_node": "PlanarSparse"
+},
+{
+"audit_origin_round": 1,
+"confidence": "High",
+"kind": {
+"kind": "lint_fix",
+"warning_text": "Variable name `hO` is not explicitly referenced.\nVariable name `hd` is not explicitly referenced."
+},
+"rationale": "Lake reports two unused hypothesis names. Prefixing the names with underscores cleared both warnings in Lean without removing either hypothesis; both callers pass them positionally.",
+"status": {
+"kind": "pending"
+},
+"swept_parents": [],
+"target_node": "OffshootAllocate"
+},
+{
+"audit_origin_round": 1,
+"confidence": "High",
+"kind": {
+"kind": "lint_fix",
+"warning_text": "try 'simp' instead of 'simpa'"
+},
+"rationale": "The unnecessarySimpa warning is in the i = k branch of adj. The shorter simp [hi,last,first] closes that branch without the using clause and was checked in Lean.",
+"status": {
+"kind": "pending"
+},
+"swept_parents": [],
+"target_node": {
+"$s": "e00d8ead8b2c1d3c"
+}
+},
+{
+"audit_origin_round": 1,
+"confidence": "High",
+"kind": {
+"kind": "lint_fix",
+"warning_text": "try 'simp' instead of 'simpa'"
+},
+"rationale": "The unnecessarySimpa warning is in the reversed-dart case of cover. Replacing simpa [walk,eq] with simp [walk,eq] closes the same goal and was checked in Lean.",
+"status": {
+"kind": "pending"
+},
+"swept_parents": [],
+"target_node": "SubdivisionContourTrace"
+}
+],
 "cleanup_consecutive_invalid_workers": 0,
 "cleanup_force_done": false,
 "closure_provenance": {
@@ -28422,7 +28470,7 @@
 "kind": "paper_manuscript",
 "paper_tex_path": "paper/paper.tex"
 },
-"cycle": 43,
+"cycle": 44,
 "cycles_in_coarse_repair_mode": 0,
 "cycles_since_clean": 0,
 "cycles_since_shallow_coarse_closed_count_increase": 0,
@@ -28534,7 +28582,7 @@
 "in_flight_request": null,
 "invalid_attempt": false,
 "last_audit_request_cycle": null,
-"last_clean_commit": "e0a083a0fd34ead866c4e7406d2aafb36fa5cc2d",
+"last_clean_commit": "24a4aa6b9d185d9061def9bfc3ec928999080fde",
 "last_clean_corr_approved_fingerprints": {
 "$r": "eaed01e361de9681"
 },
@@ -28599,12 +28647,8 @@
 "last_stuck_math_audit_dispatched_cycle": null,
 "latest_assumptions_lane_evidence": [],
 "latest_audit_rejection_reason": "",
-"latest_corr_review_nodes": [
-"SubdivisionContourTrace"
-],
-"latest_corr_reviewer_evidence": {
-"$r": "feb088752690d394"
-},
+"latest_corr_review_nodes": [],
+"latest_corr_reviewer_evidence": {},
 "latest_deviation_review_ids": [],
 "latest_deviation_reviewer_evidence": {},
 "latest_global_repair_audit_decline_cycle": null,
@@ -28615,9 +28659,7 @@
 "latest_sound_review_nodes": [],
 "latest_sound_reviewer_evidence": {},
 "latest_stuck_math_audit_rejection_reason": "",
-"latest_substantiveness_review_nodes": [
-"SubdivisionContourTrace"
-],
+"latest_substantiveness_review_nodes": [],
 "latest_substantiveness_reviewer_evidence": {},
 "latest_worker_comments": "The empty-fiber condition is vacuous and a singleton fiber is one orbit. No nonisolation assumption was added. The contour trace, count, Lean files, and all other nodes are unchanged. The pair is ready for correspondence re-verification.",
 "latest_worker_needs_restructure_suggested_nodes": [],
@@ -28734,13 +28776,43 @@
 "pending_global_repair_request": null,
 "pending_protected_reapproval_nodes": [],
 "pending_protected_semantic_scope_confirmation": null,
-"pending_task": null,
+"pending_task": {
+"allow_new_obligations": true,
+"authorized_nodes": [
+{
+"$s": "e00d8ead8b2c1d3c"
+},
+"OffshootAllocate",
+"SubdivisionContourTrace"
+],
+"consumed_global_repair_grant": false,
+"mode": "Cleanup",
+"must_close_active": false,
+"next_worker_context_mode": "resume",
+"node": "OffshootAllocate",
+"orphan_cleanup_nodes": [],
+"paper_focus_ranges": [],
+"protected_semantic_change_nodes": [],
+"task_blockers": [],
+"work_style_hint": "none"
+},
 "pending_worker_audit_request": null,
 "phase": "Cleanup",
 "plan_review_cadence_enabled": true,
 "post_advance_routing_pending": false,
 "previous_corr_lane_findings": {
-"$r": "feb088752690d394"
+"SubdivisionContourTrace": {
+"v1": {
+"comments": "The piece and path hypotheses, the count of nontrivial cycles plus fixed darts, and the bijective cyclic-list conclusion also agree.",
+"correspondence": {
+"decision": "PASS",
+"issues": []
+},
+"node": "SubdivisionContourTrace",
+"overall": "APPROVE",
+"summary": "SubdivisionContourTrace now corresponds: both rotations preserve every outgoing fiber bijectively and are transitive on each nonempty fiber, with no condition on empty fibers."
+}
+}
 },
 "previous_paper_lane_findings": {},
 "previous_sound_lane_findings": {
@@ -28929,7 +29001,7 @@
 "process_memory_seq": 5,
 "progress_history": {
 "last_dispatched_index": 39,
-"next_index": 43,
+"next_index": 44,
 "snapshots": [
 {
 "present": [
@@ -29916,6 +29988,15 @@
 "$r": "01ff702157cc657e"
 },
 "snapshot_index": 42
+},
+{
+"present": {
+"$r": "01ff702157cc657e"
+},
+"progressed": {
+"$r": "01ff702157cc657e"
+},
+"snapshot_index": 43
 }
 ]
 },
@@ -29924,9 +30005,9 @@
 "proof_nodes": {
 "$r": "c32bdfb69a694d02"
 },
-"request_seq": 131,
+"request_seq": 133,
 "retry_outcome_kind": "None",
-"reviewer_comments": "In SubdivisionContourTrace.tex state, for both rho_H in the hypothesis and rho in the conclusion, that the permutation maps each outgoing dart fiber bijectively onto itself and acts transitively on each nonempty fiber. Empty fibers impose no extra condition; singleton fibers are one orbit. Reflect this wording in the conjugation argument: transport the fiber bijection and the transitivity on nonempty fibers. Leave the trace, count, Lean files, and all other nodes unchanged. Do not add an assumption excluding isolated vertices. Re-run correspondence on this pair.",
+"reviewer_comments": "Keep the existing hypotheses and proofs intact apart from the local warning fixes. Prefix the two unused OffshootAllocate binder names with underscores without dropping their hypotheses; both callers pass them positionally. In FundamentalPolygonParity and SubdivisionContourTrace, simplify only the flagged simpa calls. Leave the just-approved SubdivisionContourTrace manuscript untouched. Keep the PlanarSparse shortening and PolygonalEulerRotation extraction pending for separate bursts.",
 "reviewer_requested_sound_verifier_nodes": [],
 "revision_context": null,
 "shallow_coarse_closed_count": 38,

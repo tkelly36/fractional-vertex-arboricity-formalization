@@ -1,0 +1,20 @@
+\begin{lemma}
+In a finite simple graph with an outgoing dart at every vertex, give
+each dart a real perimeter coordinate $k_d$, distinct among darts with
+the same tail. There are integers $n_v\ge0$, a bijective enumeration
+of the darts by $(v,i)$ for $0\le i\le n_v$, and a permutation $\rho$.
+Row $v$ consists of darts with tail $v$ in strictly increasing order of
+coordinate. The permutation advances the row index by one modulo $n_v+1$
+and is cyclic on each tail fiber. Its number of nontrivial cycles plus
+its number of fixed darts is the number of vertices.
+\end{lemma}
+\begin{proof}
+Sort each nonempty tail fiber by its real coordinate. Distinctness gives
+a strict linear order, so listing each fiber in increasing order and
+taking all the lists gives a bijection. Set $n_v$ equal to the row length
+minus one. Advancing the index cyclically has inverse decrementing it,
+never changes the tail, and reaches every entry of its row from index
+zero by the corresponding number of advances. Thus the orbits are exactly
+the rows. Each row of length one contributes one fixed dart; each other
+row contributes one nontrivial cycle and no fixed dart.
+\end{proof}

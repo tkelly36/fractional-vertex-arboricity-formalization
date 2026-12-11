@@ -58,33 +58,72 @@ same strip in the opposite longitudinal direction. The two ends are
 exactly the intersections with the endpoint squares; the strip misses
 all other squares, and distinct strips are disjoint.
 
-Count the boundary polygons of the union of the squares and strips, building
-it one strip at a time. Initially there is one oriented simple boundary per
-square, with its interior on the left. Attaching a strip removes the interiors
-of the two contact intervals from the boundary and joins the four ends by
-the two long sides. The new boundary again consists of disjoint simple
-polygons: each boundary endpoint is joined to exactly one new side and
-there are no other intersections. The orientations with material to the
-left fit together, since the strip traverses each attached interval in
-the opposite direction to the old boundary. To record the splice, mark
-each as yet unattached interval once, and each long side of an installed
-strip once. Initially every square has a mark, since the connected graph
-with an edge has no isolated vertex. Transfer the marks of the two
-attaching intervals to the long sides departing their respective squares.
-The directed side departing the first square now joins the old contour
-just after the second interval, and conversely, because on the strip
-the two intervals are traversed backwards. Thus on the set of marks
-precisely the two successors are exchanged. No unmarked contour is
-created: every changed contour contains a new long side and all others
-retain their marks. By \noderef{OrientedBoundarySplice} the oriented
-contour count goes down by one for different old contours and up by
-one for a common old contour. Add the strips of a spanning
-tree first (grow it from a vertex, joining a new vertex along an edge until
-connectivity leaves none outside). Each joins two distinct components and
-merges their boundary polygons to one. After these $|V(H)|-1$ strips there
-is one boundary polygon, and the interior of the material is path connected:
-one can pass from a square to the interior of an attached strip through the
-interior of its contact interval. Further strips preserve this connectivity.
+Keep $H$'s darts as marks throughout. Narrow the strips to half-width
+$w=\varepsilon/2$, retaining all clearance properties above. Relative
+to its square center, the exit for $d$ is $z_d=t_d(p_{d^+}-p_{d^-})$,
+where $t_{\bar d}=t_d$ by distance symmetry. Thus $z_{\bar d}=-z_d$.
+The identity $F_{\bar d}(1-s,a)=F_d(s,a)$ at $(s,a)=(0,1)$ gives
+$u_{\bar d}=u_d$ after cancellation of the common center.
+By \noderef{OrientedSquareContacts} the contact points are
+$C_d(a)=p_{d^-}+B_r(k_d+a)=F_d(t_d,b_da)$ for $|a|\le w$, where
+$k_d$ is the counterclockwise perimeter coordinate and the signs satisfy
+$b_{\bar d}=-b_d$. Call $C_d(-w)$ the start and $C_d(w)$ the end.
+By \noderef{SimpleSquarePerimeter} the half-open parameter interval
+$[0,8r)$ traverses the square boundary bijectively and the wrap is
+continuous since $B_r(8r)=B_r(0)$. The closed parameter intervals
+$[k_d-w,k_d+w]$ lie in $(0,8r)$ and are disjoint on each square:
+a common parameter would give a common contact point.
+
+Every square has a mark since $H$ is connected with at least two vertices.
+Apply \noderef{SquareMarkRotation} to sort the marks by perimeter
+coordinate at each vertex: the resulting permutation $\rho_H$ advances
+cyclically in each row and has $|V(H)|$ orbits, including singletons.
+Leave fixed the boundary arc from the end of each interval $e$ to the start
+of $\rho_H e$. In increasing coordinates it runs from $k_e+w$ to
+$k_{\rho_H e}-w$, adding $8r$ to the upper limit if $e$ is last.
+By \noderef{SquarePerimeterGaps} these open gaps avoid all closed contact
+intervals and together with the intervals exhaust every square perimeter.
+Their interiors are disjoint: before wrapping each is between consecutive
+intervals, and the two portions of the last gap are respectively above
+the last and below the first.
+
+For an installed edge set $S$, a link out of the start of $d$ follows
+the short attaching side to its own end if the edge is absent; if present
+it follows the long side at transverse coordinate $-b_dw$. The chart
+identifies its far endpoint with
+$F_{\bar d}(t_{\bar d},b_{\bar d}w)=C_{\bar d}(w)$.
+By \noderef{StripMarkSuccessor}, following the link and then the fixed
+arc after its end gives a permutation $\pi_S$ of the marks. It takes
+$d$ to $\rho_H d$ or $\rho_H\bar d$, respectively. Installing a missing
+strip composes $\pi_S$ on the right with the transposition of its two darts.
+
+These traces are exactly the oriented boundary polygons. In the interior
+of an installed attaching interval material is present on both sides,
+whereas the two long sides have material on only one side. Away from
+these contacts no square boundary is removed. Thus the boundary consists
+of the stated links and fixed arcs. They have no intersections except
+the prescribed joins: different strips and different squares are disjoint;
+a strip meets only its two end squares and only in the attaching intervals;
+the two long sides of a single strip are disjoint by chart injectivity.
+At each join there is just one incoming and one outgoing piece, and all
+starts and ends are distinct by disjointness and positive contact lengths.
+Consequently every orbit traces a simple polygon, disjoint from those of
+other orbits. Fixed arcs stay oriented counterclockwise; each new long
+side runs from a start to the opposite end, extending the orientation
+with material on the left. Every polygon contains a marked link.
+
+By \noderef{OrientedBoundarySplice} the number of polygons decreases
+by one for a splice between different orbits and increases by one for
+a splice in one orbit. Add a spanning tree first, growing it from a
+vertex until connectivity leaves none outside. At every partial stage
+\noderef{ForestStripSeparateMarks} puts the two darts of any missing
+tree edge in different orbits, since $\rho_H$ preserves tails.
+The $|V(H)|-1$ tree strips therefore leave one polygon. The interior of
+the material is path connected: the interior of each square and of each
+strip is convex, and near a point strictly inside an attaching interval
+the two pieces fill the two sides of a small disk. Paths between their
+interiors can cross through that disk. The tree connects all squares
+in this way, and further strips preserve this connectivity.
 
 We justify why both attachments of each further strip are on the same
 old boundary polygon. For a simple closed boundary polygon $C$ choose
@@ -97,12 +136,17 @@ the complement of $C$ and takes opposite values immediately to the left
 and right of a side at a nonvertex height.
 
 Let $C$ contain the first attaching interval. The interior of the old
-material has constant parity relative to $C$. Near a nonexceptional point
-inside this interval, the interior of the new strip has the opposite
-parity; this holds on its entire interior since it is connected and misses
-$C$. If the second interval were on another boundary, a small ball about
-its midpoint missing $C$ would meet both interiors, contradicting their
-opposite parities. The common-contour case of the splice therefore
+material has constant parity relative to $C$, by path connectivity and
+local constancy. Choose an interior point of this interval at a nonvertex
+height; the side is not horizontal in the chosen coordinates, so such
+points exist. Two sufficiently small opposite horizontal displacements lie
+on opposite sides of the interval, in the old square interior and the new
+strip interior respectively. Thus the new strip interior has the opposite
+parity; this holds on its entire interior since it is convex and misses
+$C$. If the second interval were on another boundary, its midpoint would
+be off $C$ and would have a neighborhood of constant parity. That
+neighborhood meets both interiors, contradicting their opposite parities.
+The common-contour case of the splice therefore
 increases the number of boundaries by one per nontree strip.
 Its final value is $1+(|E(H)|-|V(H)|+1)=2+|E|-|V|$.
 

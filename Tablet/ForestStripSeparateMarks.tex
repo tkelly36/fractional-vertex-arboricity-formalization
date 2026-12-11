@@ -1,0 +1,19 @@
+\begin{lemma}
+Let $H$ be a finite simple graph with dart permutations $\rho,\pi$, where
+$\rho$ preserves tails. Let $S$ be a set of edges of $H$, and assume that
+$\pi a=\rho\bar a$ when the edge of $a$ is in $S$, and $\pi a=\rho a$
+otherwise. Suppose an acyclic simple graph $T$ on the same vertices
+contains $S$ and the edge of a dart $d$ not in $S$. Then $d$ and
+$\bar d$ lie in different cycles of $\pi$.
+\end{lemma}
+\begin{proof}
+Delete the edge of $d$ from $T$. For every mark $a$, either its successor
+has the same tail as $a$, or their tails are joined by the installed
+edge of $a$. This edge belongs to the deletion. By induction on the
+number of steps the tail of every positive iterate of $d$ is reachable
+from the tail of $d$ there. If the orbit contained $\bar d$, some
+nonnegative iterate would equal it, since the orbit is finite. Thus the
+two distinct endpoints of the deleted edge could still be joined by a
+path. That path together with the deleted edge would be a cycle of $T$,
+contrary to acyclicity.
+\end{proof}

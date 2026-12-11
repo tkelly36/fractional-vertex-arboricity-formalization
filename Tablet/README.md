@@ -14,6 +14,7 @@
 | FaceOrbitGirth | proof | - | closed |
 | FinalCharge | definition | - | closed |
 | ForestPackets | definition | - | closed |
+| ForestStripSeparateMarks | proof | - | closed |
 | FractionalArborization | definition | - | closed |
 | FractionalVertexArboricity | definition | - | closed |
 | InducedPlanarGirth | proof | - | closed |
@@ -27,6 +28,7 @@
 | OffshootMask | definition | - | closed |
 | OrientedBoundarySplice | proof | - | closed |
 | OrientedContourDartCycles | proof | - | closed |
+| OrientedSquareContacts | proof | - | closed |
 | PacketCritical | definition | - | closed |
 | PacketMass | definition | - | closed |
 | PacketMinDegree | proof | - | closed |
@@ -54,6 +56,10 @@
 | SegmentArrangementSubdivision | proof | - | closed |
 | SegmentChainFirstContact | proof | - | closed |
 | SimplePolygonalChainExtraction | proof | - | closed |
+| SimpleSquarePerimeter | proof | - | closed |
+| SquareBoundaryPoint | definition | - | closed |
+| SquareMarkRotation | proof | - | closed |
+| SquarePerimeterGaps | proof | - | closed |
 | SquareStripChart | proof | - | closed |
 | StarConfiguration | definition | - | closed |
 | StarCoverage | proof | - | closed |
@@ -64,6 +70,7 @@
 | StarUnitAllocation | proof | - | closed |
 | StraightDrawingDisjointStrips | proof | - | closed |
 | StraightDrawingSquareContacts | proof | - | closed |
+| StripMarkSuccessor | proof | - | closed |
 | SubdivisionPiece | definition | - | closed |
 
-**Summary:** 60/61 closed
+**Summary:** 67/68 closed

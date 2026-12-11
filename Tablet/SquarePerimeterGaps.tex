@@ -1,0 +1,30 @@
+\begin{lemma}
+In a square perimeter parameter of period $P$, suppose the $n+1$ marked
+intervals are $[k_i-w,k_i+w]\subset(0,P)$ with $w>0$, and
+$k_i+w<k_j-w$ whenever $i<j$. Take indices cyclically and put
+$U_i=k_{i+1}-w$ except that $P$ is added when $i=n$. Write
+$h(s)=s$ for $s<P$ and $h(s)=s-P$ otherwise.
+Each complementary arc has a strictly increasing parameter range
+$[k_i+w,U_i]$: its endpoints wrap to $k_i+w$ and $k_{i+1}-w$, and no
+point in its open range wraps into any marked interval; all its wrapped
+interior parameters belong to $[0,P)$. Every parameter
+in $[0,P)$ either belongs to a marked interval or is the wrapped image
+of an interior point of one of these arcs.
+\end{lemma}
+\begin{proof}
+For $i<n$ the gap is positive by separation and is contained in $(0,P)$.
+Every interval up to $i$ ends at or before its lower endpoint and
+every later interval starts at or after its upper endpoint. The last
+gap runs from $k_n+w<P$ to $P+k_0-w>P$. Before the wrap its interior
+is beyond the last interval, and after the wrap it is below the first
+interval. Its endpoints have the stated wrapped values. This also
+applies when the last and first intervals coincide.
+
+Given a point outside all closed intervals, if no interval ends strictly
+before it, it lies below the first interval and adding $P$ puts it
+inside the last gap. Otherwise take the largest index of an interval
+ending before it. If this is the last index the point lies in the
+unwrapped portion of the last gap. If not, the next interval does not
+end before the point and cannot contain it, so the point lies strictly
+before that interval's start. It thus lies in the indicated gap.
+\end{proof}

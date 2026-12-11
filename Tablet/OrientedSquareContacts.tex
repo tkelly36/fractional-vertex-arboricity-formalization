@@ -1,0 +1,22 @@
+\begin{lemma}
+Let the darts of a simple graph have relative contact positions $z_d$ and
+tangent axes $u_d\in\{(1,0),(0,1)\}$, with $z_{\bar d}=-z_d$ and
+$u_{\bar d}=u_d$. Suppose $r>0$, $0<w<\delta$, and
+$\|z_d+a u_d\|_\infty=r$ for $|a|\le\delta$.
+There are perimeter positions $k_d$ and signs $b_d\in\{1,-1\}$ with
+$b_{\bar d}=-b_d$, $0<k_d-w<k_d+w<8r$, and
+$B_r(k_d+a)=z_d+b_da u_d$ for $|a|\le w$, where
+$B_r$ is \noderef{SquareBoundaryPoint}.
+\end{lemma}
+\begin{proof}
+For a horizontal axis write $z_d=(x,y)$. Both $x-\delta$ and
+$x+\delta$ lie in $[-r,r]$, so $[x-w,x+w]\subset(-r,r)$.
+The norm at $a=0$ forces $y=\pm r$. On the bottom side take
+$(k,b)=(r+x,1)$ and on the top take $(5r-x,-1)$.
+For a vertical axis, interchanging the two coordinate bounds gives
+$[y-w,y+w]\subset(-r,r)$ and $x=\pm r$. On the right take
+$(3r+y,1)$ and on the left $(7r-y,-1)$. Negation of the relative
+position exchanges opposite sides, hence reverses the sign. In each
+case $[k-w,k+w]$ is inside the corresponding open side parameter
+interval and the formula follows by substitution in \noderef{SquareBoundaryPoint}.
+\end{proof}

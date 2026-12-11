@@ -6,9 +6,16 @@ import Tablet.RoutedSubdivisionGeometry
 import Tablet.CornerAvoidingFrame
 import Tablet.StraightDrawingSquareContacts
 import Tablet.StraightDrawingDisjointStrips
+import Tablet.OrientedSquareContacts
+import Tablet.SquareMarkRotation
+import Tablet.SquarePerimeterGaps
+import Tablet.SimpleSquarePerimeter
+import Tablet.StripMarkSuccessor
+import Tablet.ForestStripSeparateMarks
 import Tablet.PolygonalRayCrossingParity
 import Tablet.OrientedBoundarySplice
 import Tablet.OrientedContourDartCycles
+import Mathlib.Combinatorics.SimpleGraph.Acyclic
 import Mathlib.GroupTheory.Perm.Cycle.Factors
 
 -- [TABLET NODE: PolygonalEulerRotation]
@@ -98,4 +105,175 @@ theorem PolygonalEulerRotation {V : Type*} [Fintype V] [DecidableEq V]
     have balance : Nat.card W + Nat.card G.edgeSet = Nat.card V + Nat.card H.edgeSet := countH
     have result : Nat.card V + m = Nat.card G.edgeSet + 2 := by omega
     simpa only [card, Nat.card_eq_fintype_card, G.edgeFinset_card] using result
+  let τ (d : H.Dart) := r / dist (q d.snd) (q d.fst)
+  let z (d : H.Dart) := τ d • (q d.snd - q d.fst)
+  have hτ (d : H.Dart) : τ d.symm = τ d := congrArg (r / ·) (dist_comm _ _)
+  have opposite (d : H.Dart) : z d.symm = -z d := by
+    change τ d.symm • (q d.fst - q d.snd) = - (τ d • (q d.snd - q d.fst))
+    rw [hτ, ← neg_sub (q d.snd) (q d.fst), smul_neg]
+  let F (d : H.Dart) : (ℝ × ℝ) →ᵃ[ℝ] (ℝ × ℝ) := AffineMap.const ℝ _ (q d.fst) +
+    ((LinearMap.fst ℝ ℝ ℝ).smulRight (q d.snd - q d.fst) +
+      (LinearMap.snd ℝ ℝ ℝ).smulRight (axis d)).toAffineMap
+  have chart (d : H.Dart) (s a : ℝ) :
+      F d (s,a) = q d.fst + s • (q d.snd-q d.fst) + a • axis d := (add_assoc ..).symm
+  have reverse (d : H.Dart) (s a : ℝ) : F d.symm (1-s,a) = F d (s,a) := by
+    rw [chart, chart]; exact (stripCharts d).2.2.1 s a
+  have parallel (d : H.Dart) : axis d.symm = axis d := by
+    have h := reverse d 0 1
+    simp only [chart, sub_zero, one_smul, zero_smul, add_zero] at h
+    change q d.snd + (q d.fst-q d.snd) + axis d.symm = q d.fst + axis d at h
+    rw [show q d.snd + (q d.fst-q d.snd) = q d.fst by abel] at h
+    exact add_left_cancel h
+  let w := ε/2
+  have hw : 0 < w := half_pos hε
+  obtain ⟨k,b,signs,back,perim⟩ := OrientedSquareContacts hr hw
+    ((half_lt_self hε).trans_le narrow) z axis opposite parallel (fun d => (exitSide d).2)
+    (fun d a ha => by
+      have h := contactIntervals d a ha
+      rw [Metric.mem_sphere, dist_eq_norm, exitFormula, add_assoc, add_sub_cancel_left] at h
+      exact h)
+  let coord (d : H.Dart) (a : ℝ) := q d.fst + SquareBoundaryPoint r (k d+a)
+  have along (d : H.Dart) (a : ℝ) (ha : |a| ≤ w) :
+      coord d a = x d + (b d*a) • axis d := by
+    dsimp only [coord]
+    rw [(perim d).2.2 a ha, ← add_assoc, exitFormula]
+  have distinct (d e : H.Dart) (hf : d.fst = e.fst) (eq : k d = k e) : d = e := by
+    apply x.injective
+    have ce : coord d 0 = coord e 0 := by simp [coord, hf, eq]
+    simpa only [along d 0 (by simpa using hw.le), along e 0 (by simpa using hw.le),
+      mul_zero, zero_smul, add_zero] using ce
+  have apart (d e : H.Dart) (hf : d.fst = e.fst) (lt : k d < k e) : k d+w < k e-w := by
+    by_contra! touch
+    let a := (k e-k d)/2
+    have ha : |a| ≤ w := abs_le.mpr ⟨by dsimp [a]; linarith, by dsimp [a]; linarith⟩
+    have hm (u : H.Dart) (j : ℝ) (hj : |j| ≤ w) :
+        coord u j ∈ (fun s : ℝ => x u + s • axis u) '' Set.Icc (-δ) δ := by
+      refine ⟨b u*j, abs_le.mp ?_, (along u j hj).symm⟩
+      rcases signs u with h | h <;> simpa [h] using hj.trans ((half_lt_self hε).le.trans narrow)
+    have eq : coord d a = coord e (-a) := by
+      simp only [coord, hf, show k d+a = k e+-a by dsimp [a]; ring]
+    exact Set.disjoint_left.mp (disjointIntervals (fun h => lt.ne (congrArg k h)))
+      (hm d a ha) (eq ▸ hm e (-a) (by simpa using ha))
+  let _ : Fintype W := Fintype.ofFinite W
+  obtain ⟨len, marks, ρH, base, sorted, rotate, cyclic, initial⟩ :=
+    SquareMarkRotation H (fun v => by
+      obtain ⟨u, h⟩ := connected.preconnected.exists_adj_of_nontrivial v
+      exact ⟨⟨(v,u),h⟩,rfl⟩) k distinct
+  have gaps (v : W) {i j : Fin (len v+1)} (h : i < j) :
+      k (marks ⟨v,i⟩)+w < k (marks ⟨v,j⟩)-w :=
+    apart _ _ ((base ..).trans (base ..).symm) (sorted v h)
+  let key (v : W) (i : Fin (len v+1)) := k (marks ⟨v,i⟩)
+  let U (v : W) (i : Fin (len v+1)) :=
+    key v (i+1)-w + (if i = Fin.last (len v) then 8*r else 0)
+  let wrap (s : ℝ) := if s < 8*r then s else s-8*r
+  let boundary (v : W) (s : ℝ) := q v + SquareBoundaryPoint r (wrap s)
+  have arcs (v : W) := SquarePerimeterGaps (key v) hw (fun i =>
+    ⟨(perim (marks ⟨v,i⟩)).1, (perim (marks ⟨v,i⟩)).2.1⟩) (gaps v)
+  have interiorClear (v : W) (i : Fin (len v+1)) (s : ℝ) (hs : s ∈ Set.Ioo (key v i+w) (U v i))
+      (j : Fin (len v+1)) (a : ℝ) (ha : |a| ≤ w) : boundary v s ≠ coord (marks ⟨v,j⟩) a := by
+    as_aux_lemma =>
+      obtain ⟨rangeS, out⟩ := ((arcs v).1 i).2.2.2 s hs
+      obtain ⟨lo,hi⟩ := abs_le.mp ha
+      have pos := (perim (marks ⟨v,j⟩)).1
+      have top := (perim (marks ⟨v,j⟩)).2.1
+      change 0 < key v j-w at pos
+      change key v j+w < 8*r at top
+      intro hit
+      simp only [boundary, coord, base, add_right_inj] at hit
+      have eq : wrap s = key v j+a := (SimpleSquarePerimeter hr).2.2.injOn rangeS
+        (show key v j+a ∈ Set.Ico 0 (8*r) from ⟨by linarith, by linarith⟩) hit
+      apply out j
+      change wrap s ∈ Set.Icc (key v j-w) (key v j+w)
+      rw [eq]; exact ⟨by linarith, by linarith⟩
+  obtain ⟨π, empty, next, link, install⟩ := StripMarkSuccessor ρH coord F τ b w hτ back reverse
+    (fun d a ha => by rw [chart, along d a ha, exitFormula]) hw
+  let ed (d : H.Dart) : H.edgeSet := ⟨d.edge,d.edge_mem⟩
+  have traceStep (S : Finset H.edgeSet) (d : H.Dart) :
+      let p := (τ d,-(b d*w))
+      let h := if ed d ∈ S then (1-τ d,-(b d*w)) else (τ d,b d*w)
+      ∃ v i, marks ⟨v,i+1⟩ = π S d ∧
+        F d p = coord d (-w) ∧ F d h = boundary v (key v i+w) ∧
+        F d '' segment ℝ p h = segment ℝ (coord d (-w)) (boundary v (key v i+w)) ∧
+        boundary v (U v i) = coord (π S d) (-w) := by
+    as_aux_lemma =>
+      intro p h
+      obtain ⟨⟨v,i⟩, eq⟩ := marks.surjective (ρH.symm (π S d))
+      have succ : marks ⟨v,i+1⟩ = π S d := by rw [← rotate, eq, ρH.apply_symm_apply]
+      obtain ⟨_,low,high,_⟩ := (arcs v).1 i
+      change wrap (key v i+w) = key v i+w at low
+      change wrap (U v i) = key v (i+1)-w at high
+      have lo : boundary v (key v i+w) = coord (ρH.symm (π S d)) w := by
+        rw [← eq]; simp only [boundary, low, key, coord, base]
+      have hi : boundary v (U v i) = coord (π S d) (-w) := by
+        rw [← succ]; simp only [boundary, high, key, coord, base, sub_eq_add_neg]
+      refine ⟨v,i,succ,(link S d).1,((link S d).2.1).trans lo.symm, ?_, hi⟩
+      rw [lo]; exact (link S d).2.2
+  let count (S : Finset H.edgeSet) := (π S).cycleFactorsFinset.card +
+    (Finset.univ.filter fun d => π S d = d).card
+  have baseCount : count ∅ = Fintype.card W := by simpa [count, empty] using initial
+  have splice (S : Finset H.edgeSet) (d : H.Dart) (hd : ed d ∉ S) :
+      ((π S).SameCycle d d.symm → count (insert (ed d) S) = count S + 1) ∧
+      (¬(π S).SameCycle d d.symm → count S = count (insert (ed d) S) + 1) := by
+    have eq : π (insert (ed d) S) = π S * Equiv.swap d d.symm := install S d hd
+    simpa only [count, eq] using OrientedBoundarySplice (π S) d.symm_ne.symm
+  have onto : Function.Surjective ed := by
+    rintro ⟨⟨u,v⟩, h⟩
+    exact ⟨⟨(u,v),h⟩,rfl⟩
+  obtain ⟨T, sub, tree⟩ := connected.exists_isTree_le
+  let inc := Set.embeddingOfSubset T.edgeSet H.edgeSet (SimpleGraph.edgeSet_mono sub)
+  let B := Finset.univ.map inc
+  have memTree (e : H.edgeSet) : e ∈ B ↔ e.val ∈ T.edgeSet := by
+    constructor
+    · intro h
+      obtain ⟨f, _, rfl⟩ := Finset.mem_map.mp h
+      exact f.prop
+    · intro h
+      exact Finset.mem_map.mpr ⟨⟨e.val,h⟩, Finset.mem_univ _, Subtype.ext rfl⟩
+  have treeSize : B.card + 1 = Fintype.card W := by
+    simpa [B, Nat.card_eq_fintype_card] using (SimpleGraph.isTree_iff_connected_and_card.mp tree).2
+  have forestCount (S : Finset H.edgeSet) (subT : S ⊆ B) : count S + S.card = Fintype.card W := by
+    as_aux_lemma =>
+      induction S using Finset.induction_on with
+      | empty => simpa using baseCount
+      | @insert e S he ih =>
+        obtain ⟨d,rfl⟩ := onto e
+        have incl := Finset.insert_subset_iff.mp subT
+        have diff := ForestStripSeparateMarks ρH (π S) (fun a => (cyclic a.fst).1.mapsTo rfl)
+          S (next S) T tree.isAcyclic (fun a ha => (memTree a).mp (incl.2 ha))
+          d ((memTree _).mp incl.1) he
+        have dec := (splice S d he).2 diff
+        rw [Finset.card_insert_of_notMem he]
+        have := ih incl.2
+        omega
+  have treeCount : count B = 1 := by have := forestCount B (by rfl); omega
+  suffices rest :
+      (∀ S, B ⊆ S → ∀ d, ed d ∉ S → (π S).SameCycle d d.symm) ∧
+      ∃ (ρ : Equiv.Perm G.Dart) (l : Fin (count Finset.univ) → ℕ)
+        (trace : (Σ c, Fin (l c+1)) ≃ G.Dart),
+        (∀ v, ρ.IsCycleOn {d | d.fst = v}) ∧
+        (∀ c i, trace ⟨c,i+1⟩ = ρ (trace ⟨c,i⟩).symm) by
+    obtain ⟨split, ρ, l, trace, localOrder, step⟩ := rest
+    have after (U : Finset H.edgeSet) (hU : Disjoint U B) : count (U ∪ B) = U.card + 1 := by
+      induction U using Finset.induction_on with
+      | empty => simpa using treeCount
+      | @insert e U he ih =>
+        obtain ⟨d,rfl⟩ := onto e
+        have hm := Finset.disjoint_insert_left.mp hU
+        have fresh : ed d ∉ U ∪ B := by simpa using And.intro he hm.1
+        rw [Finset.insert_union, (splice _ d fresh).1 (split _ Finset.subset_union_right d fresh),
+          ih hm.2, Finset.card_insert_of_notMem he]
+    refine ⟨ρ, _, l, trace, localOrder, step, ?_⟩
+    have full := after Bᶜ (disjoint_compl_left_iff.mpr le_rfl)
+    have union : Bᶜ ∪ B = Finset.univ := by
+      apply Finset.ext
+      intro e
+      simp only [Finset.mem_union, Finset.mem_compl, Finset.mem_univ, iff_true]
+      exact em' _
+    rw [union] at full
+    have total := Finset.card_compl_add_card B
+    change Bᶜ.card + B.card = Fintype.card H.edgeSet at total
+    change Nat.card W + count Finset.univ = Nat.card H.edgeSet + 2
+    rw [Nat.card_eq_fintype_card, Nat.card_eq_fintype_card]
+    clear * - full total treeSize
+    omega
   sorry
